@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "built": "2026-11-27T19:14:00Z",
+ "built": "2026-11-28T17:51:28Z",
  "items": [
   {
    "id": "catalog:label:background.lc-pokelid-gunma:dbe6f116e0eb",
@@ -2416,33 +2416,6 @@
     {
      "who": "Pokebattler",
      "value": "Day Scarf Espeon, Night Scarf Umbreon",
-     "url": "https://www.pokebattler.com/raids"
-    }
-   ],
-   "showing": 0,
-   "answerHint": "Boss names, separated by commas",
-   "section": "raids",
-   "firstSeen": "2026-11-25"
-  },
-  {
-   "id": "raids:tier-5:361d69c95ba4",
-   "kind": "source-disagreement",
-   "held": false,
-   "origin": {
-    "id": "raids",
-    "title": "Current raid bosses",
-    "note": "LeekDuck against Pokebattler"
-   },
-   "field": "5-Star Raids",
-   "readings": [
-    {
-     "who": "LeekDuck",
-     "value": "Deoxys Normal, Deoxys Defense, Deoxys Attack, Deoxys Speed",
-     "url": "https://leekduck.com/raids/"
-    },
-    {
-     "who": "Pokebattler",
-     "value": "Deoxys Attack, Deoxys Defense, Deoxys Normal, Deoxys Speed, Kyurem Black, Kyurem White",
      "url": "https://www.pokebattler.com/raids"
     }
    ],
