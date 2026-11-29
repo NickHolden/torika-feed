@@ -9,52 +9,6 @@
   }
  },
  "pages": {
-  "raidhour20261125": {
-   "readers": [
-    "Claude",
-    "GPT"
-   ],
-   "hash": "sha256-690e4a3b9d2040d62a25b0a6852c07a14ee8b72d397faa04a3f9c08ba1664fe8",
-   "readings": [
-    {
-     "debuts": [],
-     "featured_attacks": [],
-     "special_rules": [],
-     "season_groups": []
-    },
-    {
-     "debuts": [],
-     "featured_attacks": [],
-     "special_rules": [],
-     "season_groups": []
-    }
-   ],
-   "seen": {},
-   "open": []
-  },
-  "pokemonspotlighthour2026-11-26": {
-   "readers": [
-    "Claude",
-    "GPT"
-   ],
-   "hash": "sha256-4af693735b0f2c29fa9cf14b8cf969b6efdf34e1e74d5ee20a896f0ca142bf1a",
-   "readings": [
-    {
-     "debuts": [],
-     "featured_attacks": [],
-     "special_rules": [],
-     "season_groups": []
-    },
-    {
-     "debuts": [],
-     "featured_attacks": [],
-     "special_rules": [],
-     "season_groups": []
-    }
-   ],
-   "seen": {},
-   "open": []
-  },
   "clefable-super-mega-raid-day-2026": {
    "readers": [
     "Claude",
@@ -5656,48 +5610,6 @@
   }
  },
  "parsed": {
-  "raidhour20261125": {
-   "description": [
-    {
-     "kind": "text",
-     "text": "A Raid Hour featuring Deoxys (Normal, Defense, Attack, and Speed Formes) is scheduled from 6:00 p.m. to 7:00 p.m. local time. During this hour there will be an increased number of five-star raids."
-    }
-   ],
-   "research": [],
-   "pokemon": [],
-   "shiny": {
-    "notes": [],
-    "pokemon": []
-   },
-   "bonuses": []
-  },
-  "pokemonspotlighthour2026-11-26": {
-   "description": [
-    {
-     "kind": "text",
-     "text": "Pokémon Spotlight Hour will feature a different Pokémon and special bonus for one hour at 6:00 p.m. local time."
-    },
-    {
-     "kind": "text",
-     "text": "November 26: The featured Pokémon is Noibat and the special bonus is 2× Catch Candy."
-    }
-   ],
-   "research": [],
-   "pokemon": [
-    {
-     "group": "Wild",
-     "name": "Noibat",
-     "written": "Noibat",
-     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_714_00.png",
-     "shiny": true
-    }
-   ],
-   "shiny": {
-    "notes": [],
-    "pokemon": []
-   },
-   "bonuses": []
-  },
   "clefable-super-mega-raid-day-2026": {
    "description": [
     {

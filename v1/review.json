@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "built": "2026-11-28T17:51:28Z",
+ "built": "2026-11-29T18:22:32Z",
  "items": [
   {
    "id": "catalog:label:background.lc-pokelid-gunma:dbe6f116e0eb",
@@ -2292,26 +2292,6 @@
      "who": "Claude and GPT",
      "value": "15 bosses read alike by both models",
      "url": "https://leekduck.com/raids/pokemon-champions-celebration-event-2026-legendaries"
-    }
-   ],
-   "section": "raids",
-   "firstSeen": "2026-11-26"
-  },
-  {
-   "id": "raids:fallback.9de196ba:07d4dd0321b9",
-   "kind": "fallback-read",
-   "held": false,
-   "origin": {
-    "id": "raids:fallback:clefable-super-mega-raid-day-2026",
-    "title": "Clefable Super Mega Raid Day",
-    "note": "Read by two models: the parser could not read the page"
-   },
-   "field": "Bosses read by the models",
-   "readings": [
-    {
-     "who": "Claude and GPT",
-     "value": "1 boss read alike by both models",
-     "url": "https://leekduck.com/raids/clefable-super-mega-raid-day-2026"
     }
    ],
    "section": "raids",

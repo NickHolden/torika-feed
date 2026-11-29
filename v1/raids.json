@@ -296,53 +296,6 @@
    }
   },
   {
-   "id": "clefable-super-mega-raid-day-2026",
-   "title": "Clefable Super Mega Raid Day",
-   "kind": "regular",
-   "start": {
-    "time": "2026-11-28T14:00:00",
-    "kind": "local"
-   },
-   "end": {
-    "time": "2026-11-28T17:00:00",
-    "kind": "local"
-   },
-   "tiers": [
-    {
-     "tier": "super-mega-raids",
-     "label": "Super Mega Raids",
-     "note": "Mega Clefable makes its Pokémon GO debut. Clefable caught from Super Mega Raids will have Mega Level 1 unlocked, with an increased chance of encountering a Shiny one.",
-     "bosses": [
-      {
-       "slug": "clefable-mega",
-       "name": "Mega Clefable",
-       "shiny": false,
-       "types": [
-        "Fairy",
-        "Flying"
-       ],
-       "cp": {
-        "min": 1322,
-        "max": 1392
-       },
-       "boostedCp": {
-        "min": 1653,
-        "max": 1741
-       },
-       "weather": [
-        "Cloudy",
-        "Windy"
-       ],
-       "status": "auto-read"
-      }
-     ]
-    }
-   ],
-   "fallback": {
-    "status": "auto-read"
-   }
-  },
-  {
    "id": "tropical-paradise-2026",
    "title": "Tropical Paradise 2026",
    "kind": "regular",
@@ -2278,18 +2231,6 @@
        "name": "Toxtricity Low Key"
       }
      ],
-     "gigantamax": false
-    }
-   ]
-  },
-  {
-   "tier": 6,
-   "bosses": [
-    {
-     "slug": null,
-     "name": "Eternatus Eternamax",
-     "unmatched": true,
-     "source": "ETERNATUS_ETERNAMAX_FORM",
      "gigantamax": false
     }
    ]

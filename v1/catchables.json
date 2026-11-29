@@ -209,23 +209,6 @@
    }
   },
   {
-   "slug": "clefable",
-   "name": "Clefable",
-   "kind": "raid",
-   "level": 20,
-   "boostedLevel": 25,
-   "floor": 10,
-   "boostedFloor": 10,
-   "start": {
-    "time": "2026-11-28T14:00:00",
-    "kind": "local"
-   },
-   "end": {
-    "time": "2026-11-28T17:00:00",
-    "kind": "local"
-   }
-  },
-  {
    "slug": "diglett-alola",
    "name": "Alolan Diglett",
    "kind": "raid",
@@ -1185,19 +1168,6 @@
      "name": "Toxtricity Low Key"
     }
    ],
-   "kind": "max",
-   "level": 20,
-   "boostedLevel": null,
-   "floor": 10,
-   "boostedFloor": null,
-   "start": null,
-   "end": null
-  },
-  {
-   "slug": null,
-   "name": "Eternatus Eternamax",
-   "unmatched": true,
-   "source": "ETERNATUS_ETERNAMAX_FORM",
    "kind": "max",
    "level": 20,
    "boostedLevel": null,
