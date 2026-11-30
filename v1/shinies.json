@@ -10561,6 +10561,14 @@
    }
   },
   {
+   "slug": "pyukumuku",
+   "name": "Pyukumuku",
+   "released": {
+    "time": "2026-12-01T00:00:00",
+    "kind": "local"
+   }
+  },
+  {
    "slug": "komala",
    "name": "Komala",
    "released": {

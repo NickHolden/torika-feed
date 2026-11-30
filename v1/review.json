@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "built": "2026-11-29T18:22:32Z",
+ "built": "2026-11-30T22:58:51Z",
  "items": [
   {
    "id": "catalog:label:background.lc-pokelid-gunma:dbe6f116e0eb",
@@ -403,7 +403,7 @@
    "firstSeen": "2026-11-14"
   },
   {
-   "id": "events:253206fc.rule.1e2a41:02704b563b16",
+   "id": "events:253206fc.rule.1e2a41:ac9c8868a0c7",
    "kind": "auto-read",
    "held": false,
    "origin": {
@@ -418,14 +418,14 @@
    "readings": [
     {
      "who": "Both models",
-     "value": "2× Friendship bonus damage in raids",
-     "quote": "2× Friendship bonus damage in raids",
+     "value": "1.5× XP from increasing Friendship levels",
+     "quote": "1.5× XP from increasing Friendship levels",
      "url": "https://leekduck.com/events/go-pass-december-2026/"
     }
    ],
-   "value": "2× Friendship bonus damage in raids",
+   "value": "1.5× XP from increasing Friendship levels",
    "section": "events",
-   "firstSeen": "2026-11-25"
+   "firstSeen": "2026-11-30"
   },
   {
    "id": "events:253206fc.rule.521712:457e05d36375",
@@ -2258,6 +2258,26 @@
    "firstSeen": "2026-11-26"
   },
   {
+   "id": "raids:fallback.66b9368f:99bc29e079f0",
+   "kind": "fallback-read",
+   "held": false,
+   "origin": {
+    "id": "raids:fallback:deoxys-mega-metagross-december-2026",
+    "title": "Deoxys and Mega Metagross in Raids",
+    "note": "Read by two models: the parser could not read the page"
+   },
+   "field": "Bosses read by the models",
+   "readings": [
+    {
+     "who": "Claude and GPT",
+     "value": "12 bosses read alike by both models",
+     "url": "https://leekduck.com/raids/deoxys-mega-metagross-december-2026"
+    }
+   ],
+   "section": "raids",
+   "firstSeen": "2026-11-30"
+  },
+  {
    "id": "raids:fallback.80c8f3bb:99b85eb369ef",
    "kind": "fallback-read",
    "held": false,
@@ -2276,6 +2296,26 @@
    ],
    "section": "raids",
    "firstSeen": "2026-11-26"
+  },
+  {
+   "id": "raids:fallback.84d37304:f951bbc84529",
+   "kind": "fallback-read",
+   "held": false,
+   "origin": {
+    "id": "raids:fallback:tropical-paradise-2026",
+    "title": "Tropical Paradise 2026",
+    "note": "Read by two models: the parser could not read the page"
+   },
+   "field": "Bosses read by the models",
+   "readings": [
+    {
+     "who": "Claude and GPT",
+     "value": "10 bosses read alike by both models",
+     "url": "https://leekduck.com/raids/tropical-paradise-2026"
+    }
+   ],
+   "section": "raids",
+   "firstSeen": "2026-11-30"
   },
   {
    "id": "raids:fallback.8fbe7f8a:f30070ef1a8a",
@@ -2378,7 +2418,7 @@
    "firstSeen": "2026-11-26"
   },
   {
-   "id": "raids:tier-3:1d974eb8625c",
+   "id": "raids:tier-3:187540ea89e9",
    "kind": "source-disagreement",
    "held": false,
    "origin": {
@@ -2390,19 +2430,19 @@
    "readings": [
     {
      "who": "LeekDuck",
-     "value": "Espeon wearing a sun scarf, Umbreon wearing a moon scarf",
+     "value": "Espeon wearing a sun scarf, Umbreon wearing a moon scarf, Clefable, Drampa, Wyrdeer, Pyukumuku",
      "url": "https://leekduck.com/raids/"
     },
     {
      "who": "Pokebattler",
-     "value": "Day Scarf Espeon, Night Scarf Umbreon",
+     "value": "Clefable, Drampa, Day Scarf Espeon, Night Scarf Umbreon, Wyrdeer",
      "url": "https://www.pokebattler.com/raids"
     }
    ],
    "showing": 0,
    "answerHint": "Boss names, separated by commas",
    "section": "raids",
-   "firstSeen": "2026-11-25"
+   "firstSeen": "2026-11-30"
   }
  ],
  "applied": [

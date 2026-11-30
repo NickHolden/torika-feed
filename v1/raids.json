@@ -296,6 +296,298 @@
    }
   },
   {
+   "id": "deoxys-mega-metagross-december-2026",
+   "title": "Deoxys and Mega Metagross in Raids",
+   "kind": "regular",
+   "start": {
+    "time": "2026-12-01T06:00:00",
+    "kind": "local"
+   },
+   "end": {
+    "time": "2026-12-01T10:00:00",
+    "kind": "local"
+   },
+   "tiers": [
+    {
+     "tier": "1",
+     "label": "1-Star Raids",
+     "note": null,
+     "bosses": [
+      {
+       "slug": "staryu",
+       "name": "Staryu",
+       "shiny": false,
+       "types": [
+        "Water"
+       ],
+       "cp": {
+        "min": 613,
+        "max": 661
+       },
+       "boostedCp": {
+        "min": 766,
+        "max": 826
+       },
+       "weather": [
+        "Rainy"
+       ],
+       "status": "auto-read"
+      },
+      {
+       "slug": "munna",
+       "name": "Munna",
+       "shiny": false,
+       "types": [
+        "Psychic"
+       ],
+       "cp": {
+        "min": 605,
+        "max": 654
+       },
+       "boostedCp": {
+        "min": 757,
+        "max": 818
+       },
+       "weather": [
+        "Windy"
+       ],
+       "status": "auto-read"
+      },
+      {
+       "slug": "gothita",
+       "name": "Gothita",
+       "shiny": false,
+       "types": [
+        "Psychic"
+       ],
+       "cp": {
+        "min": 500,
+        "max": 543
+       },
+       "boostedCp": {
+        "min": 625,
+        "max": 679
+       },
+       "weather": [
+        "Windy"
+       ],
+       "status": "auto-read"
+      },
+      {
+       "slug": "komala",
+       "name": "Komala",
+       "shiny": false,
+       "types": [
+        "Normal"
+       ],
+       "cp": {
+        "min": 1403,
+        "max": 1475
+       },
+       "boostedCp": {
+        "min": 1754,
+        "max": 1844
+       },
+       "weather": [
+        "Partly Cloudy"
+       ],
+       "status": "auto-read"
+      }
+     ]
+    },
+    {
+     "tier": "3",
+     "label": "3-Star Raids",
+     "note": null,
+     "bosses": [
+      {
+       "slug": "clefable",
+       "name": "Clefable",
+       "shiny": false,
+       "types": [
+        "Fairy"
+       ],
+       "cp": {
+        "min": 1322,
+        "max": 1392
+       },
+       "boostedCp": {
+        "min": 1653,
+        "max": 1741
+       },
+       "weather": [
+        "Cloudy"
+       ],
+       "status": "auto-read"
+      },
+      {
+       "slug": "drampa",
+       "name": "Drampa",
+       "shiny": false,
+       "types": [
+        "Normal",
+        "Dragon"
+       ],
+       "cp": {
+        "min": 1588,
+        "max": 1665
+       },
+       "boostedCp": {
+        "min": 1985,
+        "max": 2081
+       },
+       "weather": [
+        "Partly Cloudy",
+        "Windy"
+       ],
+       "status": "auto-read"
+      },
+      {
+       "slug": "wyrdeer",
+       "name": "Wyrdeer",
+       "shiny": false,
+       "types": [
+        "Normal",
+        "Psychic"
+       ],
+       "cp": {
+        "min": 1486,
+        "max": 1561
+       },
+       "boostedCp": {
+        "min": 1858,
+        "max": 1952
+       },
+       "weather": [
+        "Partly Cloudy",
+        "Windy"
+       ],
+       "status": "auto-read"
+      }
+     ]
+    },
+    {
+     "tier": "5",
+     "label": "5-Star Raids",
+     "note": null,
+     "bosses": [
+      {
+       "slug": "deoxys",
+       "name": "Deoxys Normal",
+       "shiny": false,
+       "types": [
+        "Psychic"
+       ],
+       "cp": {
+        "min": 1717,
+        "max": 1806
+       },
+       "boostedCp": {
+        "min": 2146,
+        "max": 2257
+       },
+       "weather": [
+        "Windy"
+       ],
+       "status": "auto-read"
+      },
+      {
+       "slug": "deoxys-defense",
+       "name": "Deoxys Defense",
+       "shiny": false,
+       "types": [
+        "Psychic"
+       ],
+       "cp": {
+        "min": 1228,
+        "max": 1299
+       },
+       "boostedCp": {
+        "min": 1535,
+        "max": 1624
+       },
+       "weather": [
+        "Windy"
+       ],
+       "status": "auto-read"
+      },
+      {
+       "slug": "deoxys-attack",
+       "name": "Deoxys Attack",
+       "shiny": false,
+       "types": [
+        "Psychic"
+       ],
+       "cp": {
+        "min": 1372,
+        "max": 1474
+       },
+       "boostedCp": {
+        "min": 1716,
+        "max": 1842
+       },
+       "weather": [
+        "Windy"
+       ],
+       "status": "auto-read"
+      },
+      {
+       "slug": "deoxys-speed",
+       "name": "Deoxys Speed",
+       "shiny": false,
+       "types": [
+        "Psychic"
+       ],
+       "cp": {
+        "min": 1568,
+        "max": 1645
+       },
+       "boostedCp": {
+        "min": 1960,
+        "max": 2056
+       },
+       "weather": [
+        "Windy"
+       ],
+       "status": "auto-read"
+      }
+     ]
+    },
+    {
+     "tier": "mega-raids",
+     "label": "Mega Raids",
+     "note": null,
+     "bosses": [
+      {
+       "slug": "metagross-mega",
+       "name": "Mega Metagross",
+       "shiny": false,
+       "types": [
+        "Steel",
+        "Psychic"
+       ],
+       "cp": {
+        "min": 2078,
+        "max": 2166
+       },
+       "boostedCp": {
+        "min": 2598,
+        "max": 2708
+       },
+       "weather": [
+        "Snow",
+        "Windy"
+       ],
+       "status": "auto-read"
+      }
+     ]
+    }
+   ],
+   "fallback": {
+    "status": "auto-read"
+   }
+  },
+  {
    "id": "tropical-paradise-2026",
    "title": "Tropical Paradise 2026",
    "kind": "regular",
@@ -332,7 +624,8 @@
        "weather": [
         "Sunny",
         "Snow"
-       ]
+       ],
+       "status": "auto-read"
       },
       {
        "slug": "frillish",
@@ -353,12 +646,15 @@
        "weather": [
         "Rainy",
         "Fog"
-       ]
+       ],
+       "status": "auto-read"
       },
       {
-       "slug": "frillish",
-       "name": "Frillish",
-       "shiny": true,
+       "slug": null,
+       "name": "Frillish (Female)",
+       "unmatched": true,
+       "source": "Frillish (Female)",
+       "shiny": false,
        "types": [
         "Water",
         "Ghost"
@@ -374,7 +670,8 @@
        "weather": [
         "Rainy",
         "Fog"
-       ]
+       ],
+       "status": "auto-read"
       },
       {
        "slug": "sandygast",
@@ -395,7 +692,8 @@
        "weather": [
         "Fog",
         "Sunny"
-       ]
+       ],
+       "status": "auto-read"
       }
      ]
     },
@@ -421,11 +719,131 @@
        },
        "weather": [
         "Rainy"
-       ]
+       ],
+       "status": "auto-read"
+      }
+     ]
+    },
+    {
+     "tier": "5",
+     "label": "5-Star Raids",
+     "note": null,
+     "bosses": [
+      {
+       "slug": "deoxys",
+       "name": "Deoxys Normal",
+       "shiny": false,
+       "types": [
+        "Psychic"
+       ],
+       "cp": {
+        "min": 1717,
+        "max": 1806
+       },
+       "boostedCp": {
+        "min": 2146,
+        "max": 2257
+       },
+       "weather": [
+        "Windy"
+       ],
+       "status": "auto-read"
+      },
+      {
+       "slug": "deoxys-defense",
+       "name": "Deoxys Defense",
+       "shiny": false,
+       "types": [
+        "Psychic"
+       ],
+       "cp": {
+        "min": 1228,
+        "max": 1299
+       },
+       "boostedCp": {
+        "min": 1535,
+        "max": 1624
+       },
+       "weather": [
+        "Windy"
+       ],
+       "status": "auto-read"
+      },
+      {
+       "slug": "deoxys-attack",
+       "name": "Deoxys Attack",
+       "shiny": false,
+       "types": [
+        "Psychic"
+       ],
+       "cp": {
+        "min": 1372,
+        "max": 1474
+       },
+       "boostedCp": {
+        "min": 1716,
+        "max": 1842
+       },
+       "weather": [
+        "Windy"
+       ],
+       "status": "auto-read"
+      },
+      {
+       "slug": "deoxys-speed",
+       "name": "Deoxys Speed",
+       "shiny": false,
+       "types": [
+        "Psychic"
+       ],
+       "cp": {
+        "min": 1568,
+        "max": 1645
+       },
+       "boostedCp": {
+        "min": 1960,
+        "max": 2056
+       },
+       "weather": [
+        "Windy"
+       ],
+       "status": "auto-read"
+      }
+     ]
+    },
+    {
+     "tier": "mega-raids",
+     "label": "Mega Raids",
+     "note": null,
+     "bosses": [
+      {
+       "slug": "metagross-mega",
+       "name": "Mega Metagross",
+       "shiny": false,
+       "types": [
+        "Steel",
+        "Psychic"
+       ],
+       "cp": {
+        "min": 2078,
+        "max": 2166
+       },
+       "boostedCp": {
+        "min": 2598,
+        "max": 2708
+       },
+       "weather": [
+        "Snow",
+        "Windy"
+       ],
+       "status": "auto-read"
       }
      ]
     }
-   ]
+   ],
+   "fallback": {
+    "status": "auto-read"
+   }
   },
   {
    "id": "tropical-paradise-2026-regidrago",

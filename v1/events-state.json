@@ -1396,7 +1396,7 @@
     "Claude",
     "GPT"
    ],
-   "hash": "sha256-03dcb87ecd66836b2a9806a7c16de1718b27df22fdcfb43cec02a402faad2bcf",
+   "hash": "sha256-625f021bac71873675d4db7b200acd0f7cb11a677eaa656557d203dec79796f4",
    "readings": [
     {
      "debuts": [
@@ -1443,7 +1443,7 @@
       },
       {
        "heading": "Mega Slowbro: Super Max Level",
-       "quote": "Starting with this event, Mega Slowbro can reach Super Max Level for the first time in Pokémon GO."
+       "quote": "First, increase Slowbro’s Mega Level to Max, the third level. To progress to Super Max, you’ll need to use Slowbro Mega Energy to power it up; Mega Evolving alone is not enough."
       },
       {
        "heading": "Chilling Water+",
@@ -2862,7 +2862,7 @@
     "Claude",
     "GPT"
    ],
-   "hash": "sha256-e4babab7788458f5b4fadb18e4ae7569e6edcc1fc19ad6d7636e22a8de7e8116",
+   "hash": "sha256-0ed950a1a86d52eefafc787eec0776ca8fd1f985e255c9a9a2a406b18e96971f",
    "readings": [
     {
      "debuts": [],
@@ -3463,7 +3463,7 @@
     "Claude",
     "GPT"
    ],
-   "hash": "sha256-edb50adf58753f6d33c47744edaf88f689c13654d3921f964927dd41d957c16f",
+   "hash": "sha256-772bfed41728dab70db72c6e7ef630ac963ac8cb5b7ff7f4ba4b2b407d59728f",
    "readings": [
     {
      "debuts": [],
@@ -3483,7 +3483,7 @@
       },
       {
        "heading": "Tier 1 – Rank 1",
-       "quote": "2× Friendship bonus damage in raids"
+       "quote": "1.5× XP from increasing Friendship levels"
       },
       {
        "heading": "Tier 2 – Rank 25",
@@ -3526,7 +3526,7 @@
       },
       {
        "heading": "Tier 1 – Rank 1",
-       "quote": "Increased XP from going up a Friendship level"
+       "quote": "1.5× XP from increasing Friendship levels"
       },
       {
        "heading": "Tier 2 – Rank 25",
@@ -3643,9 +3643,9 @@
       "ja": null
      }
     },
-    "events:253206fc.rule.1e2a41:02704b563b16": {
+    "events:253206fc.rule.1e2a41:ac9c8868a0c7": {
      "item": {
-      "id": "events:253206fc.rule.1e2a41:02704b563b16",
+      "id": "events:253206fc.rule.1e2a41:ac9c8868a0c7",
       "kind": "auto-read",
       "held": false,
       "origin": {
@@ -3660,16 +3660,16 @@
       "readings": [
        {
         "who": "Both models",
-        "value": "2× Friendship bonus damage in raids",
-        "quote": "2× Friendship bonus damage in raids",
+        "value": "1.5× XP from increasing Friendship levels",
+        "quote": "1.5× XP from increasing Friendship levels",
         "url": "https://leekduck.com/events/go-pass-december-2026/"
        }
       ],
-      "value": "2× Friendship bonus damage in raids"
+      "value": "1.5× XP from increasing Friendship levels"
      },
      "meta": {
-      "source": "events:253206fc.rule.1e2a41:02704b563b16",
-      "value": "2× Friendship bonus damage in raids",
+      "source": "events:253206fc.rule.1e2a41:ac9c8868a0c7",
+      "value": "1.5× XP from increasing Friendship levels",
       "ja": null
      }
     },
@@ -3828,7 +3828,7 @@
     "events:253206fc.rule.61ed1b:bbd562f202ac",
     "events:253206fc.rule.765f70:1fc7279740ba",
     "events:253206fc.rule.f88a26:05ad111a20be",
-    "events:253206fc.rule.1e2a41:02704b563b16",
+    "events:253206fc.rule.1e2a41:ac9c8868a0c7",
     "events:253206fc.rule.521712:457e05d36375",
     "events:253206fc.rule.af4d60:71b2c191c92c",
     "events:253206fc.rule.87f225:e3e35638e6ec",
@@ -6722,7 +6722,132 @@
      "text": "Tropical Paradise runs from Tuesday, December 1, at 10:00 a.m. to Monday, December 7, 2026, at 8:00 p.m. local time."
     }
    ],
-   "research": [],
+   "research": [
+    {
+     "kind": "field",
+     "title": "Field Research Task Rewards",
+     "step": null,
+     "tasks": [
+      {
+       "text": "Catch 10 Water‑type Pokémon",
+       "rewards": [
+        {
+         "type": "encounter",
+         "name": "Psyduck",
+         "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_054_00.png",
+         "shiny": true,
+         "cp": {
+          "min": 439,
+          "max": 474
+         }
+        },
+        {
+         "type": "encounter",
+         "name": "Shellder",
+         "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_090_00.png",
+         "shiny": true,
+         "cp": {
+          "min": 428,
+          "max": 463
+         }
+        },
+        {
+         "type": "encounter",
+         "name": "Tentacool",
+         "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_072_00.png",
+         "shiny": true,
+         "cp": {
+          "min": 411,
+          "max": 446
+         }
+        }
+       ]
+      },
+      {
+       "text": "Catch 20 Grass‑ or Water‑type Pokémon",
+       "rewards": [
+        {
+         "type": "encounter",
+         "name": "Breloom",
+         "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_286_00.png",
+         "shiny": false,
+         "cp": {
+          "min": 1071,
+          "max": 1126
+         }
+        },
+        {
+         "type": "encounter",
+         "name": "Slowbro",
+         "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_080_00.png",
+         "shiny": true,
+         "cp": {
+          "min": 1037,
+          "max": 1090
+         }
+        }
+       ]
+      },
+      {
+       "text": "Power up Water‑type Pokémon 10 times",
+       "rewards": [
+        {
+         "type": "item",
+         "name": "Slowbro Mega Energy",
+         "quantity": 25,
+         "image": "https://cdn.leekduck.com/assets/img/mega_energy/Slowbro Mega Energy.png"
+        }
+       ]
+      },
+      {
+       "text": "Win a raid",
+       "rewards": [
+        {
+         "type": "encounter",
+         "name": "Cloyster",
+         "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_091_00.png",
+         "shiny": false,
+         "cp": {
+          "min": 1037,
+          "max": 1092
+         }
+        },
+        {
+         "type": "encounter",
+         "name": "Shellder",
+         "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_090_00.png",
+         "shiny": true,
+         "cp": {
+          "min": 428,
+          "max": 463
+         }
+        },
+        {
+         "type": "encounter",
+         "name": "Starmie",
+         "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_121_00.png",
+         "shiny": false,
+         "cp": {
+          "min": 1053,
+          "max": 1107
+         }
+        },
+        {
+         "type": "encounter",
+         "name": "Staryu",
+         "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_120_00.png",
+         "shiny": true,
+         "cp": {
+          "min": 459,
+          "max": 495
+         }
+        }
+       ]
+      }
+     ],
+     "rewards": []
+    }
+   ],
    "pokemon": [
     {
      "group": "Wild",
@@ -6750,6 +6875,34 @@
      "name": "Slakoth",
      "written": "Slakoth",
      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_287_00.png",
+     "shiny": false
+    },
+    {
+     "group": "Wild",
+     "name": "Rowlet",
+     "written": "Rowlet",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm722.icon.png",
+     "shiny": false
+    },
+    {
+     "group": "Wild",
+     "name": "Litten",
+     "written": "Litten",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm725.icon.png",
+     "shiny": false
+    },
+    {
+     "group": "Wild",
+     "name": "Popplio",
+     "written": "Popplio",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm728.icon.png",
+     "shiny": false
+    },
+    {
+     "group": "Wild",
+     "name": "Sandygast",
+     "written": "Sandygast",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm769.icon.png",
      "shiny": false
     },
     {
@@ -8400,7 +8553,7 @@
      "title": "Tier 1 – Rank 1",
      "description": null,
      "items": [
-      "Increased XP from going up a Friendship level",
+      "1.5× XP from increasing Friendship levels",
       "2× Friendship bonus damage in raids"
      ]
     },
@@ -9960,6 +10113,10 @@
   "https://cdn.leekduck.com/assets/img/mega_energy/Metagross Mega Energy.png": {
    "etag": "\"34406c042cb95c3ef426f589a429bcf7\"",
    "path": "art/d15406a96f668082f2b50b36e6b37e77.png"
+  },
+  "https://cdn.leekduck.com/assets/img/mega_energy/Slowbro Mega Energy.png": {
+   "etag": "\"cda0809fb61d1da5515d7dc69f31ccb1\"",
+   "path": "art/21b1092c54acbc207e31f68636e5af33.png"
   }
  }
 }
