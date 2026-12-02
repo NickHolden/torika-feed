@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "built": "2026-11-30T22:58:51Z",
+ "built": "2026-12-02T07:22:32Z",
  "items": [
   {
    "id": "catalog:label:background.lc-pokelid-gunma:dbe6f116e0eb",
@@ -21,6 +21,56 @@
    ],
    "section": "catalog",
    "firstSeen": "2026-11-14"
+  },
+  {
+   "id": "events:000a25ef.attack.2e3b40:274466dd1b25",
+   "kind": "auto-read",
+   "held": false,
+   "origin": {
+    "id": "page:clone-special-raid-day-2026",
+    "title": "Clone Special Raid Day",
+    "note": "The event's own page, read by two models"
+   },
+   "field": "Featured move · Armored Mewtwo",
+   "order": 5,
+   "answerFormat": "names",
+   "answerHint": "Move names, separated by ;",
+   "readings": [
+    {
+     "who": "Both models",
+     "value": "Psystrike",
+     "quote": "Armored Mewtwo caught from five-star raids will know the Charged Attack Psystrike.",
+     "url": "https://leekduck.com/events/clone-special-raid-day-2026/"
+    }
+   ],
+   "value": "Psystrike",
+   "section": "events",
+   "firstSeen": "2026-12-02"
+  },
+  {
+   "id": "events:000a25ef.rule.2e2948:698cf189b2e1",
+   "kind": "auto-read",
+   "held": false,
+   "origin": {
+    "id": "page:clone-special-raid-day-2026",
+    "title": "Clone Special Raid Day",
+    "note": "The event's own page, read by two models"
+   },
+   "field": "Special rule · The Origin of Armored Mewtwo and Clone Pokémon",
+   "order": 6,
+   "answerFormat": "text",
+   "answerHint": "The sentence that states the rule",
+   "readings": [
+    {
+     "who": "Both models",
+     "value": "These Pokémon appeared in the 2019 movie Pokémon: Mewtwo Strikes Back – Evolution, now streaming on Netflix.",
+     "quote": "These Pokémon appeared in the 2019 movie Pokémon: Mewtwo Strikes Back – Evolution, now streaming on Netflix.",
+     "url": "https://leekduck.com/events/clone-special-raid-day-2026/"
+    }
+   ],
+   "value": "These Pokémon appeared in the 2019 movie Pokémon: Mewtwo Strikes Back – Evolution, now streaming on Netflix.",
+   "section": "events",
+   "firstSeen": "2026-12-02"
   },
   {
    "id": "events:0352ca23.rule.c1a139:16b0d4b30476",
@@ -1798,131 +1848,6 @@
    "firstSeen": "2026-11-13"
   },
   {
-   "id": "events:9de196ba.debut.mega:da5b61519a0a",
-   "kind": "auto-read",
-   "held": false,
-   "origin": {
-    "id": "page:clefable-super-mega-raid-day-2026",
-    "title": "Clefable Super Mega Raid Day",
-    "note": "The event's own page, read by two models"
-   },
-   "field": "Mega debuts",
-   "order": 2,
-   "answerFormat": "names",
-   "answerHint": "Names, separated by ;",
-   "readings": [
-    {
-     "who": "Both models",
-     "value": "Clefable",
-     "quote": "Mega Clefable, a Fairy- and Flying-type Pokémon, will make its Pokémon GO debut in Super Mega Raids.",
-     "url": "https://leekduck.com/events/clefable-super-mega-raid-day-2026/"
-    }
-   ],
-   "value": "Clefable",
-   "section": "events",
-   "firstSeen": "2026-11-14"
-  },
-  {
-   "id": "events:9de196ba.rule.0cbc22:30ff17331a86",
-   "kind": "auto-read",
-   "held": false,
-   "origin": {
-    "id": "page:clefable-super-mega-raid-day-2026",
-    "title": "Clefable Super Mega Raid Day",
-    "note": "The event's own page, read by two models"
-   },
-   "field": "Special rule · New Mega Level: Super Max",
-   "order": 5,
-   "answerFormat": "text",
-   "answerHint": "The sentence that states the rule",
-   "readings": [
-    {
-     "who": "Both models",
-     "value": "Mega Clefable can reach Super Max Level for the first time. Raise its Mega Level to Max first, then use Clefable Mega Energy to reach Super Max. Mega Evolving alone will not be enough; participating in Mega Raids provides the additional Mega Energy you need.",
-     "quote": "Mega Clefable can reach Super Max Level for the first time. Raise its Mega Level to Max first, then use Clefable Mega Energy to reach Super Max. Mega Evolving alone will not be enough; participating in Mega Raids provides the additional Mega Energy you need.",
-     "url": "https://leekduck.com/events/clefable-super-mega-raid-day-2026/"
-    }
-   ],
-   "value": "Mega Clefable can reach Super Max Level for the first time. Raise its Mega Level to Max first, then use Clefable Mega Energy to reach Super Max. Mega Evolving alone will not be enough; participating in Mega Raids provides the additional Mega Energy you need.",
-   "section": "events",
-   "firstSeen": "2026-11-14"
-  },
-  {
-   "id": "events:9de196ba.rule.1a8b76:2b9d5c084863",
-   "kind": "auto-read",
-   "held": false,
-   "origin": {
-    "id": "page:clefable-super-mega-raid-day-2026",
-    "title": "Clefable Super Mega Raid Day",
-    "note": "The event's own page, read by two models"
-   },
-   "field": "Special rule · Moonblast+",
-   "order": 6,
-   "answerFormat": "text",
-   "answerHint": "The sentence that states the rule",
-   "readings": [
-    {
-     "who": "Both models",
-     "value": "Clefable can use the additional Charged Attack Moonblast+ while Mega Evolved.",
-     "quote": "Clefable can use the additional Charged Attack Moonblast+ while Mega Evolved.",
-     "url": "https://leekduck.com/events/clefable-super-mega-raid-day-2026/"
-    }
-   ],
-   "value": "Clefable can use the additional Charged Attack Moonblast+ while Mega Evolved.",
-   "section": "events",
-   "firstSeen": "2026-11-14"
-  },
-  {
-   "id": "events:9de196ba.rule.97173e:483637dc5272",
-   "kind": "auto-read",
-   "held": false,
-   "origin": {
-    "id": "page:clefable-super-mega-raid-day-2026",
-    "title": "Clefable Super Mega Raid Day",
-    "note": "The event's own page, read by two models"
-   },
-   "field": "Special rule · Global Challenge",
-   "order": 7,
-   "answerFormat": "text",
-   "answerHint": "The sentence that states the rule",
-   "readings": [
-    {
-     "who": "Both models",
-     "value": "Complete Raid Battles alongside Trainers worldwide to finish Global Challenge tiers. The challenge runs from Friday, November 27, at 5:00 p.m. to Saturday, November 28, 2026, at 8:00 p.m. PST.",
-     "quote": "Complete Raid Battles alongside Trainers worldwide to finish Global Challenge tiers. The challenge runs from Friday, November 27, at 5:00 p.m. to Saturday, November 28, 2026, at 8:00 p.m. PST.",
-     "url": "https://leekduck.com/events/clefable-super-mega-raid-day-2026/"
-    }
-   ],
-   "value": "Complete Raid Battles alongside Trainers worldwide to finish Global Challenge tiers. The challenge runs from Friday, November 27, at 5:00 p.m. to Saturday, November 28, 2026, at 8:00 p.m. PST.",
-   "section": "events",
-   "firstSeen": "2026-11-14"
-  },
-  {
-   "id": "events:9de196ba.rule.afdcd1:160ddbef3943",
-   "kind": "auto-read",
-   "held": false,
-   "origin": {
-    "id": "page:clefable-super-mega-raid-day-2026",
-    "title": "Clefable Super Mega Raid Day",
-    "note": "The event's own page, read by two models"
-   },
-   "field": "Special rule · Where can I find Super Mega Raids?",
-   "order": 8,
-   "answerFormat": "text",
-   "answerHint": "The sentence that states the rule",
-   "readings": [
-    {
-     "who": "Both models",
-     "value": "Super Mega Raids may only appear at certain Gyms and require teamwork. Use the Pokémon GO Map to find potential raid locations and raids already in progress. You can also check nearby community meetups in advance to coordinate with other Trainers.",
-     "quote": "Super Mega Raids may only appear at certain Gyms and require teamwork. Use the Pokémon GO Map to find potential raid locations and raids already in progress. You can also check nearby community meetups in advance to coordinate with other Trainers.",
-     "url": "https://leekduck.com/events/clefable-super-mega-raid-day-2026/"
-    }
-   ],
-   "value": "Super Mega Raids may only appear at certain Gyms and require teamwork. Use the Pokémon GO Map to find potential raid locations and raids already in progress. You can also check nearby community meetups in advance to coordinate with other Trainers.",
-   "section": "events",
-   "firstSeen": "2026-11-14"
-  },
-  {
    "id": "events:a63375de.rule.671ab2:67e8779b5116",
    "kind": "auto-read",
    "held": false,
@@ -2258,26 +2183,6 @@
    "firstSeen": "2026-11-26"
   },
   {
-   "id": "raids:fallback.66b9368f:99bc29e079f0",
-   "kind": "fallback-read",
-   "held": false,
-   "origin": {
-    "id": "raids:fallback:deoxys-mega-metagross-december-2026",
-    "title": "Deoxys and Mega Metagross in Raids",
-    "note": "Read by two models: the parser could not read the page"
-   },
-   "field": "Bosses read by the models",
-   "readings": [
-    {
-     "who": "Claude and GPT",
-     "value": "12 bosses read alike by both models",
-     "url": "https://leekduck.com/raids/deoxys-mega-metagross-december-2026"
-    }
-   ],
-   "section": "raids",
-   "firstSeen": "2026-11-30"
-  },
-  {
    "id": "raids:fallback.80c8f3bb:99b85eb369ef",
    "kind": "fallback-read",
    "held": false,
@@ -2378,26 +2283,6 @@
    "firstSeen": "2026-11-26"
   },
   {
-   "id": "raids:fallback.d4771033:9e9677eccce5",
-   "kind": "fallback-read",
-   "held": false,
-   "origin": {
-    "id": "raids:fallback:twilight-wishes-2026-deoxys",
-    "title": "Twilight Wishes (Deoxys)",
-    "note": "Read by two models: the parser could not read the page"
-   },
-   "field": "Bosses read by the models",
-   "readings": [
-    {
-     "who": "Claude and GPT",
-     "value": "12 bosses read alike by both models",
-     "url": "https://leekduck.com/raids/twilight-wishes-2026-deoxys"
-    }
-   ],
-   "section": "raids",
-   "firstSeen": "2026-11-23"
-  },
-  {
    "id": "raids:fallback.da090b13:c47d11b139df",
    "kind": "fallback-read",
    "held": false,
@@ -2416,33 +2301,6 @@
    ],
    "section": "raids",
    "firstSeen": "2026-11-26"
-  },
-  {
-   "id": "raids:tier-3:187540ea89e9",
-   "kind": "source-disagreement",
-   "held": false,
-   "origin": {
-    "id": "raids",
-    "title": "Current raid bosses",
-    "note": "LeekDuck against Pokebattler"
-   },
-   "field": "3-Star Raids",
-   "readings": [
-    {
-     "who": "LeekDuck",
-     "value": "Espeon wearing a sun scarf, Umbreon wearing a moon scarf, Clefable, Drampa, Wyrdeer, Pyukumuku",
-     "url": "https://leekduck.com/raids/"
-    },
-    {
-     "who": "Pokebattler",
-     "value": "Clefable, Drampa, Day Scarf Espeon, Night Scarf Umbreon, Wyrdeer",
-     "url": "https://www.pokebattler.com/raids"
-    }
-   ],
-   "showing": 0,
-   "answerHint": "Boss names, separated by commas",
-   "section": "raids",
-   "firstSeen": "2026-11-30"
   }
  ],
  "applied": [

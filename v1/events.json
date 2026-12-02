@@ -2,236 +2,6 @@
  "source": "fork",
  "events": [
   {
-   "id": "clefable-super-mega-raid-day-2026",
-   "name": "Clefable Super Mega Raid Day",
-   "type": "raid-day",
-   "types": [
-    "raid-day"
-   ],
-   "heading": "Raid Day",
-   "link": "https://leekduck.com/events/clefable-super-mega-raid-day-2026/",
-   "image": "https://cdn.leekduck.com/assets/img/events/clefable-super-mega-raid-day-2026.jpg",
-   "start": {
-    "time": "2026-11-28T14:00:00",
-    "kind": "local"
-   },
-   "end": {
-    "time": "2026-11-28T17:00:00",
-    "kind": "local"
-   },
-   "inPerson": false,
-   "venueOffset": null,
-   "bonuses": [
-    {
-     "title": null,
-     "description": null,
-     "items": [
-      "Remote Raid limit increased to 20 from Friday, November 27, at 5:00 p.m. to Saturday, November 28, 2026, at 8:00 p.m. PST",
-      "Receive up to six free Raid Passes from spinning Gym Photo Discs",
-      "Clefable caught from Super Mega Raids will have Mega Level 1 unlocked",
-      "Increased chance of encountering Shiny Clefable from Super Mega Raids"
-     ],
-     "notes": []
-    },
-    {
-     "title": "Event Ticket",
-     "description": "For US$4.99 (or the equivalent pricing tier in your local currency), you can purchase a ticket that grants the following bonuses.",
-     "items": [
-      "Receive up to 14 Raid Passes from spinning Gym Photo Discs",
-      "Increased chance to get Rare Candy XL from Raid Battles",
-      "An additional 5,000 XP from Super Mega Raid Battles",
-      "An additional 5,000 Stardust from Super Mega Raid Battles"
-     ],
-     "notes": [
-      "These bonuses will be effective on Saturday, November 28, 2026, from 2:00 p.m. to 5:00 p.m. local time.",
-      "Tickets can be gifted to friends at Great Friends or higher. Purchases, including gifts, are non-refundable, subject to applicable law and the Terms of Service. Tickets cannot be purchased with PokéCoins.",
-      "The in-game ticket will be available until Saturday, November 28, 2026, at 5:00 p.m. local time."
-     ]
-    }
-   ],
-   "times": [
-    {
-     "label": "Event Ticket",
-     "detail": null,
-     "when": [
-      {
-       "date": null,
-       "endDate": null,
-       "from": "2:00 p.m.",
-       "to": "5:00 p.m.",
-       "allDay": false,
-       "everyDay": false
-      }
-     ]
-    }
-   ],
-   "notes": [
-    {
-     "title": "Shiny",
-     "text": "Trainers will have an increased chance of encountering Shiny Clefable from Super Mega Raids."
-    },
-    {
-     "title": "Shiny",
-     "text": "Clefable"
-    }
-   ],
-   "daily": null,
-   "promoCodes": [],
-   "encounters": [
-    {
-     "group": "Mega Raids",
-     "pokemon": [
-      {
-       "slug": "clefable-mega",
-       "name": "Mega Clefable",
-       "shiny": true
-      }
-     ]
-    }
-   ],
-   "research": [
-    {
-     "kind": "timed",
-     "title": "Clefable Super Mega Raid Day (1/1)",
-     "step": 1,
-     "subtitle": "Expected event-exclusive Timed Research",
-     "intro": [
-      "Timed Research will be available during the event, with rewards including one Premium Battle Pass and an encounter with Metagross.",
-      "The tasks and other rewards below are expected based on Chandelure Super Mega Raid Day and will be confirmed when the event begins."
-     ],
-     "notes": [
-      "Complete the Timed Research tasks and claim their rewards before the research expires."
-     ],
-     "tasks": [
-      {
-       "text": "Catch 1 Pokémon",
-       "rewards": [
-        {
-         "type": "encounter",
-         "slug": "metagross",
-         "name": "Metagross",
-         "shiny": false
-        }
-       ]
-      },
-      {
-       "text": "Power up Pokémon 15 times",
-       "rewards": [
-        {
-         "type": "item",
-         "name": "Metagross Mega Energy",
-         "quantity": 300,
-         "icon": "art/d15406a96f668082f2b50b36e6b37e77.png"
-        }
-       ]
-      },
-      {
-       "text": "Use 3 Charged Attacks",
-       "rewards": [
-        {
-         "type": "item",
-         "name": "Stardust",
-         "quantity": 5000,
-         "icon": "art/8091724025f7c21f1479111875b9a2b4.png"
-        }
-       ]
-      },
-      {
-       "text": "Win a raid",
-       "rewards": [
-        {
-         "type": "item",
-         "name": "Charged TM",
-         "quantity": 3,
-         "icon": "art/98bf20ab2c0ccc3ca542a5d8389811be.png"
-        }
-       ]
-      },
-      {
-       "text": "Defeat a Fairy-type or Flying-type Raid Boss",
-       "rewards": [
-        {
-         "type": "item",
-         "name": "Beldum Candy XL",
-         "quantity": 10,
-         "icon": "art/0aa3c7f85034ea798e2cf165b880d8fd.png"
-        }
-       ]
-      }
-     ],
-     "rewards": [
-      {
-       "type": "item",
-       "name": "Premium Battle Pass",
-       "quantity": 1,
-       "icon": "art/a27f0f6cda349182c32a440f00f5e804.png"
-      }
-     ],
-     "from": "page"
-    }
-   ],
-   "sources": [
-    {
-     "name": "LeekDuck",
-     "url": "https://leekduck.com/events/clefable-super-mega-raid-day-2026/",
-     "read": "2026-11-30T22:58:51Z"
-    }
-   ],
-   "listed": true,
-   "description": [
-    {
-     "kind": "text",
-     "text": "Mega Clefable makes its Pokémon GO debut during Clefable Super Mega Raid Day on Saturday, November 28, 2026, from 2:00 p.m. to 5:00 p.m. local time!"
-    }
-   ],
-   "freeText": {
-    "debuts": [
-     {
-      "kind": "mega",
-      "value": [
-       "Clefable"
-      ],
-      "status": "auto-read",
-      "quote": "Mega Clefable, a Fairy- and Flying-type Pokémon, will make its Pokémon GO debut in Super Mega Raids.",
-      "url": "https://leekduck.com/events/clefable-super-mega-raid-day-2026/"
-     }
-    ],
-    "attacks": [],
-    "rules": [
-     {
-      "heading": "New Mega Level: Super Max",
-      "value": "Mega Clefable can reach Super Max Level for the first time. Raise its Mega Level to Max first, then use Clefable Mega Energy to reach Super Max. Mega Evolving alone will not be enough; participating in Mega Raids provides the additional Mega Energy you need.",
-      "status": "auto-read",
-      "quote": "Mega Clefable can reach Super Max Level for the first time. Raise its Mega Level to Max first, then use Clefable Mega Energy to reach Super Max. Mega Evolving alone will not be enough; participating in Mega Raids provides the additional Mega Energy you need.",
-      "url": "https://leekduck.com/events/clefable-super-mega-raid-day-2026/"
-     },
-     {
-      "heading": "Moonblast+",
-      "value": "Clefable can use the additional Charged Attack Moonblast+ while Mega Evolved.",
-      "status": "auto-read",
-      "quote": "Clefable can use the additional Charged Attack Moonblast+ while Mega Evolved.",
-      "url": "https://leekduck.com/events/clefable-super-mega-raid-day-2026/"
-     },
-     {
-      "heading": "Global Challenge",
-      "value": "Complete Raid Battles alongside Trainers worldwide to finish Global Challenge tiers. The challenge runs from Friday, November 27, at 5:00 p.m. to Saturday, November 28, 2026, at 8:00 p.m. PST.",
-      "status": "auto-read",
-      "quote": "Complete Raid Battles alongside Trainers worldwide to finish Global Challenge tiers. The challenge runs from Friday, November 27, at 5:00 p.m. to Saturday, November 28, 2026, at 8:00 p.m. PST.",
-      "url": "https://leekduck.com/events/clefable-super-mega-raid-day-2026/"
-     },
-     {
-      "heading": "Where can I find Super Mega Raids?",
-      "value": "Super Mega Raids may only appear at certain Gyms and require teamwork. Use the Pokémon GO Map to find potential raid locations and raids already in progress. You can also check nearby community meetups in advance to coordinate with other Trainers.",
-      "status": "auto-read",
-      "quote": "Super Mega Raids may only appear at certain Gyms and require teamwork. Use the Pokémon GO Map to find potential raid locations and raids already in progress. You can also check nearby community meetups in advance to coordinate with other Trainers.",
-      "url": "https://leekduck.com/events/clefable-super-mega-raid-day-2026/"
-     }
-    ],
-    "groups": [],
-    "read": true
-   }
-  },
-  {
    "id": "twilight-wishes-2026",
    "name": "Twilight Wishes",
    "type": "event",
@@ -637,7 +407,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/twilight-wishes-2026/",
-     "read": "2026-11-30T22:58:51Z"
+     "read": "2026-12-02T07:22:32Z"
     }
    ],
    "listed": true,
@@ -713,7 +483,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/max-mondays-2026-11-30/",
-     "read": "2026-11-30T22:58:51Z"
+     "read": "2026-12-02T07:22:32Z"
     }
    ],
    "listed": true,
@@ -1078,7 +848,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/season-24-twilight-trails/",
-     "read": "2026-11-30T22:58:51Z"
+     "read": "2026-12-02T07:22:32Z"
     }
    ],
    "listed": true,
@@ -1224,7 +994,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/go-pass-november-2026/",
-     "read": "2026-11-30T22:58:51Z"
+     "read": "2026-12-02T07:22:32Z"
     }
    ],
    "listed": true,
@@ -1345,7 +1115,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/shadow-tornadus-incarnate-forme-in-shadow-raids-november-16-2026/",
-     "read": "2026-11-30T22:58:51Z"
+     "read": "2026-12-02T07:22:32Z"
     }
    ],
    "listed": true,
@@ -1422,7 +1192,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/deoxys-normal-defense-attack-speed-formes-in-5-star-raid-battles-november-2026/",
-     "read": "2026-11-30T22:58:51Z"
+     "read": "2026-12-02T07:22:32Z"
     }
    ],
    "listed": true,
@@ -1496,7 +1266,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/mega-metagross-in-mega-raids-november-2026/",
-     "read": "2026-11-30T22:58:51Z"
+     "read": "2026-12-02T07:22:32Z"
     }
    ],
    "listed": true,
@@ -1542,7 +1312,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/raidhour20261202/",
-     "read": "2026-11-30T22:58:51Z"
+     "read": "2026-12-02T07:22:32Z"
     }
    ],
    "listed": true,
@@ -1609,7 +1379,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/pokemonspotlighthour2026-12-03/",
-     "read": "2026-11-30T22:58:51Z"
+     "read": "2026-12-02T07:22:32Z"
     }
    ],
    "listed": true,
@@ -1686,6 +1456,20 @@
    ],
    "times": [
     {
+     "label": "From December 4 at 4:00 p.m. to December 5 at 8:00 p.m. PST (GMT −8), the daily Remote Raid limit will increase from 10 to 20",
+     "detail": null,
+     "when": [
+      {
+       "date": "December 4",
+       "endDate": "December 5",
+       "from": "4:00 p.m.",
+       "to": "8:00 p.m.",
+       "allDay": false,
+       "everyDay": false
+      }
+     ]
+    },
+    {
      "label": "Bonuses",
      "detail": null,
      "when": [
@@ -1732,7 +1516,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-2026/",
-     "read": "2026-11-30T22:58:51Z"
+     "read": "2026-12-02T07:22:32Z"
     }
    ],
    "listed": true,
@@ -1872,6 +1656,26 @@
        "shiny": true
       },
       {
+       "slug": "rowlet",
+       "name": "Rowlet",
+       "shiny": true
+      },
+      {
+       "slug": "litten",
+       "name": "Litten",
+       "shiny": true
+      },
+      {
+       "slug": "popplio",
+       "name": "Popplio",
+       "shiny": true
+      },
+      {
+       "slug": "sandygast",
+       "name": "Sandygast",
+       "shiny": true
+      },
+      {
        "slug": "snorlax",
        "name": "Snorlax",
        "shiny": true
@@ -1942,19 +1746,14 @@
        "shiny": true
       },
       {
-       "slug": "shellder",
-       "name": "Shellder",
-       "shiny": true
-      },
-      {
        "slug": "tentacool",
        "name": "Tentacool",
        "shiny": true
       },
       {
-       "slug": "breloom",
-       "name": "Breloom",
-       "shiny": false
+       "slug": "shellder",
+       "name": "Shellder",
+       "shiny": true
       },
       {
        "slug": "slowbro",
@@ -1962,18 +1761,28 @@
        "shiny": true
       },
       {
-       "slug": "cloyster",
-       "name": "Cloyster",
-       "shiny": false
+       "slug": "ludicolo",
+       "name": "Ludicolo",
+       "shiny": true
       },
       {
-       "slug": "starmie",
-       "name": "Starmie",
-       "shiny": false
+       "slug": "breloom",
+       "name": "Breloom",
+       "shiny": true
+      },
+      {
+       "slug": "cloyster",
+       "name": "Cloyster",
+       "shiny": true
       },
       {
        "slug": "staryu",
        "name": "Staryu",
+       "shiny": true
+      },
+      {
+       "slug": "starmie",
+       "name": "Starmie",
        "shiny": true
       }
      ]
@@ -1982,76 +1791,86 @@
    "research": [
     {
      "kind": "field",
-     "title": "Field Research Task Rewards",
+     "title": "Tropical Paradise Tasks",
      "step": null,
      "tasks": [
       {
-       "text": "Catch 10 Water‑type Pokémon",
+       "text": "Catch 10 Water-type Pokémon",
        "rewards": [
         {
          "type": "encounter",
-         "slug": "psyduck",
-         "name": "Psyduck",
          "shiny": true,
          "cp": {
           "min": 439,
           "max": 474
-         }
+         },
+         "slug": "psyduck",
+         "name": "Psyduck"
         },
         {
          "type": "encounter",
-         "slug": "shellder",
-         "name": "Shellder",
-         "shiny": true,
-         "cp": {
-          "min": 428,
-          "max": 463
-         }
-        },
-        {
-         "type": "encounter",
-         "slug": "tentacool",
-         "name": "Tentacool",
          "shiny": true,
          "cp": {
           "min": 411,
           "max": 446
-         }
+         },
+         "slug": "tentacool",
+         "name": "Tentacool"
+        },
+        {
+         "type": "encounter",
+         "shiny": true,
+         "cp": {
+          "min": 428,
+          "max": 463
+         },
+         "slug": "shellder",
+         "name": "Shellder"
         }
        ]
       },
       {
-       "text": "Catch 20 Grass‑ or Water‑type Pokémon",
+       "text": "Catch 20 Grass- or Water-type Pokémon",
        "rewards": [
         {
          "type": "encounter",
-         "slug": "breloom",
-         "name": "Breloom",
-         "shiny": false,
-         "cp": {
-          "min": 1071,
-          "max": 1126
-         }
-        },
-        {
-         "type": "encounter",
-         "slug": "slowbro",
-         "name": "Slowbro",
          "shiny": true,
          "cp": {
           "min": 1037,
           "max": 1090
-         }
+         },
+         "slug": "slowbro",
+         "name": "Slowbro"
+        },
+        {
+         "type": "encounter",
+         "shiny": true,
+         "cp": {
+          "min": 944,
+          "max": 995
+         },
+         "slug": "ludicolo",
+         "name": "Ludicolo"
+        },
+        {
+         "type": "encounter",
+         "shiny": true,
+         "cp": {
+          "min": 1071,
+          "max": 1126
+         },
+         "slug": "breloom",
+         "name": "Breloom"
         }
        ]
       },
       {
-       "text": "Power up Water‑type Pokémon 10 times",
+       "text": "Power up Water-type Pokémon 10 times",
        "rewards": [
         {
-         "type": "item",
-         "name": "Slowbro Mega Energy",
+         "type": "resource",
          "quantity": 25,
+         "name": "Slowbro Mega Energy",
          "icon": "art/21b1092c54acbc207e31f68636e5af33.png"
         }
        ]
@@ -2061,56 +1880,55 @@
        "rewards": [
         {
          "type": "encounter",
-         "slug": "cloyster",
-         "name": "Cloyster",
-         "shiny": false,
-         "cp": {
-          "min": 1037,
-          "max": 1092
-         }
-        },
-        {
-         "type": "encounter",
-         "slug": "shellder",
-         "name": "Shellder",
          "shiny": true,
          "cp": {
           "min": 428,
           "max": 463
-         }
+         },
+         "slug": "shellder",
+         "name": "Shellder"
         },
         {
          "type": "encounter",
-         "slug": "starmie",
-         "name": "Starmie",
-         "shiny": false,
+         "shiny": true,
          "cp": {
-          "min": 1053,
-          "max": 1107
-         }
+          "min": 1037,
+          "max": 1092
+         },
+         "slug": "cloyster",
+         "name": "Cloyster"
         },
         {
          "type": "encounter",
-         "slug": "staryu",
-         "name": "Staryu",
          "shiny": true,
          "cp": {
           "min": 459,
           "max": 495
-         }
+         },
+         "slug": "staryu",
+         "name": "Staryu"
+        },
+        {
+         "type": "encounter",
+         "shiny": true,
+         "cp": {
+          "min": 1053,
+          "max": 1107
+         },
+         "slug": "starmie",
+         "name": "Starmie"
         }
        ]
       }
      ],
-     "rewards": [],
-     "from": "page"
+     "rewards": []
     }
    ],
    "sources": [
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/tropical-paradise-2026/",
-     "read": "2026-11-30T22:58:51Z"
+     "read": "2026-12-02T07:22:32Z"
     }
    ],
    "listed": true,
@@ -2206,7 +2024,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/max-mondays-2026-12-07/",
-     "read": "2026-11-30T22:58:51Z"
+     "read": "2026-12-02T07:22:32Z"
     }
    ],
    "listed": true,
@@ -2272,7 +2090,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-edition_master-league-mega-edition-split-1/",
-     "read": "2026-11-30T22:58:51Z"
+     "read": "2026-12-02T07:22:32Z"
     }
    ],
    "listed": true,
@@ -2374,7 +2192,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/mega-slowbro-in-mega-raids-december-2026/",
-     "read": "2026-11-30T22:58:51Z"
+     "read": "2026-12-02T07:22:32Z"
     }
    ],
    "listed": true,
@@ -2440,7 +2258,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/regidrago-in-5-star-raid-battles-december-2026/",
-     "read": "2026-11-30T22:58:51Z"
+     "read": "2026-12-02T07:22:32Z"
     }
    ],
    "listed": true,
@@ -2494,7 +2312,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/raidhour20261209/",
-     "read": "2026-11-30T22:58:51Z"
+     "read": "2026-12-02T07:22:32Z"
     }
    ],
    "listed": true,
@@ -2561,7 +2379,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/pokemonspotlighthour2026-12-10/",
-     "read": "2026-11-30T22:58:51Z"
+     "read": "2026-12-02T07:22:32Z"
     }
    ],
    "listed": true,
@@ -2624,36 +2442,76 @@
      "detail": null,
      "when": [
       {
+       "date": "Saturday, December 12, 2026",
+       "endDate": null,
+       "from": "2:00 p.m.",
+       "to": "5:00 p.m.",
+       "allDay": false,
+       "everyDay": false
+      },
+      {
+       "date": "Sunday, December 13, 2026",
+       "endDate": null,
+       "from": "2:00 p.m.",
+       "to": "5:00 p.m.",
+       "allDay": false,
+       "everyDay": false
+      }
+     ]
+    },
+    {
+     "label": "Bonuses",
+     "detail": null,
+     "when": [
+      {
        "date": null,
        "endDate": null,
        "from": "2:00 p.m.",
        "to": "5:00 p.m.",
        "allDay": false,
-       "everyDay": true
-      },
+       "everyDay": false
+      }
+     ]
+    },
+    {
+     "label": "1-hour Lures*",
+     "detail": null,
+     "when": [
       {
-       "date": null,
-       "endDate": null,
+       "date": "Saturday, December 12",
+       "endDate": "Sunday, December 13",
        "from": "9:00 a.m.",
        "to": "9:00 p.m.",
        "allDay": false,
-       "everyDay": true
-      },
+       "everyDay": false
+      }
+     ]
+    },
+    {
+     "label": "Up to two Special Trades can be made per day*",
+     "detail": null,
+     "when": [
       {
-       "date": null,
-       "endDate": null,
-       "from": "2:00 p.m.",
-       "to": "5:00 p.m.",
+       "date": "Saturday, December 12",
+       "endDate": "Sunday, December 13",
+       "from": "9:00 a.m.",
+       "to": "9:00 p.m.",
        "allDay": false,
-       "everyDay": true
-      },
+       "everyDay": false
+      }
+     ]
+    },
+    {
+     "label": "Trades made will require 50% less Stardust*",
+     "detail": null,
+     "when": [
       {
-       "date": null,
-       "endDate": null,
-       "from": "2:00 p.m.",
-       "to": "5:00 p.m.",
+       "date": "Saturday, December 12",
+       "endDate": "Sunday, December 13",
+       "from": "9:00 a.m.",
+       "to": "9:00 p.m.",
        "allDay": false,
-       "everyDay": true
+       "everyDay": false
       }
      ]
     }
@@ -2900,7 +2758,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/december-communityday2026/",
-     "read": "2026-11-30T22:58:51Z"
+     "read": "2026-12-02T07:22:32Z"
     }
    ],
    "listed": true,
@@ -3277,7 +3135,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/pokemon-champions-celebration-event-2026/",
-     "read": "2026-11-30T22:58:51Z"
+     "read": "2026-12-02T07:22:32Z"
     }
    ],
    "listed": true,
@@ -3359,7 +3217,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/max-mondays-2026-12-14/",
-     "read": "2026-11-30T22:58:51Z"
+     "read": "2026-12-02T07:22:32Z"
     }
    ],
    "listed": true,
@@ -3425,7 +3283,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_mountain-cup-great-league-edition/",
-     "read": "2026-11-30T22:58:51Z"
+     "read": "2026-12-02T07:22:32Z"
     }
    ],
    "listed": true,
@@ -3511,7 +3369,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/mega-gengar-in-mega-raids-december-2026/",
-     "read": "2026-11-30T22:58:51Z"
+     "read": "2026-12-02T07:22:32Z"
     }
    ],
    "listed": true,
@@ -3612,7 +3470,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/pokemon-champions-celebration-5-star-raid-battles-december-2026/",
-     "read": "2026-11-30T22:58:51Z"
+     "read": "2026-12-02T07:22:32Z"
     }
    ],
    "listed": true,
@@ -3670,7 +3528,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/raidhour20261216/",
-     "read": "2026-11-30T22:58:51Z"
+     "read": "2026-12-02T07:22:32Z"
     }
    ],
    "listed": true,
@@ -3773,7 +3631,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/minior-showers-geminids-2026/",
-     "read": "2026-11-30T22:58:51Z"
+     "read": "2026-12-02T07:22:32Z"
     }
    ],
    "listed": true,
@@ -3880,7 +3738,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/pokemonspotlighthour2026-12-17/",
-     "read": "2026-11-30T22:58:51Z"
+     "read": "2026-12-02T07:22:32Z"
     }
    ],
    "listed": true,
@@ -3896,46 +3754,188 @@
    ]
   },
   {
-   "id": "raid-day-december-2026",
-   "name": "Raid Day",
+   "id": "clone-special-raid-day-2026",
+   "name": "Clone Special Raid Day",
    "type": "raid-day",
    "types": [
     "raid-day"
    ],
    "heading": "Raid Day",
-   "link": "https://leekduck.com/events/raid-day-december-2026/",
-   "image": "https://cdn.leekduck.com/assets/img/events/events-default-img.jpg",
+   "link": "https://leekduck.com/events/clone-special-raid-day-2026/",
+   "image": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-19-clone-special-raid-day-2026/clone-special-raid-day-2026.jpg",
    "start": {
-    "time": "2026-12-19T14:00:00",
+    "time": "2026-12-19T00:00:00",
     "kind": "local"
    },
    "end": {
-    "time": "2026-12-19T17:00:00",
+    "time": "2026-12-19T23:59:00",
     "kind": "local"
    },
    "inPerson": false,
    "venueOffset": null,
-   "bonuses": [],
-   "times": [],
-   "notes": [],
+   "bonuses": [
+    {
+     "title": null,
+     "description": null,
+     "items": [
+      "Remote Raid limit increased to 20 from Friday, December 18, at 2:00 a.m. to Sunday, December 20, 2026, at 1:59 a.m. PST",
+      "Receive up to six free Raid Passes from spinning Gym Photo Discs from 12:00 a.m. to 11:59 p.m. local time"
+     ],
+     "notes": []
+    },
+    {
+     "title": "Event Ticket",
+     "description": "An optional US$4.99 ticket (or local equivalent) grants these bonuses on December 19, 2026 from 12:00 a.m. to 11:59 p.m. local time.",
+     "items": [
+      "Receive up to 14 Raid Passes from spinning Gym Photo Discs",
+      "Increased chance to get Rare Candy XL from Raid Battles",
+      "50% more XP from Raid Battles",
+      "2× Stardust from Raid Battles"
+     ],
+     "notes": [
+      "Tickets can be gifted to Great Friends or higher. Purchases, including gifts, are non-refundable, subject to applicable law and the Terms of Service. Tickets cannot be purchased with PokéCoins.",
+      "The in-game ticket is available until December 19, 2026 at 11:59 p.m. local time."
+     ]
+    }
+   ],
+   "times": [
+    {
+     "label": "Raids",
+     "detail": "Clone Pikachu, Clone Venusaur, Clone Charizard, Clone Blastoise",
+     "when": [
+      {
+       "date": "Saturday",
+       "endDate": null,
+       "from": null,
+       "to": null,
+       "allDay": false,
+       "everyDay": false
+      }
+     ]
+    },
+    {
+     "label": "Remote Raid limit increased to 20 from Friday, December 18, at 2:00 a.m. to Sunday, December 20, 2026, at 1:59 a.m. PST",
+     "detail": null,
+     "when": [
+      {
+       "date": "Friday, December 18",
+       "endDate": "Sunday, December 20, 2026",
+       "from": "2:00 a.m.",
+       "to": "1:59 a.m.",
+       "allDay": false,
+       "everyDay": false
+      }
+     ]
+    },
+    {
+     "label": "Receive up to six free Raid Passes from spinning Gym Photo Discs from 12:00 a.m. to 11:59 p.m. local time",
+     "detail": null,
+     "when": [
+      {
+       "date": null,
+       "endDate": null,
+       "from": "12:00 a.m.",
+       "to": "11:59 p.m.",
+       "allDay": false,
+       "everyDay": true
+      }
+     ]
+    },
+    {
+     "label": "Event Ticket",
+     "detail": null,
+     "when": [
+      {
+       "date": null,
+       "endDate": null,
+       "from": "12:00 a.m.",
+       "to": "11:59 p.m.",
+       "allDay": false,
+       "everyDay": false
+      }
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "title": "Shiny",
+     "text": "Shiny Armored Mewtwo and Shiny Clone Pokémon will not be available during this event."
+    }
+   ],
    "daily": null,
    "promoCodes": [],
-   "encounters": [],
+   "encounters": [
+    {
+     "group": "Raids",
+     "pokemon": [
+      {
+       "slug": "pikachu-copy-2019",
+       "name": "Clone Pikachu",
+       "shiny": false
+      },
+      {
+       "slug": "venusaur-copy-2019",
+       "name": "Clone Venusaur",
+       "shiny": false
+      },
+      {
+       "slug": "charizard-copy-2019",
+       "name": "Clone Charizard",
+       "shiny": false
+      },
+      {
+       "slug": "blastoise-copy-2019",
+       "name": "Clone Blastoise",
+       "shiny": false
+      },
+      {
+       "slug": "mewtwo-a",
+       "name": "Armored Mewtwo",
+       "shiny": false
+      }
+     ]
+    }
+   ],
    "research": [],
    "sources": [
     {
      "name": "LeekDuck",
-     "url": "https://leekduck.com/events/raid-day-december-2026/",
-     "read": "2026-11-30T22:58:51Z"
+     "url": "https://leekduck.com/events/clone-special-raid-day-2026/",
+     "read": "2026-12-02T07:22:32Z"
     }
    ],
    "listed": true,
    "description": [
     {
      "kind": "text",
-     "text": "The Raid Day event will take place on December 19, 2026 from 2 pm to 5 pm. Stay tuned for more details."
+     "text": "Armored Mewtwo and Clone Pokémon return during Clone Special Raid Day on December 19, 2026! This all-day event features Clone Pokémon in raids and Armored Mewtwo from 2:00 p.m. to 5:00 p.m. local time."
     }
-   ]
+   ],
+   "freeText": {
+    "debuts": [],
+    "attacks": [
+     {
+      "pokemon": "Armored Mewtwo",
+      "value": [
+       "Psystrike"
+      ],
+      "status": "auto-read",
+      "quote": "Armored Mewtwo caught from five-star raids will know the Charged Attack Psystrike.",
+      "url": "https://leekduck.com/events/clone-special-raid-day-2026/"
+     }
+    ],
+    "rules": [
+     {
+      "heading": "The Origin of Armored Mewtwo and Clone Pokémon",
+      "value": "These Pokémon appeared in the 2019 movie Pokémon: Mewtwo Strikes Back – Evolution, now streaming on Netflix.",
+      "status": "auto-read",
+      "quote": "These Pokémon appeared in the 2019 movie Pokémon: Mewtwo Strikes Back – Evolution, now streaming on Netflix.",
+      "url": "https://leekduck.com/events/clone-special-raid-day-2026/"
+     }
+    ],
+    "groups": [],
+    "read": true
+   }
   },
   {
    "id": "choose-your-path-daydream-destinations-2026-12-15",
@@ -3968,7 +3968,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/choose-your-path-daydream-destinations-2026-12-15/",
-     "read": "2026-11-30T22:58:51Z"
+     "read": "2026-12-02T07:22:32Z"
     }
    ],
    "listed": true,
@@ -4046,7 +4046,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/max-mondays-2026-12-21/",
-     "read": "2026-11-30T22:58:51Z"
+     "read": "2026-12-02T07:22:32Z"
     }
    ],
    "listed": true,
@@ -4112,7 +4112,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/gbl-daydream-destinations_ultra-league-mega-edition_holiday-cup-great-league-edition/",
-     "read": "2026-11-30T22:58:51Z"
+     "read": "2026-12-02T07:22:32Z"
     }
    ],
    "listed": true,
@@ -4198,7 +4198,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/ho-oh-in-5-star-raid-battles-december-2026/",
-     "read": "2026-11-30T22:58:51Z"
+     "read": "2026-12-02T07:22:32Z"
     }
    ],
    "listed": true,
@@ -4272,7 +4272,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/mega-skarmory-in-mega-raids-december-2026/",
-     "read": "2026-11-30T22:58:51Z"
+     "read": "2026-12-02T07:22:32Z"
     }
    ],
    "listed": true,
@@ -4318,7 +4318,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/raidhour20261223/",
-     "read": "2026-11-30T22:58:51Z"
+     "read": "2026-12-02T07:22:32Z"
     }
    ],
    "listed": true,
@@ -4385,7 +4385,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/pokemonspotlighthour2026-12-24/",
-     "read": "2026-11-30T22:58:51Z"
+     "read": "2026-12-02T07:22:32Z"
     }
    ],
    "listed": true,
@@ -4431,7 +4431,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/hatch-day-december-2026/",
-     "read": "2026-11-30T22:58:51Z"
+     "read": "2026-12-02T07:22:32Z"
     }
    ],
    "listed": true,
@@ -4473,7 +4473,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/winter-holiday-2026/",
-     "read": "2026-11-30T22:58:51Z"
+     "read": "2026-12-02T07:22:32Z"
     }
    ],
    "listed": true,
@@ -4526,7 +4526,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/max-mondays-2026-12-28/",
-     "read": "2026-11-30T22:58:51Z"
+     "read": "2026-12-02T07:22:32Z"
     }
    ],
    "listed": true,
@@ -4592,7 +4592,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/gbl-daydream-destinations_master-league-mega-edition_holiday-cup-great-league-edition/",
-     "read": "2026-11-30T22:58:51Z"
+     "read": "2026-12-02T07:22:32Z"
     }
    ],
    "listed": true,
@@ -4682,7 +4682,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/lugia-in-5-star-raid-battles-december-2026/",
-     "read": "2026-11-30T22:58:51Z"
+     "read": "2026-12-02T07:22:32Z"
     }
    ],
    "listed": true,
@@ -4756,7 +4756,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/mega-glalie-in-mega-raids-december-2026/",
-     "read": "2026-11-30T22:58:51Z"
+     "read": "2026-12-02T07:22:32Z"
     }
    ],
    "listed": true,
@@ -4802,7 +4802,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/raidhour20261230/",
-     "read": "2026-11-30T22:58:51Z"
+     "read": "2026-12-02T07:22:32Z"
     }
    ],
    "listed": true,
@@ -4874,7 +4874,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/pokemonspotlighthour2026-12-31/",
-     "read": "2026-11-30T22:58:51Z"
+     "read": "2026-12-02T07:22:32Z"
     }
    ],
    "listed": true,
@@ -4946,7 +4946,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/duolingo-timed-research-2026/",
-     "read": "2026-11-30T22:58:51Z"
+     "read": "2026-12-02T07:22:32Z"
     }
    ],
    "listed": true,
@@ -5021,7 +5021,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/january-communitydayclassic2027/",
-     "read": "2026-11-30T22:58:51Z"
+     "read": "2026-12-02T07:22:32Z"
     }
    ],
    "listed": true,
@@ -5063,7 +5063,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/new-years-2027/",
-     "read": "2026-11-30T22:58:51Z"
+     "read": "2026-12-02T07:22:32Z"
     }
    ],
    "listed": true,
@@ -5151,7 +5151,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/go-pass-december-2026/",
-     "read": "2026-11-30T22:58:51Z"
+     "read": "2026-12-02T07:22:32Z"
     }
    ],
    "listed": true,
@@ -5268,7 +5268,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-edition_master-league-mega-edition-split-2/",
-     "read": "2026-11-30T22:58:51Z"
+     "read": "2026-12-02T07:22:32Z"
     }
    ],
    "listed": true,
@@ -5370,7 +5370,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/shadow-dialga-in-shadow-raids-december-2026/",
-     "read": "2026-11-30T22:58:51Z"
+     "read": "2026-12-02T07:22:32Z"
     }
    ],
    "listed": true,
@@ -5432,7 +5432,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/mega-falinks-in-mega-raids-december-2026/",
-     "read": "2026-11-30T22:58:51Z"
+     "read": "2026-12-02T07:22:32Z"
     }
    ],
    "listed": true,
@@ -5508,7 +5508,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/tornadus-thundurus-landorus-therian-formes-in-5-star-raid-battles-december-2026/",
-     "read": "2026-11-30T22:58:51Z"
+     "read": "2026-12-02T07:22:32Z"
     }
    ],
    "listed": true,
@@ -5562,7 +5562,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/super-mega-raid-day-january-2027/",
-     "read": "2026-11-30T22:58:51Z"
+     "read": "2026-12-02T07:22:32Z"
     }
    ],
    "listed": true,
@@ -5604,7 +5604,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_fighting-cup-great-league-edition/",
-     "read": "2026-11-30T22:58:51Z"
+     "read": "2026-12-02T07:22:32Z"
     }
    ],
    "listed": true,
@@ -5900,7 +5900,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/pokemon-x-adidas-2026/",
-     "read": "2026-11-30T22:58:51Z"
+     "read": "2026-12-02T07:22:32Z"
     }
    ],
    "listed": true,
@@ -5968,7 +5968,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/january-communityday2027/",
-     "read": "2026-11-30T22:58:51Z"
+     "read": "2026-12-02T07:22:32Z"
     }
    ],
    "listed": true,
@@ -6010,7 +6010,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-01-12/",
-     "read": "2026-11-30T22:58:51Z"
+     "read": "2026-12-02T07:22:32Z"
     }
    ],
    "listed": true,
@@ -6075,7 +6075,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/gbl-daydream-destinations_ultra-league-mega-edition_jungle-cup-great-league-edition/",
-     "read": "2026-11-30T22:58:51Z"
+     "read": "2026-12-02T07:22:32Z"
     }
    ],
    "listed": true,
@@ -6141,7 +6141,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/max-battle-day-january-2027/",
-     "read": "2026-11-30T22:58:51Z"
+     "read": "2026-12-02T07:22:32Z"
     }
    ],
    "listed": true,
@@ -6183,7 +6183,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/gbl-daydream-destinations_master-league-mega-edition_master-league/",
-     "read": "2026-11-30T22:58:51Z"
+     "read": "2026-12-02T07:22:32Z"
     }
    ],
    "listed": true,
@@ -6249,7 +6249,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/super-mega-raid-day-january-30-2027/",
-     "read": "2026-11-30T22:58:51Z"
+     "read": "2026-12-02T07:22:32Z"
     }
    ],
    "listed": true,
@@ -6291,7 +6291,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-01-26/",
-     "read": "2026-11-30T22:58:51Z"
+     "read": "2026-12-02T07:22:32Z"
     }
    ],
    "listed": true,
@@ -6356,7 +6356,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-edition_master-league-mega-edition-split-3/",
-     "read": "2026-11-30T22:58:51Z"
+     "read": "2026-12-02T07:22:32Z"
     }
    ],
    "listed": true,
@@ -6438,7 +6438,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/february-communityday2027/",
-     "read": "2026-11-30T22:58:51Z"
+     "read": "2026-12-02T07:22:32Z"
     }
    ],
    "listed": true,
@@ -6480,7 +6480,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_master-league/",
-     "read": "2026-11-30T22:58:51Z"
+     "read": "2026-12-02T07:22:32Z"
     }
    ],
    "listed": true,
@@ -6542,7 +6542,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/raid-day-february-2027/",
-     "read": "2026-11-30T22:58:51Z"
+     "read": "2026-12-02T07:22:32Z"
     }
    ],
    "listed": true,
@@ -6584,7 +6584,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/gbl-daydream-destinations_ultra-league-mega-edition_love-cup-great-league-edition_2027-go-euic-cup/",
-     "read": "2026-11-30T22:58:51Z"
+     "read": "2026-12-02T07:22:32Z"
     }
    ],
    "listed": true,
@@ -6679,7 +6679,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/",
-     "read": "2026-11-30T22:58:51Z"
+     "read": "2026-12-02T07:22:32Z"
     }
    ],
    "listed": true,
@@ -6748,7 +6748,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-02-16/",
-     "read": "2026-11-30T22:58:51Z"
+     "read": "2026-12-02T07:22:32Z"
     }
    ],
    "listed": true,
@@ -6814,7 +6814,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/pokemon-go-tour-alola-los-angeles-2027/",
-     "read": "2026-11-30T22:58:51Z"
+     "read": "2026-12-02T07:22:32Z"
     }
    ],
    "listed": true,
@@ -6883,7 +6883,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/gbl-daydream-destinations_master-league-mega-edition_mega-catch-cup-great-league-edition_2027-go-euic-cup/",
-     "read": "2026-11-30T22:58:51Z"
+     "read": "2026-12-02T07:22:32Z"
     }
    ],
    "listed": true,
@@ -6993,7 +6993,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/",
-     "read": "2026-11-30T22:58:51Z"
+     "read": "2026-12-02T07:22:32Z"
     }
    ],
    "listed": true,
@@ -7133,8 +7133,28 @@
        "shiny": true
       },
       {
+       "slug": "elekid",
+       "name": "Elekid",
+       "shiny": true
+      },
+      {
+       "slug": "magby",
+       "name": "Magby",
+       "shiny": true
+      },
+      {
+       "slug": "azurill",
+       "name": "Azurill",
+       "shiny": true
+      },
+      {
        "slug": "swablu",
        "name": "Swablu",
+       "shiny": true
+      },
+      {
+       "slug": "larvesta",
+       "name": "Larvesta",
        "shiny": true
       },
       {
@@ -7153,8 +7173,28 @@
        "shiny": true
       },
       {
+       "slug": "munchlax",
+       "name": "Munchlax",
+       "shiny": true
+      },
+      {
+       "slug": "larvesta",
+       "name": "Larvesta",
+       "shiny": true
+      },
+      {
        "slug": "snom",
        "name": "Snom",
+       "shiny": true
+      },
+      {
+       "slug": "indeedee",
+       "name": "Indeedee",
+       "shiny": true
+      },
+      {
+       "slug": "indeedee-female",
+       "name": "Indeedee Female",
        "shiny": true
       },
       {
@@ -7185,8 +7225,18 @@
      ]
     },
     {
-     "group": "In 7 km Eggs",
+     "group": "In 7 km Eggs From Friend Gifts",
      "pokemon": [
+      {
+       "slug": "diglett-alola",
+       "name": "Alolan Diglett",
+       "shiny": true
+      },
+      {
+       "slug": "meowth-galarian",
+       "name": "Galarian Meowth",
+       "shiny": true
+      },
       {
        "slug": "geodude-alola",
        "name": "Alolan Geodude",
@@ -7201,6 +7251,16 @@
        "slug": "zigzagoon-galarian",
        "name": "Galarian Zigzagoon",
        "shiny": true
+      },
+      {
+       "slug": "darumaka-galarian",
+       "name": "Galarian Darumaka",
+       "shiny": true
+      },
+      {
+       "slug": "stunfisk-galarian",
+       "name": "Galarian Stunfisk",
+       "shiny": false
       }
      ]
     },
@@ -7213,6 +7273,11 @@
        "shiny": true
       },
       {
+       "slug": "slowpoke-galarian",
+       "name": "Galarian Slowpoke",
+       "shiny": true
+      },
+      {
        "slug": "sneasel-hisuian",
        "name": "Hisuian Sneasel",
        "shiny": true
@@ -7221,12 +7286,27 @@
        "slug": "corsola-galarian",
        "name": "Galarian Corsola",
        "shiny": true
+      },
+      {
+       "slug": "basculin-white-striped",
+       "name": "Basculin White Striped",
+       "shiny": true
       }
      ]
     },
     {
      "group": "In 10 km Eggs",
      "pokemon": [
+      {
+       "slug": "dratini",
+       "name": "Dratini",
+       "shiny": true
+      },
+      {
+       "slug": "larvesta",
+       "name": "Larvesta",
+       "shiny": true
+      },
       {
        "slug": "honedge",
        "name": "Honedge",
@@ -7240,6 +7320,11 @@
       {
        "slug": "charcadet",
        "name": "Charcadet",
+       "shiny": true
+      },
+      {
+       "slug": "tinkatink",
+       "name": "Tinkatink",
        "shiny": true
       }
      ]
@@ -7270,7 +7355,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/season-25-daydream-destinations/",
-     "read": "2026-11-30T22:58:51Z"
+     "read": "2026-12-02T07:22:32Z"
     }
    ],
    "listed": true,
@@ -7378,7 +7463,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-edition_master-league-mega-edition_mega-catch-cup-great-league-edition/",
-     "read": "2026-11-30T22:58:51Z"
+     "read": "2026-12-02T07:22:32Z"
     }
    ],
    "listed": true,
@@ -7545,7 +7630,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/minior-showers-eta-aquariids-2027/",
-     "read": "2026-11-30T22:58:51Z"
+     "read": "2026-12-02T07:22:32Z"
     }
    ],
    "listed": true,
@@ -7688,7 +7773,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/minior-showers-southern-delta-aquariids-2027/",
-     "read": "2026-11-30T22:58:51Z"
+     "read": "2026-12-02T07:22:32Z"
     }
    ],
    "listed": true,
@@ -7831,7 +7916,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/minior-showers-perseids-2027/",
-     "read": "2026-11-30T22:58:51Z"
+     "read": "2026-12-02T07:22:32Z"
     }
    ],
    "listed": true,
@@ -7873,6 +7958,236 @@
       "status": "auto-read",
       "quote": "Minior can appear during the following meteor showers each year. Each shower begins at 5:00 p.m. on its first day and ends at 11:59 p.m. on its last day, in local time.",
       "url": "https://leekduck.com/events/minior-showers-perseids-2027/"
+     }
+    ],
+    "groups": [],
+    "read": true
+   }
+  },
+  {
+   "id": "clefable-super-mega-raid-day-2026",
+   "name": "Clefable Super Mega Raid Day",
+   "type": "raid-day",
+   "types": [
+    "raid-day"
+   ],
+   "heading": "Raid Day",
+   "link": "https://leekduck.com/events/clefable-super-mega-raid-day-2026/",
+   "image": "https://cdn.leekduck.com/assets/img/events/clefable-super-mega-raid-day-2026.jpg",
+   "start": {
+    "time": "2026-11-28T14:00:00",
+    "kind": "local"
+   },
+   "end": {
+    "time": "2026-11-28T17:00:00",
+    "kind": "local"
+   },
+   "inPerson": false,
+   "venueOffset": null,
+   "bonuses": [
+    {
+     "title": null,
+     "description": null,
+     "items": [
+      "Remote Raid limit increased to 20 from Friday, November 27, at 5:00 p.m. to Saturday, November 28, 2026, at 8:00 p.m. PST",
+      "Receive up to six free Raid Passes from spinning Gym Photo Discs",
+      "Clefable caught from Super Mega Raids will have Mega Level 1 unlocked",
+      "Increased chance of encountering Shiny Clefable from Super Mega Raids"
+     ],
+     "notes": []
+    },
+    {
+     "title": "Event Ticket",
+     "description": "For US$4.99 (or the equivalent pricing tier in your local currency), you can purchase a ticket that grants the following bonuses.",
+     "items": [
+      "Receive up to 14 Raid Passes from spinning Gym Photo Discs",
+      "Increased chance to get Rare Candy XL from Raid Battles",
+      "An additional 5,000 XP from Super Mega Raid Battles",
+      "An additional 5,000 Stardust from Super Mega Raid Battles"
+     ],
+     "notes": [
+      "These bonuses will be effective on Saturday, November 28, 2026, from 2:00 p.m. to 5:00 p.m. local time.",
+      "Tickets can be gifted to friends at Great Friends or higher. Purchases, including gifts, are non-refundable, subject to applicable law and the Terms of Service. Tickets cannot be purchased with PokéCoins.",
+      "The in-game ticket will be available until Saturday, November 28, 2026, at 5:00 p.m. local time."
+     ]
+    }
+   ],
+   "times": [
+    {
+     "label": "Event Ticket",
+     "detail": null,
+     "when": [
+      {
+       "date": null,
+       "endDate": null,
+       "from": "2:00 p.m.",
+       "to": "5:00 p.m.",
+       "allDay": false,
+       "everyDay": false
+      }
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "title": "Shiny",
+     "text": "Trainers will have an increased chance of encountering Shiny Clefable from Super Mega Raids."
+    },
+    {
+     "title": "Shiny",
+     "text": "Clefable"
+    }
+   ],
+   "daily": null,
+   "promoCodes": [],
+   "encounters": [
+    {
+     "group": "Mega Raids",
+     "pokemon": [
+      {
+       "slug": "clefable-mega",
+       "name": "Mega Clefable",
+       "shiny": true
+      }
+     ]
+    }
+   ],
+   "research": [
+    {
+     "kind": "timed",
+     "title": "Clefable Super Mega Raid Day (1/1)",
+     "step": 1,
+     "subtitle": "Expected event-exclusive Timed Research",
+     "intro": [
+      "Timed Research will be available during the event, with rewards including one Premium Battle Pass and an encounter with Metagross.",
+      "The tasks and other rewards below are expected based on Chandelure Super Mega Raid Day and will be confirmed when the event begins."
+     ],
+     "notes": [
+      "Complete the Timed Research tasks and claim their rewards before the research expires."
+     ],
+     "tasks": [
+      {
+       "text": "Catch 1 Pokémon",
+       "rewards": [
+        {
+         "type": "encounter",
+         "slug": "metagross",
+         "name": "Metagross",
+         "shiny": false
+        }
+       ]
+      },
+      {
+       "text": "Power up Pokémon 15 times",
+       "rewards": [
+        {
+         "type": "item",
+         "name": "Metagross Mega Energy",
+         "quantity": 300,
+         "icon": "art/d15406a96f668082f2b50b36e6b37e77.png"
+        }
+       ]
+      },
+      {
+       "text": "Use 3 Charged Attacks",
+       "rewards": [
+        {
+         "type": "item",
+         "name": "Stardust",
+         "quantity": 5000,
+         "icon": "art/8091724025f7c21f1479111875b9a2b4.png"
+        }
+       ]
+      },
+      {
+       "text": "Win a raid",
+       "rewards": [
+        {
+         "type": "item",
+         "name": "Charged TM",
+         "quantity": 3,
+         "icon": "art/98bf20ab2c0ccc3ca542a5d8389811be.png"
+        }
+       ]
+      },
+      {
+       "text": "Defeat a Fairy-type or Flying-type Raid Boss",
+       "rewards": [
+        {
+         "type": "item",
+         "name": "Beldum Candy XL",
+         "quantity": 10,
+         "icon": "art/0aa3c7f85034ea798e2cf165b880d8fd.png"
+        }
+       ]
+      }
+     ],
+     "rewards": [
+      {
+       "type": "item",
+       "name": "Premium Battle Pass",
+       "quantity": 1,
+       "icon": "art/a27f0f6cda349182c32a440f00f5e804.png"
+      }
+     ],
+     "from": "page"
+    }
+   ],
+   "sources": [
+    {
+     "name": "LeekDuck",
+     "url": "https://leekduck.com/events/clefable-super-mega-raid-day-2026/",
+     "read": "2026-11-30T22:58:51Z"
+    }
+   ],
+   "listed": false,
+   "description": [
+    {
+     "kind": "text",
+     "text": "Mega Clefable makes its Pokémon GO debut during Clefable Super Mega Raid Day on Saturday, November 28, 2026, from 2:00 p.m. to 5:00 p.m. local time!"
+    }
+   ],
+   "freeText": {
+    "debuts": [
+     {
+      "kind": "mega",
+      "value": [
+       "Clefable"
+      ],
+      "status": "auto-read",
+      "quote": "Mega Clefable, a Fairy- and Flying-type Pokémon, will make its Pokémon GO debut in Super Mega Raids.",
+      "url": "https://leekduck.com/events/clefable-super-mega-raid-day-2026/"
+     }
+    ],
+    "attacks": [],
+    "rules": [
+     {
+      "heading": "New Mega Level: Super Max",
+      "value": "Mega Clefable can reach Super Max Level for the first time. Raise its Mega Level to Max first, then use Clefable Mega Energy to reach Super Max. Mega Evolving alone will not be enough; participating in Mega Raids provides the additional Mega Energy you need.",
+      "status": "auto-read",
+      "quote": "Mega Clefable can reach Super Max Level for the first time. Raise its Mega Level to Max first, then use Clefable Mega Energy to reach Super Max. Mega Evolving alone will not be enough; participating in Mega Raids provides the additional Mega Energy you need.",
+      "url": "https://leekduck.com/events/clefable-super-mega-raid-day-2026/"
+     },
+     {
+      "heading": "Moonblast+",
+      "value": "Clefable can use the additional Charged Attack Moonblast+ while Mega Evolved.",
+      "status": "auto-read",
+      "quote": "Clefable can use the additional Charged Attack Moonblast+ while Mega Evolved.",
+      "url": "https://leekduck.com/events/clefable-super-mega-raid-day-2026/"
+     },
+     {
+      "heading": "Global Challenge",
+      "value": "Complete Raid Battles alongside Trainers worldwide to finish Global Challenge tiers. The challenge runs from Friday, November 27, at 5:00 p.m. to Saturday, November 28, 2026, at 8:00 p.m. PST.",
+      "status": "auto-read",
+      "quote": "Complete Raid Battles alongside Trainers worldwide to finish Global Challenge tiers. The challenge runs from Friday, November 27, at 5:00 p.m. to Saturday, November 28, 2026, at 8:00 p.m. PST.",
+      "url": "https://leekduck.com/events/clefable-super-mega-raid-day-2026/"
+     },
+     {
+      "heading": "Where can I find Super Mega Raids?",
+      "value": "Super Mega Raids may only appear at certain Gyms and require teamwork. Use the Pokémon GO Map to find potential raid locations and raids already in progress. You can also check nearby community meetups in advance to coordinate with other Trainers.",
+      "status": "auto-read",
+      "quote": "Super Mega Raids may only appear at certain Gyms and require teamwork. Use the Pokémon GO Map to find potential raid locations and raids already in progress. You can also check nearby community meetups in advance to coordinate with other Trainers.",
+      "url": "https://leekduck.com/events/clefable-super-mega-raid-day-2026/"
      }
     ],
     "groups": [],

@@ -1,268 +1,91 @@
 {
  "categories": [
   {
-   "title": "Twilight Wishes Tasks",
+   "title": "Tropical Paradise Tasks",
    "event": true,
    "end": {
-    "time": "2026-11-30T20:00:00",
+    "time": "2026-12-07T20:00:00",
     "kind": "local"
    },
    "tasks": [
     {
-     "text": "Catch 10 Pokémon",
+     "text": "Catch 10 Water-type Pokémon",
      "rewards": [
       {
        "type": "encounter",
        "shiny": true,
        "cp": {
-        "min": 380,
-        "max": 413
+        "min": 439,
+        "max": 474
        },
-       "slug": "electrike",
-       "name": "Electrike"
+       "slug": "psyduck",
+       "name": "Psyduck"
       },
       {
        "type": "encounter",
        "shiny": true,
        "cp": {
-        "min": 271,
-        "max": 300
+        "min": 411,
+        "max": 446
        },
-       "slug": "cottonee-spring-2024",
-       "name": "Flower Crown Cottonee"
+       "slug": "tentacool",
+       "name": "Tentacool"
       },
       {
        "type": "encounter",
        "shiny": true,
        "cp": {
-        "min": 402,
-        "max": 435
+        "min": 428,
+        "max": 463
        },
-       "slug": "greavard",
-       "name": "Greavard"
-      },
-      {
-       "type": "encounter",
-       "shiny": true,
-       "cp": {
-        "min": 1125,
-        "max": 1181
-       },
-       "slug": "flamigo",
-       "name": "Flamigo"
+       "slug": "shellder",
+       "name": "Shellder"
       }
      ]
     },
     {
-     "text": "Explore 1 km",
+     "text": "Catch 20 Grass- or Water-type Pokémon",
      "rewards": [
       {
        "type": "encounter",
        "shiny": true,
        "cp": {
-        "min": 459,
-        "max": 495
+        "min": 1037,
+        "max": 1090
        },
-       "slug": "staryu",
-       "name": "Staryu"
+       "slug": "slowbro",
+       "name": "Slowbro"
       },
       {
        "type": "encounter",
        "shiny": true,
        "cp": {
-        "min": 554,
-        "max": 593
+        "min": 944,
+        "max": 995
        },
-       "slug": "elgyem",
-       "name": "Elgyem"
-      }
-     ]
-    },
-    {
-     "text": "Hatch an Egg",
-     "rewards": [
-      {
-       "type": "encounter",
-       "shiny": false,
-       "cp": {
-        "min": 560,
-        "max": 600
-       },
-       "slug": "maschiff",
-       "name": "Maschiff"
-      }
-     ]
-    },
-    {
-     "text": "Spin a PokéStop you haven't visited before",
-     "rewards": [
-      {
-       "type": "item",
-       "quantity": 1,
-       "name": "Rare Candy XL",
-       "icon": "art/6644d57fdfda3e89e012a5f8b7069f69.png"
+       "slug": "ludicolo",
+       "name": "Ludicolo"
       },
-      {
-       "type": "item",
-       "quantity": 10000,
-       "name": "Stardust",
-       "icon": "art/8091724025f7c21f1479111875b9a2b4.png"
-      }
-     ]
-    },
-    {
-     "text": "Use a Lure Module at a PokéStop",
-     "rewards": [
       {
        "type": "encounter",
        "shiny": true,
        "cp": {
-        "min": 277,
-        "max": 306
+        "min": 1071,
+        "max": 1126
        },
-       "slug": "applin",
-       "name": "Applin"
+       "slug": "breloom",
+       "name": "Breloom"
       }
      ]
     },
     {
-     "text": "Mega Evolve a Pokémon",
+     "text": "Power up Water-type Pokémon 10 times",
      "rewards": [
       {
        "type": "resource",
        "quantity": 25,
-       "name": "Beedrill Mega Energy",
-       "icon": "art/5b6bc3ffdbd42a3a63022727b904fc75.png"
-      },
-      {
-       "type": "resource",
-       "quantity": 25,
-       "name": "Houndoom Mega Energy",
-       "icon": "art/1368b3633dad847f61b8818dc7f5ebab.png"
-      },
-      {
-       "type": "resource",
-       "quantity": 25,
-       "name": "Manectric Mega Energy",
-       "icon": "art/3b383e81e595322914190160ea4e4840.png"
-      },
-      {
-       "type": "resource",
-       "quantity": 25,
-       "name": "Sableye Mega Energy",
-       "icon": "art/6ad0df5501a1bc13319ede7a7ef0ce96.png"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "title": "Twilight Wishes - November 26–30 Tasks",
-   "event": true,
-   "end": {
-    "time": "2026-11-30T20:00:00",
-    "kind": "local"
-   },
-   "tasks": [
-    {
-     "text": "Catch 10 Pokémon",
-     "rewards": [
-      {
-       "type": "encounter",
-       "shiny": true,
-       "cp": {
-        "min": 380,
-        "max": 413
-       },
-       "slug": "electrike",
-       "name": "Electrike"
-      },
-      {
-       "type": "encounter",
-       "shiny": true,
-       "cp": {
-        "min": 271,
-        "max": 300
-       },
-       "slug": "cottonee-spring-2024",
-       "name": "Flower Crown Cottonee"
-      },
-      {
-       "type": "encounter",
-       "shiny": true,
-       "cp": {
-        "min": 402,
-        "max": 435
-       },
-       "slug": "greavard",
-       "name": "Greavard"
-      },
-      {
-       "type": "encounter",
-       "shiny": true,
-       "cp": {
-        "min": 1125,
-        "max": 1181
-       },
-       "slug": "flamigo",
-       "name": "Flamigo"
-      }
-     ]
-    },
-    {
-     "text": "Explore 1 km",
-     "rewards": [
-      {
-       "type": "encounter",
-       "shiny": true,
-       "cp": {
-        "min": 459,
-        "max": 495
-       },
-       "slug": "staryu",
-       "name": "Staryu"
-      },
-      {
-       "type": "encounter",
-       "shiny": true,
-       "cp": {
-        "min": 554,
-        "max": 593
-       },
-       "slug": "elgyem",
-       "name": "Elgyem"
-      }
-     ]
-    },
-    {
-     "text": "Spin a PokéStop you haven't visited before",
-     "rewards": [
-      {
-       "type": "item",
-       "quantity": 1,
-       "name": "Rare Candy XL",
-       "icon": "art/6644d57fdfda3e89e012a5f8b7069f69.png"
-      },
-      {
-       "type": "item",
-       "quantity": 10000,
-       "name": "Stardust",
-       "icon": "art/8091724025f7c21f1479111875b9a2b4.png"
-      }
-     ]
-    },
-    {
-     "text": "Use an Incense",
-     "rewards": [
-      {
-       "type": "encounter",
-       "shiny": false,
-       "cp": {
-        "min": 343,
-        "max": 375
-       },
-       "slug": "bramblin",
-       "name": "Bramblin"
+       "name": "Slowbro Mega Energy",
+       "icon": "art/21b1092c54acbc207e31f68636e5af33.png"
       }
      ]
     },
@@ -273,50 +96,41 @@
        "type": "encounter",
        "shiny": true,
        "cp": {
-        "min": 1175,
-        "max": 1233
+        "min": 428,
+        "max": 463
        },
-       "slug": "gengar-fall-2022",
-       "name": "Spooky Festival Gengar"
+       "slug": "shellder",
+       "name": "Shellder"
       },
       {
        "type": "encounter",
        "shiny": true,
        "cp": {
-        "min": 965,
-        "max": 1021
+        "min": 1037,
+        "max": 1092
        },
-       "slug": "drifblim-halloween-2021",
-       "name": "Halloween Hat Drifblim"
-      }
-     ]
-    },
-    {
-     "text": "Mega Evolve a Pokémon",
-     "rewards": [
-      {
-       "type": "resource",
-       "quantity": 25,
-       "name": "Beedrill Mega Energy",
-       "icon": "art/5b6bc3ffdbd42a3a63022727b904fc75.png"
+       "slug": "cloyster",
+       "name": "Cloyster"
       },
       {
-       "type": "resource",
-       "quantity": 25,
-       "name": "Houndoom Mega Energy",
-       "icon": "art/1368b3633dad847f61b8818dc7f5ebab.png"
+       "type": "encounter",
+       "shiny": true,
+       "cp": {
+        "min": 459,
+        "max": 495
+       },
+       "slug": "staryu",
+       "name": "Staryu"
       },
       {
-       "type": "resource",
-       "quantity": 25,
-       "name": "Manectric Mega Energy",
-       "icon": "art/3b383e81e595322914190160ea4e4840.png"
-      },
-      {
-       "type": "resource",
-       "quantity": 25,
-       "name": "Sableye Mega Energy",
-       "icon": "art/6ad0df5501a1bc13319ede7a7ef0ce96.png"
+       "type": "encounter",
+       "shiny": true,
+       "cp": {
+        "min": 1053,
+        "max": 1107
+       },
+       "slug": "starmie",
+       "name": "Starmie"
       }
      ]
     }
@@ -608,66 +422,6 @@
      "text": "Catch 10 Grass-type Pokémon",
      "rewards": [
       {
-       "type": "encounter",
-       "shiny": true,
-       "cp": {
-        "min": 148,
-        "max": 169
-       },
-       "slug": "sunkern",
-       "name": "Sunkern"
-      },
-      {
-       "type": "encounter",
-       "shiny": true,
-       "cp": {
-        "min": 230,
-        "max": 256
-       },
-       "slug": "seedot",
-       "name": "Seedot"
-      },
-      {
-       "type": "encounter",
-       "shiny": true,
-       "cp": {
-        "min": 316,
-        "max": 347
-       },
-       "slug": "shroomish",
-       "name": "Shroomish"
-      },
-      {
-       "type": "encounter",
-       "shiny": true,
-       "cp": {
-        "min": 407,
-        "max": 441
-       },
-       "slug": "petilil",
-       "name": "Petilil"
-      },
-      {
-       "type": "encounter",
-       "shiny": true,
-       "cp": {
-        "min": 498,
-        "max": 536
-       },
-       "slug": "skiddo",
-       "name": "Skiddo"
-      },
-      {
-       "type": "encounter",
-       "shiny": true,
-       "cp": {
-        "min": 335,
-        "max": 366
-       },
-       "slug": "smoliv",
-       "name": "Smoliv"
-      },
-      {
        "type": "resource",
        "quantity": 10,
        "name": "Sceptile Mega Energy",
@@ -702,136 +456,6 @@
        "quantity": 500,
        "name": "Stardust",
        "icon": "art/8091724025f7c21f1479111875b9a2b4.png"
-      }
-     ]
-    },
-    {
-     "text": "Catch 10 Ghost-type Pokémon",
-     "rewards": [
-      {
-       "type": "encounter",
-       "shiny": true,
-       "cp": {
-        "min": 487,
-        "max": 527
-       },
-       "slug": "gastly",
-       "name": "Gastly"
-      },
-      {
-       "type": "encounter",
-       "shiny": true,
-       "cp": {
-        "min": 401,
-        "max": 436
-       },
-       "slug": "shuppet",
-       "name": "Shuppet"
-      },
-      {
-       "type": "encounter",
-       "shiny": true,
-       "cp": {
-        "min": 273,
-        "max": 302
-       },
-       "slug": "duskull",
-       "name": "Duskull"
-      },
-      {
-       "type": "encounter",
-       "shiny": true,
-       "cp": {
-        "min": 475,
-        "max": 513
-       },
-       "slug": "drifloon",
-       "name": "Drifloon"
-      },
-      {
-       "type": "encounter",
-       "shiny": true,
-       "cp": {
-        "min": 387,
-        "max": 420
-       },
-       "slug": "yamask",
-       "name": "Yamask"
-      },
-      {
-       "type": "encounter",
-       "shiny": true,
-       "cp": {
-        "min": 472,
-        "max": 509
-       },
-       "slug": "golett",
-       "name": "Golett"
-      }
-     ]
-    },
-    {
-     "text": "Catch 10 Dark-type Pokémon",
-     "rewards": [
-      {
-       "type": "encounter",
-       "shiny": true,
-       "cp": {
-        "min": 626,
-        "max": 669
-       },
-       "slug": "murkrow",
-       "name": "Murkrow"
-      },
-      {
-       "type": "encounter",
-       "shiny": true,
-       "cp": {
-        "min": 831,
-        "max": 879
-       },
-       "slug": "sneasel",
-       "name": "Sneasel"
-      },
-      {
-       "type": "encounter",
-       "shiny": true,
-       "cp": {
-        "min": 263,
-        "max": 290
-       },
-       "slug": "poochyena",
-       "name": "Poochyena"
-      },
-      {
-       "type": "encounter",
-       "shiny": true,
-       "cp": {
-        "min": 301,
-        "max": 330
-       },
-       "slug": "purrloin",
-       "name": "Purrloin"
-      },
-      {
-       "type": "encounter",
-       "shiny": true,
-       "cp": {
-        "min": 365,
-        "max": 397
-       },
-       "slug": "inkay",
-       "name": "Inkay"
-      },
-      {
-       "type": "encounter",
-       "shiny": true,
-       "cp": {
-        "min": 278,
-        "max": 306
-       },
-       "slug": "nickit",
-       "name": "Nickit"
       }
      ]
     },
@@ -920,6 +544,76 @@
     {
      "text": "Catch 10 Normal-type Pokémon",
      "rewards": [
+      {
+       "type": "encounter",
+       "shiny": true,
+       "cp": {
+        "min": 292,
+        "max": 320
+       },
+       "slug": "meowth",
+       "name": "Meowth"
+      },
+      {
+       "type": "encounter",
+       "shiny": true,
+       "cp": {
+        "min": 238,
+        "max": 264
+       },
+       "slug": "sentret",
+       "name": "Sentret"
+      },
+      {
+       "type": "encounter",
+       "shiny": true,
+       "cp": {
+        "min": 530,
+        "max": 569
+       },
+       "slug": "teddiursa",
+       "name": "Teddiursa"
+      },
+      {
+       "type": "encounter",
+       "shiny": true,
+       "cp": {
+        "min": 878,
+        "max": 927
+       },
+       "slug": "stantler",
+       "name": "Stantler"
+      },
+      {
+       "type": "encounter",
+       "shiny": true,
+       "cp": {
+        "min": 360,
+        "max": 392
+       },
+       "slug": "lillipup",
+       "name": "Lillipup"
+      },
+      {
+       "type": "encounter",
+       "shiny": true,
+       "cp": {
+        "min": 342,
+        "max": 374
+       },
+       "slug": "minccino",
+       "name": "Minccino"
+      },
+      {
+       "type": "encounter",
+       "shiny": true,
+       "cp": {
+        "min": 274,
+        "max": 302
+       },
+       "slug": "wooloo",
+       "name": "Wooloo"
+      },
       {
        "type": "resource",
        "quantity": 10,
@@ -1130,6 +824,136 @@
        "icon": "art/8091724025f7c21f1479111875b9a2b4.png"
       }
      ]
+    },
+    {
+     "text": "Catch 10 Flying-type Pokémon",
+     "rewards": [
+      {
+       "type": "encounter",
+       "shiny": true,
+       "cp": {
+        "min": 264,
+        "max": 291
+       },
+       "slug": "pidgey",
+       "name": "Pidgey"
+      },
+      {
+       "type": "encounter",
+       "shiny": true,
+       "cp": {
+        "min": 477,
+        "max": 514
+       },
+       "slug": "doduo",
+       "name": "Doduo"
+      },
+      {
+       "type": "encounter",
+       "shiny": true,
+       "cp": {
+        "min": 588,
+        "max": 630
+       },
+       "slug": "yanma",
+       "name": "Yanma"
+      },
+      {
+       "type": "encounter",
+       "shiny": true,
+       "cp": {
+        "min": 298,
+        "max": 328
+       },
+       "slug": "wingull",
+       "name": "Wingull"
+      },
+      {
+       "type": "encounter",
+       "shiny": true,
+       "cp": {
+        "min": 332,
+        "max": 363
+       },
+       "slug": "pidove",
+       "name": "Pidove"
+      },
+      {
+       "type": "encounter",
+       "shiny": true,
+       "cp": {
+        "min": 401,
+        "max": 435
+       },
+       "slug": "woobat",
+       "name": "Woobat"
+      },
+      {
+       "type": "encounter",
+       "shiny": true,
+       "cp": {
+        "min": 357,
+        "max": 390
+       },
+       "slug": "pikipek",
+       "name": "Pikipek"
+      }
+     ]
+    },
+    {
+     "text": "Catch 10 Ice-type Pokémon",
+     "rewards": [
+      {
+       "type": "encounter",
+       "shiny": true,
+       "cp": {
+        "min": 288,
+        "max": 317
+       },
+       "slug": "swinub",
+       "name": "Swinub"
+      },
+      {
+       "type": "encounter",
+       "shiny": true,
+       "cp": {
+        "min": 349,
+        "max": 380
+       },
+       "slug": "snorunt",
+       "name": "Snorunt"
+      },
+      {
+       "type": "encounter",
+       "shiny": true,
+       "cp": {
+        "min": 379,
+        "max": 412
+       },
+       "slug": "spheal",
+       "name": "Spheal"
+      },
+      {
+       "type": "encounter",
+       "shiny": true,
+       "cp": {
+        "min": 460,
+        "max": 497
+       },
+       "slug": "snover",
+       "name": "Snover"
+      },
+      {
+       "type": "encounter",
+       "shiny": true,
+       "cp": {
+        "min": 409,
+        "max": 443
+       },
+       "slug": "vanillite",
+       "name": "Vanillite"
+      }
+     ]
     }
    ]
   },
@@ -1145,21 +969,21 @@
        "type": "encounter",
        "shiny": true,
        "cp": {
-        "min": 516,
-        "max": 554
-       },
-       "slug": "geodude-alola",
-       "name": "Alolan Geodude"
-      },
-      {
-       "type": "encounter",
-       "shiny": true,
-       "cp": {
         "min": 949,
         "max": 1000
        },
        "slug": "electabuzz",
        "name": "Electabuzz"
+      },
+      {
+       "type": "encounter",
+       "shiny": true,
+       "cp": {
+        "min": 973,
+        "max": 1026
+       },
+       "slug": "magmar",
+       "name": "Magmar"
       },
       {
        "type": "encounter",
@@ -1195,11 +1019,11 @@
        "type": "encounter",
        "shiny": true,
        "cp": {
-        "min": 638,
-        "max": 682
+        "min": 401,
+        "max": 436
        },
-       "slug": "dusclops",
-       "name": "Dusclops"
+       "slug": "shuppet",
+       "name": "Shuppet"
       },
       {
        "type": "encounter",
@@ -1250,11 +1074,11 @@
        "type": "encounter",
        "shiny": true,
        "cp": {
-        "min": 973,
-        "max": 1026
+        "min": 311,
+        "max": 342
        },
-       "slug": "magmar",
-       "name": "Magmar"
+       "slug": "spearow",
+       "name": "Spearow"
       },
       {
        "type": "encounter",
@@ -1270,81 +1094,81 @@
        "type": "encounter",
        "shiny": true,
        "cp": {
-        "min": 148,
-        "max": 169
+        "min": 298,
+        "max": 328
        },
-       "slug": "sunkern",
-       "name": "Sunkern"
+       "slug": "taillow",
+       "name": "Taillow"
       },
       {
        "type": "encounter",
        "shiny": true,
        "cp": {
-        "min": 487,
-        "max": 526
+        "min": 584,
+        "max": 629
        },
-       "slug": "nuzleaf",
-       "name": "Nuzleaf"
+       "slug": "wailmer",
+       "name": "Wailmer"
       },
       {
        "type": "encounter",
        "shiny": true,
        "cp": {
-        "min": 479,
-        "max": 516
+        "min": 322,
+        "max": 353
        },
-       "slug": "roggenrola",
-       "name": "Roggenrola"
+       "slug": "swablu",
+       "name": "Swablu"
       },
       {
        "type": "encounter",
        "shiny": true,
        "cp": {
-        "min": 876,
-        "max": 926
+        "min": 280,
+        "max": 309
        },
-       "slug": "stunfisk-galarian",
-       "name": "Galarian Stunfisk"
+       "slug": "bidoof",
+       "name": "Bidoof"
       },
       {
        "type": "encounter",
        "shiny": true,
        "cp": {
-        "min": 876,
-        "max": 926
+        "min": 313,
+        "max": 343
        },
-       "slug": "stunfisk",
-       "name": "Stunfisk"
+       "slug": "fletchling",
+       "name": "Fletchling"
       },
       {
        "type": "encounter",
        "shiny": true,
        "cp": {
-        "min": 592,
-        "max": 633
+        "min": 344,
+        "max": 377
        },
-       "slug": "trumbeak",
-       "name": "Trumbeak"
+       "slug": "yungoos",
+       "name": "Yungoos"
       },
       {
        "type": "encounter",
        "shiny": true,
        "cp": {
-        "min": 383,
-        "max": 416
+        "min": 540,
+        "max": 579
        },
-       "slug": "mareanie",
-       "name": "Mareanie"
+       "slug": "stufful",
+       "name": "Stufful"
       },
       {
        "type": "encounter",
        "shiny": true,
        "cp": {
-        "min": 228,
-        "max": 253
+        "min": 191,
+        "max": 215
        },
-       "slug": "nymble",
-       "name": "Nymble"
+       "slug": "wimpod",
+       "name": "Wimpod"
       }
      ]
     },
@@ -1355,11 +1179,11 @@
        "type": "encounter",
        "shiny": true,
        "cp": {
-        "min": 397,
-        "max": 430
+        "min": 385,
+        "max": 418
        },
-       "slug": "dratini",
-       "name": "Dratini"
+       "slug": "beldum",
+       "name": "Beldum"
       }
      ]
     },
@@ -1705,8 +1529,8 @@
         "min": 486,
         "max": 523
        },
-       "slug": "spinda-04",
-       "name": "Spinda 04"
+       "slug": "spinda-06",
+       "name": "Spinda 06"
       },
       {
        "type": "encounter",
@@ -1715,8 +1539,8 @@
         "min": 486,
         "max": 523
        },
-       "slug": "spinda-05",
-       "name": "Spinda 05"
+       "slug": "spinda-07",
+       "name": "Spinda 07"
       }
      ]
     },
@@ -1816,19 +1640,18 @@
    "end": null,
    "tasks": [
     {
-     "text": "Battle in a raid",
-     "rewards": [
-      {
-       "type": "item",
-       "quantity": 1,
-       "name": "Rare Candy",
-       "icon": "art/31e9486f2c9cac50a3efadb5dde11d91.png"
-      }
-     ]
-    },
-    {
      "text": "Win a raid",
      "rewards": [
+      {
+       "type": "encounter",
+       "shiny": true,
+       "cp": {
+        "min": 1011,
+        "max": 1065
+       },
+       "slug": "magneton",
+       "name": "Magneton"
+      },
       {
        "type": "encounter",
        "shiny": true,
@@ -1893,6 +1716,16 @@
        "type": "encounter",
        "shiny": true,
        "cp": {
+        "min": 487,
+        "max": 525
+       },
+       "slug": "vibrava",
+       "name": "Vibrava"
+      },
+      {
+       "type": "encounter",
+       "shiny": true,
+       "cp": {
         "min": 690,
         "max": 735
        },
@@ -1913,16 +1746,6 @@
        "type": "encounter",
        "shiny": true,
        "cp": {
-        "min": 595,
-        "max": 636
-       },
-       "slug": "luxio",
-       "name": "Luxio"
-      },
-      {
-       "type": "encounter",
-       "shiny": true,
-       "cp": {
         "min": 757,
         "max": 803
        },
@@ -1933,26 +1756,22 @@
        "type": "encounter",
        "shiny": true,
        "cp": {
-        "min": 688,
-        "max": 732
+        "min": 577,
+        "max": 618
        },
-       "slug": "lampent",
-       "name": "Lampent"
+       "slug": "tranquill",
+       "name": "Tranquill"
       },
       {
-       "type": "encounter",
-       "shiny": true,
-       "cp": {
-        "min": 589,
-        "max": 629
-       },
-       "slug": "fletchinder",
-       "name": "Fletchinder"
+       "type": "item",
+       "quantity": 1,
+       "name": "Rare Candy",
+       "icon": "art/31e9486f2c9cac50a3efadb5dde11d91.png"
       }
      ]
     },
     {
-     "text": "Battle in 3 raids",
+     "text": "Win 3 raids",
      "rewards": [
       {
        "type": "item",
@@ -2079,51 +1898,61 @@
        "type": "encounter",
        "shiny": true,
        "cp": {
-        "min": 683,
-        "max": 727
+        "min": 324,
+        "max": 355
        },
-       "slug": "ponyta-galarian",
-       "name": "Galarian Ponyta"
+       "slug": "poliwag",
+       "name": "Poliwag"
       },
       {
        "type": "encounter",
        "shiny": true,
        "cp": {
-        "min": 683,
-        "max": 727
+        "min": 411,
+        "max": 446
        },
-       "slug": "ponyta",
-       "name": "Ponyta"
+       "slug": "drowzee",
+       "name": "Drowzee"
       },
       {
        "type": "encounter",
        "shiny": true,
        "cp": {
-        "min": 487,
-        "max": 525
+        "min": 399,
+        "max": 432
        },
-       "slug": "slowpoke-galarian",
-       "name": "Galarian Slowpoke"
+       "slug": "voltorb-hisuian",
+       "name": "Hisuian Voltorb"
       },
       {
        "type": "encounter",
        "shiny": true,
        "cp": {
-        "min": 487,
-        "max": 525
+        "min": 399,
+        "max": 432
        },
-       "slug": "slowpoke",
-       "name": "Slowpoke"
+       "slug": "voltorb",
+       "name": "Voltorb"
       },
       {
        "type": "encounter",
        "shiny": true,
        "cp": {
-        "min": 1076,
-        "max": 1131
+        "min": 564,
+        "max": 604
        },
-       "slug": "lapras",
-       "name": "Lapras"
+       "slug": "lickitung",
+       "name": "Lickitung"
+      },
+      {
+       "type": "encounter",
+       "shiny": true,
+       "cp": {
+        "min": 437,
+        "max": 472
+       },
+       "slug": "natu",
+       "name": "Natu"
       },
       {
        "type": "encounter",
@@ -2139,21 +1968,11 @@
        "type": "encounter",
        "shiny": true,
        "cp": {
-        "min": 380,
-        "max": 413
+        "min": 320,
+        "max": 351
        },
-       "slug": "electrike",
-       "name": "Electrike"
-      },
-      {
-       "type": "encounter",
-       "shiny": true,
-       "cp": {
-        "min": 584,
-        "max": 629
-       },
-       "slug": "wailmer",
-       "name": "Wailmer"
+       "slug": "barboach",
+       "name": "Barboach"
       },
       {
        "type": "encounter",
@@ -2174,11 +1993,11 @@
        "type": "encounter",
        "shiny": true,
        "cp": {
-        "min": 741,
-        "max": 786
+        "min": 1233,
+        "max": 1292
        },
-       "slug": "marowak-alola",
-       "name": "Alolan Marowak"
+       "slug": "exeggutor-alola",
+       "name": "Alolan Exeggutor"
       },
       {
        "type": "encounter",
@@ -2194,11 +2013,21 @@
        "type": "encounter",
        "shiny": true,
        "cp": {
-        "min": 819,
-        "max": 867
+        "min": 537,
+        "max": 577
        },
-       "slug": "noctowl",
-       "name": "Noctowl"
+       "slug": "ledian",
+       "name": "Ledian"
+      },
+      {
+       "type": "encounter",
+       "shiny": true,
+       "cp": {
+        "min": 714,
+        "max": 759
+       },
+       "slug": "ariados",
+       "name": "Ariados"
       },
       {
        "type": "encounter",
@@ -2224,21 +2053,21 @@
        "type": "encounter",
        "shiny": true,
        "cp": {
-        "min": 515,
-        "max": 553
+        "min": 730,
+        "max": 780
        },
-       "slug": "lileep",
-       "name": "Lileep"
+       "slug": "cranidos",
+       "name": "Cranidos"
       },
       {
        "type": "encounter",
        "shiny": true,
        "cp": {
-        "min": 613,
-        "max": 655
+        "min": 348,
+        "max": 381
        },
-       "slug": "anorith",
-       "name": "Anorith"
+       "slug": "shieldon",
+       "name": "Shieldon"
       },
       {
        "type": "encounter",
@@ -2274,31 +2103,11 @@
        "type": "encounter",
        "shiny": true,
        "cp": {
-        "min": 422,
-        "max": 458
+        "min": 502,
+        "max": 539
        },
-       "slug": "cubchoo",
-       "name": "Cubchoo"
-      },
-      {
-       "type": "encounter",
-       "shiny": true,
-       "cp": {
-        "min": 540,
-        "max": 579
-       },
-       "slug": "stufful",
-       "name": "Stufful"
-      },
-      {
-       "type": "encounter",
-       "shiny": true,
-       "cp": {
-        "min": 191,
-        "max": 215
-       },
-       "slug": "wimpod",
-       "name": "Wimpod"
+       "slug": "espurr",
+       "name": "Espurr"
       },
       {
        "type": "encounter",
@@ -2434,18 +2243,8 @@
      ]
     },
     {
-     "text": "Spin 5 PokéStops",
+     "text": "Spin 5 PokéStops or Gyms",
      "rewards": [
-      {
-       "type": "encounter",
-       "shiny": true,
-       "cp": {
-        "min": 516,
-        "max": 554
-       },
-       "slug": "sandshrew-alola",
-       "name": "Alolan Sandshrew"
-      },
       {
        "type": "encounter",
        "shiny": true,
@@ -2455,6 +2254,46 @@
        },
        "slug": "sandshrew",
        "name": "Sandshrew"
+      },
+      {
+       "type": "encounter",
+       "shiny": true,
+       "cp": {
+        "min": 495,
+        "max": 533
+       },
+       "slug": "growlithe",
+       "name": "Growlithe"
+      },
+      {
+       "type": "encounter",
+       "shiny": true,
+       "cp": {
+        "min": 527,
+        "max": 566
+       },
+       "slug": "growlithe-hisuian",
+       "name": "Hisuian Growlithe"
+      },
+      {
+       "type": "encounter",
+       "shiny": true,
+       "cp": {
+        "min": 487,
+        "max": 525
+       },
+       "slug": "slowpoke-galarian",
+       "name": "Galarian Slowpoke"
+      },
+      {
+       "type": "encounter",
+       "shiny": true,
+       "cp": {
+        "min": 487,
+        "max": 525
+       },
+       "slug": "slowpoke",
+       "name": "Slowpoke"
       },
       {
        "type": "encounter",
@@ -2485,16 +2324,6 @@
        },
        "slug": "zigzagoon-galarian",
        "name": "Galarian Zigzagoon"
-      },
-      {
-       "type": "encounter",
-       "shiny": true,
-       "cp": {
-        "min": 193,
-        "max": 218
-       },
-       "slug": "zigzagoon",
-       "name": "Zigzagoon"
       },
       {
        "type": "encounter",
@@ -2580,11 +2409,11 @@
        "type": "encounter",
        "shiny": false,
        "cp": {
-        "min": 355,
-        "max": 387
+        "min": 307,
+        "max": 337
        },
-       "slug": "arrokuda",
-       "name": "Arrokuda"
+       "slug": "yamper",
+       "name": "Yamper"
       },
       {
        "type": "encounter",
@@ -2605,51 +2434,6 @@
        },
        "slug": "nacli",
        "name": "Nacli"
-      }
-     ]
-    },
-    {
-     "text": "Spin 5 PokéStops or Gyms",
-     "rewards": [
-      {
-       "type": "encounter",
-       "shiny": true,
-       "cp": {
-        "min": 495,
-        "max": 533
-       },
-       "slug": "growlithe",
-       "name": "Growlithe"
-      },
-      {
-       "type": "encounter",
-       "shiny": true,
-       "cp": {
-        "min": 527,
-        "max": 566
-       },
-       "slug": "growlithe-hisuian",
-       "name": "Hisuian Growlithe"
-      },
-      {
-       "type": "encounter",
-       "shiny": true,
-       "cp": {
-        "min": 487,
-        "max": 525
-       },
-       "slug": "slowpoke-galarian",
-       "name": "Galarian Slowpoke"
-      },
-      {
-       "type": "encounter",
-       "shiny": true,
-       "cp": {
-        "min": 487,
-        "max": 525
-       },
-       "slug": "slowpoke",
-       "name": "Slowpoke"
       }
      ]
     },
@@ -2702,11 +2486,11 @@
        "type": "encounter",
        "shiny": true,
        "cp": {
-        "min": 848,
-        "max": 897
+        "min": 1002,
+        "max": 1054
        },
-       "slug": "seadra",
-       "name": "Seadra"
+       "slug": "rapidash",
+       "name": "Rapidash"
       },
       {
        "type": "encounter",
@@ -2722,21 +2506,11 @@
        "type": "encounter",
        "shiny": true,
        "cp": {
-        "min": 1203,
-        "max": 1262
+        "min": 941,
+        "max": 992
        },
-       "slug": "ursaring",
-       "name": "Ursaring"
-      },
-      {
-       "type": "encounter",
-       "shiny": true,
-       "cp": {
-        "min": 685,
-        "max": 729
-       },
-       "slug": "magcargo",
-       "name": "Magcargo"
+       "slug": "octillery",
+       "name": "Octillery"
       },
       {
        "type": "encounter",
@@ -2752,21 +2526,21 @@
        "type": "encounter",
        "shiny": true,
        "cp": {
-        "min": 454,
-        "max": 490
+        "min": 932,
+        "max": 985
        },
-       "slug": "whirlipede",
-       "name": "Whirlipede"
+       "slug": "cacturne",
+       "name": "Cacturne"
       },
       {
        "type": "encounter",
        "shiny": true,
        "cp": {
-        "min": 691,
-        "max": 735
+        "min": 987,
+        "max": 1040
        },
-       "slug": "eelektrik",
-       "name": "Eelektrik"
+       "slug": "zebstrika",
+       "name": "Zebstrika"
       },
       {
        "type": "encounter",
@@ -3087,41 +2861,41 @@
        "type": "encounter",
        "shiny": true,
        "cp": {
-        "min": 568,
-        "max": 608
+        "min": 476,
+        "max": 513
        },
-       "slug": "poliwhirl",
-       "name": "Poliwhirl"
+       "slug": "lombre",
+       "name": "Lombre"
       },
       {
        "type": "encounter",
        "shiny": true,
        "cp": {
-        "min": 832,
-        "max": 882
+        "min": 487,
+        "max": 526
        },
-       "slug": "kadabra",
-       "name": "Kadabra"
+       "slug": "nuzleaf",
+       "name": "Nuzleaf"
       },
       {
        "type": "encounter",
        "shiny": true,
        "cp": {
-        "min": 822,
-        "max": 870
+        "min": 595,
+        "max": 636
        },
-       "slug": "machoke",
-       "name": "Machoke"
+       "slug": "luxio",
+       "name": "Luxio"
       },
       {
        "type": "encounter",
        "shiny": true,
        "cp": {
-        "min": 792,
-        "max": 841
+        "min": 691,
+        "max": 735
        },
-       "slug": "haunter",
-       "name": "Haunter"
+       "slug": "eelektrik",
+       "name": "Eelektrik"
       }
      ]
     }
@@ -3139,16 +2913,6 @@
        "type": "encounter",
        "shiny": true,
        "cp": {
-        "min": 777,
-        "max": 823
-       },
-       "slug": "arbok",
-       "name": "Arbok"
-      },
-      {
-       "type": "encounter",
-       "shiny": true,
-       "cp": {
         "min": 292,
         "max": 320
        },
@@ -3159,11 +2923,21 @@
        "type": "encounter",
        "shiny": true,
        "cp": {
-        "min": 932,
-        "max": 982
+        "min": 501,
+        "max": 539
        },
-       "slug": "weezing",
-       "name": "Weezing"
+       "slug": "frillish",
+       "name": "Frillish"
+      },
+      {
+       "type": "encounter",
+       "shiny": true,
+       "cp": {
+        "min": 365,
+        "max": 397
+       },
+       "slug": "inkay",
+       "name": "Inkay"
       }
      ]
     }
@@ -3190,450 +2964,23 @@
        "icon": "art/8091724025f7c21f1479111875b9a2b4.png"
       }
      ]
-    },
-    {
-     "text": "Send 3 Gifts to friends",
-     "rewards": [
-      {
-       "type": "item",
-       "quantity": 1,
-       "name": "Rare Candy",
-       "icon": "art/31e9486f2c9cac50a3efadb5dde11d91.png"
-      },
-      {
-       "type": "item",
-       "quantity": 1000,
-       "name": "Stardust",
-       "icon": "art/8091724025f7c21f1479111875b9a2b4.png"
-      }
-     ]
     }
    ]
   }
  ],
  "breakthrough": {
-  "season": "Season 24 · Twilight Trails",
-  "dates": "Sep 8 – Dec 1, 2026",
+  "season": "Season 25 · Daydream Destinations",
+  "dates": "Dec 1, 2026 – Mar 1, 2027",
   "encounters": [
    {
     "type": "encounter",
     "shiny": true,
     "cp": {
-     "min": 1166,
-     "max": 1166
+     "min": 1643,
+     "max": 1643
     },
-    "slug": "venusaur",
-    "name": "Venusaur"
-   },
-   {
-    "type": "encounter",
-    "shiny": true,
-    "cp": {
-     "min": 1238,
-     "max": 1238
-    },
-    "slug": "charizard",
-    "name": "Charizard"
-   },
-   {
-    "type": "encounter",
-    "shiny": true,
-    "cp": {
-     "min": 1057,
-     "max": 1057
-    },
-    "slug": "blastoise",
-    "name": "Blastoise"
-   },
-   {
-    "type": "encounter",
-    "shiny": true,
-    "cp": {
-     "min": 892,
-     "max": 892
-    },
-    "slug": "venomoth",
-    "name": "Venomoth"
-   },
-   {
-    "type": "encounter",
-    "shiny": true,
-    "cp": {
-     "min": 724,
-     "max": 724
-    },
-    "slug": "persian",
-    "name": "Persian"
-   },
-   {
-    "type": "encounter",
-    "shiny": true,
-    "cp": {
-     "min": 1050,
-     "max": 1050
-    },
-    "slug": "golduck",
-    "name": "Golduck"
-   },
-   {
-    "type": "encounter",
-    "shiny": true,
-    "cp": {
-     "min": 1298,
-     "max": 1298
-    },
-    "slug": "arcanine",
-    "name": "Arcanine"
-   },
-   {
-    "type": "encounter",
-    "shiny": true,
-    "cp": {
-     "min": 851,
-     "max": 851
-    },
-    "slug": "dewgong",
-    "name": "Dewgong"
-   },
-   {
-    "type": "encounter",
-    "shiny": true,
-    "cp": {
-     "min": 895,
-     "max": 895
-    },
-    "slug": "hypno",
-    "name": "Hypno"
-   },
-   {
-    "type": "encounter",
-    "shiny": true,
-    "cp": {
-     "min": 899,
-     "max": 899
-    },
-    "slug": "electrode",
-    "name": "Electrode"
-   },
-   {
-    "type": "encounter",
-    "shiny": true,
-    "cp": {
-     "min": 786,
-     "max": 786
-    },
-    "slug": "marowak",
-    "name": "Marowak"
-   },
-   {
-    "type": "encounter",
-    "shiny": true,
-    "cp": {
-     "min": 982,
-     "max": 982
-    },
-    "slug": "weezing",
-    "name": "Weezing"
-   },
-   {
-    "type": "encounter",
-    "shiny": true,
-    "cp": {
-     "min": 926,
-     "max": 926
-    },
-    "slug": "seaking",
-    "name": "Seaking"
-   },
-   {
-    "type": "encounter",
-    "shiny": true,
-    "cp": {
-     "min": 1107,
-     "max": 1107
-    },
-    "slug": "starmie",
-    "name": "Starmie"
-   },
-   {
-    "type": "encounter",
-    "shiny": true,
-    "cp": {
-     "min": 1194,
-     "max": 1194
-    },
-    "slug": "omastar",
-    "name": "Omastar"
-   },
-   {
-    "type": "encounter",
-    "shiny": true,
-    "cp": {
-     "min": 1162,
-     "max": 1162
-    },
-    "slug": "kabutops",
-    "name": "Kabutops"
-   },
-   {
-    "type": "encounter",
-    "shiny": true,
-    "cp": {
-     "min": 430,
-     "max": 430
-    },
-    "slug": "dratini",
-    "name": "Dratini"
-   },
-   {
-    "type": "encounter",
-    "shiny": true,
-    "cp": {
-     "min": 1625,
-     "max": 1625
-    },
-    "slug": "dragonite",
-    "name": "Dragonite"
-   },
-   {
-    "type": "encounter",
-    "shiny": true,
-    "cp": {
-     "min": 1033,
-     "max": 1033
-    },
-    "slug": "meganium",
-    "name": "Meganium"
-   },
-   {
-    "type": "encounter",
-    "shiny": true,
-    "cp": {
-     "min": 1238,
-     "max": 1238
-    },
-    "slug": "typhlosion",
-    "name": "Typhlosion"
-   },
-   {
-    "type": "encounter",
-    "shiny": true,
-    "cp": {
-     "min": 1224,
-     "max": 1224
-    },
-    "slug": "feraligatr",
-    "name": "Feraligatr"
-   },
-   {
-    "type": "encounter",
-    "shiny": true,
-    "cp": {
-     "min": 938,
-     "max": 938
-    },
-    "slug": "xatu",
-    "name": "Xatu"
-   },
-   {
-    "type": "encounter",
-    "shiny": true,
-    "cp": {
-     "min": 680,
-     "max": 680
-    },
-    "slug": "azumarill",
-    "name": "Azumarill"
-   },
-   {
-    "type": "encounter",
-    "shiny": true,
-    "cp": {
-     "min": 1262,
-     "max": 1262
-    },
-    "slug": "ursaring",
-    "name": "Ursaring"
-   },
-   {
-    "type": "encounter",
-    "shiny": true,
-    "cp": {
-     "min": 1291,
-     "max": 1291
-    },
-    "slug": "donphan",
-    "name": "Donphan"
-   },
-   {
-    "type": "encounter",
-    "shiny": true,
-    "cp": {
-     "min": 1182,
-     "max": 1182
-    },
-    "slug": "blissey",
-    "name": "Blissey"
-   },
-   {
-    "type": "encounter",
-    "shiny": true,
-    "cp": {
-     "min": 445,
-     "max": 445
-    },
-    "slug": "larvitar",
-    "name": "Larvitar"
-   },
-   {
-    "type": "encounter",
-    "shiny": true,
-    "cp": {
-     "min": 1181,
-     "max": 1181
-    },
-    "slug": "sceptile",
-    "name": "Sceptile"
-   },
-   {
-    "type": "encounter",
-    "shiny": true,
-    "cp": {
-     "min": 1220,
-     "max": 1220
-    },
-    "slug": "blaziken",
-    "name": "Blaziken"
-   },
-   {
-    "type": "encounter",
-    "shiny": true,
-    "cp": {
-     "min": 1274,
-     "max": 1274
-    },
-    "slug": "swampert",
-    "name": "Swampert"
-   },
-   {
-    "type": "encounter",
-    "shiny": true,
-    "cp": {
-     "min": 613,
-     "max": 613
-    },
-    "slug": "medicham",
-    "name": "Medicham"
-   },
-   {
-    "type": "encounter",
-    "shiny": true,
-    "cp": {
-     "min": 889,
-     "max": 889
-    },
-    "slug": "whiscash",
-    "name": "Whiscash"
-   },
-   {
-    "type": "encounter",
-    "shiny": true,
-    "cp": {
-     "min": 1060,
-     "max": 1060
-    },
-    "slug": "crawdaunt",
-    "name": "Crawdaunt"
-   },
-   {
-    "type": "encounter",
-    "shiny": true,
-    "cp": {
-     "min": 845,
-     "max": 845
-    },
-    "slug": "claydol",
-    "name": "Claydol"
-   },
-   {
-    "type": "encounter",
-    "shiny": true,
-    "cp": {
-     "min": 495,
-     "max": 495
-    },
-    "slug": "bagon",
-    "name": "Bagon"
-   },
-   {
-    "type": "encounter",
-    "shiny": true,
-    "cp": {
-     "min": 418,
-     "max": 418
-    },
-    "slug": "beldum",
-    "name": "Beldum"
-   },
-   {
-    "type": "encounter",
-    "shiny": true,
-    "cp": {
-     "min": 1257,
-     "max": 1257
-    },
-    "slug": "torterra",
-    "name": "Torterra"
-   },
-   {
-    "type": "encounter",
-    "shiny": true,
-    "cp": {
-     "min": 1150,
-     "max": 1150
-    },
-    "slug": "infernape",
-    "name": "Infernape"
-   },
-   {
-    "type": "encounter",
-    "shiny": true,
-    "cp": {
-     "min": 1243,
-     "max": 1243
-    },
-    "slug": "empoleon",
-    "name": "Empoleon"
-   },
-   {
-    "type": "encounter",
-    "shiny": true,
-    "cp": {
-     "min": 1066,
-     "max": 1066
-    },
-    "slug": "toxicroak",
-    "name": "Toxicroak"
-   },
-   {
-    "type": "encounter",
-    "shiny": true,
-    "cp": {
-     "min": 976,
-     "max": 976
-    },
-    "slug": "serperior",
-    "name": "Serperior"
-   },
-   {
-    "type": "encounter",
-    "shiny": true,
-    "cp": {
-     "min": 1278,
-     "max": 1278
-    },
-    "slug": "emboar",
-    "name": "Emboar"
+    "slug": "tyranitar",
+    "name": "Tyranitar"
    },
    {
     "type": "encounter",
@@ -3642,248 +2989,8 @@
      "min": 1211,
      "max": 1211
     },
-    "slug": "samurott",
-    "name": "Samurott"
-   },
-   {
-    "type": "encounter",
-    "shiny": true,
-    "cp": {
-     "min": 1390,
-     "max": 1390
-    },
-    "slug": "excadrill",
-    "name": "Excadrill"
-   },
-   {
-    "type": "encounter",
-    "shiny": true,
-    "cp": {
-     "min": 1106,
-     "max": 1106
-    },
-    "slug": "leavanny",
-    "name": "Leavanny"
-   },
-   {
-    "type": "encounter",
-    "shiny": true,
-    "cp": {
-     "min": 586,
-     "max": 586
-    },
-    "slug": "axew",
-    "name": "Axew"
-   },
-   {
-    "type": "encounter",
-    "shiny": true,
-    "cp": {
-     "min": 1303,
-     "max": 1303
-    },
-    "slug": "beartic",
-    "name": "Beartic"
-   },
-   {
-    "type": "encounter",
-    "shiny": true,
-    "cp": {
-     "min": 455,
-     "max": 455
-    },
-    "slug": "deino",
-    "name": "Deino"
-   },
-   {
-    "type": "encounter",
-    "shiny": true,
-    "cp": {
-     "min": 1266,
-     "max": 1266
-    },
-    "slug": "chesnaught",
-    "name": "Chesnaught"
-   },
-   {
-    "type": "encounter",
-    "shiny": true,
-    "cp": {
-     "min": 1311,
-     "max": 1311
-    },
-    "slug": "delphox",
-    "name": "Delphox"
-   },
-   {
-    "type": "encounter",
-    "shiny": true,
-    "cp": {
-     "min": 1137,
-     "max": 1137
-    },
-    "slug": "greninja",
-    "name": "Greninja"
-   },
-   {
-    "type": "encounter",
-    "shiny": true,
-    "cp": {
-     "min": 595,
-     "max": 595
-    },
-    "slug": "honedge",
-    "name": "Honedge"
-   },
-   {
-    "type": "encounter",
-    "shiny": true,
-    "cp": {
-     "min": 418,
-     "max": 418
-    },
-    "slug": "goomy",
-    "name": "Goomy"
-   },
-   {
-    "type": "encounter",
-    "shiny": true,
-    "cp": {
-     "min": 1189,
-     "max": 1189
-    },
-    "slug": "decidueye",
-    "name": "Decidueye"
-   },
-   {
-    "type": "encounter",
-    "shiny": true,
-    "cp": {
-     "min": 1284,
-     "max": 1284
-    },
-    "slug": "incineroar",
-    "name": "Incineroar"
-   },
-   {
-    "type": "encounter",
-    "shiny": true,
-    "cp": {
-     "min": 1371,
-     "max": 1371
-    },
-    "slug": "primarina",
-    "name": "Primarina"
-   },
-   {
-    "type": "encounter",
-    "shiny": true,
-    "cp": {
-     "min": 415,
-     "max": 415
-    },
-    "slug": "jangmo-o",
-    "name": "Jangmo-o"
-   },
-   {
-    "type": "encounter",
-    "shiny": true,
-    "cp": {
-     "min": 1424,
-     "max": 1424
-    },
-    "slug": "rillaboom",
-    "name": "Rillaboom"
-   },
-   {
-    "type": "encounter",
-    "shiny": true,
-    "cp": {
-     "min": 1293,
-     "max": 1293
-    },
-    "slug": "cinderace",
-    "name": "Cinderace"
-   },
-   {
-    "type": "encounter",
-    "shiny": true,
-    "cp": {
-     "min": 1270,
-     "max": 1270
-    },
-    "slug": "inteleon",
-    "name": "Inteleon"
-   },
-   {
-    "type": "encounter",
-    "shiny": false,
-    "cp": {
-     "min": 153,
-     "max": 153
-    },
-    "slug": "blipbug",
-    "name": "Blipbug"
-   },
-   {
-    "type": "encounter",
-    "shiny": false,
-    "cp": {
-     "min": 328,
-     "max": 328
-    },
-    "slug": "dreepy",
-    "name": "Dreepy"
-   },
-   {
-    "type": "encounter",
-    "shiny": true,
-    "cp": {
-     "min": 1210,
-     "max": 1210
-    },
-    "slug": "meowscarada",
-    "name": "Meowscarada"
-   },
-   {
-    "type": "encounter",
-    "shiny": true,
-    "cp": {
-     "min": 1297,
-     "max": 1297
-    },
-    "slug": "skeledirge",
-    "name": "Skeledirge"
-   },
-   {
-    "type": "encounter",
-    "shiny": true,
-    "cp": {
-     "min": 1293,
-     "max": 1293
-    },
-    "slug": "quaquaval",
-    "name": "Quaquaval"
-   },
-   {
-    "type": "encounter",
-    "shiny": false,
-    "cp": {
-     "min": 1030,
-     "max": 1030
-    },
-    "slug": "klawf",
-    "name": "Klawf"
-   },
-   {
-    "type": "encounter",
-    "shiny": true,
-    "cp": {
-     "min": 534,
-     "max": 534
-    },
-    "slug": "frigibax",
-    "name": "Frigibax"
+    "slug": "staraptor",
+    "name": "Staraptor"
    }
   ],
   "items": [

@@ -9,238 +9,6 @@
   }
  },
  "pages": {
-  "clefable-super-mega-raid-day-2026": {
-   "readers": [
-    "Claude",
-    "GPT"
-   ],
-   "hash": "sha256-1fbe10451fcd824572c3879c3d43b185fbb919193040b199942b5b6c254f27ad",
-   "readings": [
-    {
-     "debuts": [
-      {
-       "kind": "mega",
-       "pokemon": [
-        "Clefable"
-       ],
-       "quote": "Mega Clefable, a Fairy- and Flying-type Pokémon, will make its Pokémon GO debut in Super Mega Raids."
-      }
-     ],
-     "featured_attacks": [],
-     "special_rules": [
-      {
-       "heading": "New Mega Level: Super Max",
-       "quote": "Mega Clefable can reach Super Max Level for the first time. Raise its Mega Level to Max first, then use Clefable Mega Energy to reach Super Max. Mega Evolving alone will not be enough; participating in Mega Raids provides the additional Mega Energy you need."
-      },
-      {
-       "heading": "Moonblast+",
-       "quote": "Clefable can use the additional Charged Attack Moonblast+ while Mega Evolved."
-      },
-      {
-       "heading": "Global Challenge",
-       "quote": "Complete Raid Battles alongside Trainers worldwide to finish Global Challenge tiers. The challenge runs from Friday, November 27, at 5:00 p.m. to Saturday, November 28, 2026, at 8:00 p.m. PST."
-      },
-      {
-       "heading": "Where can I find Super Mega Raids?",
-       "quote": "Super Mega Raids may only appear at certain Gyms and require teamwork. Use the Pokémon GO Map to find potential raid locations and raids already in progress. You can also check nearby community meetups in advance to coordinate with other Trainers."
-      }
-     ],
-     "season_groups": []
-    },
-    {
-     "debuts": [
-      {
-       "kind": "mega",
-       "pokemon": [
-        "Clefable"
-       ],
-       "quote": "Mega Clefable makes its Pokémon GO debut during Clefable Super Mega Raid Day on Saturday, November 28, 2026, from 2:00 p.m. to 5:00 p.m. local time!"
-      }
-     ],
-     "featured_attacks": [],
-     "special_rules": [
-      {
-       "heading": "New Mega Level: Super Max",
-       "quote": "Mega Clefable can reach Super Max Level for the first time. Raise its Mega Level to Max first, then use Clefable Mega Energy to reach Super Max. Mega Evolving alone will not be enough; participating in Mega Raids provides the additional Mega Energy you need."
-      },
-      {
-       "heading": "Moonblast+",
-       "quote": "Clefable can use the additional Charged Attack Moonblast+ while Mega Evolved."
-      },
-      {
-       "heading": "Global Challenge",
-       "quote": "Complete Raid Battles alongside Trainers worldwide to finish Global Challenge tiers. The challenge runs from Friday, November 27, at 5:00 p.m. to Saturday, November 28, 2026, at 8:00 p.m. PST."
-      },
-      {
-       "heading": "Where can I find Super Mega Raids?",
-       "quote": "Super Mega Raids may only appear at certain Gyms and require teamwork. Use the Pokémon GO Map to find potential raid locations and raids already in progress. You can also check nearby community meetups in advance to coordinate with other Trainers."
-      }
-     ],
-     "season_groups": []
-    }
-   ],
-   "seen": {
-    "events:9de196ba.debut.mega:da5b61519a0a": {
-     "item": {
-      "id": "events:9de196ba.debut.mega:da5b61519a0a",
-      "kind": "auto-read",
-      "held": false,
-      "origin": {
-       "id": "page:clefable-super-mega-raid-day-2026",
-       "title": "Clefable Super Mega Raid Day",
-       "note": "The event's own page, read by two models"
-      },
-      "field": "Mega debuts",
-      "order": 2,
-      "answerFormat": "names",
-      "answerHint": "Names, separated by ;",
-      "readings": [
-       {
-        "who": "Both models",
-        "value": "Clefable",
-        "quote": "Mega Clefable, a Fairy- and Flying-type Pokémon, will make its Pokémon GO debut in Super Mega Raids.",
-        "url": "https://leekduck.com/events/clefable-super-mega-raid-day-2026/"
-       }
-      ],
-      "value": "Clefable"
-     },
-     "meta": {
-      "source": "events:9de196ba.debut.mega:da5b61519a0a",
-      "value": [
-       "Clefable"
-      ],
-      "ja": null
-     }
-    },
-    "events:9de196ba.rule.0cbc22:30ff17331a86": {
-     "item": {
-      "id": "events:9de196ba.rule.0cbc22:30ff17331a86",
-      "kind": "auto-read",
-      "held": false,
-      "origin": {
-       "id": "page:clefable-super-mega-raid-day-2026",
-       "title": "Clefable Super Mega Raid Day",
-       "note": "The event's own page, read by two models"
-      },
-      "field": "Special rule · New Mega Level: Super Max",
-      "order": 5,
-      "answerFormat": "text",
-      "answerHint": "The sentence that states the rule",
-      "readings": [
-       {
-        "who": "Both models",
-        "value": "Mega Clefable can reach Super Max Level for the first time. Raise its Mega Level to Max first, then use Clefable Mega Energy to reach Super Max. Mega Evolving alone will not be enough; participating in Mega Raids provides the additional Mega Energy you need.",
-        "quote": "Mega Clefable can reach Super Max Level for the first time. Raise its Mega Level to Max first, then use Clefable Mega Energy to reach Super Max. Mega Evolving alone will not be enough; participating in Mega Raids provides the additional Mega Energy you need.",
-        "url": "https://leekduck.com/events/clefable-super-mega-raid-day-2026/"
-       }
-      ],
-      "value": "Mega Clefable can reach Super Max Level for the first time. Raise its Mega Level to Max first, then use Clefable Mega Energy to reach Super Max. Mega Evolving alone will not be enough; participating in Mega Raids provides the additional Mega Energy you need."
-     },
-     "meta": {
-      "source": "events:9de196ba.rule.0cbc22:30ff17331a86",
-      "value": "Mega Clefable can reach Super Max Level for the first time. Raise its Mega Level to Max first, then use Clefable Mega Energy to reach Super Max. Mega Evolving alone will not be enough; participating in Mega Raids provides the additional Mega Energy you need.",
-      "ja": null
-     }
-    },
-    "events:9de196ba.rule.1a8b76:2b9d5c084863": {
-     "item": {
-      "id": "events:9de196ba.rule.1a8b76:2b9d5c084863",
-      "kind": "auto-read",
-      "held": false,
-      "origin": {
-       "id": "page:clefable-super-mega-raid-day-2026",
-       "title": "Clefable Super Mega Raid Day",
-       "note": "The event's own page, read by two models"
-      },
-      "field": "Special rule · Moonblast+",
-      "order": 6,
-      "answerFormat": "text",
-      "answerHint": "The sentence that states the rule",
-      "readings": [
-       {
-        "who": "Both models",
-        "value": "Clefable can use the additional Charged Attack Moonblast+ while Mega Evolved.",
-        "quote": "Clefable can use the additional Charged Attack Moonblast+ while Mega Evolved.",
-        "url": "https://leekduck.com/events/clefable-super-mega-raid-day-2026/"
-       }
-      ],
-      "value": "Clefable can use the additional Charged Attack Moonblast+ while Mega Evolved."
-     },
-     "meta": {
-      "source": "events:9de196ba.rule.1a8b76:2b9d5c084863",
-      "value": "Clefable can use the additional Charged Attack Moonblast+ while Mega Evolved.",
-      "ja": null
-     }
-    },
-    "events:9de196ba.rule.97173e:483637dc5272": {
-     "item": {
-      "id": "events:9de196ba.rule.97173e:483637dc5272",
-      "kind": "auto-read",
-      "held": false,
-      "origin": {
-       "id": "page:clefable-super-mega-raid-day-2026",
-       "title": "Clefable Super Mega Raid Day",
-       "note": "The event's own page, read by two models"
-      },
-      "field": "Special rule · Global Challenge",
-      "order": 7,
-      "answerFormat": "text",
-      "answerHint": "The sentence that states the rule",
-      "readings": [
-       {
-        "who": "Both models",
-        "value": "Complete Raid Battles alongside Trainers worldwide to finish Global Challenge tiers. The challenge runs from Friday, November 27, at 5:00 p.m. to Saturday, November 28, 2026, at 8:00 p.m. PST.",
-        "quote": "Complete Raid Battles alongside Trainers worldwide to finish Global Challenge tiers. The challenge runs from Friday, November 27, at 5:00 p.m. to Saturday, November 28, 2026, at 8:00 p.m. PST.",
-        "url": "https://leekduck.com/events/clefable-super-mega-raid-day-2026/"
-       }
-      ],
-      "value": "Complete Raid Battles alongside Trainers worldwide to finish Global Challenge tiers. The challenge runs from Friday, November 27, at 5:00 p.m. to Saturday, November 28, 2026, at 8:00 p.m. PST."
-     },
-     "meta": {
-      "source": "events:9de196ba.rule.97173e:483637dc5272",
-      "value": "Complete Raid Battles alongside Trainers worldwide to finish Global Challenge tiers. The challenge runs from Friday, November 27, at 5:00 p.m. to Saturday, November 28, 2026, at 8:00 p.m. PST.",
-      "ja": null
-     }
-    },
-    "events:9de196ba.rule.afdcd1:160ddbef3943": {
-     "item": {
-      "id": "events:9de196ba.rule.afdcd1:160ddbef3943",
-      "kind": "auto-read",
-      "held": false,
-      "origin": {
-       "id": "page:clefable-super-mega-raid-day-2026",
-       "title": "Clefable Super Mega Raid Day",
-       "note": "The event's own page, read by two models"
-      },
-      "field": "Special rule · Where can I find Super Mega Raids?",
-      "order": 8,
-      "answerFormat": "text",
-      "answerHint": "The sentence that states the rule",
-      "readings": [
-       {
-        "who": "Both models",
-        "value": "Super Mega Raids may only appear at certain Gyms and require teamwork. Use the Pokémon GO Map to find potential raid locations and raids already in progress. You can also check nearby community meetups in advance to coordinate with other Trainers.",
-        "quote": "Super Mega Raids may only appear at certain Gyms and require teamwork. Use the Pokémon GO Map to find potential raid locations and raids already in progress. You can also check nearby community meetups in advance to coordinate with other Trainers.",
-        "url": "https://leekduck.com/events/clefable-super-mega-raid-day-2026/"
-       }
-      ],
-      "value": "Super Mega Raids may only appear at certain Gyms and require teamwork. Use the Pokémon GO Map to find potential raid locations and raids already in progress. You can also check nearby community meetups in advance to coordinate with other Trainers."
-     },
-     "meta": {
-      "source": "events:9de196ba.rule.afdcd1:160ddbef3943",
-      "value": "Super Mega Raids may only appear at certain Gyms and require teamwork. Use the Pokémon GO Map to find potential raid locations and raids already in progress. You can also check nearby community meetups in advance to coordinate with other Trainers.",
-      "ja": null
-     }
-    }
-   },
-   "open": [
-    "events:9de196ba.debut.mega:da5b61519a0a",
-    "events:9de196ba.rule.0cbc22:30ff17331a86",
-    "events:9de196ba.rule.1a8b76:2b9d5c084863",
-    "events:9de196ba.rule.97173e:483637dc5272",
-    "events:9de196ba.rule.afdcd1:160ddbef3943"
-   ]
-  },
   "twilight-wishes-2026": {
    "readers": [
     "Claude",
@@ -1268,7 +1036,7 @@
     "Claude",
     "GPT"
    ],
-   "hash": "sha256-790c9e14f4017a20f02b28ef69e9b2c3c2a46fbbdbcd828bbbf1fe7d216edb91",
+   "hash": "sha256-ceffccf631e2f68094af7ed2c86c5031e478a7bebe7edfac5d728198e31fac90",
    "readings": [
     {
      "debuts": [],
@@ -1396,7 +1164,7 @@
     "Claude",
     "GPT"
    ],
-   "hash": "sha256-625f021bac71873675d4db7b200acd0f7cb11a677eaa656557d203dec79796f4",
+   "hash": "sha256-5ec222bf093829b4659d7b56fad102bbf18368da2d7601db68e5c981c4dea9ae",
    "readings": [
     {
      "debuts": [
@@ -1658,7 +1426,7 @@
     "Claude",
     "GPT"
    ],
-   "hash": "sha256-06bc246702e76c9435a7f34b76eb985b7660b1fce082ac6d9f2be3dcbd25657d",
+   "hash": "sha256-0bd4f32b0ee0c4f4d72f055fd9babbe2957742e67833dd802df9aee042032524",
    "readings": [
     {
      "debuts": [],
@@ -1704,7 +1472,7 @@
     "Claude",
     "GPT"
    ],
-   "hash": "sha256-cfe1378281b6d9eb1db6b41204fe66b0974f2c42b6573575dced5f5dea32e154",
+   "hash": "sha256-c38b1b4b23b17e8dfd5452c916c59b702d78ca4a533cc6aa194a979a0b83ae76",
    "readings": [
     {
      "debuts": [],
@@ -2839,7 +2607,7 @@
     "Claude",
     "GPT"
    ],
-   "hash": "sha256-7b02d3b7423981c9e0f6917aa5e405a097cdca5473c0ca210e8648465a06e87d",
+   "hash": "sha256-9095aa3ddadbacb14a00f991f07bb82572b1ac4789cc305619ebbd0cb23c1779",
    "readings": [
     {
      "debuts": [],
@@ -2857,28 +2625,116 @@
    "seen": {},
    "open": []
   },
-  "raid-day-december-2026": {
+  "clone-special-raid-day-2026": {
    "readers": [
     "Claude",
     "GPT"
    ],
-   "hash": "sha256-0ed950a1a86d52eefafc787eec0776ca8fd1f985e255c9a9a2a406b18e96971f",
+   "hash": "sha256-a9e7a9d31942d35fea59772bd63dfad524fbda990ee10528bd259e529fcc9c33",
    "readings": [
     {
      "debuts": [],
-     "featured_attacks": [],
-     "special_rules": [],
+     "featured_attacks": [
+      {
+       "pokemon": "Armored Mewtwo",
+       "attack": "Psystrike",
+       "quote": "Armored Mewtwo caught from five-star raids will know the Charged Attack Psystrike."
+      }
+     ],
+     "special_rules": [
+      {
+       "heading": "The Origin of Armored Mewtwo and Clone Pokémon",
+       "quote": "These Pokémon appeared in the 2019 movie Pokémon: Mewtwo Strikes Back – Evolution, now streaming on Netflix."
+      }
+     ],
      "season_groups": []
     },
     {
      "debuts": [],
-     "featured_attacks": [],
-     "special_rules": [],
+     "featured_attacks": [
+      {
+       "pokemon": "Armored Mewtwo",
+       "attack": "Psystrike",
+       "quote": "Armored Mewtwo caught from five-star raids will know the Charged Attack Psystrike."
+      }
+     ],
+     "special_rules": [
+      {
+       "heading": "The Origin of Armored Mewtwo and Clone Pokémon",
+       "quote": "These Pokémon appeared in the 2019 movie Pokémon: Mewtwo Strikes Back – Evolution, now streaming on Netflix."
+      }
+     ],
      "season_groups": []
     }
    ],
-   "seen": {},
-   "open": []
+   "seen": {
+    "events:000a25ef.attack.2e3b40:274466dd1b25": {
+     "item": {
+      "id": "events:000a25ef.attack.2e3b40:274466dd1b25",
+      "kind": "auto-read",
+      "held": false,
+      "origin": {
+       "id": "page:clone-special-raid-day-2026",
+       "title": "Clone Special Raid Day",
+       "note": "The event's own page, read by two models"
+      },
+      "field": "Featured move · Armored Mewtwo",
+      "order": 5,
+      "answerFormat": "names",
+      "answerHint": "Move names, separated by ;",
+      "readings": [
+       {
+        "who": "Both models",
+        "value": "Psystrike",
+        "quote": "Armored Mewtwo caught from five-star raids will know the Charged Attack Psystrike.",
+        "url": "https://leekduck.com/events/clone-special-raid-day-2026/"
+       }
+      ],
+      "value": "Psystrike"
+     },
+     "meta": {
+      "source": "events:000a25ef.attack.2e3b40:274466dd1b25",
+      "value": [
+       "Psystrike"
+      ],
+      "ja": null
+     }
+    },
+    "events:000a25ef.rule.2e2948:698cf189b2e1": {
+     "item": {
+      "id": "events:000a25ef.rule.2e2948:698cf189b2e1",
+      "kind": "auto-read",
+      "held": false,
+      "origin": {
+       "id": "page:clone-special-raid-day-2026",
+       "title": "Clone Special Raid Day",
+       "note": "The event's own page, read by two models"
+      },
+      "field": "Special rule · The Origin of Armored Mewtwo and Clone Pokémon",
+      "order": 6,
+      "answerFormat": "text",
+      "answerHint": "The sentence that states the rule",
+      "readings": [
+       {
+        "who": "Both models",
+        "value": "These Pokémon appeared in the 2019 movie Pokémon: Mewtwo Strikes Back – Evolution, now streaming on Netflix.",
+        "quote": "These Pokémon appeared in the 2019 movie Pokémon: Mewtwo Strikes Back – Evolution, now streaming on Netflix.",
+        "url": "https://leekduck.com/events/clone-special-raid-day-2026/"
+       }
+      ],
+      "value": "These Pokémon appeared in the 2019 movie Pokémon: Mewtwo Strikes Back – Evolution, now streaming on Netflix."
+     },
+     "meta": {
+      "source": "events:000a25ef.rule.2e2948:698cf189b2e1",
+      "value": "These Pokémon appeared in the 2019 movie Pokémon: Mewtwo Strikes Back – Evolution, now streaming on Netflix.",
+      "ja": null
+     }
+    }
+   },
+   "open": [
+    "events:000a25ef.attack.2e3b40:274466dd1b25",
+    "events:000a25ef.rule.2e2948:698cf189b2e1"
+   ]
   },
   "choose-your-path-daydream-destinations-2026-12-15": {
    "readers": [
@@ -3066,7 +2922,7 @@
     "Claude",
     "GPT"
    ],
-   "hash": "sha256-1c08ae2f2ad79868b243046d57c47fd596d0fddad4e733541201af0bb6ec78e8",
+   "hash": "sha256-a3569d1dc0301d201acc425bddb50059d7be592749a4e015a22df8bc81665562",
    "readings": [
     {
      "debuts": [],
@@ -3250,7 +3106,7 @@
     "Claude",
     "GPT"
    ],
-   "hash": "sha256-9fc26748d138c430ef3e9a04dbfb7d05277379d0e2d620d5e4b0fdd3ece09829",
+   "hash": "sha256-f202f720952b7df45dc81da2771953cdb0057b7e2fbf56b08ddf08878116071d",
    "readings": [
     {
      "debuts": [],
@@ -4604,7 +4460,7 @@
     "Claude",
     "GPT"
    ],
-   "hash": "sha256-4bbb279558c111247f1bbe96f3dff3ea2ad17d61e1b52273bfdc3f62f3dcce18",
+   "hash": "sha256-37a9a799183a1e94a9570688fe10164d3471722afe19ba32d6bf2dcf2fd30658",
    "readings": [
     {
      "debuts": [
@@ -4650,7 +4506,11 @@
        "heading": "In 2 km Eggs",
        "pokemon": [
         "Vulpix",
+        "Elekid",
+        "Magby",
+        "Azurill",
         "Swablu",
+        "Larvesta",
         "Yamper"
        ]
       },
@@ -4658,7 +4518,11 @@
        "heading": "In 5 km Eggs",
        "pokemon": [
         "Lickitung",
+        "Munchlax",
+        "Larvesta",
         "Snom",
+        "Indeedee (Male)",
+        "Indeedee (Female)",
         "Flittle"
        ]
       },
@@ -4671,27 +4535,36 @@
        ]
       },
       {
-       "heading": "In 7 km Eggs",
+       "heading": "In 7 km Eggs From Friend Gifts",
        "pokemon": [
+        "Alolan Diglett",
+        "Galarian Meowth",
         "Alolan Geodude",
         "Galarian Corsola",
-        "Galarian Zigzagoon"
+        "Galarian Zigzagoon",
+        "Galarian Darumaka",
+        "Galarian Stunfisk"
        ]
       },
       {
        "heading": "In 7 km Eggs From Route Rewards",
        "pokemon": [
         "Hisuian Growlithe",
+        "Galarian Slowpoke",
         "Hisuian Sneasel",
-        "Galarian Corsola"
+        "Galarian Corsola",
+        "Basculin (White Striped)"
        ]
       },
       {
        "heading": "In 10 km Eggs",
        "pokemon": [
+        "Dratini",
+        "Larvesta",
         "Honedge",
         "Goomy",
-        "Charcadet"
+        "Charcadet",
+        "Tinkatink"
        ]
       },
       {
@@ -4748,7 +4621,11 @@
        "heading": "In 2 km Eggs",
        "pokemon": [
         "Vulpix",
+        "Elekid",
+        "Magby",
+        "Azurill",
         "Swablu",
+        "Larvesta",
         "Yamper"
        ]
       },
@@ -4756,7 +4633,11 @@
        "heading": "In 5 km Eggs",
        "pokemon": [
         "Lickitung",
+        "Munchlax",
+        "Larvesta",
         "Snom",
+        "Indeedee (Male)",
+        "Indeedee (Female)",
         "Flittle"
        ]
       },
@@ -4769,27 +4650,36 @@
        ]
       },
       {
-       "heading": "In 7 km Eggs",
+       "heading": "In 7 km Eggs From Friend Gifts",
        "pokemon": [
+        "Alolan Diglett",
+        "Galarian Meowth",
         "Alolan Geodude",
         "Galarian Corsola",
-        "Galarian Zigzagoon"
+        "Galarian Zigzagoon",
+        "Galarian Darumaka",
+        "Galarian Stunfisk"
        ]
       },
       {
        "heading": "In 7 km Eggs From Route Rewards",
        "pokemon": [
         "Hisuian Growlithe",
+        "Galarian Slowpoke",
         "Hisuian Sneasel",
-        "Galarian Corsola"
+        "Galarian Corsola",
+        "Basculin (White Striped)"
        ]
       },
       {
        "heading": "In 10 km Eggs",
        "pokemon": [
+        "Dratini",
+        "Larvesta",
         "Honedge",
         "Goomy",
-        "Charcadet"
+        "Charcadet",
+        "Tinkatink"
        ]
       },
       {
@@ -5610,131 +5500,6 @@
   }
  },
  "parsed": {
-  "clefable-super-mega-raid-day-2026": {
-   "description": [
-    {
-     "kind": "text",
-     "text": "Mega Clefable makes its Pokémon GO debut during Clefable Super Mega Raid Day on Saturday, November 28, 2026, from 2:00 p.m. to 5:00 p.m. local time!"
-    }
-   ],
-   "research": [
-    {
-     "kind": "timed",
-     "title": "Clefable Super Mega Raid Day (1/1)",
-     "step": 1,
-     "tasks": [
-      {
-       "text": "Catch 1 Pokémon",
-       "rewards": [
-        {
-         "type": "encounter",
-         "name": "Metagross",
-         "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_376_00.png",
-         "shiny": false
-        }
-       ]
-      },
-      {
-       "text": "Power up Pokémon 15 times",
-       "rewards": [
-        {
-         "type": "item",
-         "name": "Metagross Mega Energy",
-         "quantity": 300,
-         "image": "https://cdn.leekduck.com/assets/img/mega_energy/Metagross Mega Energy.png"
-        }
-       ]
-      },
-      {
-       "text": "Use 3 Charged Attacks",
-       "rewards": [
-        {
-         "type": "item",
-         "name": "Stardust",
-         "quantity": 5000,
-         "image": "https://cdn.leekduck.com/assets/img/items/Stardust.png"
-        }
-       ]
-      },
-      {
-       "text": "Win a raid",
-       "rewards": [
-        {
-         "type": "item",
-         "name": "Charged TM",
-         "quantity": 3,
-         "image": "https://cdn.leekduck.com/assets/img/items/Charged TM.png"
-        }
-       ]
-      },
-      {
-       "text": "Defeat a Fairy-type or Flying-type Raid Boss",
-       "rewards": [
-        {
-         "type": "item",
-         "name": "Beldum Candy XL",
-         "quantity": 10,
-         "image": "https://cdn.leekduck.com/assets/img/candy/xl/374.png"
-        }
-       ]
-      }
-     ],
-     "rewards": [
-      {
-       "type": "item",
-       "name": "Premium Battle Pass",
-       "quantity": 1,
-       "image": "https://cdn.leekduck.com/assets/img/items/Premium Battle Pass.png"
-      }
-     ],
-     "subtitle": "Expected event-exclusive Timed Research",
-     "intro": [
-      "Timed Research will be available during the event, with rewards including one Premium Battle Pass and an encounter with Metagross.",
-      "The tasks and other rewards below are expected based on Chandelure Super Mega Raid Day and will be confirmed when the event begins."
-     ],
-     "notes": [
-      "Complete the Timed Research tasks and claim their rewards before the research expires."
-     ]
-    }
-   ],
-   "pokemon": [],
-   "shiny": {
-    "notes": [
-     "Trainers will have an increased chance of encountering Shiny Clefable from Super Mega Raids.",
-     "Clefable"
-    ],
-    "pokemon": [
-     {
-      "name": "Clefable",
-      "written": "Clefable",
-      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_036_00_shiny.png",
-      "shiny": false
-     }
-    ]
-   },
-   "bonuses": [
-    {
-     "title": null,
-     "description": null,
-     "items": [
-      "Remote Raid limit increased to 20 from Friday, November 27, at 5:00 p.m. to Saturday, November 28, 2026, at 8:00 p.m. PST",
-      "Receive up to six free Raid Passes from spinning Gym Photo Discs",
-      "Clefable caught from Super Mega Raids will have Mega Level 1 unlocked",
-      "Increased chance of encountering Shiny Clefable from Super Mega Raids"
-     ]
-    },
-    {
-     "title": "Event Ticket",
-     "description": null,
-     "items": [
-      "Receive up to 14 Raid Passes from spinning Gym Photo Discs",
-      "Increased chance to get Rare Candy XL from Raid Battles",
-      "An additional 5,000 XP from Super Mega Raid Battles",
-      "An additional 5,000 Stardust from Super Mega Raid Battles"
-     ]
-    }
-   ]
-  },
   "twilight-wishes-2026": {
    "description": [
     {
@@ -6778,6 +6543,16 @@
         },
         {
          "type": "encounter",
+         "name": "Ludicolo",
+         "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_272_00.png",
+         "shiny": false,
+         "cp": {
+          "min": 944,
+          "max": 995
+         }
+        },
+        {
+         "type": "encounter",
          "name": "Slowbro",
          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_080_00.png",
          "shiny": true,
@@ -6938,27 +6713,6 @@
      "name": "Alolan Exeggutor",
      "written": "Alolan Exeggutor",
      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_103_61.png",
-     "shiny": false
-    },
-    {
-     "group": "Research",
-     "name": "Shellder",
-     "written": "Shellder",
-     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_090_00.png",
-     "shiny": false
-    },
-    {
-     "group": "Research",
-     "name": "Psyduck",
-     "written": "Psyduck",
-     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_054_00.png",
-     "shiny": false
-    },
-    {
-     "group": "Research",
-     "name": "Tentacool",
-     "written": "Tentacool",
-     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_072_00.png",
      "shiny": false
     }
    ],
@@ -7974,20 +7728,41 @@
    },
    "bonuses": []
   },
-  "raid-day-december-2026": {
+  "clone-special-raid-day-2026": {
    "description": [
     {
      "kind": "text",
-     "text": "The Raid Day event will take place on December 19, 2026 from 2 pm to 5 pm. Stay tuned for more details."
+     "text": "Armored Mewtwo and Clone Pokémon return during Clone Special Raid Day on December 19, 2026! This all-day event features Clone Pokémon in raids and Armored Mewtwo from 2:00 p.m. to 5:00 p.m. local time."
     }
    ],
    "research": [],
    "pokemon": [],
    "shiny": {
-    "notes": [],
+    "notes": [
+     "Shiny Armored Mewtwo and Shiny Clone Pokémon will not be available during this event."
+    ],
     "pokemon": []
    },
-   "bonuses": []
+   "bonuses": [
+    {
+     "title": null,
+     "description": null,
+     "items": [
+      "Remote Raid limit increased to 20 from Friday, December 18, at 2:00 a.m. to Sunday, December 20, 2026, at 1:59 a.m. PST",
+      "Receive up to six free Raid Passes from spinning Gym Photo Discs from 12:00 a.m. to 11:59 p.m. local time"
+     ]
+    },
+    {
+     "title": "Event Ticket",
+     "description": null,
+     "items": [
+      "Receive up to 14 Raid Passes from spinning Gym Photo Discs",
+      "Increased chance to get Rare Candy XL from Raid Battles",
+      "50% more XP from Raid Battles",
+      "2× Stardust from Raid Battles"
+     ]
+    }
+   ]
   },
   "choose-your-path-daydream-destinations-2026-12-15": {
    "description": [
@@ -9682,9 +9457,37 @@
     },
     {
      "group": "In 2 km Eggs",
+     "name": "Elekid",
+     "written": "Elekid",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_239_00.png",
+     "shiny": true
+    },
+    {
+     "group": "In 2 km Eggs",
+     "name": "Magby",
+     "written": "Magby",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_240_00.png",
+     "shiny": true
+    },
+    {
+     "group": "In 2 km Eggs",
+     "name": "Azurill",
+     "written": "Azurill",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_298_00.png",
+     "shiny": true
+    },
+    {
+     "group": "In 2 km Eggs",
      "name": "Swablu",
      "written": "Swablu",
      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_333_00.png",
+     "shiny": true
+    },
+    {
+     "group": "In 2 km Eggs",
+     "name": "Larvesta",
+     "written": "Larvesta",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm636.icon.png",
      "shiny": true
     },
     {
@@ -9703,9 +9506,37 @@
     },
     {
      "group": "In 5 km Eggs",
+     "name": "Munchlax",
+     "written": "Munchlax",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_446_00.png",
+     "shiny": true
+    },
+    {
+     "group": "In 5 km Eggs",
+     "name": "Larvesta",
+     "written": "Larvesta",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm636.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "In 5 km Eggs",
      "name": "Snom",
      "written": "Snom",
      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm872.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "In 5 km Eggs",
+     "name": "Indeedee (Male)",
+     "written": "Indeedee (Male)",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm876.fMALE.icon.png?v2",
+     "shiny": true
+    },
+    {
+     "group": "In 5 km Eggs",
+     "name": "Indeedee (Female)",
+     "written": "Indeedee (Female)",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm876.fFEMALE.icon.png?v2",
      "shiny": true
     },
     {
@@ -9737,31 +9568,66 @@
      "shiny": false
     },
     {
-     "group": "In 7 km Eggs",
+     "group": "In 7 km Eggs From Friend Gifts",
+     "name": "Alolan Diglett",
+     "written": "Alolan Diglett",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_050_61.png",
+     "shiny": true
+    },
+    {
+     "group": "In 7 km Eggs From Friend Gifts",
+     "name": "Galarian Meowth",
+     "written": "Galarian Meowth",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_052_31.png",
+     "shiny": true
+    },
+    {
+     "group": "In 7 km Eggs From Friend Gifts",
      "name": "Alolan Geodude",
      "written": "Alolan Geodude",
      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_074_61.png",
      "shiny": true
     },
     {
-     "group": "In 7 km Eggs",
+     "group": "In 7 km Eggs From Friend Gifts",
      "name": "Galarian Corsola",
      "written": "Galarian Corsola",
      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm222.fGALARIAN.icon.png",
      "shiny": true
     },
     {
-     "group": "In 7 km Eggs",
+     "group": "In 7 km Eggs From Friend Gifts",
      "name": "Galarian Zigzagoon",
      "written": "Galarian Zigzagoon",
      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_263_31.png",
      "shiny": true
     },
     {
+     "group": "In 7 km Eggs From Friend Gifts",
+     "name": "Galarian Darumaka",
+     "written": "Galarian Darumaka",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_554_31.png",
+     "shiny": true
+    },
+    {
+     "group": "In 7 km Eggs From Friend Gifts",
+     "name": "Galarian Stunfisk",
+     "written": "Galarian Stunfisk",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_618_31.png",
+     "shiny": false
+    },
+    {
      "group": "In 7 km Eggs From Route Rewards",
      "name": "Hisuian Growlithe",
      "written": "Hisuian Growlithe",
      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm58.fHISUIAN.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "In 7 km Eggs From Route Rewards",
+     "name": "Galarian Slowpoke",
+     "written": "Galarian Slowpoke",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_079_31.png",
      "shiny": true
     },
     {
@@ -9776,6 +9642,27 @@
      "name": "Galarian Corsola",
      "written": "Galarian Corsola",
      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm222.fGALARIAN.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "In 7 km Eggs From Route Rewards",
+     "name": "Basculin (White Striped)",
+     "written": "Basculin (White Striped)",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm550.fWHITE_STRIPED.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "In 10 km Eggs",
+     "name": "Dratini",
+     "written": "Dratini",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_147_00.png",
+     "shiny": true
+    },
+    {
+     "group": "In 10 km Eggs",
+     "name": "Larvesta",
+     "written": "Larvesta",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm636.icon.png",
      "shiny": true
     },
     {
@@ -9797,6 +9684,13 @@
      "name": "Charcadet",
      "written": "Charcadet",
      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm935.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "In 10 km Eggs",
+     "name": "Tinkatink",
+     "written": "Tinkatink",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm957.icon.png",
      "shiny": true
     },
     {
@@ -10058,17 +9952,9 @@
    "etag": "\"5aa21516f774901c7ee5ee92acec6178\"",
    "path": "art/9cd4bf2047a2082e4f65176eab223fee.png"
   },
-  "https://cdn.leekduck.com/assets/img/candy/xl/374.png": {
-   "etag": "\"e233618876b6ca6fcbb2eeaa2600eabd\"",
-   "path": "art/0aa3c7f85034ea798e2cf165b880d8fd.png"
-  },
   "https://cdn.leekduck.com/assets/img/icons/xp.png": {
    "etag": "\"5e8b40b19499a30fa9a45606aaec2787\"",
    "path": "art/efca27988f2eabe34c1ef03983f4e27d.png"
-  },
-  "https://cdn.leekduck.com/assets/img/items/Charged TM.png": {
-   "etag": "\"73fc49ded4dc581f7c6d9f7bc09fad28\"",
-   "path": "art/98bf20ab2c0ccc3ca542a5d8389811be.png"
   },
   "https://cdn.leekduck.com/assets/img/items/Great Ball.png": {
    "etag": "\"03b1d6b6683bd544fb8d3f9ffd8af558\"",
@@ -10090,10 +9976,6 @@
    "etag": "\"04190467369a08fb887a0b767f4477f9\"",
    "path": "art/ec10e1a5cc6faf5364bc40a98ff2798d.png"
   },
-  "https://cdn.leekduck.com/assets/img/items/Premium Battle Pass.png": {
-   "etag": "\"368cd46e0528a4f36e7bc01f28241359\"",
-   "path": "art/a27f0f6cda349182c32a440f00f5e804.png"
-  },
   "https://cdn.leekduck.com/assets/img/items/Rare Candy.png": {
    "etag": "\"870f0c46846bd7b049eb02979cee0b9d\"",
    "path": "art/8c12268c3deec1373558268fa1ae556b.png"
@@ -10109,14 +9991,6 @@
   "https://cdn.leekduck.com/assets/img/mega_energy/Lucario Mega Energy.png": {
    "etag": "\"8f8fd709dfb290d7b6effaf6d8e9be28\"",
    "path": "art/801962cc84e4094d5757d267f338fd9e.png"
-  },
-  "https://cdn.leekduck.com/assets/img/mega_energy/Metagross Mega Energy.png": {
-   "etag": "\"34406c042cb95c3ef426f589a429bcf7\"",
-   "path": "art/d15406a96f668082f2b50b36e6b37e77.png"
-  },
-  "https://cdn.leekduck.com/assets/img/mega_energy/Slowbro Mega Energy.png": {
-   "etag": "\"cda0809fb61d1da5515d7dc69f31ccb1\"",
-   "path": "art/21b1092c54acbc207e31f68636e5af33.png"
   }
  }
 }

@@ -24,10 +24,6 @@
    "etag": "\"04190467369a08fb887a0b767f4477f9\"",
    "path": "art/ec10e1a5cc6faf5364bc40a98ff2798d.png"
   },
-  "https://cdn.leekduck.com/assets/img/items/Rare Candy XL.png": {
-   "etag": "\"8e10ee673cce14621e617caf565414b1\"",
-   "path": "art/6644d57fdfda3e89e012a5f8b7069f69.png"
-  },
   "https://cdn.leekduck.com/assets/img/items/Rare Candy.png": {
    "etag": "\"870f0c46846bd7b049eb02979cee0b9d\"",
    "path": "art/31e9486f2c9cac50a3efadb5dde11d91.png"
@@ -80,10 +76,6 @@
    "etag": "\"439ff618802133505c677257ea7d74fe\"",
    "path": "art/1afacdd9e42b4221e37e9d304b17c4e7.png"
   },
-  "https://cdn.leekduck.com/assets/img/mega_energy/Houndoom Mega Energy.png": {
-   "etag": "\"2c8bc454f62b2309d6977de74b97daf8\"",
-   "path": "art/1368b3633dad847f61b8818dc7f5ebab.png"
-  },
   "https://cdn.leekduck.com/assets/img/mega_energy/Manectric Mega Energy.png": {
    "etag": "\"ca51b01688f8fc822c35528b18b1e8a7\"",
    "path": "art/3b383e81e595322914190160ea4e4840.png"
@@ -92,13 +84,13 @@
    "etag": "\"9888261e6cb70cfe0a70ee68380d5bcd\"",
    "path": "art/841e05bd5a1242a81a90b57dbd9f97aa.png"
   },
-  "https://cdn.leekduck.com/assets/img/mega_energy/Sableye Mega Energy.png": {
-   "etag": "\"8612460f445c253a2354402a0b6b25f7\"",
-   "path": "art/6ad0df5501a1bc13319ede7a7ef0ce96.png"
-  },
   "https://cdn.leekduck.com/assets/img/mega_energy/Sceptile Mega Energy.png": {
    "etag": "\"2ab9c1a42724459f275dd6c2b4a0bb6c\"",
    "path": "art/38eff9dab9fe45c0953937cb517e9040.png"
+  },
+  "https://cdn.leekduck.com/assets/img/mega_energy/Slowbro Mega Energy.png": {
+   "etag": "\"cda0809fb61d1da5515d7dc69f31ccb1\"",
+   "path": "art/21b1092c54acbc207e31f68636e5af33.png"
   },
   "https://cdn.leekduck.com/assets/img/mega_energy/Swampert Mega Energy.png": {
    "etag": "\"cb1366c293f9d22659d4ed5fcbb27785\"",

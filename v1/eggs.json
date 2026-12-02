@@ -379,34 +379,6 @@
    "rarity": 4
   },
   {
-   "slug": "pichu",
-   "name": "Pichu",
-   "shiny": true,
-   "distance": "2 km",
-   "adventureSync": false,
-   "giftExchange": false,
-   "regional": false,
-   "cp": {
-    "min": 270,
-    "max": 270
-   },
-   "rarity": 1
-  },
-  {
-   "slug": "togepi",
-   "name": "Togepi",
-   "shiny": true,
-   "distance": "2 km",
-   "adventureSync": false,
-   "giftExchange": false,
-   "regional": false,
-   "cp": {
-    "min": 375,
-    "max": 375
-   },
-   "rarity": 1
-  },
-  {
    "slug": "elekid",
    "name": "Elekid",
    "shiny": true,
@@ -449,16 +421,44 @@
    "rarity": 1
   },
   {
-   "slug": "tadbulb",
-   "name": "Tadbulb",
+   "slug": "yamper",
+   "name": "Yamper",
+   "shiny": false,
+   "distance": "2 km",
+   "adventureSync": false,
+   "giftExchange": false,
+   "regional": false,
+   "cp": {
+    "min": 450,
+    "max": 450
+   },
+   "rarity": 1
+  },
+  {
+   "slug": "swablu",
+   "name": "Swablu",
    "shiny": true,
    "distance": "2 km",
    "adventureSync": false,
    "giftExchange": false,
    "regional": false,
    "cp": {
-    "min": 520,
-    "max": 520
+    "min": 470,
+    "max": 470
+   },
+   "rarity": 1
+  },
+  {
+   "slug": "vulpix",
+   "name": "Vulpix",
+   "shiny": true,
+   "distance": "2 km",
+   "adventureSync": false,
+   "giftExchange": false,
+   "regional": false,
+   "cp": {
+    "min": 504,
+    "max": 504
    },
    "rarity": 1
   },
@@ -477,6 +477,34 @@
    "rarity": 5
   },
   {
+   "slug": "indeedee",
+   "name": "Indeedee",
+   "shiny": true,
+   "distance": "5 km",
+   "adventureSync": false,
+   "giftExchange": false,
+   "regional": false,
+   "cp": {
+    "min": 1396,
+    "max": 1396
+   },
+   "rarity": 1
+  },
+  {
+   "slug": "indeedee-female",
+   "name": "Indeedee Female",
+   "shiny": true,
+   "distance": "5 km",
+   "adventureSync": false,
+   "giftExchange": false,
+   "regional": false,
+   "cp": {
+    "min": 1370,
+    "max": 1370
+   },
+   "rarity": 1
+  },
+  {
    "slug": "snom",
    "name": "Snom",
    "shiny": true,
@@ -487,20 +515,6 @@
    "cp": {
     "min": 302,
     "max": 302
-   },
-   "rarity": 1
-  },
-  {
-   "slug": "fidough",
-   "name": "Fidough",
-   "shiny": true,
-   "distance": "5 km",
-   "adventureSync": false,
-   "giftExchange": false,
-   "regional": false,
-   "cp": {
-    "min": 563,
-    "max": 563
    },
    "rarity": 1
   },
@@ -519,74 +533,32 @@
    "rarity": 1
   },
   {
-   "slug": "sizzlipede",
-   "name": "Sizzlipede",
-   "shiny": true,
-   "distance": "5 km",
-   "adventureSync": false,
-   "giftExchange": false,
-   "regional": false,
-   "cp": {
-    "min": 599,
-    "max": 599
-   },
-   "rarity": 1
-  },
-  {
-   "slug": "maschiff",
-   "name": "Maschiff",
+   "slug": "flittle",
+   "name": "Flittle",
    "shiny": false,
    "distance": "5 km",
    "adventureSync": false,
    "giftExchange": false,
    "regional": false,
    "cp": {
-    "min": 799,
-    "max": 799
+    "min": 401,
+    "max": 401
    },
    "rarity": 1
   },
   {
-   "slug": "mime-jr",
-   "name": "Mime Jr.",
+   "slug": "lickitung",
+   "name": "Lickitung",
    "shiny": true,
    "distance": "5 km",
    "adventureSync": false,
    "giftExchange": false,
    "regional": false,
    "cp": {
-    "min": 626,
-    "max": 626
+    "min": 806,
+    "max": 806
    },
    "rarity": 1
-  },
-  {
-   "slug": "indeedee",
-   "name": "Indeedee",
-   "shiny": true,
-   "distance": "5 km",
-   "adventureSync": false,
-   "giftExchange": false,
-   "regional": false,
-   "cp": {
-    "min": 1396,
-    "max": 1396
-   },
-   "rarity": 2
-  },
-  {
-   "slug": "indeedee-female",
-   "name": "Indeedee Female",
-   "shiny": true,
-   "distance": "5 km",
-   "adventureSync": false,
-   "giftExchange": false,
-   "regional": false,
-   "cp": {
-    "min": 1370,
-    "max": 1370
-   },
-   "rarity": 2
   },
   {
    "slug": "larvesta",
@@ -603,18 +575,18 @@
    "rarity": 5
   },
   {
-   "slug": "chingling",
-   "name": "Chingling",
+   "slug": "tyrogue",
+   "name": "Tyrogue",
    "shiny": true,
    "distance": "5 km",
    "adventureSync": true,
    "giftExchange": false,
    "regional": false,
    "cp": {
-    "min": 574,
-    "max": 574
+    "min": 281,
+    "max": 281
    },
-   "rarity": 1
+   "rarity": 0
   },
   {
    "slug": "happiny",
@@ -628,49 +600,21 @@
     "min": 212,
     "max": 212
    },
-   "rarity": 1
+   "rarity": 0
   },
   {
-   "slug": "budew",
-   "name": "Budew",
-   "shiny": true,
+   "slug": "maschiff",
+   "name": "Maschiff",
+   "shiny": false,
    "distance": "5 km",
    "adventureSync": true,
    "giftExchange": false,
    "regional": false,
    "cp": {
-    "min": 489,
-    "max": 489
+    "min": 799,
+    "max": 799
    },
-   "rarity": 1
-  },
-  {
-   "slug": "sableye",
-   "name": "Sableye",
-   "shiny": true,
-   "distance": "5 km",
-   "adventureSync": true,
-   "giftExchange": false,
-   "regional": false,
-   "cp": {
-    "min": 843,
-    "max": 843
-   },
-   "rarity": 1
-  },
-  {
-   "slug": "tyrogue",
-   "name": "Tyrogue",
-   "shiny": true,
-   "distance": "5 km",
-   "adventureSync": true,
-   "giftExchange": false,
-   "regional": false,
-   "cp": {
-    "min": 281,
-    "max": 281
-   },
-   "rarity": 1
+   "rarity": 0
   },
   {
    "slug": "meowth-galarian",
@@ -683,34 +627,6 @@
    "cp": {
     "min": 591,
     "max": 591
-   },
-   "rarity": 1
-  },
-  {
-   "slug": "darumaka-galarian",
-   "name": "Galarian Darumaka",
-   "shiny": true,
-   "distance": "7 km",
-   "adventureSync": false,
-   "giftExchange": false,
-   "regional": false,
-   "cp": {
-    "min": 823,
-    "max": 823
-   },
-   "rarity": 1
-  },
-  {
-   "slug": "corsola-galarian",
-   "name": "Galarian Corsola",
-   "shiny": true,
-   "distance": "7 km",
-   "adventureSync": false,
-   "giftExchange": false,
-   "regional": false,
-   "cp": {
-    "min": 855,
-    "max": 855
    },
    "rarity": 1
   },
@@ -729,6 +645,20 @@
    "rarity": 1
   },
   {
+   "slug": "darumaka-galarian",
+   "name": "Galarian Darumaka",
+   "shiny": true,
+   "distance": "7 km",
+   "adventureSync": false,
+   "giftExchange": false,
+   "regional": false,
+   "cp": {
+    "min": 823,
+    "max": 823
+   },
+   "rarity": 1
+  },
+  {
    "slug": "stunfisk-galarian",
    "name": "Galarian Stunfisk",
    "shiny": true,
@@ -739,6 +669,20 @@
    "cp": {
     "min": 1235,
     "max": 1235
+   },
+   "rarity": 1
+  },
+  {
+   "slug": "corsola-galarian",
+   "name": "Galarian Corsola",
+   "shiny": true,
+   "distance": "7 km",
+   "adventureSync": false,
+   "giftExchange": false,
+   "regional": false,
+   "cp": {
+    "min": 855,
+    "max": 855
    },
    "rarity": 1
   },
@@ -771,20 +715,6 @@
    "rarity": 1
   },
   {
-   "slug": "sneasel-hisuian",
-   "name": "Hisuian Sneasel",
-   "shiny": true,
-   "distance": "7 km",
-   "adventureSync": false,
-   "giftExchange": true,
-   "regional": false,
-   "cp": {
-    "min": 1172,
-    "max": 1172
-   },
-   "rarity": 1
-  },
-  {
    "slug": "corsola-galarian",
    "name": "Galarian Corsola",
    "shiny": true,
@@ -799,16 +729,30 @@
    "rarity": 1
   },
   {
-   "slug": "basculin-white-striped",
-   "name": "Basculin White Striped",
+   "slug": "slowpoke-galarian",
+   "name": "Galarian Slowpoke",
    "shiny": true,
    "distance": "7 km",
    "adventureSync": false,
    "giftExchange": true,
    "regional": false,
    "cp": {
-    "min": 1194,
-    "max": 1194
+    "min": 700,
+    "max": 700
+   },
+   "rarity": 1
+  },
+  {
+   "slug": "sneasel-hisuian",
+   "name": "Hisuian Sneasel",
+   "shiny": true,
+   "distance": "7 km",
+   "adventureSync": false,
+   "giftExchange": true,
+   "regional": false,
+   "cp": {
+    "min": 1172,
+    "max": 1172
    },
    "rarity": 1
   },
@@ -827,16 +771,16 @@
    "rarity": 1
   },
   {
-   "slug": "slowpoke-galarian",
-   "name": "Galarian Slowpoke",
+   "slug": "basculin-white-striped",
+   "name": "Basculin White Striped",
    "shiny": true,
    "distance": "7 km",
    "adventureSync": false,
    "giftExchange": true,
    "regional": false,
    "cp": {
-    "min": 700,
-    "max": 700
+    "min": 1194,
+    "max": 1194
    },
    "rarity": 1
   },
@@ -883,34 +827,6 @@
    "rarity": 1
   },
   {
-   "slug": "frigibax",
-   "name": "Frigibax",
-   "shiny": true,
-   "distance": "10 km",
-   "adventureSync": false,
-   "giftExchange": false,
-   "regional": false,
-   "cp": {
-    "min": 712,
-    "max": 712
-   },
-   "rarity": 1
-  },
-  {
-   "slug": "impidimp",
-   "name": "Impidimp",
-   "shiny": true,
-   "distance": "10 km",
-   "adventureSync": false,
-   "giftExchange": false,
-   "regional": false,
-   "cp": {
-    "min": 461,
-    "max": 461
-   },
-   "rarity": 1
-  },
-  {
    "slug": "dratini",
    "name": "Dratini",
    "shiny": true,
@@ -921,6 +837,20 @@
    "cp": {
     "min": 574,
     "max": 574
+   },
+   "rarity": 1
+  },
+  {
+   "slug": "goomy",
+   "name": "Goomy",
+   "shiny": true,
+   "distance": "10 km",
+   "adventureSync": false,
+   "giftExchange": false,
+   "regional": false,
+   "cp": {
+    "min": 557,
+    "max": 557
    },
    "rarity": 1
   },
@@ -950,49 +880,7 @@
     "min": 635,
     "max": 635
    },
-   "rarity": 1
-  },
-  {
-   "slug": "toxel",
-   "name": "Toxel",
-   "shiny": true,
-   "distance": "10 km",
-   "adventureSync": true,
-   "giftExchange": false,
-   "regional": false,
-   "cp": {
-    "min": 415,
-    "max": 415
-   },
-   "rarity": 1
-  },
-  {
-   "slug": "druddigon",
-   "name": "Druddigon",
-   "shiny": true,
-   "distance": "10 km",
-   "adventureSync": true,
-   "giftExchange": false,
-   "regional": false,
-   "cp": {
-    "min": 1561,
-    "max": 1561
-   },
-   "rarity": 1
-  },
-  {
-   "slug": "bagon",
-   "name": "Bagon",
-   "shiny": true,
-   "distance": "10 km",
-   "adventureSync": true,
-   "giftExchange": false,
-   "regional": false,
-   "cp": {
-    "min": 660,
-    "max": 660
-   },
-   "rarity": 1
+   "rarity": 0
   },
   {
    "slug": "drampa",
@@ -1006,7 +894,21 @@
     "min": 1665,
     "max": 1665
    },
-   "rarity": 1
+   "rarity": 0
+  },
+  {
+   "slug": "frigibax",
+   "name": "Frigibax",
+   "shiny": true,
+   "distance": "10 km",
+   "adventureSync": true,
+   "giftExchange": false,
+   "regional": false,
+   "cp": {
+    "min": 712,
+    "max": 712
+   },
+   "rarity": 0
   },
   {
    "slug": "sandile",
