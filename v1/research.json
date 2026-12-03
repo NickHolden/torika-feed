@@ -2964,6 +2964,23 @@
        "icon": "art/8091724025f7c21f1479111875b9a2b4.png"
       }
      ]
+    },
+    {
+     "text": "Send 3 Gifts to friends",
+     "rewards": [
+      {
+       "type": "item",
+       "quantity": 1,
+       "name": "Rare Candy",
+       "icon": "art/31e9486f2c9cac50a3efadb5dde11d91.png"
+      },
+      {
+       "type": "item",
+       "quantity": 1000,
+       "name": "Stardust",
+       "icon": "art/8091724025f7c21f1479111875b9a2b4.png"
+      }
+     ]
     }
    ]
   }
@@ -2972,6 +2989,16 @@
   "season": "Season 25 · Daydream Destinations",
   "dates": "Dec 1, 2026 – Mar 1, 2027",
   "encounters": [
+   {
+    "type": "encounter",
+    "shiny": true,
+    "cp": {
+     "min": 763,
+     "max": 763
+    },
+    "slug": "dragonair",
+    "name": "Dragonair"
+   },
    {
     "type": "encounter",
     "shiny": true,
@@ -2991,6 +3018,16 @@
     },
     "slug": "staraptor",
     "name": "Staraptor"
+   },
+   {
+    "type": "encounter",
+    "shiny": true,
+    "cp": {
+     "min": 1249,
+     "max": 1249
+    },
+    "slug": "drampa",
+    "name": "Drampa"
    }
   ],
   "items": [

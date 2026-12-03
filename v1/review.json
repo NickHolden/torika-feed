@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "built": "2026-12-02T07:22:32Z",
+ "built": "2026-12-03T12:08:08Z",
  "items": [
   {
    "id": "catalog:label:background.lc-pokelid-gunma:dbe6f116e0eb",
@@ -780,6 +780,110 @@
    ],
    "section": "events",
    "firstSeen": "2026-11-14"
+  },
+  {
+   "id": "events:380da78e.debut.pokemon:a3ed495075e8",
+   "kind": "auto-read",
+   "held": false,
+   "origin": {
+    "id": "page:pokemon-go-tour-alola-global-2027",
+    "title": "Pokémon GO Tour: Alola - Global 2027",
+    "note": "The event's own page, read by two models"
+   },
+   "field": "Pokémon debuts",
+   "order": 1,
+   "answerFormat": "names",
+   "answerHint": "Names, separated by ;",
+   "readings": [
+    {
+     "who": "Both models",
+     "value": "Type: Null",
+     "quote": "Type: Null makes its Pokémon GO debut. It appears in five-star raids and free Special Research. To evolve Type: Null into Silvally, earn 20 hearts with it as your buddy and use 50 Candy.",
+     "url": "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+    }
+   ],
+   "value": "Type: Null",
+   "section": "events",
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "id": "events:380da78e.rule.17a581:231b8609d235",
+   "kind": "auto-read",
+   "held": false,
+   "origin": {
+    "id": "page:pokemon-go-tour-alola-global-2027",
+    "title": "Pokémon GO Tour: Alola - Global 2027",
+    "note": "The event's own page, read by two models"
+   },
+   "field": "Special rule · Shiny Comfey Debut",
+   "order": 7,
+   "answerFormat": "text",
+   "answerHint": "The sentence that states the rule",
+   "readings": [
+    {
+     "who": "Both models",
+     "value": "Shiny Comfey makes its global Pokémon GO debut. Comfey hatches from 10 km Eggs during the event.",
+     "quote": "Shiny Comfey makes its global Pokémon GO debut. Comfey hatches from 10 km Eggs during the event.",
+     "url": "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+    }
+   ],
+   "value": "Shiny Comfey makes its global Pokémon GO debut. Comfey hatches from 10 km Eggs during the event.",
+   "section": "events",
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "id": "events:380da78e.rule.bc758a:431c0dc68d93",
+   "kind": "model-disagreement",
+   "held": true,
+   "origin": {
+    "id": "page:pokemon-go-tour-alola-global-2027",
+    "title": "Pokémon GO Tour: Alola - Global 2027",
+    "note": "The event's own page, read by two models"
+   },
+   "field": "Special rule · Type: Null and Silvally",
+   "order": 5,
+   "answerFormat": "text",
+   "answerHint": "The sentence that states the rule",
+   "readings": [
+    {
+     "who": "Claude",
+     "value": "Not read",
+     "url": "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+    },
+    {
+     "who": "GPT",
+     "value": "Type: Null makes its Pokémon GO debut. It appears in five-star raids and free Special Research. To evolve Type: Null into Silvally, earn 20 hearts with it as your buddy and use 50 Candy.",
+     "quote": "Type: Null makes its Pokémon GO debut. It appears in five-star raids and free Special Research. To evolve Type: Null into Silvally, earn 20 hearts with it as your buddy and use 50 Candy.",
+     "url": "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+    }
+   ],
+   "section": "events",
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "id": "events:380da78e.rule.fb3bf3:854365571ce8",
+   "kind": "auto-read",
+   "held": false,
+   "origin": {
+    "id": "page:pokemon-go-tour-alola-global-2027",
+    "title": "Pokémon GO Tour: Alola - Global 2027",
+    "note": "The event's own page, read by two models"
+   },
+   "field": "Special rule · Four New Costumed Pikachu",
+   "order": 6,
+   "answerFormat": "text",
+   "answerHint": "The sentence that states the rule",
+   "readings": [
+    {
+     "who": "Both models",
+     "value": "Pikachu wearing costumes inspired by Elio and Selene will appear: Elio’s cap, Selene’s beanie, Elio’s hat, and Selene’s hat. All four appear in one-star raids on both event days.",
+     "quote": "Pikachu wearing costumes inspired by Elio and Selene will appear: Elio’s cap, Selene’s beanie, Elio’s hat, and Selene’s hat. All four appear in one-star raids on both event days.",
+     "url": "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+    }
+   ],
+   "value": "Pikachu wearing costumes inspired by Elio and Selene will appear: Elio’s cap, Selene’s beanie, Elio’s hat, and Selene’s hat. All four appear in one-star raids on both event days.",
+   "section": "events",
+   "firstSeen": "2026-12-03"
   },
   {
    "id": "events:3c15fdca.attack.0548c5:27c801f8d0ef",
@@ -1832,6 +1936,35 @@
    "firstSeen": "2026-11-25"
   },
   {
+   "id": "events:979624b9.debut.pokemon:d445bb1bc6d2",
+   "kind": "model-disagreement",
+   "held": true,
+   "origin": {
+    "id": "page:pokemon-go-tour-alola-los-angeles-2027",
+    "title": "Pokémon GO Tour: Alola - Los Angeles 2027",
+    "note": "The event's own page, read by two models"
+   },
+   "field": "Pokémon debuts",
+   "order": 1,
+   "answerFormat": "names",
+   "answerHint": "Names, separated by ;",
+   "readings": [
+    {
+     "who": "Claude",
+     "value": "none",
+     "url": "https://leekduck.com/events/pokemon-go-tour-alola-los-angeles-2027/"
+    },
+    {
+     "who": "GPT",
+     "value": "Type: Null",
+     "quote": "Type: Null debuts with its Shiny form in five-star raids, and Shiny Comfey makes its Pokémon GO debut from 10 km Eggs.",
+     "url": "https://leekduck.com/events/pokemon-go-tour-alola-los-angeles-2027/"
+    }
+   ],
+   "section": "events",
+   "firstSeen": "2026-12-03"
+  },
+  {
    "id": "events:979624b9.microsite:4f53cda18c2b",
    "kind": "missing-microsite",
    "held": true,
@@ -1846,6 +1979,81 @@
    "answerHint": "https://pokemongo.com/en/…",
    "section": "events",
    "firstSeen": "2026-11-13"
+  },
+  {
+   "id": "events:979624b9.rule.4730b1:4d516b6bb5b9",
+   "kind": "auto-read",
+   "held": false,
+   "origin": {
+    "id": "page:pokemon-go-tour-alola-los-angeles-2027",
+    "title": "Pokémon GO Tour: Alola - Los Angeles 2027",
+    "note": "The event's own page, read by two models"
+   },
+   "field": "Special rule · Ultra Night",
+   "order": 7,
+   "answerFormat": "text",
+   "answerHint": "The sentence that states the rule",
+   "readings": [
+    {
+     "who": "Both models",
+     "value": "Ultra Night is a separately ticketed evening event at the venue after the daytime Tour experience, with Ultra Beast raids, nighttime wild encounters, quick Timed Research, and special entertainment.",
+     "quote": "Ultra Night is a separately ticketed evening event at the venue after the daytime Tour experience, with Ultra Beast raids, nighttime wild encounters, quick Timed Research, and special entertainment.",
+     "url": "https://leekduck.com/events/pokemon-go-tour-alola-los-angeles-2027/"
+    }
+   ],
+   "value": "Ultra Night is a separately ticketed evening event at the venue after the daytime Tour experience, with Ultra Beast raids, nighttime wild encounters, quick Timed Research, and special entertainment.",
+   "section": "events",
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "id": "events:979624b9.rule.d5dd04:fb1d784d8cac",
+   "kind": "auto-read",
+   "held": false,
+   "origin": {
+    "id": "page:pokemon-go-tour-alola-los-angeles-2027",
+    "title": "Pokémon GO Tour: Alola - Los Angeles 2027",
+    "note": "The event's own page, read by two models"
+   },
+   "field": "Special rule · Type: Null and Shiny Poipole",
+   "order": 5,
+   "answerFormat": "text",
+   "answerHint": "The sentence that states the rule",
+   "readings": [
+    {
+     "who": "Both models",
+     "value": "Type: Null will be available in five-star raids and event Special Research. To evolve Type: Null into Silvally, earn 20 hearts with it as your buddy and use 50 Candy.",
+     "quote": "Type: Null will be available in five-star raids and event Special Research. To evolve Type: Null into Silvally, earn 20 hearts with it as your buddy and use 50 Candy.",
+     "url": "https://leekduck.com/events/pokemon-go-tour-alola-los-angeles-2027/"
+    }
+   ],
+   "value": "Type: Null will be available in five-star raids and event Special Research. To evolve Type: Null into Silvally, earn 20 hearts with it as your buddy and use 50 Candy.",
+   "section": "events",
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "id": "events:979624b9.rule.fb3bf3:11d650f83a6a",
+   "kind": "auto-read",
+   "held": false,
+   "origin": {
+    "id": "page:pokemon-go-tour-alola-los-angeles-2027",
+    "title": "Pokémon GO Tour: Alola - Los Angeles 2027",
+    "note": "The event's own page, read by two models"
+   },
+   "field": "Special rule · Four New Costumed Pikachu",
+   "order": 6,
+   "answerFormat": "text",
+   "answerHint": "The sentence that states the rule",
+   "readings": [
+    {
+     "who": "Both models",
+     "value": "Encounter these Pikachu through Incense, including Daily Adventure Incense, event Field Research, and up to 12 GO Snapshot surprises per day.",
+     "quote": "Encounter these Pikachu through Incense, including Daily Adventure Incense, event Field Research, and up to 12 GO Snapshot surprises per day.",
+     "url": "https://leekduck.com/events/pokemon-go-tour-alola-los-angeles-2027/"
+    }
+   ],
+   "value": "Encounter these Pikachu through Incense, including Daily Adventure Incense, event Field Research, and up to 12 GO Snapshot surprises per day.",
+   "section": "events",
+   "firstSeen": "2026-12-03"
   },
   {
    "id": "events:a63375de.rule.671ab2:67e8779b5116",
@@ -2002,6 +2210,56 @@
    "firstSeen": "2026-11-26"
   },
   {
+   "id": "events:cb50e86f.rule.1472be:3076f434d46a",
+   "kind": "auto-read",
+   "held": false,
+   "origin": {
+    "id": "page:winter-holiday-2026",
+    "title": "Winter Holiday 2026",
+    "note": "The event's own page, read by two models"
+   },
+   "field": "Special rule · Ice Beam+",
+   "order": 6,
+   "answerFormat": "text",
+   "answerHint": "The sentence that states the rule",
+   "readings": [
+    {
+     "who": "Both models",
+     "value": "Glalie can use the additional Charged Attack Ice Beam+ while Mega Evolved. Its power increases with the Pokémon’s Mega Level.",
+     "quote": "Glalie can use the additional Charged Attack Ice Beam+ while Mega Evolved. Its power increases with the Pokémon’s Mega Level.",
+     "url": "https://leekduck.com/events/winter-holiday-2026/"
+    }
+   ],
+   "value": "Glalie can use the additional Charged Attack Ice Beam+ while Mega Evolved. Its power increases with the Pokémon’s Mega Level.",
+   "section": "events",
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "id": "events:cb50e86f.rule.31f9c5:166de27f7660",
+   "kind": "auto-read",
+   "held": false,
+   "origin": {
+    "id": "page:winter-holiday-2026",
+    "title": "Winter Holiday 2026",
+    "note": "The event's own page, read by two models"
+   },
+   "field": "Special rule · Mega Glalie: Super Max Level",
+   "order": 5,
+   "answerFormat": "text",
+   "answerHint": "The sentence that states the rule",
+   "readings": [
+    {
+     "who": "Both models",
+     "value": "Starting with Winter Holiday, Mega Glalie can reach Super Max Level for the first time.",
+     "quote": "Starting with Winter Holiday, Mega Glalie can reach Super Max Level for the first time.",
+     "url": "https://leekduck.com/events/winter-holiday-2026/"
+    }
+   ],
+   "value": "Starting with Winter Holiday, Mega Glalie can reach Super Max Level for the first time.",
+   "section": "events",
+   "firstSeen": "2026-12-03"
+  },
+  {
    "id": "events:ce5cf1a3.rule.15282c:64140cee7d8b",
    "kind": "auto-read",
    "held": false,
@@ -2127,6 +2385,35 @@
    "firstSeen": "2026-11-25"
   },
   {
+   "id": "events:ef532740.debut.pokemon:d445bb1bc6d2",
+   "kind": "model-disagreement",
+   "held": true,
+   "origin": {
+    "id": "page:pokemon-go-tour-alola-kaohsiung-2027",
+    "title": "Pokémon GO Tour: Alola - Kaohsiung 2027",
+    "note": "The event's own page, read by two models"
+   },
+   "field": "Pokémon debuts",
+   "order": 1,
+   "answerFormat": "names",
+   "answerHint": "Names, separated by ;",
+   "readings": [
+    {
+     "who": "Claude",
+     "value": "none",
+     "url": "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+    },
+    {
+     "who": "GPT",
+     "value": "Type: Null",
+     "quote": "Type: Null debuts with its Shiny form in five-star raids, and Shiny Comfey makes its Pokémon GO debut from 10 km Eggs.",
+     "url": "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+    }
+   ],
+   "section": "events",
+   "firstSeen": "2026-12-03"
+  },
+  {
    "id": "events:ef532740.microsite:4f53cda18c2b",
    "kind": "missing-microsite",
    "held": true,
@@ -2141,6 +2428,81 @@
    "answerHint": "https://pokemongo.com/en/…",
    "section": "events",
    "firstSeen": "2026-11-13"
+  },
+  {
+   "id": "events:ef532740.rule.4730b1:4d516b6bb5b9",
+   "kind": "auto-read",
+   "held": false,
+   "origin": {
+    "id": "page:pokemon-go-tour-alola-kaohsiung-2027",
+    "title": "Pokémon GO Tour: Alola - Kaohsiung 2027",
+    "note": "The event's own page, read by two models"
+   },
+   "field": "Special rule · Ultra Night",
+   "order": 7,
+   "answerFormat": "text",
+   "answerHint": "The sentence that states the rule",
+   "readings": [
+    {
+     "who": "Both models",
+     "value": "Ultra Night is a separately ticketed evening event at the venue after the daytime Tour experience, with Ultra Beast raids, nighttime wild encounters, quick Timed Research, and special entertainment.",
+     "quote": "Ultra Night is a separately ticketed evening event at the venue after the daytime Tour experience, with Ultra Beast raids, nighttime wild encounters, quick Timed Research, and special entertainment.",
+     "url": "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+    }
+   ],
+   "value": "Ultra Night is a separately ticketed evening event at the venue after the daytime Tour experience, with Ultra Beast raids, nighttime wild encounters, quick Timed Research, and special entertainment.",
+   "section": "events",
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "id": "events:ef532740.rule.d5dd04:fb1d784d8cac",
+   "kind": "auto-read",
+   "held": false,
+   "origin": {
+    "id": "page:pokemon-go-tour-alola-kaohsiung-2027",
+    "title": "Pokémon GO Tour: Alola - Kaohsiung 2027",
+    "note": "The event's own page, read by two models"
+   },
+   "field": "Special rule · Type: Null and Shiny Poipole",
+   "order": 5,
+   "answerFormat": "text",
+   "answerHint": "The sentence that states the rule",
+   "readings": [
+    {
+     "who": "Both models",
+     "value": "Type: Null will be available in five-star raids and event Special Research. To evolve Type: Null into Silvally, earn 20 hearts with it as your buddy and use 50 Candy.",
+     "quote": "Type: Null will be available in five-star raids and event Special Research. To evolve Type: Null into Silvally, earn 20 hearts with it as your buddy and use 50 Candy.",
+     "url": "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+    }
+   ],
+   "value": "Type: Null will be available in five-star raids and event Special Research. To evolve Type: Null into Silvally, earn 20 hearts with it as your buddy and use 50 Candy.",
+   "section": "events",
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "id": "events:ef532740.rule.fb3bf3:11d650f83a6a",
+   "kind": "auto-read",
+   "held": false,
+   "origin": {
+    "id": "page:pokemon-go-tour-alola-kaohsiung-2027",
+    "title": "Pokémon GO Tour: Alola - Kaohsiung 2027",
+    "note": "The event's own page, read by two models"
+   },
+   "field": "Special rule · Four New Costumed Pikachu",
+   "order": 6,
+   "answerFormat": "text",
+   "answerHint": "The sentence that states the rule",
+   "readings": [
+    {
+     "who": "Both models",
+     "value": "Encounter these Pikachu through Incense, including Daily Adventure Incense, event Field Research, and up to 12 GO Snapshot surprises per day.",
+     "quote": "Encounter these Pikachu through Incense, including Daily Adventure Incense, event Field Research, and up to 12 GO Snapshot surprises per day.",
+     "url": "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+    }
+   ],
+   "value": "Encounter these Pikachu through Incense, including Daily Adventure Incense, event Field Research, and up to 12 GO Snapshot surprises per day.",
+   "section": "events",
+   "firstSeen": "2026-12-03"
   },
   {
    "id": "raids:fallback.0c90108f:4df928b805a6",
@@ -2201,26 +2563,6 @@
    ],
    "section": "raids",
    "firstSeen": "2026-11-26"
-  },
-  {
-   "id": "raids:fallback.84d37304:f951bbc84529",
-   "kind": "fallback-read",
-   "held": false,
-   "origin": {
-    "id": "raids:fallback:tropical-paradise-2026",
-    "title": "Tropical Paradise 2026",
-    "note": "Read by two models: the parser could not read the page"
-   },
-   "field": "Bosses read by the models",
-   "readings": [
-    {
-     "who": "Claude and GPT",
-     "value": "10 bosses read alike by both models",
-     "url": "https://leekduck.com/raids/tropical-paradise-2026"
-    }
-   ],
-   "section": "raids",
-   "firstSeen": "2026-11-30"
   },
   {
    "id": "raids:fallback.8fbe7f8a:f30070ef1a8a",
@@ -2301,6 +2643,33 @@
    ],
    "section": "raids",
    "firstSeen": "2026-11-26"
+  },
+  {
+   "id": "raids:tier-1:c686157fe188",
+   "kind": "source-disagreement",
+   "held": false,
+   "origin": {
+    "id": "raids",
+    "title": "Current raid bosses",
+    "note": "LeekDuck against Pokebattler"
+   },
+   "field": "1-Star Raids",
+   "readings": [
+    {
+     "who": "LeekDuck",
+     "value": "Alolan Diglett, Frillish, Frillish (Female), Sandygast",
+     "url": "https://leekduck.com/raids/"
+    },
+    {
+     "who": "Pokebattler",
+     "value": "Alolan Diglett, Frillish, Sandygast",
+     "url": "https://www.pokebattler.com/raids"
+    }
+   ],
+   "showing": 0,
+   "answerHint": "Boss names, separated by commas",
+   "section": "raids",
+   "firstSeen": "2026-12-03"
   }
  ],
  "applied": [

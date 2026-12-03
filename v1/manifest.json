@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "built": "2026-12-02T07:22:32Z",
+ "built": "2026-12-03T12:08:08Z",
  "sections": {
   "catalog": {
    "file": "catalog.json",
@@ -11,65 +11,65 @@
   },
   "raids": {
    "file": "raids.json",
-   "hash": "sha256-17643290fdfc8724859faf0fc7459cc1526a2d0c95a222cd0333a30d5e99fc64",
-   "count": 128,
-   "lastGood": "2026-12-02",
+   "hash": "sha256-1b7273c973db2e57387e91d643d86ff41736309fa162613a08f9f4abb3c05c3f",
+   "count": 110,
+   "lastGood": "2026-12-03",
    "stale": false
   },
   "research": {
    "file": "research.json",
-   "hash": "sha256-058838fe73386cc19bb2b337762ac5277fa5741289dd2a6e0509e91425ebdabe",
-   "count": 59,
-   "lastGood": "2026-12-02",
+   "hash": "sha256-d5bb07fedc2336fd8d68986bc76dd86c4de7ae24d423f86974826891aa48d8b7",
+   "count": 60,
+   "lastGood": "2026-12-03",
    "stale": false
   },
   "shinies": {
    "file": "shinies.json",
    "hash": "sha256-9b0bc2a50b20c7bbc8a1fdbb14d4e15cb34bc6404da833a699144821edd88e69",
    "count": 1488,
-   "lastGood": "2026-12-02",
+   "lastGood": "2026-12-03",
    "stale": false
   },
   "eggs": {
    "file": "eggs.json",
    "hash": "sha256-9e16215c6162b86a5ed72b0e97eec6081cb68a09d08b4af32a9e999a32d9fc0f",
    "count": 71,
-   "lastGood": "2026-12-02",
+   "lastGood": "2026-12-03",
    "stale": false
   },
   "rocket": {
    "file": "rocket.json",
    "hash": "sha256-e1660f0986d2bbf09209728d529e4d71d10cb10c993a4c256da6e4ae49f39b96",
    "count": 26,
-   "lastGood": "2026-12-02",
+   "lastGood": "2026-12-03",
    "stale": false
   },
   "events": {
    "file": "events.json",
-   "hash": "sha256-bf38f7fe830de82f1b5fbeab40d57132aec9fba5116cb930f7e72c7d333404e8",
+   "hash": "sha256-6d4f1d17a0984896a9cc2efae77ffcb6c1bb6d0fe55a5feb43b8ff765499f719",
    "count": 75,
-   "lastGood": "2026-12-02",
+   "lastGood": "2026-12-03",
    "stale": false
   },
   "stats": {
    "file": "stats.json",
    "hash": "sha256-8106be593551fbf0295798e6d2137acdc19e81b16da8f927d25f38dd719d0837",
    "count": 2381,
-   "lastGood": "2026-12-02",
+   "lastGood": "2026-12-03",
    "stale": false
   },
   "rankings": {
    "file": "rankings.json",
    "hash": "sha256-82b4532f061338597b3862ed339aac0b4bf75edb0f4dfc5f0f9a88a033096734",
    "count": 2178,
-   "lastGood": "2026-12-02",
+   "lastGood": "2026-12-03",
    "stale": false
   },
   "catchables": {
    "file": "catchables.json",
-   "hash": "sha256-642027806e895422a9a005e19e814fd8584709fb12e85e051a3b47a6ee57494f",
-   "count": 346,
-   "lastGood": "2026-12-02",
+   "hash": "sha256-71d725d95f86e5f7cefc4b7dfa28be76eed32f63c16e99c5711c70d4a689660c",
+   "count": 328,
+   "lastGood": "2026-12-03",
    "stale": false
   }
  }

@@ -1059,7 +1059,7 @@
     "Claude",
     "GPT"
    ],
-   "hash": "sha256-68e5ac62241af027fce1636824dfef5874bb82c0b9647b8d2c45ab2a034b0ad9",
+   "hash": "sha256-b918c022c86fb99e36c64cb3ce87093ada641b65a2511e00087c1deab1a3c39b",
    "readings": [
     {
      "debuts": [],
@@ -2968,23 +2968,105 @@
     "Claude",
     "GPT"
    ],
-   "hash": "sha256-a4ee44a4b51b54d7f30afa51abc8166b7316b8f3b305d45c0f3a8796da24ca5f",
+   "hash": "sha256-968afa0262662a9fc96b976048c43962f663ebd63a43e43d1321a3ef62d72d8f",
    "readings": [
     {
      "debuts": [],
      "featured_attacks": [],
-     "special_rules": [],
+     "special_rules": [
+      {
+       "heading": "Mega Glalie: Super Max Level",
+       "quote": "Starting with Winter Holiday, Mega Glalie can reach Super Max Level for the first time."
+      },
+      {
+       "heading": "Ice Beam+",
+       "quote": "Glalie can use the additional Charged Attack Ice Beam+ while Mega Evolved. Its power increases with the Pokémon’s Mega Level."
+      }
+     ],
      "season_groups": []
     },
     {
      "debuts": [],
      "featured_attacks": [],
-     "special_rules": [],
+     "special_rules": [
+      {
+       "heading": "Mega Glalie: Super Max Level",
+       "quote": "Starting with Winter Holiday, Mega Glalie can reach Super Max Level for the first time."
+      },
+      {
+       "heading": "Ice Beam+",
+       "quote": "Glalie can use the additional Charged Attack Ice Beam+ while Mega Evolved. Its power increases with the Pokémon’s Mega Level."
+      }
+     ],
      "season_groups": []
     }
    ],
-   "seen": {},
-   "open": []
+   "seen": {
+    "events:cb50e86f.rule.31f9c5:166de27f7660": {
+     "item": {
+      "id": "events:cb50e86f.rule.31f9c5:166de27f7660",
+      "kind": "auto-read",
+      "held": false,
+      "origin": {
+       "id": "page:winter-holiday-2026",
+       "title": "Winter Holiday 2026",
+       "note": "The event's own page, read by two models"
+      },
+      "field": "Special rule · Mega Glalie: Super Max Level",
+      "order": 5,
+      "answerFormat": "text",
+      "answerHint": "The sentence that states the rule",
+      "readings": [
+       {
+        "who": "Both models",
+        "value": "Starting with Winter Holiday, Mega Glalie can reach Super Max Level for the first time.",
+        "quote": "Starting with Winter Holiday, Mega Glalie can reach Super Max Level for the first time.",
+        "url": "https://leekduck.com/events/winter-holiday-2026/"
+       }
+      ],
+      "value": "Starting with Winter Holiday, Mega Glalie can reach Super Max Level for the first time."
+     },
+     "meta": {
+      "source": "events:cb50e86f.rule.31f9c5:166de27f7660",
+      "value": "Starting with Winter Holiday, Mega Glalie can reach Super Max Level for the first time.",
+      "ja": null
+     }
+    },
+    "events:cb50e86f.rule.1472be:3076f434d46a": {
+     "item": {
+      "id": "events:cb50e86f.rule.1472be:3076f434d46a",
+      "kind": "auto-read",
+      "held": false,
+      "origin": {
+       "id": "page:winter-holiday-2026",
+       "title": "Winter Holiday 2026",
+       "note": "The event's own page, read by two models"
+      },
+      "field": "Special rule · Ice Beam+",
+      "order": 6,
+      "answerFormat": "text",
+      "answerHint": "The sentence that states the rule",
+      "readings": [
+       {
+        "who": "Both models",
+        "value": "Glalie can use the additional Charged Attack Ice Beam+ while Mega Evolved. Its power increases with the Pokémon’s Mega Level.",
+        "quote": "Glalie can use the additional Charged Attack Ice Beam+ while Mega Evolved. Its power increases with the Pokémon’s Mega Level.",
+        "url": "https://leekduck.com/events/winter-holiday-2026/"
+       }
+      ],
+      "value": "Glalie can use the additional Charged Attack Ice Beam+ while Mega Evolved. Its power increases with the Pokémon’s Mega Level."
+     },
+     "meta": {
+      "source": "events:cb50e86f.rule.1472be:3076f434d46a",
+      "value": "Glalie can use the additional Charged Attack Ice Beam+ while Mega Evolved. Its power increases with the Pokémon’s Mega Level.",
+      "ja": null
+     }
+    }
+   },
+   "open": [
+    "events:cb50e86f.rule.31f9c5:166de27f7660",
+    "events:cb50e86f.rule.1472be:3076f434d46a"
+   ]
   },
   "max-mondays-2026-12-28": {
    "readers": [
@@ -4302,23 +4384,197 @@
     "Claude",
     "GPT"
    ],
-   "hash": "sha256-af1bb0d929f797efc6196ef1740eeacaf0938c64640a79db2852ce7c805690c6",
+   "hash": "sha256-0a89e3e2e5a7ffa146b786f0964ca546179ff09884e0de056ab0e5a7a80c1a3a",
    "readings": [
     {
      "debuts": [],
      "featured_attacks": [],
-     "special_rules": [],
+     "special_rules": [
+      {
+       "heading": "Type: Null and Shiny Poipole",
+       "quote": "Type: Null will be available in five-star raids and event Special Research. To evolve Type: Null into Silvally, earn 20 hearts with it as your buddy and use 50 Candy."
+      },
+      {
+       "heading": "Four New Costumed Pikachu",
+       "quote": "Encounter these Pikachu through Incense, including Daily Adventure Incense, event Field Research, and up to 12 GO Snapshot surprises per day."
+      },
+      {
+       "heading": "Ultra Night",
+       "quote": "Ultra Night is a separately ticketed evening event at the venue after the daytime Tour experience, with Ultra Beast raids, nighttime wild encounters, quick Timed Research, and special entertainment."
+      }
+     ],
      "season_groups": []
     },
     {
-     "debuts": [],
+     "debuts": [
+      {
+       "kind": "pokemon",
+       "pokemon": [
+        "Type: Null"
+       ],
+       "quote": "Type: Null debuts with its Shiny form in five-star raids, and Shiny Comfey makes its Pokémon GO debut from 10 km Eggs."
+      }
+     ],
      "featured_attacks": [],
-     "special_rules": [],
+     "special_rules": [
+      {
+       "heading": "Type: Null and Shiny Poipole",
+       "quote": "Type: Null will be available in five-star raids and event Special Research. To evolve Type: Null into Silvally, earn 20 hearts with it as your buddy and use 50 Candy."
+      },
+      {
+       "heading": "Four New Costumed Pikachu",
+       "quote": "Encounter these Pikachu through Incense, including Daily Adventure Incense, event Field Research, and up to 12 GO Snapshot surprises per day."
+      },
+      {
+       "heading": "Ultra Night",
+       "quote": "Ultra Night is a separately ticketed evening event at the venue after the daytime Tour experience, with Ultra Beast raids, nighttime wild encounters, quick Timed Research, and special entertainment."
+      }
+     ],
      "season_groups": []
     }
    ],
-   "seen": {},
-   "open": []
+   "seen": {
+    "events:ef532740.debut.pokemon:d445bb1bc6d2": {
+     "item": {
+      "id": "events:ef532740.debut.pokemon:d445bb1bc6d2",
+      "kind": "model-disagreement",
+      "held": true,
+      "origin": {
+       "id": "page:pokemon-go-tour-alola-kaohsiung-2027",
+       "title": "Pokémon GO Tour: Alola - Kaohsiung 2027",
+       "note": "The event's own page, read by two models"
+      },
+      "field": "Pokémon debuts",
+      "order": 1,
+      "answerFormat": "names",
+      "answerHint": "Names, separated by ;",
+      "readings": [
+       {
+        "who": "Claude",
+        "value": "none",
+        "url": "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+       },
+       {
+        "who": "GPT",
+        "value": "Type: Null",
+        "quote": "Type: Null debuts with its Shiny form in five-star raids, and Shiny Comfey makes its Pokémon GO debut from 10 km Eggs.",
+        "url": "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+       }
+      ]
+     },
+     "meta": {
+      "source": "events:ef532740.debut.pokemon:d445bb1bc6d2",
+      "left": {
+       "value": [],
+       "ja": null,
+       "quote": null
+      },
+      "right": {
+       "value": [
+        "Type: Null"
+       ],
+       "ja": null,
+       "quote": "Type: Null debuts with its Shiny form in five-star raids, and Shiny Comfey makes its Pokémon GO debut from 10 km Eggs."
+      }
+     }
+    },
+    "events:ef532740.rule.d5dd04:fb1d784d8cac": {
+     "item": {
+      "id": "events:ef532740.rule.d5dd04:fb1d784d8cac",
+      "kind": "auto-read",
+      "held": false,
+      "origin": {
+       "id": "page:pokemon-go-tour-alola-kaohsiung-2027",
+       "title": "Pokémon GO Tour: Alola - Kaohsiung 2027",
+       "note": "The event's own page, read by two models"
+      },
+      "field": "Special rule · Type: Null and Shiny Poipole",
+      "order": 5,
+      "answerFormat": "text",
+      "answerHint": "The sentence that states the rule",
+      "readings": [
+       {
+        "who": "Both models",
+        "value": "Type: Null will be available in five-star raids and event Special Research. To evolve Type: Null into Silvally, earn 20 hearts with it as your buddy and use 50 Candy.",
+        "quote": "Type: Null will be available in five-star raids and event Special Research. To evolve Type: Null into Silvally, earn 20 hearts with it as your buddy and use 50 Candy.",
+        "url": "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+       }
+      ],
+      "value": "Type: Null will be available in five-star raids and event Special Research. To evolve Type: Null into Silvally, earn 20 hearts with it as your buddy and use 50 Candy."
+     },
+     "meta": {
+      "source": "events:ef532740.rule.d5dd04:fb1d784d8cac",
+      "value": "Type: Null will be available in five-star raids and event Special Research. To evolve Type: Null into Silvally, earn 20 hearts with it as your buddy and use 50 Candy.",
+      "ja": null
+     }
+    },
+    "events:ef532740.rule.fb3bf3:11d650f83a6a": {
+     "item": {
+      "id": "events:ef532740.rule.fb3bf3:11d650f83a6a",
+      "kind": "auto-read",
+      "held": false,
+      "origin": {
+       "id": "page:pokemon-go-tour-alola-kaohsiung-2027",
+       "title": "Pokémon GO Tour: Alola - Kaohsiung 2027",
+       "note": "The event's own page, read by two models"
+      },
+      "field": "Special rule · Four New Costumed Pikachu",
+      "order": 6,
+      "answerFormat": "text",
+      "answerHint": "The sentence that states the rule",
+      "readings": [
+       {
+        "who": "Both models",
+        "value": "Encounter these Pikachu through Incense, including Daily Adventure Incense, event Field Research, and up to 12 GO Snapshot surprises per day.",
+        "quote": "Encounter these Pikachu through Incense, including Daily Adventure Incense, event Field Research, and up to 12 GO Snapshot surprises per day.",
+        "url": "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+       }
+      ],
+      "value": "Encounter these Pikachu through Incense, including Daily Adventure Incense, event Field Research, and up to 12 GO Snapshot surprises per day."
+     },
+     "meta": {
+      "source": "events:ef532740.rule.fb3bf3:11d650f83a6a",
+      "value": "Encounter these Pikachu through Incense, including Daily Adventure Incense, event Field Research, and up to 12 GO Snapshot surprises per day.",
+      "ja": null
+     }
+    },
+    "events:ef532740.rule.4730b1:4d516b6bb5b9": {
+     "item": {
+      "id": "events:ef532740.rule.4730b1:4d516b6bb5b9",
+      "kind": "auto-read",
+      "held": false,
+      "origin": {
+       "id": "page:pokemon-go-tour-alola-kaohsiung-2027",
+       "title": "Pokémon GO Tour: Alola - Kaohsiung 2027",
+       "note": "The event's own page, read by two models"
+      },
+      "field": "Special rule · Ultra Night",
+      "order": 7,
+      "answerFormat": "text",
+      "answerHint": "The sentence that states the rule",
+      "readings": [
+       {
+        "who": "Both models",
+        "value": "Ultra Night is a separately ticketed evening event at the venue after the daytime Tour experience, with Ultra Beast raids, nighttime wild encounters, quick Timed Research, and special entertainment.",
+        "quote": "Ultra Night is a separately ticketed evening event at the venue after the daytime Tour experience, with Ultra Beast raids, nighttime wild encounters, quick Timed Research, and special entertainment.",
+        "url": "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+       }
+      ],
+      "value": "Ultra Night is a separately ticketed evening event at the venue after the daytime Tour experience, with Ultra Beast raids, nighttime wild encounters, quick Timed Research, and special entertainment."
+     },
+     "meta": {
+      "source": "events:ef532740.rule.4730b1:4d516b6bb5b9",
+      "value": "Ultra Night is a separately ticketed evening event at the venue after the daytime Tour experience, with Ultra Beast raids, nighttime wild encounters, quick Timed Research, and special entertainment.",
+      "ja": null
+     }
+    }
+   },
+   "open": [
+    "events:ef532740.debut.pokemon:d445bb1bc6d2",
+    "events:ef532740.rule.d5dd04:fb1d784d8cac",
+    "events:ef532740.rule.fb3bf3:11d650f83a6a",
+    "events:ef532740.rule.4730b1:4d516b6bb5b9"
+   ]
   },
   "choose-your-path-daydream-destinations-2027-02-16": {
    "readers": [
@@ -4391,23 +4647,197 @@
     "Claude",
     "GPT"
    ],
-   "hash": "sha256-9f4a7ca6b283b9c8762641217f7c85de93e95772c5ce246b5685cb27e579a3e8",
+   "hash": "sha256-560defdb27f240c5a78bf37ee19f4a5846d20571dc914c31b5658bc8c997fa4d",
    "readings": [
     {
      "debuts": [],
      "featured_attacks": [],
-     "special_rules": [],
+     "special_rules": [
+      {
+       "heading": "Type: Null and Shiny Poipole",
+       "quote": "Type: Null will be available in five-star raids and event Special Research. To evolve Type: Null into Silvally, earn 20 hearts with it as your buddy and use 50 Candy."
+      },
+      {
+       "heading": "Four New Costumed Pikachu",
+       "quote": "Encounter these Pikachu through Incense, including Daily Adventure Incense, event Field Research, and up to 12 GO Snapshot surprises per day."
+      },
+      {
+       "heading": "Ultra Night",
+       "quote": "Ultra Night is a separately ticketed evening event at the venue after the daytime Tour experience, with Ultra Beast raids, nighttime wild encounters, quick Timed Research, and special entertainment."
+      }
+     ],
      "season_groups": []
     },
     {
-     "debuts": [],
+     "debuts": [
+      {
+       "kind": "pokemon",
+       "pokemon": [
+        "Type: Null"
+       ],
+       "quote": "Type: Null debuts with its Shiny form in five-star raids, and Shiny Comfey makes its Pokémon GO debut from 10 km Eggs."
+      }
+     ],
      "featured_attacks": [],
-     "special_rules": [],
+     "special_rules": [
+      {
+       "heading": "Type: Null and Shiny Poipole",
+       "quote": "Type: Null will be available in five-star raids and event Special Research. To evolve Type: Null into Silvally, earn 20 hearts with it as your buddy and use 50 Candy."
+      },
+      {
+       "heading": "Four New Costumed Pikachu",
+       "quote": "Encounter these Pikachu through Incense, including Daily Adventure Incense, event Field Research, and up to 12 GO Snapshot surprises per day."
+      },
+      {
+       "heading": "Ultra Night",
+       "quote": "Ultra Night is a separately ticketed evening event at the venue after the daytime Tour experience, with Ultra Beast raids, nighttime wild encounters, quick Timed Research, and special entertainment."
+      }
+     ],
      "season_groups": []
     }
    ],
-   "seen": {},
-   "open": []
+   "seen": {
+    "events:979624b9.debut.pokemon:d445bb1bc6d2": {
+     "item": {
+      "id": "events:979624b9.debut.pokemon:d445bb1bc6d2",
+      "kind": "model-disagreement",
+      "held": true,
+      "origin": {
+       "id": "page:pokemon-go-tour-alola-los-angeles-2027",
+       "title": "Pokémon GO Tour: Alola - Los Angeles 2027",
+       "note": "The event's own page, read by two models"
+      },
+      "field": "Pokémon debuts",
+      "order": 1,
+      "answerFormat": "names",
+      "answerHint": "Names, separated by ;",
+      "readings": [
+       {
+        "who": "Claude",
+        "value": "none",
+        "url": "https://leekduck.com/events/pokemon-go-tour-alola-los-angeles-2027/"
+       },
+       {
+        "who": "GPT",
+        "value": "Type: Null",
+        "quote": "Type: Null debuts with its Shiny form in five-star raids, and Shiny Comfey makes its Pokémon GO debut from 10 km Eggs.",
+        "url": "https://leekduck.com/events/pokemon-go-tour-alola-los-angeles-2027/"
+       }
+      ]
+     },
+     "meta": {
+      "source": "events:979624b9.debut.pokemon:d445bb1bc6d2",
+      "left": {
+       "value": [],
+       "ja": null,
+       "quote": null
+      },
+      "right": {
+       "value": [
+        "Type: Null"
+       ],
+       "ja": null,
+       "quote": "Type: Null debuts with its Shiny form in five-star raids, and Shiny Comfey makes its Pokémon GO debut from 10 km Eggs."
+      }
+     }
+    },
+    "events:979624b9.rule.d5dd04:fb1d784d8cac": {
+     "item": {
+      "id": "events:979624b9.rule.d5dd04:fb1d784d8cac",
+      "kind": "auto-read",
+      "held": false,
+      "origin": {
+       "id": "page:pokemon-go-tour-alola-los-angeles-2027",
+       "title": "Pokémon GO Tour: Alola - Los Angeles 2027",
+       "note": "The event's own page, read by two models"
+      },
+      "field": "Special rule · Type: Null and Shiny Poipole",
+      "order": 5,
+      "answerFormat": "text",
+      "answerHint": "The sentence that states the rule",
+      "readings": [
+       {
+        "who": "Both models",
+        "value": "Type: Null will be available in five-star raids and event Special Research. To evolve Type: Null into Silvally, earn 20 hearts with it as your buddy and use 50 Candy.",
+        "quote": "Type: Null will be available in five-star raids and event Special Research. To evolve Type: Null into Silvally, earn 20 hearts with it as your buddy and use 50 Candy.",
+        "url": "https://leekduck.com/events/pokemon-go-tour-alola-los-angeles-2027/"
+       }
+      ],
+      "value": "Type: Null will be available in five-star raids and event Special Research. To evolve Type: Null into Silvally, earn 20 hearts with it as your buddy and use 50 Candy."
+     },
+     "meta": {
+      "source": "events:979624b9.rule.d5dd04:fb1d784d8cac",
+      "value": "Type: Null will be available in five-star raids and event Special Research. To evolve Type: Null into Silvally, earn 20 hearts with it as your buddy and use 50 Candy.",
+      "ja": null
+     }
+    },
+    "events:979624b9.rule.fb3bf3:11d650f83a6a": {
+     "item": {
+      "id": "events:979624b9.rule.fb3bf3:11d650f83a6a",
+      "kind": "auto-read",
+      "held": false,
+      "origin": {
+       "id": "page:pokemon-go-tour-alola-los-angeles-2027",
+       "title": "Pokémon GO Tour: Alola - Los Angeles 2027",
+       "note": "The event's own page, read by two models"
+      },
+      "field": "Special rule · Four New Costumed Pikachu",
+      "order": 6,
+      "answerFormat": "text",
+      "answerHint": "The sentence that states the rule",
+      "readings": [
+       {
+        "who": "Both models",
+        "value": "Encounter these Pikachu through Incense, including Daily Adventure Incense, event Field Research, and up to 12 GO Snapshot surprises per day.",
+        "quote": "Encounter these Pikachu through Incense, including Daily Adventure Incense, event Field Research, and up to 12 GO Snapshot surprises per day.",
+        "url": "https://leekduck.com/events/pokemon-go-tour-alola-los-angeles-2027/"
+       }
+      ],
+      "value": "Encounter these Pikachu through Incense, including Daily Adventure Incense, event Field Research, and up to 12 GO Snapshot surprises per day."
+     },
+     "meta": {
+      "source": "events:979624b9.rule.fb3bf3:11d650f83a6a",
+      "value": "Encounter these Pikachu through Incense, including Daily Adventure Incense, event Field Research, and up to 12 GO Snapshot surprises per day.",
+      "ja": null
+     }
+    },
+    "events:979624b9.rule.4730b1:4d516b6bb5b9": {
+     "item": {
+      "id": "events:979624b9.rule.4730b1:4d516b6bb5b9",
+      "kind": "auto-read",
+      "held": false,
+      "origin": {
+       "id": "page:pokemon-go-tour-alola-los-angeles-2027",
+       "title": "Pokémon GO Tour: Alola - Los Angeles 2027",
+       "note": "The event's own page, read by two models"
+      },
+      "field": "Special rule · Ultra Night",
+      "order": 7,
+      "answerFormat": "text",
+      "answerHint": "The sentence that states the rule",
+      "readings": [
+       {
+        "who": "Both models",
+        "value": "Ultra Night is a separately ticketed evening event at the venue after the daytime Tour experience, with Ultra Beast raids, nighttime wild encounters, quick Timed Research, and special entertainment.",
+        "quote": "Ultra Night is a separately ticketed evening event at the venue after the daytime Tour experience, with Ultra Beast raids, nighttime wild encounters, quick Timed Research, and special entertainment.",
+        "url": "https://leekduck.com/events/pokemon-go-tour-alola-los-angeles-2027/"
+       }
+      ],
+      "value": "Ultra Night is a separately ticketed evening event at the venue after the daytime Tour experience, with Ultra Beast raids, nighttime wild encounters, quick Timed Research, and special entertainment."
+     },
+     "meta": {
+      "source": "events:979624b9.rule.4730b1:4d516b6bb5b9",
+      "value": "Ultra Night is a separately ticketed evening event at the venue after the daytime Tour experience, with Ultra Beast raids, nighttime wild encounters, quick Timed Research, and special entertainment.",
+      "ja": null
+     }
+    }
+   },
+   "open": [
+    "events:979624b9.debut.pokemon:d445bb1bc6d2",
+    "events:979624b9.rule.d5dd04:fb1d784d8cac",
+    "events:979624b9.rule.fb3bf3:11d650f83a6a",
+    "events:979624b9.rule.4730b1:4d516b6bb5b9"
+   ]
   },
   "gbl-daydream-destinations_master-league-mega-edition_mega-catch-cup-great-league-edition_2027-go-euic-cup": {
    "readers": [
@@ -4437,23 +4867,200 @@
     "Claude",
     "GPT"
    ],
-   "hash": "sha256-665d936019e2b7f6fa87456f72aa7a24008f09fbf0de412f4e61da142d27322f",
+   "hash": "sha256-1a59a11a56de507a6da04535d4c5e449c672029cfdd79ca1a056a90d40492827",
    "readings": [
     {
-     "debuts": [],
+     "debuts": [
+      {
+       "kind": "pokemon",
+       "pokemon": [
+        "Type: Null"
+       ],
+       "quote": "Type: Null makes its Pokémon GO debut. It appears in five-star raids and free Special Research. To evolve Type: Null into Silvally, earn 20 hearts with it as your buddy and use 50 Candy."
+      }
+     ],
      "featured_attacks": [],
-     "special_rules": [],
+     "special_rules": [
+      {
+       "heading": "Four New Costumed Pikachu",
+       "quote": "Pikachu wearing costumes inspired by Elio and Selene will appear: Elio’s cap, Selene’s beanie, Elio’s hat, and Selene’s hat. All four appear in one-star raids on both event days."
+      },
+      {
+       "heading": "Shiny Comfey Debut",
+       "quote": "Shiny Comfey makes its global Pokémon GO debut. Comfey hatches from 10 km Eggs during the event."
+      }
+     ],
      "season_groups": []
     },
     {
-     "debuts": [],
+     "debuts": [
+      {
+       "kind": "pokemon",
+       "pokemon": [
+        "Type: Null"
+       ],
+       "quote": "Type: Null makes its Pokémon GO debut. It appears in five-star raids and free Special Research. To evolve Type: Null into Silvally, earn 20 hearts with it as your buddy and use 50 Candy."
+      }
+     ],
      "featured_attacks": [],
-     "special_rules": [],
+     "special_rules": [
+      {
+       "heading": "Type: Null and Silvally",
+       "quote": "Type: Null makes its Pokémon GO debut. It appears in five-star raids and free Special Research. To evolve Type: Null into Silvally, earn 20 hearts with it as your buddy and use 50 Candy."
+      },
+      {
+       "heading": "Four New Costumed Pikachu",
+       "quote": "Pikachu wearing costumes inspired by Elio and Selene will appear: Elio’s cap, Selene’s beanie, Elio’s hat, and Selene’s hat. All four appear in one-star raids on both event days."
+      },
+      {
+       "heading": "Shiny Comfey Debut",
+       "quote": "Shiny Comfey makes its global Pokémon GO debut. Comfey hatches from 10 km Eggs during the event."
+      }
+     ],
      "season_groups": []
     }
    ],
-   "seen": {},
-   "open": []
+   "seen": {
+    "events:380da78e.debut.pokemon:a3ed495075e8": {
+     "item": {
+      "id": "events:380da78e.debut.pokemon:a3ed495075e8",
+      "kind": "auto-read",
+      "held": false,
+      "origin": {
+       "id": "page:pokemon-go-tour-alola-global-2027",
+       "title": "Pokémon GO Tour: Alola - Global 2027",
+       "note": "The event's own page, read by two models"
+      },
+      "field": "Pokémon debuts",
+      "order": 1,
+      "answerFormat": "names",
+      "answerHint": "Names, separated by ;",
+      "readings": [
+       {
+        "who": "Both models",
+        "value": "Type: Null",
+        "quote": "Type: Null makes its Pokémon GO debut. It appears in five-star raids and free Special Research. To evolve Type: Null into Silvally, earn 20 hearts with it as your buddy and use 50 Candy.",
+        "url": "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+       }
+      ],
+      "value": "Type: Null"
+     },
+     "meta": {
+      "source": "events:380da78e.debut.pokemon:a3ed495075e8",
+      "value": [
+       "Type: Null"
+      ],
+      "ja": null
+     }
+    },
+    "events:380da78e.rule.bc758a:431c0dc68d93": {
+     "item": {
+      "id": "events:380da78e.rule.bc758a:431c0dc68d93",
+      "kind": "model-disagreement",
+      "held": true,
+      "origin": {
+       "id": "page:pokemon-go-tour-alola-global-2027",
+       "title": "Pokémon GO Tour: Alola - Global 2027",
+       "note": "The event's own page, read by two models"
+      },
+      "field": "Special rule · Type: Null and Silvally",
+      "order": 5,
+      "answerFormat": "text",
+      "answerHint": "The sentence that states the rule",
+      "readings": [
+       {
+        "who": "Claude",
+        "value": "Not read",
+        "url": "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+       },
+       {
+        "who": "GPT",
+        "value": "Type: Null makes its Pokémon GO debut. It appears in five-star raids and free Special Research. To evolve Type: Null into Silvally, earn 20 hearts with it as your buddy and use 50 Candy.",
+        "quote": "Type: Null makes its Pokémon GO debut. It appears in five-star raids and free Special Research. To evolve Type: Null into Silvally, earn 20 hearts with it as your buddy and use 50 Candy.",
+        "url": "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+       }
+      ]
+     },
+     "meta": {
+      "source": "events:380da78e.rule.bc758a:431c0dc68d93",
+      "left": {
+       "quote": null,
+       "ja": null
+      },
+      "right": {
+       "value": "Type: Null makes its Pokémon GO debut. It appears in five-star raids and free Special Research. To evolve Type: Null into Silvally, earn 20 hearts with it as your buddy and use 50 Candy.",
+       "quote": "Type: Null makes its Pokémon GO debut. It appears in five-star raids and free Special Research. To evolve Type: Null into Silvally, earn 20 hearts with it as your buddy and use 50 Candy.",
+       "ja": null
+      }
+     }
+    },
+    "events:380da78e.rule.fb3bf3:854365571ce8": {
+     "item": {
+      "id": "events:380da78e.rule.fb3bf3:854365571ce8",
+      "kind": "auto-read",
+      "held": false,
+      "origin": {
+       "id": "page:pokemon-go-tour-alola-global-2027",
+       "title": "Pokémon GO Tour: Alola - Global 2027",
+       "note": "The event's own page, read by two models"
+      },
+      "field": "Special rule · Four New Costumed Pikachu",
+      "order": 6,
+      "answerFormat": "text",
+      "answerHint": "The sentence that states the rule",
+      "readings": [
+       {
+        "who": "Both models",
+        "value": "Pikachu wearing costumes inspired by Elio and Selene will appear: Elio’s cap, Selene’s beanie, Elio’s hat, and Selene’s hat. All four appear in one-star raids on both event days.",
+        "quote": "Pikachu wearing costumes inspired by Elio and Selene will appear: Elio’s cap, Selene’s beanie, Elio’s hat, and Selene’s hat. All four appear in one-star raids on both event days.",
+        "url": "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+       }
+      ],
+      "value": "Pikachu wearing costumes inspired by Elio and Selene will appear: Elio’s cap, Selene’s beanie, Elio’s hat, and Selene’s hat. All four appear in one-star raids on both event days."
+     },
+     "meta": {
+      "source": "events:380da78e.rule.fb3bf3:854365571ce8",
+      "value": "Pikachu wearing costumes inspired by Elio and Selene will appear: Elio’s cap, Selene’s beanie, Elio’s hat, and Selene’s hat. All four appear in one-star raids on both event days.",
+      "ja": null
+     }
+    },
+    "events:380da78e.rule.17a581:231b8609d235": {
+     "item": {
+      "id": "events:380da78e.rule.17a581:231b8609d235",
+      "kind": "auto-read",
+      "held": false,
+      "origin": {
+       "id": "page:pokemon-go-tour-alola-global-2027",
+       "title": "Pokémon GO Tour: Alola - Global 2027",
+       "note": "The event's own page, read by two models"
+      },
+      "field": "Special rule · Shiny Comfey Debut",
+      "order": 7,
+      "answerFormat": "text",
+      "answerHint": "The sentence that states the rule",
+      "readings": [
+       {
+        "who": "Both models",
+        "value": "Shiny Comfey makes its global Pokémon GO debut. Comfey hatches from 10 km Eggs during the event.",
+        "quote": "Shiny Comfey makes its global Pokémon GO debut. Comfey hatches from 10 km Eggs during the event.",
+        "url": "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+       }
+      ],
+      "value": "Shiny Comfey makes its global Pokémon GO debut. Comfey hatches from 10 km Eggs during the event."
+     },
+     "meta": {
+      "source": "events:380da78e.rule.17a581:231b8609d235",
+      "value": "Shiny Comfey makes its global Pokémon GO debut. Comfey hatches from 10 km Eggs during the event.",
+      "ja": null
+     }
+    }
+   },
+   "open": [
+    "events:380da78e.debut.pokemon:a3ed495075e8",
+    "events:380da78e.rule.bc758a:431c0dc68d93",
+    "events:380da78e.rule.fb3bf3:854365571ce8",
+    "events:380da78e.rule.17a581:231b8609d235"
+   ]
   },
   "season-25-daydream-destinations": {
    "readers": [
@@ -8006,16 +8613,164 @@
    "description": [
     {
      "kind": "text",
-     "text": "The Winter Holiday 2026 event will take place from December 22 to December 28, 2026. Stay tuned for more details."
+     "text": "Celebrate Winter Holiday with Tangela, Tangrowth, Paldean Wooper, and Clodsire wearing holiday attire! Shiny Rolycoly debuts, Mega Glalie can reach Super Max Level, and an event GO Pass offers rewards and milestone bonuses."
+    },
+    {
+     "kind": "text",
+     "text": "The event runs from December 22, 2026 at 10 am to December 28, 2026 at 8 pm local time."
     }
    ],
-   "research": [],
-   "pokemon": [],
+   "research": [
+    {
+     "kind": "field",
+     "title": "Field Research Task Rewards",
+     "step": null,
+     "tasks": [
+      {
+       "text": "???",
+       "rewards": [
+        {
+         "type": "encounter",
+         "name": "Swinub",
+         "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_220_00.png",
+         "shiny": true,
+         "cp": {
+          "min": 288,
+          "max": 317
+         }
+        },
+        {
+         "type": "encounter",
+         "name": "Holiday Delibird",
+         "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm225.fWINTER_2020.icon.png",
+         "shiny": true,
+         "cp": {
+          "min": 433,
+          "max": 469
+         }
+        },
+        {
+         "type": "encounter",
+         "name": "Cetoddle",
+         "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm974.icon.png",
+         "shiny": true,
+         "cp": {
+          "min": 516,
+          "max": 557
+         }
+        }
+       ]
+      },
+      {
+       "text": "???",
+       "rewards": [
+        {
+         "type": "item",
+         "name": "Glalie Mega Energy ×?",
+         "quantity": 1,
+         "image": "https://cdn.leekduck.com/assets/img/mega_energy/Glalie Mega Energy.png"
+        }
+       ]
+      }
+     ],
+     "rewards": []
+    }
+   ],
+   "pokemon": [
+    {
+     "group": "Wild",
+     "name": "Holiday Delibird",
+     "written": "Holiday Delibird",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm225.fWINTER_2020.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Vanillite",
+     "written": "Vanillite",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_582_00.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Cryogonal",
+     "written": "Cryogonal",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_615_00.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Winter Attire Tangela",
+     "written": "Winter Attire Tangela",
+     "image": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-22-winter-holiday-2026/winter-attire-tangela-temp.png",
+     "shiny": false
+    },
+    {
+     "group": "Wild",
+     "name": "Winter Attire Paldean Wooper",
+     "written": "Winter Attire Paldean Wooper",
+     "image": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-22-winter-holiday-2026/winter-attire-paldean-wooper-temp.png",
+     "shiny": false
+    }
+   ],
    "shiny": {
-    "notes": [],
-    "pokemon": []
+    "notes": [
+     "Shiny Rolycoly Debut",
+     "Shiny Rolycoly becomes available in Pokémon GO for the first time! Evolve it to get Shiny Carkol and Shiny Coalossal.",
+     "Rolycoly, Carkol, Coalossal",
+     "The new holiday-attired Tangela, Tangrowth, Paldean Wooper, and Clodsire can also be Shiny. All announced raid Pokémon, the featured wild encounters, and the named Field Research encounters have a chance to be Shiny."
+    ],
+    "pokemon": [
+     {
+      "name": "Rolycoly",
+      "written": "Rolycoly",
+      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm837.s.icon.png",
+      "shiny": false
+     },
+     {
+      "name": "Carkol",
+      "written": "Carkol",
+      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm838.s.icon.png",
+      "shiny": false
+     },
+     {
+      "name": "Coalossal",
+      "written": "Coalossal",
+      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm839.s.icon.png",
+      "shiny": false
+     }
+    ]
    },
-   "bonuses": []
+   "bonuses": [
+    {
+     "title": "Tier 1 – Starting at Rank 1",
+     "description": null,
+     "items": [
+      "1/2 Egg Hatch Distance when Eggs are placed in an Incubator during the event"
+     ]
+    },
+    {
+     "title": "Tier 1 – Starting at Rank 1",
+     "description": null,
+     "items": [
+      "GO Pass Deluxe: 2× Stardust from opening Gifts"
+     ]
+    },
+    {
+     "title": "Tier 2 – Starting at Rank 20",
+     "description": null,
+     "items": [
+      "1.5× XP from Raid Battles"
+     ]
+    },
+    {
+     "title": "Tier 2 – Starting at Rank 20",
+     "description": null,
+     "items": [
+      "GO Pass Deluxe: One additional free Raid Pass per day from spinning Gym Photo Discs"
+     ]
+    }
+   ]
   },
   "max-mondays-2026-12-28": {
    "description": [
@@ -9181,7 +9936,7 @@
    "description": [
     {
      "kind": "text",
-     "text": "Pokémon GO Tour returns in February 2027 to celebrate the Alola region from Pokémon Sun, Pokémon Moon, Pokémon Ultra Sun, and Pokémon Ultra Moon."
+     "text": "Pokémon GO Tour returns to celebrate the Alola region from Pokémon Sun, Pokémon Moon, Pokémon Ultra Sun, and Pokémon Ultra Moon."
     },
     {
      "kind": "text",
@@ -9189,32 +9944,642 @@
     },
     {
      "kind": "text",
-     "text": "Location: Kaohsiung, Taiwan"
+     "text": "Location: Love River Bay and Pier-2 Art Center, Kaohsiung, Taiwan"
     },
     {
      "kind": "text",
-     "text": "Event hours: To be announced"
+     "text": "Event hours: 9:00 a.m. – 5:00 p.m. GMT+8 each day"
     },
     {
      "kind": "text",
-     "text": "Join fellow Trainers for a real-world Pokémon GO Tour event with special in-person gameplay."
+     "text": "Ticket price: NT$818"
     },
     {
      "kind": "text",
-     "text": "Tickets for the in-person experiences and the global in-game event will be available next Season, along with more event details. Stay tuned!"
-    },
-    {
-     "kind": "text",
-     "text": "Read the official announcement."
+     "text": "An in-person ticket is required for daytime event gameplay. The ticket provides one selected event day. Optional add-ons extend citywide gameplay, and Ultra Night is sold separately."
     }
    ],
    "research": [],
-   "pokemon": [],
+   "pokemon": [
+    {
+     "group": "Wild",
+     "name": "Alolan Rattata",
+     "written": "Alolan Rattata",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_019_61.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Alolan Grimer",
+     "written": "Alolan Grimer",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_088_61.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Alolan Marowak",
+     "written": "Alolan Marowak",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_105_61.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Rowlet",
+     "written": "Rowlet",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm722.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Litten",
+     "written": "Litten",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm725.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Popplio",
+     "written": "Popplio",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm728.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Pikipek",
+     "written": "Pikipek",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm731.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Yungoos",
+     "written": "Yungoos",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm734.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Crabrawler",
+     "written": "Crabrawler",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm739.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Stufful",
+     "written": "Stufful",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm759.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Passimian",
+     "written": "Passimian",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm766.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Komala",
+     "written": "Komala",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm775.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Alolan Geodude",
+     "written": "Alolan Geodude",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_074_61.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Alolan Marowak",
+     "written": "Alolan Marowak",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_105_61.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Rowlet",
+     "written": "Rowlet",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm722.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Litten",
+     "written": "Litten",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm725.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Popplio",
+     "written": "Popplio",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm728.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Rockruff",
+     "written": "Rockruff",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm744.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Mareanie",
+     "written": "Mareanie",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm747.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Dewpider",
+     "written": "Dewpider",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm751.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Fomantis",
+     "written": "Fomantis",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm753.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Wimpod",
+     "written": "Wimpod",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm767.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Bruxish",
+     "written": "Bruxish",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm779.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Alolan Raichu",
+     "written": "Alolan Raichu",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_026_61.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Alolan Sandshrew",
+     "written": "Alolan Sandshrew",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_027_61.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Alolan Vulpix",
+     "written": "Alolan Vulpix",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_037_61.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Alolan Meowth",
+     "written": "Alolan Meowth",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_052_61.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Rowlet",
+     "written": "Rowlet",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm722.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Litten",
+     "written": "Litten",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm725.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Popplio",
+     "written": "Popplio",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm728.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Grubbin",
+     "written": "Grubbin",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm736.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Sandygast",
+     "written": "Sandygast",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm769.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Togedemaru",
+     "written": "Togedemaru",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm777.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Mimikyu",
+     "written": "Mimikyu",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm778.fDISGUISED.icon.png",
+     "shiny": false
+    },
+    {
+     "group": "Wild",
+     "name": "Alolan Raichu",
+     "written": "Alolan Raichu",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_026_61.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Alolan Diglett",
+     "written": "Alolan Diglett",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_050_61.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Alolan Exeggutor",
+     "written": "Alolan Exeggutor",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_103_61.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Rowlet",
+     "written": "Rowlet",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm722.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Litten",
+     "written": "Litten",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm725.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Popplio",
+     "written": "Popplio",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm728.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Cutiefly",
+     "written": "Cutiefly",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm742.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Mudbray",
+     "written": "Mudbray",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm749.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Morelull",
+     "written": "Morelull",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm755.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Bounsweet",
+     "written": "Bounsweet",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm761.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Oranguru",
+     "written": "Oranguru",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm765.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Jangmo-o",
+     "written": "Jangmo-o",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm782.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Drampa",
+     "written": "Drampa",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm780.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Dhelmise",
+     "written": "Dhelmise",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm781.icon.png?v2",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Pikachu wearing Elio's cap",
+     "written": "Pikachu wearing Elio's cap",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_025_tour2027_elio_cap_temp.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Pikachu wearing Selene's beanie",
+     "written": "Pikachu wearing Selene's beanie",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_025_tour2027_selene_beanie_temp.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Pikachu wearing Elio's hat",
+     "written": "Pikachu wearing Elio's hat",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_025_tour2027_elio_hat_temp.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Pikachu wearing Selene's hat",
+     "written": "Pikachu wearing Selene's hat",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_025_tour2027_selene_hat_temp.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Unown A",
+     "written": "Unown A",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_201_11.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Unown L",
+     "written": "Unown L",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_201_22.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Unown M",
+     "written": "Unown M",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_201_23.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Unown N",
+     "written": "Unown N",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_201_24.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Unown O",
+     "written": "Unown O",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_201_25.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Unown S",
+     "written": "Unown S",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_201_29.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Unown U",
+     "written": "Unown U",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_201_31.png",
+     "shiny": true
+    },
+    {
+     "group": "2 km Eggs",
+     "name": "Alolan Sandshrew",
+     "written": "Alolan Sandshrew",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_027_61.png",
+     "shiny": true
+    },
+    {
+     "group": "2 km Eggs",
+     "name": "Alolan Vulpix",
+     "written": "Alolan Vulpix",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_037_61.png",
+     "shiny": true
+    },
+    {
+     "group": "2 km Eggs",
+     "name": "Alolan Diglett",
+     "written": "Alolan Diglett",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_050_61.png",
+     "shiny": true
+    },
+    {
+     "group": "2 km Eggs",
+     "name": "Alolan Meowth",
+     "written": "Alolan Meowth",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_052_61.png",
+     "shiny": true
+    },
+    {
+     "group": "2 km Eggs",
+     "name": "Alolan Geodude",
+     "written": "Alolan Geodude",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_074_61.png",
+     "shiny": true
+    },
+    {
+     "group": "2 km Eggs",
+     "name": "Alolan Grimer",
+     "written": "Alolan Grimer",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_088_61.png",
+     "shiny": true
+    },
+    {
+     "group": "2 km Eggs",
+     "name": "Exeggcute",
+     "written": "Exeggcute",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_102_00.png",
+     "shiny": true
+    },
+    {
+     "group": "2 km Eggs",
+     "name": "Cubone",
+     "written": "Cubone",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_104_00.png",
+     "shiny": true
+    },
+    {
+     "group": "2 km Eggs",
+     "name": "Pichu",
+     "written": "Pichu",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_172_00.png",
+     "shiny": true
+    },
+    {
+     "group": "5 km Eggs",
+     "name": "Rockruff",
+     "written": "Rockruff",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm744.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "5 km Eggs",
+     "name": "Salandit",
+     "written": "Salandit",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm757.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "5 km Eggs",
+     "name": "Turtonator",
+     "written": "Turtonator",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm776.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "5 km Eggs",
+     "name": "Drampa",
+     "written": "Drampa",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm780.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "5 km Eggs",
+     "name": "Dhelmise",
+     "written": "Dhelmise",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm781.icon.png?v2",
+     "shiny": true
+    },
+    {
+     "group": "10 km Eggs",
+     "name": "Oricorio (Baile Style)",
+     "written": "Oricorio (Baile Style)",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm741.fBAILE.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "10 km Eggs",
+     "name": "Oricorio (Pom-Pom Style)",
+     "written": "Oricorio (Pom-Pom Style)",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm741.fPOMPOM.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "10 km Eggs",
+     "name": "Oricorio (Pa'u Style)",
+     "written": "Oricorio (Pa'u Style)",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm741.fPAU.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "10 km Eggs",
+     "name": "Oricorio (Sensu Style)",
+     "written": "Oricorio (Sensu Style)",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm741.fSENSU.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "10 km Eggs",
+     "name": "Comfey",
+     "written": "Comfey",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm764.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Research",
+     "name": "Tapu Koko",
+     "written": "Tapu Koko",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm785.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Research",
+     "name": "Tapu Lele",
+     "written": "Tapu Lele",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm786.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Research",
+     "name": "Tapu Bulu",
+     "written": "Tapu Bulu",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm787.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Research",
+     "name": "Tapu Fini",
+     "written": "Tapu Fini",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm788.icon.png",
+     "shiny": true
+    }
+   ],
    "shiny": {
-    "notes": [],
-    "pokemon": []
+    "notes": [
+     "Shiny Debuts",
+     "Type: Null debuts with its Shiny form in five-star raids, and Shiny Comfey makes its Pokémon GO debut from 10 km Eggs.",
+     "Type: Null, Comfey",
+     "Shiny Poipole",
+     "Your event ticket includes Masterwork Research that leads to an encounter with Shiny Poipole.",
+     "Poipole",
+     "The four costumed Pikachu can also be Shiny. Their Shiny sprites will be added once they are available."
+    ],
+    "pokemon": [
+     {
+      "name": "Type: Null",
+      "written": "Type: Null",
+      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_772_00_shiny.png",
+      "shiny": false
+     },
+     {
+      "name": "Comfey",
+      "written": "Comfey",
+      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm764.s.icon.png",
+      "shiny": false
+     },
+     {
+      "name": "Poipole",
+      "written": "Poipole",
+      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm803.s.icon.png",
+      "shiny": false
+     }
+    ]
    },
-   "bonuses": []
+   "bonuses": [
+    {
+     "title": "Ticket Holder Bonuses",
+     "description": null,
+     "items": [
+      "Increased chance of encountering Shiny Pokémon",
+      "1/2 Hatch Distance for Eggs placed in Incubators during the event",
+      "Up to 6 Special Trades per day",
+      "1/2 Stardust cost for trades",
+      "Up to 9 daily Raid Passes from spinning Gym Photo Discs"
+     ]
+    }
+   ]
   },
   "choose-your-path-daydream-destinations-2027-02-16": {
    "description": [
@@ -9243,7 +10608,7 @@
    "description": [
     {
      "kind": "text",
-     "text": "Pokémon GO Tour returns in February 2027 to celebrate the Alola region from Pokémon Sun, Pokémon Moon, Pokémon Ultra Sun, and Pokémon Ultra Moon."
+     "text": "Pokémon GO Tour returns to celebrate the Alola region from Pokémon Sun, Pokémon Moon, Pokémon Ultra Sun, and Pokémon Ultra Moon."
     },
     {
      "kind": "text",
@@ -9251,32 +10616,642 @@
     },
     {
      "kind": "text",
-     "text": "Location: Los Angeles, California"
+     "text": "Location: Rose Bowl Stadium and Brookside Golf Course, Los Angeles, California"
     },
     {
      "kind": "text",
-     "text": "Event hours: To be announced"
+     "text": "Event hours: 9:00 a.m. – 5:00 p.m. PST each day"
     },
     {
      "kind": "text",
-     "text": "Join fellow Trainers for a real-world Pokémon GO Tour event with special in-person gameplay."
+     "text": "Ticket price: US$30"
     },
     {
      "kind": "text",
-     "text": "Tickets for the in-person experiences and the global in-game event will be available next Season, along with more event details. Stay tuned!"
-    },
-    {
-     "kind": "text",
-     "text": "Read the official announcement."
+     "text": "An in-person ticket is required for daytime event gameplay. The ticket provides one selected event day. Optional add-ons extend citywide gameplay, and Ultra Night is sold separately."
     }
    ],
    "research": [],
-   "pokemon": [],
+   "pokemon": [
+    {
+     "group": "Wild",
+     "name": "Alolan Rattata",
+     "written": "Alolan Rattata",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_019_61.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Alolan Grimer",
+     "written": "Alolan Grimer",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_088_61.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Alolan Marowak",
+     "written": "Alolan Marowak",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_105_61.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Rowlet",
+     "written": "Rowlet",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm722.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Litten",
+     "written": "Litten",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm725.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Popplio",
+     "written": "Popplio",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm728.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Pikipek",
+     "written": "Pikipek",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm731.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Yungoos",
+     "written": "Yungoos",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm734.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Crabrawler",
+     "written": "Crabrawler",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm739.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Stufful",
+     "written": "Stufful",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm759.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Passimian",
+     "written": "Passimian",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm766.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Komala",
+     "written": "Komala",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm775.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Alolan Geodude",
+     "written": "Alolan Geodude",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_074_61.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Alolan Marowak",
+     "written": "Alolan Marowak",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_105_61.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Rowlet",
+     "written": "Rowlet",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm722.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Litten",
+     "written": "Litten",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm725.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Popplio",
+     "written": "Popplio",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm728.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Rockruff",
+     "written": "Rockruff",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm744.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Mareanie",
+     "written": "Mareanie",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm747.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Dewpider",
+     "written": "Dewpider",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm751.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Fomantis",
+     "written": "Fomantis",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm753.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Wimpod",
+     "written": "Wimpod",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm767.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Bruxish",
+     "written": "Bruxish",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm779.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Alolan Raichu",
+     "written": "Alolan Raichu",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_026_61.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Alolan Sandshrew",
+     "written": "Alolan Sandshrew",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_027_61.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Alolan Vulpix",
+     "written": "Alolan Vulpix",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_037_61.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Alolan Meowth",
+     "written": "Alolan Meowth",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_052_61.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Rowlet",
+     "written": "Rowlet",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm722.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Litten",
+     "written": "Litten",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm725.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Popplio",
+     "written": "Popplio",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm728.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Grubbin",
+     "written": "Grubbin",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm736.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Sandygast",
+     "written": "Sandygast",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm769.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Togedemaru",
+     "written": "Togedemaru",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm777.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Mimikyu",
+     "written": "Mimikyu",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm778.fDISGUISED.icon.png",
+     "shiny": false
+    },
+    {
+     "group": "Wild",
+     "name": "Alolan Raichu",
+     "written": "Alolan Raichu",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_026_61.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Alolan Diglett",
+     "written": "Alolan Diglett",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_050_61.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Alolan Exeggutor",
+     "written": "Alolan Exeggutor",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_103_61.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Rowlet",
+     "written": "Rowlet",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm722.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Litten",
+     "written": "Litten",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm725.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Popplio",
+     "written": "Popplio",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm728.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Cutiefly",
+     "written": "Cutiefly",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm742.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Mudbray",
+     "written": "Mudbray",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm749.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Morelull",
+     "written": "Morelull",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm755.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Bounsweet",
+     "written": "Bounsweet",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm761.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Oranguru",
+     "written": "Oranguru",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm765.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Jangmo-o",
+     "written": "Jangmo-o",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm782.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Drampa",
+     "written": "Drampa",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm780.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Dhelmise",
+     "written": "Dhelmise",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm781.icon.png?v2",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Pikachu wearing Elio's cap",
+     "written": "Pikachu wearing Elio's cap",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_025_tour2027_elio_cap_temp.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Pikachu wearing Selene's beanie",
+     "written": "Pikachu wearing Selene's beanie",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_025_tour2027_selene_beanie_temp.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Pikachu wearing Elio's hat",
+     "written": "Pikachu wearing Elio's hat",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_025_tour2027_elio_hat_temp.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Pikachu wearing Selene's hat",
+     "written": "Pikachu wearing Selene's hat",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_025_tour2027_selene_hat_temp.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Unown A",
+     "written": "Unown A",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_201_11.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Unown L",
+     "written": "Unown L",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_201_22.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Unown M",
+     "written": "Unown M",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_201_23.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Unown N",
+     "written": "Unown N",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_201_24.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Unown O",
+     "written": "Unown O",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_201_25.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Unown S",
+     "written": "Unown S",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_201_29.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Unown U",
+     "written": "Unown U",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_201_31.png",
+     "shiny": true
+    },
+    {
+     "group": "2 km Eggs",
+     "name": "Alolan Sandshrew",
+     "written": "Alolan Sandshrew",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_027_61.png",
+     "shiny": true
+    },
+    {
+     "group": "2 km Eggs",
+     "name": "Alolan Vulpix",
+     "written": "Alolan Vulpix",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_037_61.png",
+     "shiny": true
+    },
+    {
+     "group": "2 km Eggs",
+     "name": "Alolan Diglett",
+     "written": "Alolan Diglett",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_050_61.png",
+     "shiny": true
+    },
+    {
+     "group": "2 km Eggs",
+     "name": "Alolan Meowth",
+     "written": "Alolan Meowth",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_052_61.png",
+     "shiny": true
+    },
+    {
+     "group": "2 km Eggs",
+     "name": "Alolan Geodude",
+     "written": "Alolan Geodude",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_074_61.png",
+     "shiny": true
+    },
+    {
+     "group": "2 km Eggs",
+     "name": "Alolan Grimer",
+     "written": "Alolan Grimer",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_088_61.png",
+     "shiny": true
+    },
+    {
+     "group": "2 km Eggs",
+     "name": "Exeggcute",
+     "written": "Exeggcute",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_102_00.png",
+     "shiny": true
+    },
+    {
+     "group": "2 km Eggs",
+     "name": "Cubone",
+     "written": "Cubone",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_104_00.png",
+     "shiny": true
+    },
+    {
+     "group": "2 km Eggs",
+     "name": "Pichu",
+     "written": "Pichu",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_172_00.png",
+     "shiny": true
+    },
+    {
+     "group": "5 km Eggs",
+     "name": "Rockruff",
+     "written": "Rockruff",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm744.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "5 km Eggs",
+     "name": "Salandit",
+     "written": "Salandit",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm757.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "5 km Eggs",
+     "name": "Turtonator",
+     "written": "Turtonator",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm776.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "5 km Eggs",
+     "name": "Drampa",
+     "written": "Drampa",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm780.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "5 km Eggs",
+     "name": "Dhelmise",
+     "written": "Dhelmise",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm781.icon.png?v2",
+     "shiny": true
+    },
+    {
+     "group": "10 km Eggs",
+     "name": "Oricorio (Baile Style)",
+     "written": "Oricorio (Baile Style)",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm741.fBAILE.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "10 km Eggs",
+     "name": "Oricorio (Pom-Pom Style)",
+     "written": "Oricorio (Pom-Pom Style)",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm741.fPOMPOM.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "10 km Eggs",
+     "name": "Oricorio (Pa'u Style)",
+     "written": "Oricorio (Pa'u Style)",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm741.fPAU.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "10 km Eggs",
+     "name": "Oricorio (Sensu Style)",
+     "written": "Oricorio (Sensu Style)",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm741.fSENSU.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "10 km Eggs",
+     "name": "Comfey",
+     "written": "Comfey",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm764.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Research",
+     "name": "Tapu Koko",
+     "written": "Tapu Koko",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm785.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Research",
+     "name": "Tapu Lele",
+     "written": "Tapu Lele",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm786.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Research",
+     "name": "Tapu Bulu",
+     "written": "Tapu Bulu",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm787.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Research",
+     "name": "Tapu Fini",
+     "written": "Tapu Fini",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm788.icon.png",
+     "shiny": true
+    }
+   ],
    "shiny": {
-    "notes": [],
-    "pokemon": []
+    "notes": [
+     "Shiny Debuts",
+     "Type: Null debuts with its Shiny form in five-star raids, and Shiny Comfey makes its Pokémon GO debut from 10 km Eggs.",
+     "Type: Null, Comfey",
+     "Shiny Poipole",
+     "Your event ticket includes Masterwork Research that leads to an encounter with Shiny Poipole.",
+     "Poipole",
+     "The four costumed Pikachu can also be Shiny. Their Shiny sprites will be added once they are available."
+    ],
+    "pokemon": [
+     {
+      "name": "Type: Null",
+      "written": "Type: Null",
+      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_772_00_shiny.png",
+      "shiny": false
+     },
+     {
+      "name": "Comfey",
+      "written": "Comfey",
+      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm764.s.icon.png",
+      "shiny": false
+     },
+     {
+      "name": "Poipole",
+      "written": "Poipole",
+      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm803.s.icon.png",
+      "shiny": false
+     }
+    ]
    },
-   "bonuses": []
+   "bonuses": [
+    {
+     "title": "Ticket Holder Bonuses",
+     "description": null,
+     "items": [
+      "Increased chance of encountering Shiny Pokémon",
+      "1/2 Hatch Distance for Eggs placed in Incubators during the event",
+      "Up to 6 Special Trades per day",
+      "1/2 Stardust cost for trades",
+      "Up to 9 daily Raid Passes from spinning Gym Photo Discs"
+     ]
+    }
+   ]
   },
   "gbl-daydream-destinations_master-league-mega-edition_mega-catch-cup-great-league-edition_2027-go-euic-cup": {
    "description": [
@@ -9365,7 +11340,7 @@
    "description": [
     {
      "kind": "text",
-     "text": "Pokémon GO Tour returns in February 2027 to celebrate the Alola region from Pokémon Sun, Pokémon Moon, Pokémon Ultra Sun, and Pokémon Ultra Moon."
+     "text": "Pokémon GO Tour returns to celebrate the Alola region from Pokémon Sun, Pokémon Moon, Pokémon Ultra Sun, and Pokémon Ultra Moon. The global event includes free gameplay and an optional paid ticket."
     },
     {
      "kind": "text",
@@ -9377,28 +11352,649 @@
     },
     {
      "kind": "text",
-     "text": "Event hours: To be announced"
-    },
-    {
-     "kind": "text",
-     "text": "Trainers around the world can join the global finale of Pokémon GO Tour 2027."
-    },
-    {
-     "kind": "text",
-     "text": "Tickets for the in-person experiences and the global in-game event will be available next Season, along with more event details. Stay tuned!"
-    },
-    {
-     "kind": "text",
-     "text": "Read the official announcement."
+     "text": "Event hours: 10:00 a.m. to 6:00 p.m. local time each day"
     }
    ],
    "research": [],
-   "pokemon": [],
+   "pokemon": [
+    {
+     "group": "Wild",
+     "name": "Alolan Rattata",
+     "written": "Alolan Rattata",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_019_61.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Alolan Grimer",
+     "written": "Alolan Grimer",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_088_61.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Alolan Marowak",
+     "written": "Alolan Marowak",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_105_61.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Rowlet",
+     "written": "Rowlet",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm722.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Litten",
+     "written": "Litten",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm725.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Popplio",
+     "written": "Popplio",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm728.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Pikipek",
+     "written": "Pikipek",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm731.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Yungoos",
+     "written": "Yungoos",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm734.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Crabrawler",
+     "written": "Crabrawler",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm739.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Stufful",
+     "written": "Stufful",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm759.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Passimian",
+     "written": "Passimian",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm766.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Komala",
+     "written": "Komala",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm775.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Alolan Geodude",
+     "written": "Alolan Geodude",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_074_61.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Alolan Marowak",
+     "written": "Alolan Marowak",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_105_61.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Rowlet",
+     "written": "Rowlet",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm722.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Litten",
+     "written": "Litten",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm725.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Popplio",
+     "written": "Popplio",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm728.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Rockruff",
+     "written": "Rockruff",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm744.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Mareanie",
+     "written": "Mareanie",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm747.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Dewpider",
+     "written": "Dewpider",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm751.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Fomantis",
+     "written": "Fomantis",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm753.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Wimpod",
+     "written": "Wimpod",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm767.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Bruxish",
+     "written": "Bruxish",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm779.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Alolan Raichu",
+     "written": "Alolan Raichu",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_026_61.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Alolan Sandshrew",
+     "written": "Alolan Sandshrew",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_027_61.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Alolan Vulpix",
+     "written": "Alolan Vulpix",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_037_61.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Alolan Meowth",
+     "written": "Alolan Meowth",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_052_61.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Rowlet",
+     "written": "Rowlet",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm722.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Litten",
+     "written": "Litten",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm725.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Popplio",
+     "written": "Popplio",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm728.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Grubbin",
+     "written": "Grubbin",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm736.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Sandygast",
+     "written": "Sandygast",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm769.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Togedemaru",
+     "written": "Togedemaru",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm777.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Mimikyu",
+     "written": "Mimikyu",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm778.fDISGUISED.icon.png",
+     "shiny": false
+    },
+    {
+     "group": "Wild",
+     "name": "Alolan Raichu",
+     "written": "Alolan Raichu",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_026_61.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Alolan Diglett",
+     "written": "Alolan Diglett",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_050_61.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Alolan Exeggutor",
+     "written": "Alolan Exeggutor",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_103_61.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Rowlet",
+     "written": "Rowlet",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm722.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Litten",
+     "written": "Litten",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm725.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Popplio",
+     "written": "Popplio",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm728.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Cutiefly",
+     "written": "Cutiefly",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm742.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Mudbray",
+     "written": "Mudbray",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm749.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Morelull",
+     "written": "Morelull",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm755.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Bounsweet",
+     "written": "Bounsweet",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm761.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Oranguru",
+     "written": "Oranguru",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm765.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Jangmo-o",
+     "written": "Jangmo-o",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm782.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Tapu Koko",
+     "written": "Tapu Koko",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm785.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Tapu Lele",
+     "written": "Tapu Lele",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm786.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Tapu Bulu",
+     "written": "Tapu Bulu",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm787.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Tapu Fini",
+     "written": "Tapu Fini",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm788.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Unown A",
+     "written": "Unown A",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_201_11.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Unown L",
+     "written": "Unown L",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_201_22.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Unown M",
+     "written": "Unown M",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_201_23.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Unown N",
+     "written": "Unown N",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_201_24.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Unown O",
+     "written": "Unown O",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_201_25.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Unown S",
+     "written": "Unown S",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_201_29.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Unown U",
+     "written": "Unown U",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_201_31.png",
+     "shiny": true
+    },
+    {
+     "group": "2 km Eggs",
+     "name": "Alolan Sandshrew",
+     "written": "Alolan Sandshrew",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_027_61.png",
+     "shiny": true
+    },
+    {
+     "group": "2 km Eggs",
+     "name": "Alolan Vulpix",
+     "written": "Alolan Vulpix",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_037_61.png",
+     "shiny": true
+    },
+    {
+     "group": "2 km Eggs",
+     "name": "Alolan Diglett",
+     "written": "Alolan Diglett",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_050_61.png",
+     "shiny": true
+    },
+    {
+     "group": "2 km Eggs",
+     "name": "Alolan Meowth",
+     "written": "Alolan Meowth",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_052_61.png",
+     "shiny": true
+    },
+    {
+     "group": "2 km Eggs",
+     "name": "Alolan Geodude",
+     "written": "Alolan Geodude",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_074_61.png",
+     "shiny": true
+    },
+    {
+     "group": "2 km Eggs",
+     "name": "Alolan Grimer",
+     "written": "Alolan Grimer",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_088_61.png",
+     "shiny": true
+    },
+    {
+     "group": "2 km Eggs",
+     "name": "Exeggcute",
+     "written": "Exeggcute",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_102_00.png",
+     "shiny": true
+    },
+    {
+     "group": "2 km Eggs",
+     "name": "Cubone",
+     "written": "Cubone",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_104_00.png",
+     "shiny": true
+    },
+    {
+     "group": "2 km Eggs",
+     "name": "Pichu",
+     "written": "Pichu",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_172_00.png",
+     "shiny": true
+    },
+    {
+     "group": "5 km Eggs",
+     "name": "Rockruff",
+     "written": "Rockruff",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm744.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "5 km Eggs",
+     "name": "Salandit",
+     "written": "Salandit",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm757.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "5 km Eggs",
+     "name": "Turtonator",
+     "written": "Turtonator",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm776.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "5 km Eggs",
+     "name": "Drampa",
+     "written": "Drampa",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm780.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "5 km Eggs",
+     "name": "Dhelmise",
+     "written": "Dhelmise",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm781.icon.png?v2",
+     "shiny": true
+    },
+    {
+     "group": "10 km Eggs",
+     "name": "Oricorio (Baile Style)",
+     "written": "Oricorio (Baile Style)",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm741.fBAILE.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "10 km Eggs",
+     "name": "Oricorio (Pom-Pom Style)",
+     "written": "Oricorio (Pom-Pom Style)",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm741.fPOMPOM.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "10 km Eggs",
+     "name": "Oricorio (Pa'u Style)",
+     "written": "Oricorio (Pa'u Style)",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm741.fPAU.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "10 km Eggs",
+     "name": "Oricorio (Sensu Style)",
+     "written": "Oricorio (Sensu Style)",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm741.fSENSU.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "10 km Eggs",
+     "name": "Comfey",
+     "written": "Comfey",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm764.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Research",
+     "name": "Pyukumuku",
+     "written": "Pyukumuku",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm771.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Research",
+     "name": "Poipole",
+     "written": "Poipole",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm803.s.icon.png",
+     "shiny": false
+    },
+    {
+     "group": "Research",
+     "name": "Naganadel",
+     "written": "Naganadel",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm804.s.icon.png",
+     "shiny": false
+    }
+   ],
    "shiny": {
-    "notes": [],
-    "pokemon": []
+    "notes": [
+     "Shiny Debuts",
+     "Type: Null and Silvally debut with their Shiny forms, and Shiny Comfey hatches from 10 km Eggs worldwide for the first time.",
+     "Type: Null, Silvally, Comfey",
+     "Shiny Poipole",
+     "Ticket holders can encounter Shiny Poipole through Masterwork Research, then evolve it into Shiny Naganadel.",
+     "Poipole, Naganadel",
+     "More Shiny Pokémon",
+     "Pyukumuku from Field Research and Solgaleo and Lunala from five-star raids can also be Shiny.",
+     "Pyukumuku, Solgaleo, Lunala",
+     "The four costumed Pikachu can also be Shiny. Their Shiny sprites will be added once they are available."
+    ],
+    "pokemon": [
+     {
+      "name": "Type: Null",
+      "written": "Type: Null",
+      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_772_00_shiny.png",
+      "shiny": false
+     },
+     {
+      "name": "Silvally",
+      "written": "Silvally",
+      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_773_00_shiny.png",
+      "shiny": false
+     },
+     {
+      "name": "Comfey",
+      "written": "Comfey",
+      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm764.s.icon.png",
+      "shiny": false
+     },
+     {
+      "name": "Poipole",
+      "written": "Poipole",
+      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm803.s.icon.png",
+      "shiny": false
+     },
+     {
+      "name": "Naganadel",
+      "written": "Naganadel",
+      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm804.s.icon.png",
+      "shiny": false
+     },
+     {
+      "name": "Pyukumuku",
+      "written": "Pyukumuku",
+      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm771.s.icon.png",
+      "shiny": false
+     },
+     {
+      "name": "Solgaleo",
+      "written": "Solgaleo",
+      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm791.s.icon.png",
+      "shiny": false
+     },
+     {
+      "name": "Lunala",
+      "written": "Lunala",
+      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm792.s.icon.png",
+      "shiny": false
+     }
+    ]
    },
-   "bonuses": []
+   "bonuses": [
+    {
+     "title": "Bonuses for All Trainers",
+     "description": null,
+     "items": [
+      "Up to 6 Special Trades per day",
+      "1/2 Stardust cost for trades",
+      "Up to 3 Buddy hearts per day each for playing, taking snapshots, following a Route, and visiting a new place"
+     ]
+    },
+    {
+     "title": "Ticket Holder Bonuses",
+     "description": null,
+     "items": [
+      "Increased chance of encountering Shiny Pokémon during event hours",
+      "Double Incense duration during event hours",
+      "Up to 9 daily Raid Passes from spinning Photo Discs at Gyms"
+     ]
+    }
+   ]
   },
   "season-25-daydream-destinations": {
    "description": [
@@ -9987,6 +12583,10 @@
   "https://cdn.leekduck.com/assets/img/items/Stardust.png": {
    "etag": "\"a3909aa17bd0f163df1c1ddb2c741c4f\"",
    "path": "art/8091724025f7c21f1479111875b9a2b4.png"
+  },
+  "https://cdn.leekduck.com/assets/img/mega_energy/Glalie Mega Energy.png": {
+   "etag": "\"0ea05b90c9fe3d2f29c9893840895cf6\"",
+   "path": "art/f0cca6fc81108540ff64b4be6f3abf72.png"
   },
   "https://cdn.leekduck.com/assets/img/mega_energy/Lucario Mega Energy.png": {
    "etag": "\"8f8fd709dfb290d7b6effaf6d8e9be28\"",
