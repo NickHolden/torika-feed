@@ -9,75 +9,6 @@
   }
  },
  "pages": {
-  "shadow-tornadus-incarnate-forme-in-shadow-raids-november-16-2026": {
-   "readers": [
-    "Claude",
-    "GPT"
-   ],
-   "hash": "sha256-033ab0291473f7e9407c5da115dd2436a8a9cc927736ab4ae9fd3a9e0ae920dd",
-   "readings": [
-    {
-     "debuts": [],
-     "featured_attacks": [],
-     "special_rules": [],
-     "season_groups": []
-    },
-    {
-     "debuts": [],
-     "featured_attacks": [],
-     "special_rules": [],
-     "season_groups": []
-    }
-   ],
-   "seen": {},
-   "open": []
-  },
-  "deoxys-normal-defense-attack-speed-formes-in-5-star-raid-battles-november-2026": {
-   "readers": [
-    "Claude",
-    "GPT"
-   ],
-   "hash": "sha256-fc34a3c613a3022a8be2ab49763b004dfe3e1da5942e8fdc4d3e69f7c96c3c5d",
-   "readings": [
-    {
-     "debuts": [],
-     "featured_attacks": [],
-     "special_rules": [],
-     "season_groups": []
-    },
-    {
-     "debuts": [],
-     "featured_attacks": [],
-     "special_rules": [],
-     "season_groups": []
-    }
-   ],
-   "seen": {},
-   "open": []
-  },
-  "mega-metagross-in-mega-raids-november-2026": {
-   "readers": [
-    "Claude",
-    "GPT"
-   ],
-   "hash": "sha256-54fb36087702427c860d3619fd8c06eb8f11f840b730544979b5cac33eaff322",
-   "readings": [
-    {
-     "debuts": [],
-     "featured_attacks": [],
-     "special_rules": [],
-     "season_groups": []
-    },
-    {
-     "debuts": [],
-     "featured_attacks": [],
-     "special_rules": [],
-     "season_groups": []
-    }
-   ],
-   "seen": {},
-   "open": []
-  },
   "raidhour20261202": {
    "readers": [
     "Claude",
@@ -2010,28 +1941,71 @@
    "seen": {},
    "open": []
   },
-  "hatch-day-december-2026": {
+  "chingling-hatch-day-2026": {
    "readers": [
     "Claude",
     "GPT"
    ],
-   "hash": "sha256-014b20b151de8d36801e62e198b2e39a3cc8bb4874d10f6efa25aa98b8d09bd4",
+   "hash": "sha256-0cb3a18bdf93476d054e06c7b512356c230675ce799324d7c98e6feb5041464f",
    "readings": [
     {
      "debuts": [],
      "featured_attacks": [],
-     "special_rules": [],
+     "special_rules": [
+      {
+       "heading": "Featured Pokémon",
+       "quote": "Chingling will hatch much more frequently from 2 km Eggs during the event."
+      }
+     ],
      "season_groups": []
     },
     {
      "debuts": [],
      "featured_attacks": [],
-     "special_rules": [],
+     "special_rules": [
+      {
+       "heading": "Featured Pokémon",
+       "quote": "Chingling will hatch much more frequently from 2 km Eggs during the event."
+      }
+     ],
      "season_groups": []
     }
    ],
-   "seen": {},
-   "open": []
+   "seen": {
+    "events:0c1f7b6c.rule.a860be:ca816ad8ef33": {
+     "item": {
+      "id": "events:0c1f7b6c.rule.a860be:ca816ad8ef33",
+      "kind": "auto-read",
+      "held": false,
+      "origin": {
+       "id": "page:chingling-hatch-day-2026",
+       "title": "Chingling Hatch Day",
+       "note": "The event's own page, read by two models"
+      },
+      "field": "Special rule · Featured Pokémon",
+      "order": 5,
+      "answerFormat": "text",
+      "answerHint": "The sentence that states the rule",
+      "readings": [
+       {
+        "who": "Both models",
+        "value": "Chingling will hatch much more frequently from 2 km Eggs during the event.",
+        "quote": "Chingling will hatch much more frequently from 2 km Eggs during the event.",
+        "url": "https://leekduck.com/events/chingling-hatch-day-2026/"
+       }
+      ],
+      "value": "Chingling will hatch much more frequently from 2 km Eggs during the event."
+     },
+     "meta": {
+      "source": "events:0c1f7b6c.rule.a860be:ca816ad8ef33",
+      "value": "Chingling will hatch much more frequently from 2 km Eggs during the event.",
+      "ja": null
+     }
+    }
+   },
+   "open": [
+    "events:0c1f7b6c.rule.a860be:ca816ad8ef33"
+   ]
   },
   "winter-holiday-2026": {
    "readers": [
@@ -5348,111 +5322,6 @@
   }
  },
  "parsed": {
-  "shadow-tornadus-incarnate-forme-in-shadow-raids-november-16-2026": {
-   "description": [
-    {
-     "kind": "text",
-     "text": "Shadow Tornadus (Incarnate Forme) will appear in five-star Shadow Raids every weekend from November 16, 2026 to December 1, 2026."
-    }
-   ],
-   "research": [],
-   "pokemon": [],
-   "shiny": {
-    "notes": [],
-    "pokemon": []
-   },
-   "bonuses": []
-  },
-  "deoxys-normal-defense-attack-speed-formes-in-5-star-raid-battles-november-2026": {
-   "description": [
-    {
-     "kind": "text",
-     "text": "Deoxys (Normal), Deoxys (Defense), Deoxys (Attack), and Deoxys (Speed) will be in five-star raid battles from November 25, 2026 to December 1, 2026."
-    },
-    {
-     "kind": "text",
-     "text": "Raid bosses change at 6:00 a.m. local time."
-    },
-    {
-     "kind": "heading",
-     "text": "Raid Hours"
-    },
-    {
-     "kind": "text",
-     "text": "There will also be a Raid Hour featuring Deoxys (Normal, Defense, Attack, and Speed Formes) from 6:00 p.m. to 7:00 p.m. local time on November 25."
-    }
-   ],
-   "research": [],
-   "pokemon": [],
-   "shiny": {
-    "notes": [
-     "If you’re lucky, you may encounter Shiny forms of these Pokémon.",
-     "Deoxys (Normal), Deoxys (Defense), Deoxys (Attack), Deoxys (Speed)"
-    ],
-    "pokemon": [
-     {
-      "name": "Deoxys (Normal)",
-      "written": "Deoxys (Normal)",
-      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_386_11_shiny.png",
-      "shiny": false
-     },
-     {
-      "name": "Deoxys (Defense)",
-      "written": "Deoxys (Defense)",
-      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_386_13_shiny.png",
-      "shiny": false
-     },
-     {
-      "name": "Deoxys (Attack)",
-      "written": "Deoxys (Attack)",
-      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_386_12_shiny.png",
-      "shiny": false
-     },
-     {
-      "name": "Deoxys (Speed)",
-      "written": "Deoxys (Speed)",
-      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_386_14_shiny.png",
-      "shiny": false
-     }
-    ]
-   },
-   "bonuses": []
-  },
-  "mega-metagross-in-mega-raids-november-2026": {
-   "description": [
-    {
-     "kind": "text",
-     "text": "Mega Metagross will be in Mega Raids from November 25, 2026 at 6 am to December 1, 2026 at 10 pm local time."
-    },
-    {
-     "kind": "text",
-     "text": "Raid bosses change at 6:00 a.m. local time."
-    }
-   ],
-   "research": [],
-   "pokemon": [],
-   "shiny": {
-    "notes": [
-     "If you’re lucky, you may encounter Shiny Metagross.",
-     "Metagross, Mega Metagross"
-    ],
-    "pokemon": [
-     {
-      "name": "Metagross",
-      "written": "Metagross",
-      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_376_00_shiny.png",
-      "shiny": false
-     },
-     {
-      "name": "Mega Metagross",
-      "written": "Mega Metagross",
-      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm376.fMEGA.s.icon.png",
-      "shiny": false
-     }
-    ]
-   },
-   "bonuses": []
-  },
   "raidhour20261202": {
    "description": [
     {
@@ -7095,20 +6964,58 @@
    },
    "bonuses": []
   },
-  "hatch-day-december-2026": {
+  "chingling-hatch-day-2026": {
    "description": [
     {
      "kind": "text",
-     "text": "The Hatch Day event will take place on December 26, 2026 from 11 am to 5 pm. Stay tuned for more details."
+     "text": "Chingling Hatch Day features more Chingling hatching from 2 km Eggs and an increased chance of hatching Shiny Chingling!"
+    },
+    {
+     "kind": "text",
+     "text": "The Chingling Hatch Day event will take place on December 26, 2026 from 11 am to 5 pm local time."
     }
    ],
    "research": [],
    "pokemon": [],
    "shiny": {
-    "notes": [],
-    "pokemon": []
+    "notes": [
+     "Shiny Chingling has an increased hatch chance during the event. Its evolution is shown below as well.",
+     "Chingling, Chimecho"
+    ],
+    "pokemon": [
+     {
+      "name": "Chingling",
+      "written": "Chingling",
+      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_433_00_shiny.png",
+      "shiny": false
+     },
+     {
+      "name": "Chimecho",
+      "written": "Chimecho",
+      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_358_00_shiny.png",
+      "shiny": false
+     }
+    ]
    },
-   "bonuses": []
+   "bonuses": [
+    {
+     "title": null,
+     "description": null,
+     "items": [
+      "2× Candy from hatching Eggs*",
+      "1/2 Egg Hatch Distance*",
+      "Increased chance of hatching Shiny Chingling",
+      "Increased chance of receiving 2 km Eggs from spinning PokéStops"
+     ]
+    },
+    {
+     "title": "Ticketed Bonus",
+     "description": null,
+     "items": [
+      "1/4 Egg Hatch Distance*"
+     ]
+    }
+   ]
   },
   "winter-holiday-2026": {
    "description": [

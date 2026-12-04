@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "built": "2026-12-04T12:57:42Z",
+ "built": "2026-12-04T18:31:02Z",
  "sections": {
   "catalog": {
    "file": "catalog.json",
@@ -46,8 +46,8 @@
   },
   "events": {
    "file": "events.json",
-   "hash": "sha256-41ec971f885bb6b1761c61e9720a31a4512afcc36b55b76fd5b4b3d4b1d6e3cc",
-   "count": 73,
+   "hash": "sha256-c7aaaaa213ec3e586c24d97fcca8fcde23371543c2b25820e804e7c1a9d048dc",
+   "count": 70,
    "lastGood": "2026-12-04",
    "stale": false
   },

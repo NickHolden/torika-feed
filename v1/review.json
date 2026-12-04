@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "built": "2026-12-04T12:57:42Z",
+ "built": "2026-12-04T18:31:02Z",
  "items": [
   {
    "id": "catalog:label:background.lc-pokelid-gunma:dbe6f116e0eb",
@@ -296,6 +296,31 @@
    "value": "Your choice will determine your Timed Research tasks and bonuses throughout the week. Specific bonuses have not yet been announced.",
    "section": "events",
    "firstSeen": "2026-11-25"
+  },
+  {
+   "id": "events:0c1f7b6c.rule.a860be:ca816ad8ef33",
+   "kind": "auto-read",
+   "held": false,
+   "origin": {
+    "id": "page:chingling-hatch-day-2026",
+    "title": "Chingling Hatch Day",
+    "note": "The event's own page, read by two models"
+   },
+   "field": "Special rule · Featured Pokémon",
+   "order": 5,
+   "answerFormat": "text",
+   "answerHint": "The sentence that states the rule",
+   "readings": [
+    {
+     "who": "Both models",
+     "value": "Chingling will hatch much more frequently from 2 km Eggs during the event.",
+     "quote": "Chingling will hatch much more frequently from 2 km Eggs during the event.",
+     "url": "https://leekduck.com/events/chingling-hatch-day-2026/"
+    }
+   ],
+   "value": "Chingling will hatch much more frequently from 2 km Eggs during the event.",
+   "section": "events",
+   "firstSeen": "2026-12-04"
   },
   {
    "id": "events:253206fc.rule.1e2a41:ac9c8868a0c7",
