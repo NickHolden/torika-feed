@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "built": "2026-12-03T12:08:08Z",
+ "built": "2026-12-04T12:55:58Z",
  "decisions": [
   {
    "itemId": "catalog:add:background.lc-pokelid-gunma:4eed99243bbe",
@@ -43,6 +43,18 @@
    "action": "approve",
    "value": null,
    "decidedAt": "2026-11-14T10:06:36.737Z"
+  },
+  {
+   "itemId": "events:979624b9.debut.pokemon:d445bb1bc6d2",
+   "action": "use-right",
+   "value": null,
+   "decidedAt": "2026-12-04T12:55:32.869Z"
+  },
+  {
+   "itemId": "events:ef532740.debut.pokemon:d445bb1bc6d2",
+   "action": "use-right",
+   "value": null,
+   "decidedAt": "2026-12-04T12:55:38.865Z"
   }
  ]
 }

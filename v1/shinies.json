@@ -10513,6 +10513,14 @@
    }
   },
   {
+   "slug": "comfey",
+   "name": "Comfey",
+   "released": {
+    "time": "2026-02-19T00:00:00",
+    "kind": "local"
+   }
+  },
+  {
    "slug": "oranguru",
    "name": "Oranguru",
    "released": {
@@ -10565,6 +10573,22 @@
    "name": "Pyukumuku",
    "released": {
     "time": "2026-12-01T00:00:00",
+    "kind": "local"
+   }
+  },
+  {
+   "slug": "type-null",
+   "name": "Type: Null",
+   "released": {
+    "time": "2026-02-19T00:00:00",
+    "kind": "local"
+   }
+  },
+  {
+   "slug": "silvally",
+   "name": "Silvally",
+   "released": {
+    "time": "2026-02-19T00:00:00",
     "kind": "local"
    }
   },
@@ -10769,6 +10793,22 @@
    }
   },
   {
+   "slug": "poipole",
+   "name": "Poipole",
+   "released": {
+    "time": "2026-02-19T00:00:00",
+    "kind": "local"
+   }
+  },
+  {
+   "slug": "naganadel",
+   "name": "Naganadel",
+   "released": {
+    "time": "2026-02-19T00:00:00",
+    "kind": "local"
+   }
+  },
+  {
    "slug": "stakataka",
    "name": "Stakataka",
    "released": {
@@ -10885,6 +10925,14 @@
    "name": "Inteleon",
    "released": {
     "time": "2026-07-04T00:00:00",
+    "kind": "local"
+   }
+  },
+  {
+   "slug": "inteleon-gigantamax",
+   "name": "Gigantamax Inteleon",
+   "released": {
+    "time": "2026-12-05T00:00:00",
     "kind": "local"
    }
   },

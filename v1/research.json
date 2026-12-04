@@ -9,6 +9,41 @@
    },
    "tasks": [
     {
+     "text": "Catch 10 Grass-type Pokémon",
+     "rewards": [
+      {
+       "type": "encounter",
+       "shiny": true,
+       "cp": {
+        "min": 909,
+        "max": 959
+       },
+       "slug": "tangela",
+       "name": "Tangela"
+      },
+      {
+       "type": "encounter",
+       "shiny": true,
+       "cp": {
+        "min": 316,
+        "max": 347
+       },
+       "slug": "shroomish",
+       "name": "Shroomish"
+      },
+      {
+       "type": "encounter",
+       "shiny": true,
+       "cp": {
+        "min": 178,
+        "max": 201
+       },
+       "slug": "bounsweet",
+       "name": "Bounsweet"
+      }
+     ]
+    },
+    {
      "text": "Catch 10 Water-type Pokémon",
      "rewards": [
       {

@@ -1857,6 +1857,48 @@
    "end": null
   },
   {
+   "slug": "tangela",
+   "name": "Tangela",
+   "kind": "research",
+   "level": 15,
+   "boostedLevel": null,
+   "floor": 10,
+   "boostedFloor": null,
+   "start": null,
+   "end": {
+    "time": "2026-12-07T20:00:00",
+    "kind": "local"
+   }
+  },
+  {
+   "slug": "shroomish",
+   "name": "Shroomish",
+   "kind": "research",
+   "level": 15,
+   "boostedLevel": null,
+   "floor": 10,
+   "boostedFloor": null,
+   "start": null,
+   "end": {
+    "time": "2026-12-07T20:00:00",
+    "kind": "local"
+   }
+  },
+  {
+   "slug": "bounsweet",
+   "name": "Bounsweet",
+   "kind": "research",
+   "level": 15,
+   "boostedLevel": null,
+   "floor": 10,
+   "boostedFloor": null,
+   "start": null,
+   "end": {
+    "time": "2026-12-07T20:00:00",
+    "kind": "local"
+   }
+  },
+  {
    "slug": "psyduck",
    "name": "Psyduck",
    "kind": "research",

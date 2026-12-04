@@ -9,936 +9,6 @@
   }
  },
  "pages": {
-  "twilight-wishes-2026": {
-   "readers": [
-    "Claude",
-    "GPT"
-   ],
-   "hash": "sha256-d816103cbed303bb87d93ce4774389d0216348831083a050e82e698e06d5f448",
-   "readings": [
-    {
-     "debuts": [],
-     "featured_attacks": [],
-     "special_rules": [
-      {
-       "heading": "Explore with Decor",
-       "quote": "Stars will light up the in-game skies during Twilight Wishes, with colorful decor to enjoy as you explore."
-      }
-     ],
-     "season_groups": []
-    },
-    {
-     "debuts": [],
-     "featured_attacks": [],
-     "special_rules": [
-      {
-       "heading": "Featured Pokémon",
-       "quote": "Espeon wearing a sun scarf, Umbreon wearing a moon scarf, and Rockruff are featured during Twilight Wishes. All three can be Shiny if you’re lucky!"
-      },
-      {
-       "heading": "Explore with Decor",
-       "quote": "Stars will light up the in-game skies during Twilight Wishes, with colorful decor to enjoy as you explore."
-      }
-     ],
-     "season_groups": []
-    }
-   ],
-   "seen": {
-    "events:b915f7e1.rule.a860be:cd734c48f518": {
-     "item": {
-      "id": "events:b915f7e1.rule.a860be:cd734c48f518",
-      "kind": "model-disagreement",
-      "held": true,
-      "origin": {
-       "id": "page:twilight-wishes-2026",
-       "title": "Twilight Wishes",
-       "note": "The event's own page, read by two models"
-      },
-      "field": "Special rule · Featured Pokémon",
-      "order": 5,
-      "answerFormat": "text",
-      "answerHint": "The sentence that states the rule",
-      "readings": [
-       {
-        "who": "Claude",
-        "value": "Not read",
-        "url": "https://leekduck.com/events/twilight-wishes-2026/"
-       },
-       {
-        "who": "GPT",
-        "value": "Espeon wearing a sun scarf, Umbreon wearing a moon scarf, and Rockruff are featured during Twilight Wishes. All three can be Shiny if you’re lucky!",
-        "quote": "Espeon wearing a sun scarf, Umbreon wearing a moon scarf, and Rockruff are featured during Twilight Wishes. All three can be Shiny if you’re lucky!",
-        "url": "https://leekduck.com/events/twilight-wishes-2026/"
-       }
-      ]
-     },
-     "meta": {
-      "source": "events:b915f7e1.rule.a860be:cd734c48f518",
-      "left": {
-       "quote": null,
-       "ja": null
-      },
-      "right": {
-       "value": "Espeon wearing a sun scarf, Umbreon wearing a moon scarf, and Rockruff are featured during Twilight Wishes. All three can be Shiny if you’re lucky!",
-       "quote": "Espeon wearing a sun scarf, Umbreon wearing a moon scarf, and Rockruff are featured during Twilight Wishes. All three can be Shiny if you’re lucky!",
-       "ja": null
-      }
-     }
-    },
-    "events:b915f7e1.rule.e87801:fca464bdcabe": {
-     "item": {
-      "id": "events:b915f7e1.rule.e87801:fca464bdcabe",
-      "kind": "auto-read",
-      "held": false,
-      "origin": {
-       "id": "page:twilight-wishes-2026",
-       "title": "Twilight Wishes",
-       "note": "The event's own page, read by two models"
-      },
-      "field": "Special rule · Explore with Decor",
-      "order": 6,
-      "answerFormat": "text",
-      "answerHint": "The sentence that states the rule",
-      "readings": [
-       {
-        "who": "Both models",
-        "value": "Stars will light up the in-game skies during Twilight Wishes, with colorful decor to enjoy as you explore.",
-        "quote": "Stars will light up the in-game skies during Twilight Wishes, with colorful decor to enjoy as you explore.",
-        "url": "https://leekduck.com/events/twilight-wishes-2026/"
-       }
-      ],
-      "value": "Stars will light up the in-game skies during Twilight Wishes, with colorful decor to enjoy as you explore."
-     },
-     "meta": {
-      "source": "events:b915f7e1.rule.e87801:fca464bdcabe",
-      "value": "Stars will light up the in-game skies during Twilight Wishes, with colorful decor to enjoy as you explore.",
-      "ja": null
-     }
-    }
-   },
-   "open": [
-    "events:b915f7e1.rule.a860be:cd734c48f518",
-    "events:b915f7e1.rule.e87801:fca464bdcabe"
-   ]
-  },
-  "max-mondays-2026-11-30": {
-   "readers": [
-    "Claude",
-    "GPT"
-   ],
-   "hash": "sha256-2a8cb67f271fd314e9829ee61a60f3c8d3582ddf0bb2837878a4803c7940deda",
-   "readings": [
-    {
-     "debuts": [],
-     "featured_attacks": [],
-     "special_rules": [],
-     "season_groups": []
-    },
-    {
-     "debuts": [],
-     "featured_attacks": [],
-     "special_rules": [],
-     "season_groups": []
-    }
-   ],
-   "seen": {},
-   "open": []
-  },
-  "season-24-twilight-trails": {
-   "readers": [
-    "Claude",
-    "GPT"
-   ],
-   "hash": "sha256-adcc5aed43bd85c2eb373291d5350e3d6ce990cb2125bebf3f1118b7f78ebc03",
-   "readings": [
-    {
-     "debuts": [
-      {
-       "kind": "pokemon",
-       "pokemon": [
-        "Maschiff",
-        "Mabosstiff"
-       ],
-       "quote": "Be on the lookout for Maschiff, Mabosstiff, and more!"
-      },
-      {
-       "kind": "mega",
-       "pokemon": [
-        "Staraptor",
-        "Chandelure"
-       ],
-       "quote": "Where Pokémon GO Fest 2026: Mega Finale ends, a new trail begins! Gather ‘round for the Mega Evolution debuts of Staraptor, Chandelure, and more during Twilight Trails."
-      },
-      {
-       "kind": "dynamax",
-       "pokemon": [
-        "Rhyhorn",
-        "Sneasel",
-        "Sizzlipede"
-       ],
-       "quote": "Dynamax Rhyhorn, Dynamax Sneasel, Dynamax Sizzlipede, and more will make their way into Max Battles throughout the Season. Keep an eye out for new Dynamax Pokémon at Power Spots!"
-      }
-     ],
-     "featured_attacks": [],
-     "special_rules": [
-      {
-       "heading": "Daily Discoveries",
-       "quote": "Throughout Twilight Trails, different days of the week will include a Daily Discovery experience. These will be active between 12:00 a.m. and 11:59 p.m. local time unless otherwise stated. Daily Discoveries may change as Scopely Explore experiments with how to make the best experience."
-      },
-      {
-       "heading": "Community Days",
-       "quote": "Mark your calendar! Twilight Trails will have Community Day events on the following dates."
-      },
-      {
-       "heading": "GO Pass",
-       "quote": "GO Pass, a limited-time progression track, will be available during Twilight Trails! Complete Pass Tasks to earn GO Points to increase your rank and earn rewards."
-      },
-      {
-       "heading": "Research Breakthrough",
-       "quote": "Complete Field Research to unlock Research Breakthrough encounters with one of a variety of Season-themed Pokémon. Find out where your trail leads you each week!"
-      }
-     ],
-     "season_groups": [
-      {
-       "heading": "In 2 km Eggs",
-       "pokemon": [
-        "Elekid",
-        "Magby",
-        "Azurill"
-       ]
-      },
-      {
-       "heading": "In 5 km Eggs",
-       "pokemon": [
-        "Mime Jr.",
-        "Munchlax",
-        "Larvesta",
-        "Sizzlipede",
-        "Snom",
-        "Indeedee (Male)",
-        "Indeedee (Female)",
-        "Fidough",
-        "Maschiff"
-       ]
-      },
-      {
-       "heading": "In 5 km Eggs from Adventure Sync Rewards",
-       "pokemon": [
-        "Tyrogue",
-        "Sableye",
-        "Budew"
-       ]
-      },
-      {
-       "heading": "In 7 km Eggs",
-       "pokemon": [
-        "Galarian Meowth",
-        "Galarian Zigzagoon",
-        "Galarian Stunfisk"
-       ]
-      },
-      {
-       "heading": "In 7 km Eggs From Route Rewards",
-       "pokemon": [
-        "Galarian Slowpoke",
-        "Hisuian Sneasel",
-        "Galarian Corsola"
-       ]
-      },
-      {
-       "heading": "In 10 km Eggs",
-       "pokemon": [
-        "Dratini",
-        "Honedge",
-        "Impidimp"
-       ]
-      },
-      {
-       "heading": "In 10 km Eggs from Adventure Sync Rewards",
-       "pokemon": [
-        "Bagon",
-        "Druddigon",
-        "Drampa"
-       ]
-      }
-     ]
-    },
-    {
-     "debuts": [
-      {
-       "kind": "pokemon",
-       "pokemon": [
-        "Maschiff",
-        "Mabosstiff"
-       ],
-       "quote": "Be on the lookout for Maschiff, Mabosstiff, and more!"
-      },
-      {
-       "kind": "mega",
-       "pokemon": [
-        "Staraptor",
-        "Chandelure"
-       ],
-       "quote": "Where Pokémon GO Fest 2026: Mega Finale ends, a new trail begins! Gather ‘round for the Mega Evolution debuts of Staraptor, Chandelure, and more during Twilight Trails."
-      },
-      {
-       "kind": "dynamax",
-       "pokemon": [
-        "Rhyhorn",
-        "Sneasel",
-        "Sizzlipede",
-        "Uxie",
-        "Mesprit",
-        "Azelf"
-       ],
-       "quote": "Dynamax Rhyhorn, Dynamax Sneasel, Dynamax Sizzlipede, and more will make their way into Max Battles throughout the Season. Keep an eye out for new Dynamax Pokémon at Power Spots!"
-      }
-     ],
-     "featured_attacks": [],
-     "special_rules": [
-      {
-       "heading": "Daily Discoveries",
-       "quote": "Throughout Twilight Trails, different days of the week will include a Daily Discovery experience. These will be active between 12:00 a.m. and 11:59 p.m. local time unless otherwise stated. Daily Discoveries may change as Scopely Explore experiments with how to make the best experience."
-      },
-      {
-       "heading": "Community Days",
-       "quote": "Mark your calendar! Twilight Trails will have Community Day events on the following dates."
-      },
-      {
-       "heading": "GO Pass",
-       "quote": "GO Pass, a limited-time progression track, will be available during Twilight Trails! Complete Pass Tasks to earn GO Points to increase your rank and earn rewards."
-      },
-      {
-       "heading": "Research Breakthrough",
-       "quote": "Complete Field Research to unlock Research Breakthrough encounters with one of a variety of Season-themed Pokémon. Find out where your trail leads you each week!"
-      }
-     ],
-     "season_groups": [
-      {
-       "heading": "In 2 km Eggs",
-       "pokemon": [
-        "Elekid",
-        "Magby",
-        "Azurill"
-       ]
-      },
-      {
-       "heading": "In 5 km Eggs",
-       "pokemon": [
-        "Mime Jr.",
-        "Munchlax",
-        "Larvesta",
-        "Sizzlipede",
-        "Snom",
-        "Indeedee (Male)",
-        "Indeedee (Female)",
-        "Fidough",
-        "Maschiff"
-       ]
-      },
-      {
-       "heading": "In 5 km Eggs from Adventure Sync Rewards",
-       "pokemon": [
-        "Tyrogue",
-        "Sableye",
-        "Budew"
-       ]
-      },
-      {
-       "heading": "In 7 km Eggs",
-       "pokemon": [
-        "Galarian Meowth",
-        "Galarian Zigzagoon",
-        "Galarian Stunfisk"
-       ]
-      },
-      {
-       "heading": "In 7 km Eggs From Route Rewards",
-       "pokemon": [
-        "Galarian Slowpoke",
-        "Hisuian Sneasel",
-        "Galarian Corsola"
-       ]
-      },
-      {
-       "heading": "In 10 km Eggs",
-       "pokemon": [
-        "Dratini",
-        "Honedge",
-        "Impidimp"
-       ]
-      },
-      {
-       "heading": "In 10 km Eggs from Adventure Sync Rewards",
-       "pokemon": [
-        "Bagon",
-        "Druddigon",
-        "Drampa"
-       ]
-      }
-     ]
-    }
-   ],
-   "seen": {
-    "events:14462135.debut.pokemon:05a3bd297d0a": {
-     "item": {
-      "id": "events:14462135.debut.pokemon:05a3bd297d0a",
-      "kind": "auto-read",
-      "held": false,
-      "origin": {
-       "id": "page:season-24-twilight-trails",
-       "title": "Twilight Trails",
-       "note": "The event's own page, read by two models"
-      },
-      "field": "Pokémon debuts",
-      "order": 1,
-      "answerFormat": "names",
-      "answerHint": "Names, separated by ;",
-      "readings": [
-       {
-        "who": "Both models",
-        "value": "Maschiff; Mabosstiff",
-        "quote": "Be on the lookout for Maschiff, Mabosstiff, and more!",
-        "url": "https://leekduck.com/events/season-24-twilight-trails/"
-       }
-      ],
-      "value": "Maschiff; Mabosstiff"
-     },
-     "meta": {
-      "source": "events:14462135.debut.pokemon:05a3bd297d0a",
-      "value": [
-       "Maschiff",
-       "Mabosstiff"
-      ],
-      "ja": null
-     }
-    },
-    "events:14462135.debut.mega:a59ea5fff9f0": {
-     "item": {
-      "id": "events:14462135.debut.mega:a59ea5fff9f0",
-      "kind": "auto-read",
-      "held": false,
-      "origin": {
-       "id": "page:season-24-twilight-trails",
-       "title": "Twilight Trails",
-       "note": "The event's own page, read by two models"
-      },
-      "field": "Mega debuts",
-      "order": 2,
-      "answerFormat": "names",
-      "answerHint": "Names, separated by ;",
-      "readings": [
-       {
-        "who": "Both models",
-        "value": "Staraptor; Chandelure",
-        "quote": "Where Pokémon GO Fest 2026: Mega Finale ends, a new trail begins! Gather ‘round for the Mega Evolution debuts of Staraptor, Chandelure, and more during Twilight Trails.",
-        "url": "https://leekduck.com/events/season-24-twilight-trails/"
-       }
-      ],
-      "value": "Staraptor; Chandelure"
-     },
-     "meta": {
-      "source": "events:14462135.debut.mega:a59ea5fff9f0",
-      "value": [
-       "Staraptor",
-       "Chandelure"
-      ],
-      "ja": null
-     }
-    },
-    "events:14462135.debut.dynamax:c7f8af117783": {
-     "item": {
-      "id": "events:14462135.debut.dynamax:c7f8af117783",
-      "kind": "model-disagreement",
-      "held": true,
-      "origin": {
-       "id": "page:season-24-twilight-trails",
-       "title": "Twilight Trails",
-       "note": "The event's own page, read by two models"
-      },
-      "field": "Dynamax debuts",
-      "order": 3,
-      "answerFormat": "names",
-      "answerHint": "Names, separated by ;",
-      "readings": [
-       {
-        "who": "Claude",
-        "value": "Rhyhorn; Sneasel; Sizzlipede",
-        "quote": "Dynamax Rhyhorn, Dynamax Sneasel, Dynamax Sizzlipede, and more will make their way into Max Battles throughout the Season. Keep an eye out for new Dynamax Pokémon at Power Spots!",
-        "url": "https://leekduck.com/events/season-24-twilight-trails/"
-       },
-       {
-        "who": "GPT",
-        "value": "Rhyhorn; Sneasel; Sizzlipede; Uxie; Mesprit; Azelf",
-        "quote": "Dynamax Rhyhorn, Dynamax Sneasel, Dynamax Sizzlipede, and more will make their way into Max Battles throughout the Season. Keep an eye out for new Dynamax Pokémon at Power Spots!",
-        "url": "https://leekduck.com/events/season-24-twilight-trails/"
-       }
-      ]
-     },
-     "meta": {
-      "source": "events:14462135.debut.dynamax:c7f8af117783",
-      "left": {
-       "value": [
-        "Rhyhorn",
-        "Sneasel",
-        "Sizzlipede"
-       ],
-       "ja": null,
-       "quote": "Dynamax Rhyhorn, Dynamax Sneasel, Dynamax Sizzlipede, and more will make their way into Max Battles throughout the Season. Keep an eye out for new Dynamax Pokémon at Power Spots!"
-      },
-      "right": {
-       "value": [
-        "Rhyhorn",
-        "Sneasel",
-        "Sizzlipede",
-        "Uxie",
-        "Mesprit",
-        "Azelf"
-       ],
-       "ja": null,
-       "quote": "Dynamax Rhyhorn, Dynamax Sneasel, Dynamax Sizzlipede, and more will make their way into Max Battles throughout the Season. Keep an eye out for new Dynamax Pokémon at Power Spots!"
-      }
-     }
-    },
-    "events:14462135.rule.2d9226:a47b48f2e628": {
-     "item": {
-      "id": "events:14462135.rule.2d9226:a47b48f2e628",
-      "kind": "auto-read",
-      "held": false,
-      "origin": {
-       "id": "page:season-24-twilight-trails",
-       "title": "Twilight Trails",
-       "note": "The event's own page, read by two models"
-      },
-      "field": "Special rule · Community Days",
-      "order": 5,
-      "answerFormat": "text",
-      "answerHint": "The sentence that states the rule",
-      "readings": [
-       {
-        "who": "Both models",
-        "value": "Mark your calendar! Twilight Trails will have Community Day events on the following dates.",
-        "quote": "Mark your calendar! Twilight Trails will have Community Day events on the following dates.",
-        "url": "https://leekduck.com/events/season-24-twilight-trails/"
-       }
-      ],
-      "value": "Mark your calendar! Twilight Trails will have Community Day events on the following dates."
-     },
-     "meta": {
-      "source": "events:14462135.rule.2d9226:a47b48f2e628",
-      "value": "Mark your calendar! Twilight Trails will have Community Day events on the following dates.",
-      "ja": null
-     }
-    },
-    "events:14462135.rule.f3346c:0a7ce4bf4ff9": {
-     "item": {
-      "id": "events:14462135.rule.f3346c:0a7ce4bf4ff9",
-      "kind": "auto-read",
-      "held": false,
-      "origin": {
-       "id": "page:season-24-twilight-trails",
-       "title": "Twilight Trails",
-       "note": "The event's own page, read by two models"
-      },
-      "field": "Special rule · GO Pass",
-      "order": 6,
-      "answerFormat": "text",
-      "answerHint": "The sentence that states the rule",
-      "readings": [
-       {
-        "who": "Both models",
-        "value": "GO Pass, a limited-time progression track, will be available during Twilight Trails! Complete Pass Tasks to earn GO Points to increase your rank and earn rewards.",
-        "quote": "GO Pass, a limited-time progression track, will be available during Twilight Trails! Complete Pass Tasks to earn GO Points to increase your rank and earn rewards.",
-        "url": "https://leekduck.com/events/season-24-twilight-trails/"
-       }
-      ],
-      "value": "GO Pass, a limited-time progression track, will be available during Twilight Trails! Complete Pass Tasks to earn GO Points to increase your rank and earn rewards."
-     },
-     "meta": {
-      "source": "events:14462135.rule.f3346c:0a7ce4bf4ff9",
-      "value": "GO Pass, a limited-time progression track, will be available during Twilight Trails! Complete Pass Tasks to earn GO Points to increase your rank and earn rewards.",
-      "ja": null
-     }
-    },
-    "events:14462135.rule.4b1eb9:18efd071afce": {
-     "item": {
-      "id": "events:14462135.rule.4b1eb9:18efd071afce",
-      "kind": "auto-read",
-      "held": false,
-      "origin": {
-       "id": "page:season-24-twilight-trails",
-       "title": "Twilight Trails",
-       "note": "The event's own page, read by two models"
-      },
-      "field": "Special rule · Research Breakthrough",
-      "order": 7,
-      "answerFormat": "text",
-      "answerHint": "The sentence that states the rule",
-      "readings": [
-       {
-        "who": "Both models",
-        "value": "Complete Field Research to unlock Research Breakthrough encounters with one of a variety of Season-themed Pokémon. Find out where your trail leads you each week!",
-        "quote": "Complete Field Research to unlock Research Breakthrough encounters with one of a variety of Season-themed Pokémon. Find out where your trail leads you each week!",
-        "url": "https://leekduck.com/events/season-24-twilight-trails/"
-       }
-      ],
-      "value": "Complete Field Research to unlock Research Breakthrough encounters with one of a variety of Season-themed Pokémon. Find out where your trail leads you each week!"
-     },
-     "meta": {
-      "source": "events:14462135.rule.4b1eb9:18efd071afce",
-      "value": "Complete Field Research to unlock Research Breakthrough encounters with one of a variety of Season-themed Pokémon. Find out where your trail leads you each week!",
-      "ja": null
-     }
-    }
-   },
-   "open": [
-    "events:14462135.debut.pokemon:05a3bd297d0a",
-    "events:14462135.debut.mega:a59ea5fff9f0",
-    "events:14462135.debut.dynamax:c7f8af117783",
-    "events:14462135.rule.2d9226:a47b48f2e628",
-    "events:14462135.rule.f3346c:0a7ce4bf4ff9",
-    "events:14462135.rule.4b1eb9:18efd071afce"
-   ]
-  },
-  "go-pass-november-2026": {
-   "readers": [
-    "Claude",
-    "GPT"
-   ],
-   "hash": "sha256-b423a7c2fdc567ef5fd7105d54ffe148eef516bda2f66ba48e5d0dc3e6600852",
-   "readings": [
-    {
-     "debuts": [],
-     "featured_attacks": [],
-     "special_rules": [
-      {
-       "heading": "GO Pass and GO Pass Deluxe",
-       "quote": "Trainers will automatically receive GO Pass: November on Tuesday, November 3, at 10:00 a.m. local time. You can collect GO Points and rank up to get additional rewards through Tuesday, December 1, at 10:00 a.m. local time."
-      },
-      {
-       "heading": "Featured Pokémon and Rewards",
-       "quote": "Complete Pass Tasks to rank up your GO Pass to earn the following rewards."
-      },
-      {
-       "heading": "Major Milestone Bonuses",
-       "quote": "Reach Major Milestones on your GO Pass to unlock the following bonuses."
-      },
-      {
-       "heading": "Tier 1 – Rank 1",
-       "quote": "One additional Candy for trading Pokémon"
-      },
-      {
-       "heading": "Tier 2 – Rank 25",
-       "quote": "Open up to 40 Gifts per day"
-      },
-      {
-       "heading": "Tier 3 – Rank 50",
-       "quote": "2× Daily Adventure Incense duration"
-      },
-      {
-       "heading": "Tier 4 – Rank 75",
-       "quote": "Increased XP and Stardust from hatching Eggs"
-      },
-      {
-       "heading": "Tier 2 – Rank 25",
-       "quote": "Open up to 50 Gifts per day"
-      }
-     ],
-     "season_groups": []
-    },
-    {
-     "debuts": [],
-     "featured_attacks": [],
-     "special_rules": [
-      {
-       "heading": "GO Pass and GO Pass Deluxe",
-       "quote": "Trainers will automatically receive GO Pass: November on Tuesday, November 3, at 10:00 a.m. local time. You can collect GO Points and rank up to get additional rewards through Tuesday, December 1, at 10:00 a.m. local time."
-      },
-      {
-       "heading": "Featured Pokémon and Rewards",
-       "quote": "Complete Pass Tasks to rank up your GO Pass to earn the following rewards."
-      },
-      {
-       "heading": "Major Milestone Bonuses",
-       "quote": "Reach Major Milestones on your GO Pass to unlock the following bonuses."
-      },
-      {
-       "heading": "Tier 1 – Rank 1",
-       "quote": "One additional Candy for trading Pokémon"
-      },
-      {
-       "heading": "Tier 2 – Rank 25",
-       "quote": "Open up to 40 Gifts per day"
-      },
-      {
-       "heading": "Tier 3 – Rank 50",
-       "quote": "2× Daily Adventure Incense duration"
-      },
-      {
-       "heading": "Tier 4 – Rank 75",
-       "quote": "Increased XP and Stardust from hatching Eggs"
-      },
-      {
-       "heading": "Tier 2 – Rank 25",
-       "quote": "Open up to 50 Gifts per day"
-      }
-     ],
-     "season_groups": []
-    }
-   ],
-   "seen": {
-    "events:68656bdd.rule.61ed1b:fb56b464b334": {
-     "item": {
-      "id": "events:68656bdd.rule.61ed1b:fb56b464b334",
-      "kind": "auto-read",
-      "held": false,
-      "origin": {
-       "id": "page:go-pass-november-2026",
-       "title": "GO Pass: November",
-       "note": "The event's own page, read by two models"
-      },
-      "field": "Special rule · GO Pass and GO Pass Deluxe",
-      "order": 5,
-      "answerFormat": "text",
-      "answerHint": "The sentence that states the rule",
-      "readings": [
-       {
-        "who": "Both models",
-        "value": "Trainers will automatically receive GO Pass: November on Tuesday, November 3, at 10:00 a.m. local time. You can collect GO Points and rank up to get additional rewards through Tuesday, December 1, at 10:00 a.m. local time.",
-        "quote": "Trainers will automatically receive GO Pass: November on Tuesday, November 3, at 10:00 a.m. local time. You can collect GO Points and rank up to get additional rewards through Tuesday, December 1, at 10:00 a.m. local time.",
-        "url": "https://leekduck.com/events/go-pass-november-2026/"
-       }
-      ],
-      "value": "Trainers will automatically receive GO Pass: November on Tuesday, November 3, at 10:00 a.m. local time. You can collect GO Points and rank up to get additional rewards through Tuesday, December 1, at 10:00 a.m. local time."
-     },
-     "meta": {
-      "source": "events:68656bdd.rule.61ed1b:fb56b464b334",
-      "value": "Trainers will automatically receive GO Pass: November on Tuesday, November 3, at 10:00 a.m. local time. You can collect GO Points and rank up to get additional rewards through Tuesday, December 1, at 10:00 a.m. local time.",
-      "ja": null
-     }
-    },
-    "events:68656bdd.rule.765f70:1fc7279740ba": {
-     "item": {
-      "id": "events:68656bdd.rule.765f70:1fc7279740ba",
-      "kind": "auto-read",
-      "held": false,
-      "origin": {
-       "id": "page:go-pass-november-2026",
-       "title": "GO Pass: November",
-       "note": "The event's own page, read by two models"
-      },
-      "field": "Special rule · Featured Pokémon and Rewards",
-      "order": 6,
-      "answerFormat": "text",
-      "answerHint": "The sentence that states the rule",
-      "readings": [
-       {
-        "who": "Both models",
-        "value": "Complete Pass Tasks to rank up your GO Pass to earn the following rewards.",
-        "quote": "Complete Pass Tasks to rank up your GO Pass to earn the following rewards.",
-        "url": "https://leekduck.com/events/go-pass-november-2026/"
-       }
-      ],
-      "value": "Complete Pass Tasks to rank up your GO Pass to earn the following rewards."
-     },
-     "meta": {
-      "source": "events:68656bdd.rule.765f70:1fc7279740ba",
-      "value": "Complete Pass Tasks to rank up your GO Pass to earn the following rewards.",
-      "ja": null
-     }
-    },
-    "events:68656bdd.rule.f88a26:05ad111a20be": {
-     "item": {
-      "id": "events:68656bdd.rule.f88a26:05ad111a20be",
-      "kind": "auto-read",
-      "held": false,
-      "origin": {
-       "id": "page:go-pass-november-2026",
-       "title": "GO Pass: November",
-       "note": "The event's own page, read by two models"
-      },
-      "field": "Special rule · Major Milestone Bonuses",
-      "order": 7,
-      "answerFormat": "text",
-      "answerHint": "The sentence that states the rule",
-      "readings": [
-       {
-        "who": "Both models",
-        "value": "Reach Major Milestones on your GO Pass to unlock the following bonuses.",
-        "quote": "Reach Major Milestones on your GO Pass to unlock the following bonuses.",
-        "url": "https://leekduck.com/events/go-pass-november-2026/"
-       }
-      ],
-      "value": "Reach Major Milestones on your GO Pass to unlock the following bonuses."
-     },
-     "meta": {
-      "source": "events:68656bdd.rule.f88a26:05ad111a20be",
-      "value": "Reach Major Milestones on your GO Pass to unlock the following bonuses.",
-      "ja": null
-     }
-    },
-    "events:68656bdd.rule.1e2a41:8b7d11b509de": {
-     "item": {
-      "id": "events:68656bdd.rule.1e2a41:8b7d11b509de",
-      "kind": "auto-read",
-      "held": false,
-      "origin": {
-       "id": "page:go-pass-november-2026",
-       "title": "GO Pass: November",
-       "note": "The event's own page, read by two models"
-      },
-      "field": "Special rule · Tier 1 – Rank 1",
-      "order": 8,
-      "answerFormat": "text",
-      "answerHint": "The sentence that states the rule",
-      "readings": [
-       {
-        "who": "Both models",
-        "value": "One additional Candy for trading Pokémon",
-        "quote": "One additional Candy for trading Pokémon",
-        "url": "https://leekduck.com/events/go-pass-november-2026/"
-       }
-      ],
-      "value": "One additional Candy for trading Pokémon"
-     },
-     "meta": {
-      "source": "events:68656bdd.rule.1e2a41:8b7d11b509de",
-      "value": "One additional Candy for trading Pokémon",
-      "ja": null
-     }
-    },
-    "events:68656bdd.rule.521712:457e05d36375": {
-     "item": {
-      "id": "events:68656bdd.rule.521712:457e05d36375",
-      "kind": "auto-read",
-      "held": false,
-      "origin": {
-       "id": "page:go-pass-november-2026",
-       "title": "GO Pass: November",
-       "note": "The event's own page, read by two models"
-      },
-      "field": "Special rule · Tier 2 – Rank 25",
-      "order": 9,
-      "answerFormat": "text",
-      "answerHint": "The sentence that states the rule",
-      "readings": [
-       {
-        "who": "Both models",
-        "value": "Open up to 40 Gifts per day",
-        "quote": "Open up to 40 Gifts per day",
-        "url": "https://leekduck.com/events/go-pass-november-2026/"
-       }
-      ],
-      "value": "Open up to 40 Gifts per day"
-     },
-     "meta": {
-      "source": "events:68656bdd.rule.521712:457e05d36375",
-      "value": "Open up to 40 Gifts per day",
-      "ja": null
-     }
-    },
-    "events:68656bdd.rule.af4d60:71b2c191c92c": {
-     "item": {
-      "id": "events:68656bdd.rule.af4d60:71b2c191c92c",
-      "kind": "auto-read",
-      "held": false,
-      "origin": {
-       "id": "page:go-pass-november-2026",
-       "title": "GO Pass: November",
-       "note": "The event's own page, read by two models"
-      },
-      "field": "Special rule · Tier 3 – Rank 50",
-      "order": 10,
-      "answerFormat": "text",
-      "answerHint": "The sentence that states the rule",
-      "readings": [
-       {
-        "who": "Both models",
-        "value": "2× Daily Adventure Incense duration",
-        "quote": "2× Daily Adventure Incense duration",
-        "url": "https://leekduck.com/events/go-pass-november-2026/"
-       }
-      ],
-      "value": "2× Daily Adventure Incense duration"
-     },
-     "meta": {
-      "source": "events:68656bdd.rule.af4d60:71b2c191c92c",
-      "value": "2× Daily Adventure Incense duration",
-      "ja": null
-     }
-    },
-    "events:68656bdd.rule.87f225:e3e35638e6ec": {
-     "item": {
-      "id": "events:68656bdd.rule.87f225:e3e35638e6ec",
-      "kind": "auto-read",
-      "held": false,
-      "origin": {
-       "id": "page:go-pass-november-2026",
-       "title": "GO Pass: November",
-       "note": "The event's own page, read by two models"
-      },
-      "field": "Special rule · Tier 4 – Rank 75",
-      "order": 11,
-      "answerFormat": "text",
-      "answerHint": "The sentence that states the rule",
-      "readings": [
-       {
-        "who": "Both models",
-        "value": "Increased XP and Stardust from hatching Eggs",
-        "quote": "Increased XP and Stardust from hatching Eggs",
-        "url": "https://leekduck.com/events/go-pass-november-2026/"
-       }
-      ],
-      "value": "Increased XP and Stardust from hatching Eggs"
-     },
-     "meta": {
-      "source": "events:68656bdd.rule.87f225:e3e35638e6ec",
-      "value": "Increased XP and Stardust from hatching Eggs",
-      "ja": null
-     }
-    },
-    "events:68656bdd.rule.bcb26f:c08a375ca7fd": {
-     "item": {
-      "id": "events:68656bdd.rule.bcb26f:c08a375ca7fd",
-      "kind": "auto-read",
-      "held": false,
-      "origin": {
-       "id": "page:go-pass-november-2026",
-       "title": "GO Pass: November",
-       "note": "The event's own page, read by two models"
-      },
-      "field": "Special rule · Tier 2 – Rank 25",
-      "order": 12,
-      "answerFormat": "text",
-      "answerHint": "The sentence that states the rule",
-      "readings": [
-       {
-        "who": "Both models",
-        "value": "Open up to 50 Gifts per day",
-        "quote": "Open up to 50 Gifts per day",
-        "url": "https://leekduck.com/events/go-pass-november-2026/"
-       }
-      ],
-      "value": "Open up to 50 Gifts per day"
-     },
-     "meta": {
-      "source": "events:68656bdd.rule.bcb26f:c08a375ca7fd",
-      "value": "Open up to 50 Gifts per day",
-      "ja": null
-     }
-    }
-   },
-   "open": [
-    "events:68656bdd.rule.61ed1b:fb56b464b334",
-    "events:68656bdd.rule.765f70:1fc7279740ba",
-    "events:68656bdd.rule.f88a26:05ad111a20be",
-    "events:68656bdd.rule.1e2a41:8b7d11b509de",
-    "events:68656bdd.rule.521712:457e05d36375",
-    "events:68656bdd.rule.af4d60:71b2c191c92c",
-    "events:68656bdd.rule.87f225:e3e35638e6ec",
-    "events:68656bdd.rule.bcb26f:c08a375ca7fd"
-   ]
-  },
   "shadow-tornadus-incarnate-forme-in-shadow-raids-november-16-2026": {
    "readers": [
     "Claude",
@@ -1164,7 +234,7 @@
     "Claude",
     "GPT"
    ],
-   "hash": "sha256-5ec222bf093829b4659d7b56fad102bbf18368da2d7601db68e5c981c4dea9ae",
+   "hash": "sha256-99d45d5df504b8f796d56a23666262f5bd8fa77adcbb58998d4b9cb069efc849",
    "readings": [
     {
      "debuts": [
@@ -2945,7 +2015,7 @@
     "Claude",
     "GPT"
    ],
-   "hash": "sha256-4460150cb17b8010d3d2136e3e3020e1dca88fd40b0278dd7962ee8f517d7b04",
+   "hash": "sha256-014b20b151de8d36801e62e198b2e39a3cc8bb4874d10f6efa25aa98b8d09bd4",
    "readings": [
     {
      "debuts": [],
@@ -4576,20 +3646,20 @@
     "events:ef532740.rule.4730b1:4d516b6bb5b9"
    ]
   },
-  "choose-your-path-daydream-destinations-2027-02-16": {
+  "ultra-night-pokemon-go-tour-alola-kaohsiung-2027": {
    "readers": [
     "Claude",
     "GPT"
    ],
-   "hash": "sha256-2f48ce4f40bc9a4832386ebbd007fcaee98ac0e7883c86c82d7015dc3f91f550",
+   "hash": "sha256-b716cb59ce5e55287a0ec9d330c55d28714de4a73e99e248d2784c59c4142c60",
    "readings": [
     {
      "debuts": [],
      "featured_attacks": [],
      "special_rules": [
       {
-       "heading": "Choose a Path",
-       "quote": "Your choice will determine your Timed Research tasks and bonuses throughout the week. Specific bonuses have not yet been announced."
+       "heading": "Ultra Beast Raid Timed Research",
+       "quote": "For each featured Ultra Beast raid, a short Timed Research will be available. Power up your Pokémon and take on more Ultra Beast raids to earn Premium Battle Passes, Candy, and more. Each Timed Research is only available for a short time, so complete it quickly."
       }
      ],
      "season_groups": []
@@ -4599,47 +3669,47 @@
      "featured_attacks": [],
      "special_rules": [
       {
-       "heading": "Choose a Path",
-       "quote": "Your choice will determine your Timed Research tasks and bonuses throughout the week. Specific bonuses have not yet been announced."
+       "heading": "Ultra Beast Raid Timed Research",
+       "quote": "For each featured Ultra Beast raid, a short Timed Research will be available. Power up your Pokémon and take on more Ultra Beast raids to earn Premium Battle Passes, Candy, and more. Each Timed Research is only available for a short time, so complete it quickly."
       }
      ],
      "season_groups": []
     }
    ],
    "seen": {
-    "events:5542dbc1.rule.c1a139:16b0d4b30476": {
+    "events:5aa2e4ef.rule.9518f9:d47539053559": {
      "item": {
-      "id": "events:5542dbc1.rule.c1a139:16b0d4b30476",
+      "id": "events:5aa2e4ef.rule.9518f9:d47539053559",
       "kind": "auto-read",
       "held": false,
       "origin": {
-       "id": "page:choose-your-path-daydream-destinations-2027-02-16",
-       "title": "Choose Your Path: Daydream Destinations (February 16, 2027)",
+       "id": "page:ultra-night-pokemon-go-tour-alola-kaohsiung-2027",
+       "title": "Ultra Night at Pokémon GO Tour: Alola - Kaohsiung 2027",
        "note": "The event's own page, read by two models"
       },
-      "field": "Special rule · Choose a Path",
+      "field": "Special rule · Ultra Beast Raid Timed Research",
       "order": 5,
       "answerFormat": "text",
       "answerHint": "The sentence that states the rule",
       "readings": [
        {
         "who": "Both models",
-        "value": "Your choice will determine your Timed Research tasks and bonuses throughout the week. Specific bonuses have not yet been announced.",
-        "quote": "Your choice will determine your Timed Research tasks and bonuses throughout the week. Specific bonuses have not yet been announced.",
-        "url": "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-02-16/"
+        "value": "For each featured Ultra Beast raid, a short Timed Research will be available. Power up your Pokémon and take on more Ultra Beast raids to earn Premium Battle Passes, Candy, and more. Each Timed Research is only available for a short time, so complete it quickly.",
+        "quote": "For each featured Ultra Beast raid, a short Timed Research will be available. Power up your Pokémon and take on more Ultra Beast raids to earn Premium Battle Passes, Candy, and more. Each Timed Research is only available for a short time, so complete it quickly.",
+        "url": "https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-kaohsiung-2027/"
        }
       ],
-      "value": "Your choice will determine your Timed Research tasks and bonuses throughout the week. Specific bonuses have not yet been announced."
+      "value": "For each featured Ultra Beast raid, a short Timed Research will be available. Power up your Pokémon and take on more Ultra Beast raids to earn Premium Battle Passes, Candy, and more. Each Timed Research is only available for a short time, so complete it quickly."
      },
      "meta": {
-      "source": "events:5542dbc1.rule.c1a139:16b0d4b30476",
-      "value": "Your choice will determine your Timed Research tasks and bonuses throughout the week. Specific bonuses have not yet been announced.",
+      "source": "events:5aa2e4ef.rule.9518f9:d47539053559",
+      "value": "For each featured Ultra Beast raid, a short Timed Research will be available. Power up your Pokémon and take on more Ultra Beast raids to earn Premium Battle Passes, Candy, and more. Each Timed Research is only available for a short time, so complete it quickly.",
       "ja": null
      }
     }
    },
    "open": [
-    "events:5542dbc1.rule.c1a139:16b0d4b30476"
+    "events:5aa2e4ef.rule.9518f9:d47539053559"
    ]
   },
   "pokemon-go-tour-alola-los-angeles-2027": {
@@ -4837,6 +3907,177 @@
     "events:979624b9.rule.d5dd04:fb1d784d8cac",
     "events:979624b9.rule.fb3bf3:11d650f83a6a",
     "events:979624b9.rule.4730b1:4d516b6bb5b9"
+   ]
+  },
+  "choose-your-path-daydream-destinations-2027-02-16": {
+   "readers": [
+    "Claude",
+    "GPT"
+   ],
+   "hash": "sha256-2f48ce4f40bc9a4832386ebbd007fcaee98ac0e7883c86c82d7015dc3f91f550",
+   "readings": [
+    {
+     "debuts": [],
+     "featured_attacks": [],
+     "special_rules": [
+      {
+       "heading": "Choose a Path",
+       "quote": "Your choice will determine your Timed Research tasks and bonuses throughout the week. Specific bonuses have not yet been announced."
+      }
+     ],
+     "season_groups": []
+    },
+    {
+     "debuts": [],
+     "featured_attacks": [],
+     "special_rules": [
+      {
+       "heading": "Choose a Path",
+       "quote": "Your choice will determine your Timed Research tasks and bonuses throughout the week. Specific bonuses have not yet been announced."
+      }
+     ],
+     "season_groups": []
+    }
+   ],
+   "seen": {
+    "events:5542dbc1.rule.c1a139:16b0d4b30476": {
+     "item": {
+      "id": "events:5542dbc1.rule.c1a139:16b0d4b30476",
+      "kind": "auto-read",
+      "held": false,
+      "origin": {
+       "id": "page:choose-your-path-daydream-destinations-2027-02-16",
+       "title": "Choose Your Path: Daydream Destinations (February 16, 2027)",
+       "note": "The event's own page, read by two models"
+      },
+      "field": "Special rule · Choose a Path",
+      "order": 5,
+      "answerFormat": "text",
+      "answerHint": "The sentence that states the rule",
+      "readings": [
+       {
+        "who": "Both models",
+        "value": "Your choice will determine your Timed Research tasks and bonuses throughout the week. Specific bonuses have not yet been announced.",
+        "quote": "Your choice will determine your Timed Research tasks and bonuses throughout the week. Specific bonuses have not yet been announced.",
+        "url": "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-02-16/"
+       }
+      ],
+      "value": "Your choice will determine your Timed Research tasks and bonuses throughout the week. Specific bonuses have not yet been announced."
+     },
+     "meta": {
+      "source": "events:5542dbc1.rule.c1a139:16b0d4b30476",
+      "value": "Your choice will determine your Timed Research tasks and bonuses throughout the week. Specific bonuses have not yet been announced.",
+      "ja": null
+     }
+    }
+   },
+   "open": [
+    "events:5542dbc1.rule.c1a139:16b0d4b30476"
+   ]
+  },
+  "ultra-night-pokemon-go-tour-alola-los-angeles-2027": {
+   "readers": [
+    "Claude",
+    "GPT"
+   ],
+   "hash": "sha256-2bb02d608d7f20a0c8617c9df004520a6405c0603c0f3345801584088d901096",
+   "readings": [
+    {
+     "debuts": [],
+     "featured_attacks": [],
+     "special_rules": [
+      {
+       "heading": "Ultra Beast Raid Timed Research",
+       "quote": "For each featured Ultra Beast raid, a short Timed Research will be available. Power up your Pokémon and take on more Ultra Beast raids to earn Premium Battle Passes, Candy, and more. Each Timed Research is only available for a short time, so complete it quickly."
+      },
+      {
+       "heading": "Live Set with GlitchxCity",
+       "quote": "Special guest DJ GlitchxCity returns for Ultra Night at Pokémon GO Tour: Alola – Los Angeles. Glitch is an electronic music producer, content creator, and Pokémon fan whose sound is inspired by video game music and pop culture."
+      }
+     ],
+     "season_groups": []
+    },
+    {
+     "debuts": [],
+     "featured_attacks": [],
+     "special_rules": [
+      {
+       "heading": "Ultra Beast Raid Timed Research",
+       "quote": "For each featured Ultra Beast raid, a short Timed Research will be available. Power up your Pokémon and take on more Ultra Beast raids to earn Premium Battle Passes, Candy, and more. Each Timed Research is only available for a short time, so complete it quickly."
+      },
+      {
+       "heading": "Live Set with GlitchxCity",
+       "quote": "Special guest DJ GlitchxCity returns for Ultra Night at Pokémon GO Tour: Alola – Los Angeles. Glitch is an electronic music producer, content creator, and Pokémon fan whose sound is inspired by video game music and pop culture."
+      }
+     ],
+     "season_groups": []
+    }
+   ],
+   "seen": {
+    "events:280d2cdf.rule.9518f9:d47539053559": {
+     "item": {
+      "id": "events:280d2cdf.rule.9518f9:d47539053559",
+      "kind": "auto-read",
+      "held": false,
+      "origin": {
+       "id": "page:ultra-night-pokemon-go-tour-alola-los-angeles-2027",
+       "title": "Ultra Night at Pokémon GO Tour: Alola - Los Angeles 2027",
+       "note": "The event's own page, read by two models"
+      },
+      "field": "Special rule · Ultra Beast Raid Timed Research",
+      "order": 5,
+      "answerFormat": "text",
+      "answerHint": "The sentence that states the rule",
+      "readings": [
+       {
+        "who": "Both models",
+        "value": "For each featured Ultra Beast raid, a short Timed Research will be available. Power up your Pokémon and take on more Ultra Beast raids to earn Premium Battle Passes, Candy, and more. Each Timed Research is only available for a short time, so complete it quickly.",
+        "quote": "For each featured Ultra Beast raid, a short Timed Research will be available. Power up your Pokémon and take on more Ultra Beast raids to earn Premium Battle Passes, Candy, and more. Each Timed Research is only available for a short time, so complete it quickly.",
+        "url": "https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-los-angeles-2027/"
+       }
+      ],
+      "value": "For each featured Ultra Beast raid, a short Timed Research will be available. Power up your Pokémon and take on more Ultra Beast raids to earn Premium Battle Passes, Candy, and more. Each Timed Research is only available for a short time, so complete it quickly."
+     },
+     "meta": {
+      "source": "events:280d2cdf.rule.9518f9:d47539053559",
+      "value": "For each featured Ultra Beast raid, a short Timed Research will be available. Power up your Pokémon and take on more Ultra Beast raids to earn Premium Battle Passes, Candy, and more. Each Timed Research is only available for a short time, so complete it quickly.",
+      "ja": null
+     }
+    },
+    "events:280d2cdf.rule.da37d7:bcee47aedf20": {
+     "item": {
+      "id": "events:280d2cdf.rule.da37d7:bcee47aedf20",
+      "kind": "auto-read",
+      "held": false,
+      "origin": {
+       "id": "page:ultra-night-pokemon-go-tour-alola-los-angeles-2027",
+       "title": "Ultra Night at Pokémon GO Tour: Alola - Los Angeles 2027",
+       "note": "The event's own page, read by two models"
+      },
+      "field": "Special rule · Live Set with GlitchxCity",
+      "order": 6,
+      "answerFormat": "text",
+      "answerHint": "The sentence that states the rule",
+      "readings": [
+       {
+        "who": "Both models",
+        "value": "Special guest DJ GlitchxCity returns for Ultra Night at Pokémon GO Tour: Alola – Los Angeles. Glitch is an electronic music producer, content creator, and Pokémon fan whose sound is inspired by video game music and pop culture.",
+        "quote": "Special guest DJ GlitchxCity returns for Ultra Night at Pokémon GO Tour: Alola – Los Angeles. Glitch is an electronic music producer, content creator, and Pokémon fan whose sound is inspired by video game music and pop culture.",
+        "url": "https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-los-angeles-2027/"
+       }
+      ],
+      "value": "Special guest DJ GlitchxCity returns for Ultra Night at Pokémon GO Tour: Alola – Los Angeles. Glitch is an electronic music producer, content creator, and Pokémon fan whose sound is inspired by video game music and pop culture."
+     },
+     "meta": {
+      "source": "events:280d2cdf.rule.da37d7:bcee47aedf20",
+      "value": "Special guest DJ GlitchxCity returns for Ultra Night at Pokémon GO Tour: Alola – Los Angeles. Glitch is an electronic music producer, content creator, and Pokémon fan whose sound is inspired by video game music and pop culture.",
+      "ja": null
+     }
+    }
+   },
+   "open": [
+    "events:280d2cdf.rule.9518f9:d47539053559",
+    "events:280d2cdf.rule.da37d7:bcee47aedf20"
    ]
   },
   "gbl-daydream-destinations_master-league-mega-edition_mega-catch-cup-great-league-edition_2027-go-euic-cup": {
@@ -6107,781 +5348,6 @@
   }
  },
  "parsed": {
-  "twilight-wishes-2026": {
-   "description": [
-    {
-     "kind": "text",
-     "text": "Celebrate Twilight Wishes with Espeon wearing a sun scarf, Umbreon wearing a moon scarf, and Rockruff! Enjoy increased chances to encounter Shiny Staryu and Shiny Elgyem, event-themed raids and Field Research, and rewards and bonuses from the event GO Pass."
-    },
-    {
-     "kind": "text",
-     "text": "Twilight Wishes runs from Tuesday, November 24, at 10:00 a.m. to Monday, November 30, 2026, at 8:00 p.m. local time."
-    }
-   ],
-   "research": [
-    {
-     "kind": "field",
-     "title": "Field Research Task Rewards",
-     "step": null,
-     "tasks": [
-      {
-       "text": "Catch 10 Pokémon",
-       "rewards": [
-        {
-         "type": "encounter",
-         "name": "Electrike",
-         "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_309_00.png",
-         "shiny": true,
-         "cp": {
-          "min": 380,
-          "max": 413
-         }
-        },
-        {
-         "type": "encounter",
-         "name": "Flamigo",
-         "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm973.icon.png",
-         "shiny": true,
-         "cp": {
-          "min": 1125,
-          "max": 1181
-         }
-        },
-        {
-         "type": "encounter",
-         "name": "Flower Crown Cottonee",
-         "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm546.cSPRING_2024.icon.png",
-         "shiny": true,
-         "cp": {
-          "min": 271,
-          "max": 300
-         }
-        },
-        {
-         "type": "encounter",
-         "name": "Greavard",
-         "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm971.icon.png",
-         "shiny": true,
-         "cp": {
-          "min": 402,
-          "max": 435
-         }
-        }
-       ]
-      },
-      {
-       "text": "Explore 1 km",
-       "rewards": [
-        {
-         "type": "encounter",
-         "name": "Elgyem",
-         "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_605_00.png",
-         "shiny": true,
-         "cp": {
-          "min": 554,
-          "max": 593
-         }
-        },
-        {
-         "type": "encounter",
-         "name": "Staryu",
-         "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_120_00.png",
-         "shiny": true,
-         "cp": {
-          "min": 459,
-          "max": 495
-         }
-        }
-       ]
-      },
-      {
-       "text": "Hatch an Egg",
-       "rewards": [
-        {
-         "type": "encounter",
-         "name": "Maschiff",
-         "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm942.icon.png",
-         "shiny": false,
-         "cp": {
-          "min": 560,
-          "max": 600
-         }
-        }
-       ]
-      },
-      {
-       "text": "Spin a PokéStop you haven't visited before",
-       "rewards": [
-        {
-         "type": "item",
-         "name": "Rare Candy XL",
-         "quantity": 1,
-         "image": "https://cdn.leekduck.com/assets/img/items/Rare Candy XL.png"
-        },
-        {
-         "type": "item",
-         "name": "Stardust",
-         "quantity": 10000,
-         "image": "https://cdn.leekduck.com/assets/img/items/Stardust.png"
-        }
-       ]
-      },
-      {
-       "text": "Use a Lure Module at a PokéStop",
-       "rewards": [
-        {
-         "type": "encounter",
-         "name": "Applin",
-         "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm840.icon.png",
-         "shiny": true,
-         "cp": {
-          "min": 277,
-          "max": 306
-         }
-        }
-       ]
-      },
-      {
-       "text": "Mega Evolve a Pokémon",
-       "rewards": [
-        {
-         "type": "item",
-         "name": "Beedrill Mega Energy",
-         "quantity": 25,
-         "image": "https://cdn.leekduck.com/assets/img/mega_energy/Beedrill Mega Energy.png"
-        },
-        {
-         "type": "item",
-         "name": "Houndoom Mega Energy",
-         "quantity": 25,
-         "image": "https://cdn.leekduck.com/assets/img/mega_energy/Houndoom Mega Energy.png"
-        },
-        {
-         "type": "item",
-         "name": "Manectric Mega Energy",
-         "quantity": 25,
-         "image": "https://cdn.leekduck.com/assets/img/mega_energy/Manectric Mega Energy.png"
-        },
-        {
-         "type": "item",
-         "name": "Sableye Mega Energy",
-         "quantity": 25,
-         "image": "https://cdn.leekduck.com/assets/img/mega_energy/Sableye Mega Energy.png"
-        }
-       ]
-      },
-      {
-       "text": "Catch 10 Pokémon",
-       "rewards": [
-        {
-         "type": "encounter",
-         "name": "Electrike",
-         "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_309_00.png",
-         "shiny": true,
-         "cp": {
-          "min": 380,
-          "max": 413
-         }
-        },
-        {
-         "type": "encounter",
-         "name": "Flamigo",
-         "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm973.icon.png",
-         "shiny": true,
-         "cp": {
-          "min": 1125,
-          "max": 1181
-         }
-        },
-        {
-         "type": "encounter",
-         "name": "Flower Crown Cottonee",
-         "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm546.cSPRING_2024.icon.png",
-         "shiny": true,
-         "cp": {
-          "min": 271,
-          "max": 300
-         }
-        },
-        {
-         "type": "encounter",
-         "name": "Greavard",
-         "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm971.icon.png",
-         "shiny": true,
-         "cp": {
-          "min": 402,
-          "max": 435
-         }
-        }
-       ]
-      },
-      {
-       "text": "Explore 1 km",
-       "rewards": [
-        {
-         "type": "encounter",
-         "name": "Elgyem",
-         "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_605_00.png",
-         "shiny": true,
-         "cp": {
-          "min": 554,
-          "max": 593
-         }
-        },
-        {
-         "type": "encounter",
-         "name": "Staryu",
-         "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_120_00.png",
-         "shiny": true,
-         "cp": {
-          "min": 459,
-          "max": 495
-         }
-        }
-       ]
-      },
-      {
-       "text": "Spin a PokéStop you haven't visited before",
-       "rewards": [
-        {
-         "type": "item",
-         "name": "Rare Candy XL",
-         "quantity": 1,
-         "image": "https://cdn.leekduck.com/assets/img/items/Rare Candy XL.png"
-        },
-        {
-         "type": "item",
-         "name": "Stardust",
-         "quantity": 10000,
-         "image": "https://cdn.leekduck.com/assets/img/items/Stardust.png"
-        }
-       ]
-      },
-      {
-       "text": "Use an Incense",
-       "rewards": [
-        {
-         "type": "encounter",
-         "name": "Bramblin",
-         "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm946.icon.png",
-         "shiny": false,
-         "cp": {
-          "min": 343,
-          "max": 375
-         }
-        }
-       ]
-      },
-      {
-       "text": "Win a raid",
-       "rewards": [
-        {
-         "type": "encounter",
-         "name": "Halloween Drifblim",
-         "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm426.cHALLOWEEN_2021_NOEVOLVE.icon.png",
-         "shiny": true
-        },
-        {
-         "type": "encounter",
-         "name": "Spooky Festival Gengar",
-         "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm94.cFALL_2022_NOEVOLVE.icon.png",
-         "shiny": true,
-         "cp": {
-          "min": 1175,
-          "max": 1233
-         }
-        }
-       ]
-      },
-      {
-       "text": "Mega Evolve a Pokémon",
-       "rewards": [
-        {
-         "type": "item",
-         "name": "Beedrill Mega Energy",
-         "quantity": 25,
-         "image": "https://cdn.leekduck.com/assets/img/mega_energy/Beedrill Mega Energy.png"
-        },
-        {
-         "type": "item",
-         "name": "Houndoom Mega Energy",
-         "quantity": 25,
-         "image": "https://cdn.leekduck.com/assets/img/mega_energy/Houndoom Mega Energy.png"
-        },
-        {
-         "type": "item",
-         "name": "Manectric Mega Energy",
-         "quantity": 25,
-         "image": "https://cdn.leekduck.com/assets/img/mega_energy/Manectric Mega Energy.png"
-        },
-        {
-         "type": "item",
-         "name": "Sableye Mega Energy",
-         "quantity": 25,
-         "image": "https://cdn.leekduck.com/assets/img/mega_energy/Sableye Mega Energy.png"
-        }
-       ]
-      }
-     ],
-     "rewards": []
-    }
-   ],
-   "pokemon": [
-    {
-     "group": "Wild",
-     "name": "Clefairy",
-     "written": "Clefairy",
-     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_035_00.png",
-     "shiny": false
-    },
-    {
-     "group": "Wild",
-     "name": "Jigglypuff",
-     "written": "Jigglypuff",
-     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_039_00.png",
-     "shiny": false
-    },
-    {
-     "group": "Wild",
-     "name": "Staryu",
-     "written": "Staryu",
-     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_120_00.png",
-     "shiny": false
-    },
-    {
-     "group": "Wild",
-     "name": "Chimecho",
-     "written": "Chimecho",
-     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_358_00.png",
-     "shiny": false
-    },
-    {
-     "group": "Wild",
-     "name": "Munna",
-     "written": "Munna",
-     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_517_00.png",
-     "shiny": false
-    },
-    {
-     "group": "Wild",
-     "name": "Elgyem",
-     "written": "Elgyem",
-     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_605_00.png",
-     "shiny": false
-    },
-    {
-     "group": "Wild",
-     "name": "Rockruff",
-     "written": "Rockruff",
-     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm744.icon.png",
-     "shiny": false
-    }
-   ],
-   "shiny": {
-    "notes": [
-     "Increased Shiny Chances",
-     "Staryu and Elgyem have an increased chance of being Shiny during Twilight Wishes. Evolve them to get Shiny Starmie and Shiny Beheeyem.",
-     "Staryu, Starmie, Elgyem, Beheeyem"
-    ],
-    "pokemon": [
-     {
-      "name": "Staryu",
-      "written": "Staryu",
-      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_120_00_shiny.png",
-      "shiny": false
-     },
-     {
-      "name": "Starmie",
-      "written": "Starmie",
-      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_121_00_shiny.png",
-      "shiny": false
-     },
-     {
-      "name": "Elgyem",
-      "written": "Elgyem",
-      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_605_00_shiny.png",
-      "shiny": false
-     },
-     {
-      "name": "Beheeyem",
-      "written": "Beheeyem",
-      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_606_00_shiny.png",
-      "shiny": false
-     }
-    ]
-   },
-   "bonuses": [
-    {
-     "title": null,
-     "description": null,
-     "items": [
-      "Increased chance to encounter Shiny Staryu and Shiny Elgyem"
-     ]
-    },
-    {
-     "title": "Tier 1 – Rank 1",
-     "description": null,
-     "items": [
-      "Increased chance to get Lucky Pokémon in trades",
-      "Increased chance to become Lucky Friends"
-     ]
-    },
-    {
-     "title": "Tier 2 – Rank 10",
-     "description": null,
-     "items": [
-      "2× Stardust for catching Pokémon",
-      "GO Pass Deluxe: 3× Stardust for catching Pokémon"
-     ]
-    }
-   ]
-  },
-  "max-mondays-2026-11-30": {
-   "description": [
-    {
-     "kind": "text",
-     "text": "Dynamax Cryogonal may appear in Max Battles from November 30, 2026 through December 6, 2026."
-    },
-    {
-     "kind": "text",
-     "text": "These Dynamax Pokémon may appear in Max Battles throughout this season. Max Battles will be available from 6:00 a.m. to 9:00 p.m. local time on Mondays."
-    },
-    {
-     "kind": "item",
-     "text": "Power Spots will refresh more frequently."
-    },
-    {
-     "kind": "item",
-     "text": "Additional Power Spots will be active on Mondays compared to the rest of the week."
-    },
-    {
-     "kind": "item",
-     "text": "Max Battles will rotate to feature different Dynamax Pokémon."
-    },
-    {
-     "kind": "text",
-     "text": "On November 30, 2026, the featured Dynamax Pokémon is Cryogonal."
-    },
-    {
-     "kind": "text",
-     "text": "Cryogonal"
-    }
-   ],
-   "research": [],
-   "pokemon": [
-    {
-     "group": "Max Battles",
-     "name": "Dynamax Cryogonal",
-     "written": "Cryogonal",
-     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop_dmax/pokemon_icon_615_00.png",
-     "shiny": true
-    }
-   ],
-   "shiny": {
-    "notes": [],
-    "pokemon": []
-   },
-   "bonuses": []
-  },
-  "season-24-twilight-trails": {
-   "description": [
-    {
-     "kind": "text",
-     "text": "Welcome to Pokémon GO: Twilight Trails!"
-    },
-    {
-     "kind": "text",
-     "text": "In Pokémon GO, Seasons are periods of time that feature new events, Pokémon debuts, and surprises that all follow a certain theme. As the Seasons change, you may find different Pokémon appearing in your area and hatching from Eggs. Make sure to explore during each in-game Season to collect and train as many different Pokémon as you can! You’ll also enjoy special bonuses as you do."
-    }
-   ],
-   "research": [],
-   "pokemon": [
-    {
-     "group": "In 2 km Eggs",
-     "name": "Elekid",
-     "written": "Elekid",
-     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_239_00.png",
-     "shiny": true
-    },
-    {
-     "group": "In 2 km Eggs",
-     "name": "Magby",
-     "written": "Magby",
-     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_240_00.png",
-     "shiny": true
-    },
-    {
-     "group": "In 2 km Eggs",
-     "name": "Azurill",
-     "written": "Azurill",
-     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_298_00.png",
-     "shiny": true
-    },
-    {
-     "group": "In 5 km Eggs",
-     "name": "Mime Jr.",
-     "written": "Mime Jr.",
-     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_439_00.png",
-     "shiny": true
-    },
-    {
-     "group": "In 5 km Eggs",
-     "name": "Munchlax",
-     "written": "Munchlax",
-     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_446_00.png",
-     "shiny": true
-    },
-    {
-     "group": "In 5 km Eggs",
-     "name": "Larvesta",
-     "written": "Larvesta",
-     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm636.icon.png",
-     "shiny": true
-    },
-    {
-     "group": "In 5 km Eggs",
-     "name": "Sizzlipede",
-     "written": "Sizzlipede",
-     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm850.icon.png",
-     "shiny": true
-    },
-    {
-     "group": "In 5 km Eggs",
-     "name": "Snom",
-     "written": "Snom",
-     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm872.icon.png",
-     "shiny": true
-    },
-    {
-     "group": "In 5 km Eggs",
-     "name": "Indeedee (Male)",
-     "written": "Indeedee (Male)",
-     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm876.fMALE.icon.png?v2",
-     "shiny": true
-    },
-    {
-     "group": "In 5 km Eggs",
-     "name": "Indeedee (Female)",
-     "written": "Indeedee (Female)",
-     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm876.fFEMALE.icon.png?v2",
-     "shiny": true
-    },
-    {
-     "group": "In 5 km Eggs",
-     "name": "Fidough",
-     "written": "Fidough",
-     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm926.icon.png",
-     "shiny": true
-    },
-    {
-     "group": "In 5 km Eggs",
-     "name": "Maschiff",
-     "written": "Maschiff",
-     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm942.icon.png",
-     "shiny": false
-    },
-    {
-     "group": "In 5 km Eggs from Adventure Sync Rewards",
-     "name": "Tyrogue",
-     "written": "Tyrogue",
-     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_236_00.png",
-     "shiny": true
-    },
-    {
-     "group": "In 5 km Eggs from Adventure Sync Rewards",
-     "name": "Sableye",
-     "written": "Sableye",
-     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_302_00.png",
-     "shiny": true
-    },
-    {
-     "group": "In 5 km Eggs from Adventure Sync Rewards",
-     "name": "Budew",
-     "written": "Budew",
-     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_406_00.png",
-     "shiny": true
-    },
-    {
-     "group": "In 7 km Eggs",
-     "name": "Galarian Meowth",
-     "written": "Galarian Meowth",
-     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_052_31.png",
-     "shiny": true
-    },
-    {
-     "group": "In 7 km Eggs",
-     "name": "Galarian Zigzagoon",
-     "written": "Galarian Zigzagoon",
-     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_263_31.png",
-     "shiny": true
-    },
-    {
-     "group": "In 7 km Eggs",
-     "name": "Galarian Stunfisk",
-     "written": "Galarian Stunfisk",
-     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_618_31.png",
-     "shiny": false
-    },
-    {
-     "group": "In 7 km Eggs From Route Rewards",
-     "name": "Galarian Slowpoke",
-     "written": "Galarian Slowpoke",
-     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_079_31.png",
-     "shiny": true
-    },
-    {
-     "group": "In 7 km Eggs From Route Rewards",
-     "name": "Hisuian Sneasel",
-     "written": "Hisuian Sneasel",
-     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm215.fHISUIAN.icon.png",
-     "shiny": true
-    },
-    {
-     "group": "In 7 km Eggs From Route Rewards",
-     "name": "Galarian Corsola",
-     "written": "Galarian Corsola",
-     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm222.fGALARIAN.icon.png",
-     "shiny": true
-    },
-    {
-     "group": "In 10 km Eggs",
-     "name": "Dratini",
-     "written": "Dratini",
-     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_147_00.png",
-     "shiny": true
-    },
-    {
-     "group": "In 10 km Eggs",
-     "name": "Honedge",
-     "written": "Honedge",
-     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_679_00.png",
-     "shiny": true
-    },
-    {
-     "group": "In 10 km Eggs",
-     "name": "Impidimp",
-     "written": "Impidimp",
-     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm859.icon.png",
-     "shiny": true
-    },
-    {
-     "group": "In 10 km Eggs from Adventure Sync Rewards",
-     "name": "Bagon",
-     "written": "Bagon",
-     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_371_00.png",
-     "shiny": true
-    },
-    {
-     "group": "In 10 km Eggs from Adventure Sync Rewards",
-     "name": "Druddigon",
-     "written": "Druddigon",
-     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_621_00.png",
-     "shiny": true
-    },
-    {
-     "group": "In 10 km Eggs from Adventure Sync Rewards",
-     "name": "Drampa",
-     "written": "Drampa",
-     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm780.icon.png",
-     "shiny": true
-    }
-   ],
-   "shiny": {
-    "notes": [],
-    "pokemon": []
-   },
-   "bonuses": [
-    {
-     "title": "Rank 1",
-     "description": null,
-     "items": [
-      "One guaranteed Candy XL when trading Pokémon for Trainers level 31 and above",
-      "One additional Candy for trading Pokémon"
-     ]
-    },
-    {
-     "title": "Rank 25",
-     "description": null,
-     "items": [
-      "Increased limits on opening Gifts, receiving Gifts from PokéStop and Gym Photo Discs, and storing Gifts"
-     ]
-    },
-    {
-     "title": "Rank 50",
-     "description": null,
-     "items": [
-      "2× Daily Adventure Incense duration"
-     ]
-    },
-    {
-     "title": "Rank 75",
-     "description": null,
-     "items": [
-      "Increased XP and Stardust from hatching Eggs"
-     ]
-    }
-   ]
-  },
-  "go-pass-november-2026": {
-   "description": [
-    {
-     "kind": "text",
-     "text": "Earn PokéCoins and encounter Groudon in GO Pass: November!"
-    },
-    {
-     "kind": "text",
-     "text": "The GO Pass and GO Pass Deluxe for November will be available from November 3, 2026 at 10:00 am to December 1, 2026 at 10:00 am local time."
-    }
-   ],
-   "research": [],
-   "pokemon": [],
-   "shiny": {
-    "notes": [],
-    "pokemon": []
-   },
-   "bonuses": [
-    {
-     "title": "Tier 1 – Rank 1",
-     "description": null,
-     "items": [
-      "One additional Candy for trading Pokémon",
-      "Trainers level 31 and above will receive one guaranteed Candy XL when trading Pokémon"
-     ]
-    },
-    {
-     "title": "Tier 2 – Rank 25",
-     "description": null,
-     "items": [
-      "Open up to 40 Gifts per day",
-      "Receive up to 125 Gifts per day from spinning PokéStop and Gym Photo Discs",
-      "Hold 10 more Gifts in your Item Bag"
-     ]
-    },
-    {
-     "title": "Tier 3 – Rank 50",
-     "description": null,
-     "items": [
-      "2× Daily Adventure Incense duration"
-     ]
-    },
-    {
-     "title": "Tier 4 – Rank 75",
-     "description": null,
-     "items": [
-      "Increased XP and Stardust from hatching Eggs"
-     ]
-    },
-    {
-     "title": "Tier 2 – Rank 25",
-     "description": "Upgrade to the GO Pass Deluxe to strengthen the following bonus:",
-     "items": [
-      "Open up to 50 Gifts per day",
-      "Receive up to 150 Gifts per day from spinning PokéStop and Gym Photo Discs",
-      "Hold up to 20 more Gifts in your Item Bag"
-     ]
-    }
-   ]
-  },
   "shadow-tornadus-incarnate-forme-in-shadow-raids-november-16-2026": {
    "description": [
     {
@@ -7100,6 +5566,41 @@
      "title": "Field Research Task Rewards",
      "step": null,
      "tasks": [
+      {
+       "text": "Catch 10 Grass‑type Pokémon",
+       "rewards": [
+        {
+         "type": "encounter",
+         "name": "Bounsweet",
+         "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm761.icon.png",
+         "shiny": true,
+         "cp": {
+          "min": 178,
+          "max": 201
+         }
+        },
+        {
+         "type": "encounter",
+         "name": "Shroomish",
+         "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_285_00.png",
+         "shiny": true,
+         "cp": {
+          "min": 316,
+          "max": 347
+         }
+        },
+        {
+         "type": "encounter",
+         "name": "Tangela",
+         "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_114_00.png",
+         "shiny": true,
+         "cp": {
+          "min": 909,
+          "max": 959
+         }
+        }
+       ]
+      },
       {
        "text": "Catch 10 Water‑type Pokémon",
        "rewards": [
@@ -10581,28 +9082,183 @@
     }
    ]
   },
-  "choose-your-path-daydream-destinations-2027-02-16": {
+  "ultra-night-pokemon-go-tour-alola-kaohsiung-2027": {
    "description": [
     {
      "kind": "text",
-     "text": "Choose Your Path Timed Research gives you the freedom to explore Pokémon GO your way during non-event weeks!"
+     "text": "Pokémon GO Tour’s nighttime event is back! Ultra Night is a ticketed evening event that takes place after the daytime Pokémon GO Tour: Alola – Kaohsiung experience, with special gameplay, entertainment, and photo opportunities."
     },
     {
      "kind": "text",
-     "text": "During a Choose Your Path Timed Research week, you’ll be able to select one of three paths: Explore, Catch, or Battle. Your choice will shape the Timed Research tasks and bonuses throughout the week."
+     "text": "Dates: February 19–21, 2027"
     },
     {
      "kind": "text",
-     "text": "You may have different research opportunities than other Trainers."
+     "text": "Location: Love River Bay and Pier-2 Art Center, Kaohsiung, Taiwan"
+    },
+    {
+     "kind": "text",
+     "text": "Time: 5:00 p.m. – 7:00 p.m. GMT+8"
+    },
+    {
+     "kind": "text",
+     "text": "Add-on ticket price: NT$529"
+    },
+    {
+     "kind": "text",
+     "text": "Ultra Night is an add-on to a primary Pokémon GO Tour: Alola – Kaohsiung ticket. Add-on tickets are NT$529.00 (or the equivalent pricing tier in your local currency, plus any applicable taxes and fees), and Trainers can buy up to three, one per night. Event gameplay is only available within Love River Bay and Pier-2 Art Center during the date and time on your add-on ticket. Tickets are nonrefundable and available while supplies last."
     }
    ],
    "research": [],
-   "pokemon": [],
+   "pokemon": [
+    {
+     "group": "Wild",
+     "name": "Alolan Rattata",
+     "written": "Alolan Rattata",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_019_61.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Clefairy",
+     "written": "Clefairy",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_035_00.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Oddish",
+     "written": "Oddish",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_043_00.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Spinarak",
+     "written": "Spinarak",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_167_00.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Misdreavus",
+     "written": "Misdreavus",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_200_00.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Teddiursa",
+     "written": "Teddiursa",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_216_00.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Surskit",
+     "written": "Surskit",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_283_00.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Lunatone",
+     "written": "Lunatone",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_337_00.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Elgyem",
+     "written": "Elgyem",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_605_00.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Vullaby",
+     "written": "Vullaby",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_629_00.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Rockruff",
+     "written": "Rockruff",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm744.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Morelull",
+     "written": "Morelull",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm755.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Greavard",
+     "written": "Greavard",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm971.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Umbreon",
+     "written": "Umbreon",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_197_00.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Unown A",
+     "written": "Unown A",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_201_11.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Unown L",
+     "written": "Unown L",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_201_22.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Unown R",
+     "written": "Unown R",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_201_28.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Unown T",
+     "written": "Unown T",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_201_30.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Unown U",
+     "written": "Unown U",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_201_31.png",
+     "shiny": true
+    }
+   ],
    "shiny": {
     "notes": [],
     "pokemon": []
    },
-   "bonuses": []
+   "bonuses": [
+    {
+     "title": "Ticket Holder Bonuses",
+     "description": null,
+     "items": [
+      "Additional 5,000 XP from completed raids",
+      "2× Candy for catching Pokémon"
+     ]
+    }
+   ]
   },
   "pokemon-go-tour-alola-los-angeles-2027": {
    "description": [
@@ -11249,6 +9905,211 @@
       "Up to 6 Special Trades per day",
       "1/2 Stardust cost for trades",
       "Up to 9 daily Raid Passes from spinning Gym Photo Discs"
+     ]
+    }
+   ]
+  },
+  "choose-your-path-daydream-destinations-2027-02-16": {
+   "description": [
+    {
+     "kind": "text",
+     "text": "Choose Your Path Timed Research gives you the freedom to explore Pokémon GO your way during non-event weeks!"
+    },
+    {
+     "kind": "text",
+     "text": "During a Choose Your Path Timed Research week, you’ll be able to select one of three paths: Explore, Catch, or Battle. Your choice will shape the Timed Research tasks and bonuses throughout the week."
+    },
+    {
+     "kind": "text",
+     "text": "You may have different research opportunities than other Trainers."
+    }
+   ],
+   "research": [],
+   "pokemon": [],
+   "shiny": {
+    "notes": [],
+    "pokemon": []
+   },
+   "bonuses": []
+  },
+  "ultra-night-pokemon-go-tour-alola-los-angeles-2027": {
+   "description": [
+    {
+     "kind": "text",
+     "text": "Pokémon GO Tour’s nighttime event is back! Ultra Night is a ticketed evening event that takes place after the daytime Pokémon GO Tour: Alola – Los Angeles experience, with special gameplay, entertainment, and photo opportunities."
+    },
+    {
+     "kind": "text",
+     "text": "Dates: February 19–21, 2027"
+    },
+    {
+     "kind": "text",
+     "text": "Location: Rose Bowl Stadium and Brookside Golf Course, Los Angeles, California"
+    },
+    {
+     "kind": "text",
+     "text": "Time: 6:00 p.m. – 8:00 p.m. PST"
+    },
+    {
+     "kind": "text",
+     "text": "Add-on ticket price: US$20"
+    },
+    {
+     "kind": "text",
+     "text": "Ultra Night is an add-on to a primary Pokémon GO Tour: Alola – Los Angeles ticket. Add-on tickets are US$20.00 (or the equivalent pricing tier in your local currency, plus any applicable taxes and fees), and Trainers can buy up to three, one per night. Event gameplay is only available within Rose Bowl Stadium during the date and time on your add-on ticket. Tickets are nonrefundable and available while supplies last."
+    },
+    {
+     "kind": "text",
+     "text": "Check-in: After purchasing your ticket, you will receive a unique pattern code to show event staff. If you are attending the daytime event on the same day, your code is scanned on first entry to Rose Bowl Stadium, and you can stay inside from 5:00 p.m. to 6:00 p.m. local time, when citywide raids are available in the stadium. Trainers arriving for Ultra Night only must pass a security scan before entering."
+    }
+   ],
+   "research": [],
+   "pokemon": [
+    {
+     "group": "Wild",
+     "name": "Alolan Rattata",
+     "written": "Alolan Rattata",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_019_61.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Clefairy",
+     "written": "Clefairy",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_035_00.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Oddish",
+     "written": "Oddish",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_043_00.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Spinarak",
+     "written": "Spinarak",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_167_00.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Misdreavus",
+     "written": "Misdreavus",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_200_00.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Teddiursa",
+     "written": "Teddiursa",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_216_00.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Surskit",
+     "written": "Surskit",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_283_00.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Lunatone",
+     "written": "Lunatone",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_337_00.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Elgyem",
+     "written": "Elgyem",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_605_00.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Vullaby",
+     "written": "Vullaby",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_629_00.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Rockruff",
+     "written": "Rockruff",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm744.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Morelull",
+     "written": "Morelull",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm755.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Greavard",
+     "written": "Greavard",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm971.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Umbreon",
+     "written": "Umbreon",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_197_00.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Unown A",
+     "written": "Unown A",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_201_11.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Unown L",
+     "written": "Unown L",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_201_22.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Unown R",
+     "written": "Unown R",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_201_28.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Unown T",
+     "written": "Unown T",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_201_30.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Unown U",
+     "written": "Unown U",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_201_31.png",
+     "shiny": true
+    }
+   ],
+   "shiny": {
+    "notes": [],
+    "pokemon": []
+   },
+   "bonuses": [
+    {
+     "title": "Ticket Holder Bonuses",
+     "description": null,
+     "items": [
+      "Additional 5,000 XP from completed raids",
+      "2× Candy for catching Pokémon"
      ]
     }
    ]

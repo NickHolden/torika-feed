@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "built": "2026-12-03T12:08:08Z",
+ "built": "2026-12-04T12:55:58Z",
  "items": [
   {
    "id": "catalog:label:background.lc-pokelid-gunma:dbe6f116e0eb",
@@ -298,161 +298,6 @@
    "firstSeen": "2026-11-25"
   },
   {
-   "id": "events:14462135.debut.dynamax:c7f8af117783",
-   "kind": "model-disagreement",
-   "held": true,
-   "origin": {
-    "id": "page:season-24-twilight-trails",
-    "title": "Twilight Trails",
-    "note": "The event's own page, read by two models"
-   },
-   "field": "Dynamax debuts",
-   "order": 3,
-   "answerFormat": "names",
-   "answerHint": "Names, separated by ;",
-   "readings": [
-    {
-     "who": "Claude",
-     "value": "Rhyhorn; Sneasel; Sizzlipede",
-     "quote": "Dynamax Rhyhorn, Dynamax Sneasel, Dynamax Sizzlipede, and more will make their way into Max Battles throughout the Season. Keep an eye out for new Dynamax Pokémon at Power Spots!",
-     "url": "https://leekduck.com/events/season-24-twilight-trails/"
-    },
-    {
-     "who": "GPT",
-     "value": "Rhyhorn; Sneasel; Sizzlipede; Uxie; Mesprit; Azelf",
-     "quote": "Dynamax Rhyhorn, Dynamax Sneasel, Dynamax Sizzlipede, and more will make their way into Max Battles throughout the Season. Keep an eye out for new Dynamax Pokémon at Power Spots!",
-     "url": "https://leekduck.com/events/season-24-twilight-trails/"
-    }
-   ],
-   "section": "events",
-   "firstSeen": "2026-11-14"
-  },
-  {
-   "id": "events:14462135.debut.mega:a59ea5fff9f0",
-   "kind": "auto-read",
-   "held": false,
-   "origin": {
-    "id": "page:season-24-twilight-trails",
-    "title": "Twilight Trails",
-    "note": "The event's own page, read by two models"
-   },
-   "field": "Mega debuts",
-   "order": 2,
-   "answerFormat": "names",
-   "answerHint": "Names, separated by ;",
-   "readings": [
-    {
-     "who": "Both models",
-     "value": "Staraptor; Chandelure",
-     "quote": "Where Pokémon GO Fest 2026: Mega Finale ends, a new trail begins! Gather ‘round for the Mega Evolution debuts of Staraptor, Chandelure, and more during Twilight Trails.",
-     "url": "https://leekduck.com/events/season-24-twilight-trails/"
-    }
-   ],
-   "value": "Staraptor; Chandelure",
-   "section": "events",
-   "firstSeen": "2026-11-14"
-  },
-  {
-   "id": "events:14462135.debut.pokemon:05a3bd297d0a",
-   "kind": "auto-read",
-   "held": false,
-   "origin": {
-    "id": "page:season-24-twilight-trails",
-    "title": "Twilight Trails",
-    "note": "The event's own page, read by two models"
-   },
-   "field": "Pokémon debuts",
-   "order": 1,
-   "answerFormat": "names",
-   "answerHint": "Names, separated by ;",
-   "readings": [
-    {
-     "who": "Both models",
-     "value": "Maschiff; Mabosstiff",
-     "quote": "Be on the lookout for Maschiff, Mabosstiff, and more!",
-     "url": "https://leekduck.com/events/season-24-twilight-trails/"
-    }
-   ],
-   "value": "Maschiff; Mabosstiff",
-   "section": "events",
-   "firstSeen": "2026-11-14"
-  },
-  {
-   "id": "events:14462135.rule.2d9226:a47b48f2e628",
-   "kind": "auto-read",
-   "held": false,
-   "origin": {
-    "id": "page:season-24-twilight-trails",
-    "title": "Twilight Trails",
-    "note": "The event's own page, read by two models"
-   },
-   "field": "Special rule · Community Days",
-   "order": 5,
-   "answerFormat": "text",
-   "answerHint": "The sentence that states the rule",
-   "readings": [
-    {
-     "who": "Both models",
-     "value": "Mark your calendar! Twilight Trails will have Community Day events on the following dates.",
-     "quote": "Mark your calendar! Twilight Trails will have Community Day events on the following dates.",
-     "url": "https://leekduck.com/events/season-24-twilight-trails/"
-    }
-   ],
-   "value": "Mark your calendar! Twilight Trails will have Community Day events on the following dates.",
-   "section": "events",
-   "firstSeen": "2026-11-14"
-  },
-  {
-   "id": "events:14462135.rule.4b1eb9:18efd071afce",
-   "kind": "auto-read",
-   "held": false,
-   "origin": {
-    "id": "page:season-24-twilight-trails",
-    "title": "Twilight Trails",
-    "note": "The event's own page, read by two models"
-   },
-   "field": "Special rule · Research Breakthrough",
-   "order": 7,
-   "answerFormat": "text",
-   "answerHint": "The sentence that states the rule",
-   "readings": [
-    {
-     "who": "Both models",
-     "value": "Complete Field Research to unlock Research Breakthrough encounters with one of a variety of Season-themed Pokémon. Find out where your trail leads you each week!",
-     "quote": "Complete Field Research to unlock Research Breakthrough encounters with one of a variety of Season-themed Pokémon. Find out where your trail leads you each week!",
-     "url": "https://leekduck.com/events/season-24-twilight-trails/"
-    }
-   ],
-   "value": "Complete Field Research to unlock Research Breakthrough encounters with one of a variety of Season-themed Pokémon. Find out where your trail leads you each week!",
-   "section": "events",
-   "firstSeen": "2026-11-14"
-  },
-  {
-   "id": "events:14462135.rule.f3346c:0a7ce4bf4ff9",
-   "kind": "auto-read",
-   "held": false,
-   "origin": {
-    "id": "page:season-24-twilight-trails",
-    "title": "Twilight Trails",
-    "note": "The event's own page, read by two models"
-   },
-   "field": "Special rule · GO Pass",
-   "order": 6,
-   "answerFormat": "text",
-   "answerHint": "The sentence that states the rule",
-   "readings": [
-    {
-     "who": "Both models",
-     "value": "GO Pass, a limited-time progression track, will be available during Twilight Trails! Complete Pass Tasks to earn GO Points to increase your rank and earn rewards.",
-     "quote": "GO Pass, a limited-time progression track, will be available during Twilight Trails! Complete Pass Tasks to earn GO Points to increase your rank and earn rewards.",
-     "url": "https://leekduck.com/events/season-24-twilight-trails/"
-    }
-   ],
-   "value": "GO Pass, a limited-time progression track, will be available during Twilight Trails! Complete Pass Tasks to earn GO Points to increase your rank and earn rewards.",
-   "section": "events",
-   "firstSeen": "2026-11-14"
-  },
-  {
    "id": "events:253206fc.rule.1e2a41:ac9c8868a0c7",
    "kind": "auto-read",
    "held": false,
@@ -676,6 +521,56 @@
    "value": "Reach Major Milestones on your GO Pass to unlock the following bonuses.",
    "section": "events",
    "firstSeen": "2026-11-25"
+  },
+  {
+   "id": "events:280d2cdf.rule.9518f9:d47539053559",
+   "kind": "auto-read",
+   "held": false,
+   "origin": {
+    "id": "page:ultra-night-pokemon-go-tour-alola-los-angeles-2027",
+    "title": "Ultra Night at Pokémon GO Tour: Alola - Los Angeles 2027",
+    "note": "The event's own page, read by two models"
+   },
+   "field": "Special rule · Ultra Beast Raid Timed Research",
+   "order": 5,
+   "answerFormat": "text",
+   "answerHint": "The sentence that states the rule",
+   "readings": [
+    {
+     "who": "Both models",
+     "value": "For each featured Ultra Beast raid, a short Timed Research will be available. Power up your Pokémon and take on more Ultra Beast raids to earn Premium Battle Passes, Candy, and more. Each Timed Research is only available for a short time, so complete it quickly.",
+     "quote": "For each featured Ultra Beast raid, a short Timed Research will be available. Power up your Pokémon and take on more Ultra Beast raids to earn Premium Battle Passes, Candy, and more. Each Timed Research is only available for a short time, so complete it quickly.",
+     "url": "https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-los-angeles-2027/"
+    }
+   ],
+   "value": "For each featured Ultra Beast raid, a short Timed Research will be available. Power up your Pokémon and take on more Ultra Beast raids to earn Premium Battle Passes, Candy, and more. Each Timed Research is only available for a short time, so complete it quickly.",
+   "section": "events",
+   "firstSeen": "2026-12-04"
+  },
+  {
+   "id": "events:280d2cdf.rule.da37d7:bcee47aedf20",
+   "kind": "auto-read",
+   "held": false,
+   "origin": {
+    "id": "page:ultra-night-pokemon-go-tour-alola-los-angeles-2027",
+    "title": "Ultra Night at Pokémon GO Tour: Alola - Los Angeles 2027",
+    "note": "The event's own page, read by two models"
+   },
+   "field": "Special rule · Live Set with GlitchxCity",
+   "order": 6,
+   "answerFormat": "text",
+   "answerHint": "The sentence that states the rule",
+   "readings": [
+    {
+     "who": "Both models",
+     "value": "Special guest DJ GlitchxCity returns for Ultra Night at Pokémon GO Tour: Alola – Los Angeles. Glitch is an electronic music producer, content creator, and Pokémon fan whose sound is inspired by video game music and pop culture.",
+     "quote": "Special guest DJ GlitchxCity returns for Ultra Night at Pokémon GO Tour: Alola – Los Angeles. Glitch is an electronic music producer, content creator, and Pokémon fan whose sound is inspired by video game music and pop culture.",
+     "url": "https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-los-angeles-2027/"
+    }
+   ],
+   "value": "Special guest DJ GlitchxCity returns for Ultra Night at Pokémon GO Tour: Alola – Los Angeles. Glitch is an electronic music producer, content creator, and Pokémon fan whose sound is inspired by video game music and pop culture.",
+   "section": "events",
+   "firstSeen": "2026-12-04"
   },
   {
    "id": "events:32171a14.rule.15282c:64140cee7d8b",
@@ -1461,6 +1356,31 @@
    "firstSeen": "2026-11-25"
   },
   {
+   "id": "events:5aa2e4ef.rule.9518f9:d47539053559",
+   "kind": "auto-read",
+   "held": false,
+   "origin": {
+    "id": "page:ultra-night-pokemon-go-tour-alola-kaohsiung-2027",
+    "title": "Ultra Night at Pokémon GO Tour: Alola - Kaohsiung 2027",
+    "note": "The event's own page, read by two models"
+   },
+   "field": "Special rule · Ultra Beast Raid Timed Research",
+   "order": 5,
+   "answerFormat": "text",
+   "answerHint": "The sentence that states the rule",
+   "readings": [
+    {
+     "who": "Both models",
+     "value": "For each featured Ultra Beast raid, a short Timed Research will be available. Power up your Pokémon and take on more Ultra Beast raids to earn Premium Battle Passes, Candy, and more. Each Timed Research is only available for a short time, so complete it quickly.",
+     "quote": "For each featured Ultra Beast raid, a short Timed Research will be available. Power up your Pokémon and take on more Ultra Beast raids to earn Premium Battle Passes, Candy, and more. Each Timed Research is only available for a short time, so complete it quickly.",
+     "url": "https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-kaohsiung-2027/"
+    }
+   ],
+   "value": "For each featured Ultra Beast raid, a short Timed Research will be available. Power up your Pokémon and take on more Ultra Beast raids to earn Premium Battle Passes, Candy, and more. Each Timed Research is only available for a short time, so complete it quickly.",
+   "section": "events",
+   "firstSeen": "2026-12-04"
+  },
+  {
    "id": "events:6447d796.rule.15282c:64140cee7d8b",
    "kind": "auto-read",
    "held": false,
@@ -1557,206 +1477,6 @@
     }
    ],
    "value": "Minior has seven different core colors: Red, Orange, Yellow, Green, Blue, Indigo, and Violet. A different core color will debut during each of the six meteor showers listed below. During the Geminids, one core color will debut in the Northern Hemisphere and another in the Southern Hemisphere.",
-   "section": "events",
-   "firstSeen": "2026-11-14"
-  },
-  {
-   "id": "events:68656bdd.rule.1e2a41:8b7d11b509de",
-   "kind": "auto-read",
-   "held": false,
-   "origin": {
-    "id": "page:go-pass-november-2026",
-    "title": "GO Pass: November",
-    "note": "The event's own page, read by two models"
-   },
-   "field": "Special rule · Tier 1 – Rank 1",
-   "order": 8,
-   "answerFormat": "text",
-   "answerHint": "The sentence that states the rule",
-   "readings": [
-    {
-     "who": "Both models",
-     "value": "One additional Candy for trading Pokémon",
-     "quote": "One additional Candy for trading Pokémon",
-     "url": "https://leekduck.com/events/go-pass-november-2026/"
-    }
-   ],
-   "value": "One additional Candy for trading Pokémon",
-   "section": "events",
-   "firstSeen": "2026-11-14"
-  },
-  {
-   "id": "events:68656bdd.rule.521712:457e05d36375",
-   "kind": "auto-read",
-   "held": false,
-   "origin": {
-    "id": "page:go-pass-november-2026",
-    "title": "GO Pass: November",
-    "note": "The event's own page, read by two models"
-   },
-   "field": "Special rule · Tier 2 – Rank 25",
-   "order": 9,
-   "answerFormat": "text",
-   "answerHint": "The sentence that states the rule",
-   "readings": [
-    {
-     "who": "Both models",
-     "value": "Open up to 40 Gifts per day",
-     "quote": "Open up to 40 Gifts per day",
-     "url": "https://leekduck.com/events/go-pass-november-2026/"
-    }
-   ],
-   "value": "Open up to 40 Gifts per day",
-   "section": "events",
-   "firstSeen": "2026-11-14"
-  },
-  {
-   "id": "events:68656bdd.rule.61ed1b:fb56b464b334",
-   "kind": "auto-read",
-   "held": false,
-   "origin": {
-    "id": "page:go-pass-november-2026",
-    "title": "GO Pass: November",
-    "note": "The event's own page, read by two models"
-   },
-   "field": "Special rule · GO Pass and GO Pass Deluxe",
-   "order": 5,
-   "answerFormat": "text",
-   "answerHint": "The sentence that states the rule",
-   "readings": [
-    {
-     "who": "Both models",
-     "value": "Trainers will automatically receive GO Pass: November on Tuesday, November 3, at 10:00 a.m. local time. You can collect GO Points and rank up to get additional rewards through Tuesday, December 1, at 10:00 a.m. local time.",
-     "quote": "Trainers will automatically receive GO Pass: November on Tuesday, November 3, at 10:00 a.m. local time. You can collect GO Points and rank up to get additional rewards through Tuesday, December 1, at 10:00 a.m. local time.",
-     "url": "https://leekduck.com/events/go-pass-november-2026/"
-    }
-   ],
-   "value": "Trainers will automatically receive GO Pass: November on Tuesday, November 3, at 10:00 a.m. local time. You can collect GO Points and rank up to get additional rewards through Tuesday, December 1, at 10:00 a.m. local time.",
-   "section": "events",
-   "firstSeen": "2026-11-14"
-  },
-  {
-   "id": "events:68656bdd.rule.765f70:1fc7279740ba",
-   "kind": "auto-read",
-   "held": false,
-   "origin": {
-    "id": "page:go-pass-november-2026",
-    "title": "GO Pass: November",
-    "note": "The event's own page, read by two models"
-   },
-   "field": "Special rule · Featured Pokémon and Rewards",
-   "order": 6,
-   "answerFormat": "text",
-   "answerHint": "The sentence that states the rule",
-   "readings": [
-    {
-     "who": "Both models",
-     "value": "Complete Pass Tasks to rank up your GO Pass to earn the following rewards.",
-     "quote": "Complete Pass Tasks to rank up your GO Pass to earn the following rewards.",
-     "url": "https://leekduck.com/events/go-pass-november-2026/"
-    }
-   ],
-   "value": "Complete Pass Tasks to rank up your GO Pass to earn the following rewards.",
-   "section": "events",
-   "firstSeen": "2026-11-14"
-  },
-  {
-   "id": "events:68656bdd.rule.87f225:e3e35638e6ec",
-   "kind": "auto-read",
-   "held": false,
-   "origin": {
-    "id": "page:go-pass-november-2026",
-    "title": "GO Pass: November",
-    "note": "The event's own page, read by two models"
-   },
-   "field": "Special rule · Tier 4 – Rank 75",
-   "order": 11,
-   "answerFormat": "text",
-   "answerHint": "The sentence that states the rule",
-   "readings": [
-    {
-     "who": "Both models",
-     "value": "Increased XP and Stardust from hatching Eggs",
-     "quote": "Increased XP and Stardust from hatching Eggs",
-     "url": "https://leekduck.com/events/go-pass-november-2026/"
-    }
-   ],
-   "value": "Increased XP and Stardust from hatching Eggs",
-   "section": "events",
-   "firstSeen": "2026-11-14"
-  },
-  {
-   "id": "events:68656bdd.rule.af4d60:71b2c191c92c",
-   "kind": "auto-read",
-   "held": false,
-   "origin": {
-    "id": "page:go-pass-november-2026",
-    "title": "GO Pass: November",
-    "note": "The event's own page, read by two models"
-   },
-   "field": "Special rule · Tier 3 – Rank 50",
-   "order": 10,
-   "answerFormat": "text",
-   "answerHint": "The sentence that states the rule",
-   "readings": [
-    {
-     "who": "Both models",
-     "value": "2× Daily Adventure Incense duration",
-     "quote": "2× Daily Adventure Incense duration",
-     "url": "https://leekduck.com/events/go-pass-november-2026/"
-    }
-   ],
-   "value": "2× Daily Adventure Incense duration",
-   "section": "events",
-   "firstSeen": "2026-11-14"
-  },
-  {
-   "id": "events:68656bdd.rule.bcb26f:c08a375ca7fd",
-   "kind": "auto-read",
-   "held": false,
-   "origin": {
-    "id": "page:go-pass-november-2026",
-    "title": "GO Pass: November",
-    "note": "The event's own page, read by two models"
-   },
-   "field": "Special rule · Tier 2 – Rank 25",
-   "order": 12,
-   "answerFormat": "text",
-   "answerHint": "The sentence that states the rule",
-   "readings": [
-    {
-     "who": "Both models",
-     "value": "Open up to 50 Gifts per day",
-     "quote": "Open up to 50 Gifts per day",
-     "url": "https://leekduck.com/events/go-pass-november-2026/"
-    }
-   ],
-   "value": "Open up to 50 Gifts per day",
-   "section": "events",
-   "firstSeen": "2026-11-14"
-  },
-  {
-   "id": "events:68656bdd.rule.f88a26:05ad111a20be",
-   "kind": "auto-read",
-   "held": false,
-   "origin": {
-    "id": "page:go-pass-november-2026",
-    "title": "GO Pass: November",
-    "note": "The event's own page, read by two models"
-   },
-   "field": "Special rule · Major Milestone Bonuses",
-   "order": 7,
-   "answerFormat": "text",
-   "answerHint": "The sentence that states the rule",
-   "readings": [
-    {
-     "who": "Both models",
-     "value": "Reach Major Milestones on your GO Pass to unlock the following bonuses.",
-     "quote": "Reach Major Milestones on your GO Pass to unlock the following bonuses.",
-     "url": "https://leekduck.com/events/go-pass-november-2026/"
-    }
-   ],
-   "value": "Reach Major Milestones on your GO Pass to unlock the following bonuses.",
    "section": "events",
    "firstSeen": "2026-11-14"
   },
@@ -2102,60 +1822,6 @@
     }
    ],
    "value": "Visit a participating location and open Pokémon GO to receive the research.",
-   "section": "events",
-   "firstSeen": "2026-11-14"
-  },
-  {
-   "id": "events:b915f7e1.rule.a860be:cd734c48f518",
-   "kind": "model-disagreement",
-   "held": true,
-   "origin": {
-    "id": "page:twilight-wishes-2026",
-    "title": "Twilight Wishes",
-    "note": "The event's own page, read by two models"
-   },
-   "field": "Special rule · Featured Pokémon",
-   "order": 5,
-   "answerFormat": "text",
-   "answerHint": "The sentence that states the rule",
-   "readings": [
-    {
-     "who": "Claude",
-     "value": "Not read",
-     "url": "https://leekduck.com/events/twilight-wishes-2026/"
-    },
-    {
-     "who": "GPT",
-     "value": "Espeon wearing a sun scarf, Umbreon wearing a moon scarf, and Rockruff are featured during Twilight Wishes. All three can be Shiny if you’re lucky!",
-     "quote": "Espeon wearing a sun scarf, Umbreon wearing a moon scarf, and Rockruff are featured during Twilight Wishes. All three can be Shiny if you’re lucky!",
-     "url": "https://leekduck.com/events/twilight-wishes-2026/"
-    }
-   ],
-   "section": "events",
-   "firstSeen": "2026-11-26"
-  },
-  {
-   "id": "events:b915f7e1.rule.e87801:fca464bdcabe",
-   "kind": "auto-read",
-   "held": false,
-   "origin": {
-    "id": "page:twilight-wishes-2026",
-    "title": "Twilight Wishes",
-    "note": "The event's own page, read by two models"
-   },
-   "field": "Special rule · Explore with Decor",
-   "order": 6,
-   "answerFormat": "text",
-   "answerHint": "The sentence that states the rule",
-   "readings": [
-    {
-     "who": "Both models",
-     "value": "Stars will light up the in-game skies during Twilight Wishes, with colorful decor to enjoy as you explore.",
-     "quote": "Stars will light up the in-game skies during Twilight Wishes, with colorful decor to enjoy as you explore.",
-     "url": "https://leekduck.com/events/twilight-wishes-2026/"
-    }
-   ],
-   "value": "Stars will light up the in-game skies during Twilight Wishes, with colorful decor to enjoy as you explore.",
    "section": "events",
    "firstSeen": "2026-11-14"
   },
@@ -5119,6 +4785,10 @@
    "catalog:remove:link.lc-wild-area-mexico-city-2026.dusknoir-fall-2022:f8810eca0b8a",
    "catalog:remove:link.lc-wild-area-mexico-city-2026.duskull-fall-2022:061787bd92b1",
    "catalog:remove:link.lc-wild-area-mexico-city-2026.gengar-gigantamax:006716bf82d5"
+  ],
+  "events": [
+   "events:ef532740.debut.pokemon:d445bb1bc6d2",
+   "events:979624b9.debut.pokemon:d445bb1bc6d2"
   ]
  }
 }
