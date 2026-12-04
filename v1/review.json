@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "built": "2026-12-04T12:55:58Z",
+ "built": "2026-12-04T12:57:42Z",
  "items": [
   {
    "id": "catalog:label:background.lc-pokelid-gunma:dbe6f116e0eb",
@@ -4788,7 +4788,9 @@
   ],
   "events": [
    "events:ef532740.debut.pokemon:d445bb1bc6d2",
-   "events:979624b9.debut.pokemon:d445bb1bc6d2"
+   "events:979624b9.debut.pokemon:d445bb1bc6d2",
+   "events:380da78e.rule.bc758a:431c0dc68d93",
+   "events:32171a14.rule.f00baa:0340d633a467"
   ]
  }
 }
