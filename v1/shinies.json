@@ -10513,14 +10513,6 @@
    }
   },
   {
-   "slug": "comfey",
-   "name": "Comfey",
-   "released": {
-    "time": "2026-02-19T00:00:00",
-    "kind": "local"
-   }
-  },
-  {
    "slug": "oranguru",
    "name": "Oranguru",
    "released": {
@@ -10573,22 +10565,6 @@
    "name": "Pyukumuku",
    "released": {
     "time": "2026-12-01T00:00:00",
-    "kind": "local"
-   }
-  },
-  {
-   "slug": "type-null",
-   "name": "Type: Null",
-   "released": {
-    "time": "2026-02-19T00:00:00",
-    "kind": "local"
-   }
-  },
-  {
-   "slug": "silvally",
-   "name": "Silvally",
-   "released": {
-    "time": "2026-02-19T00:00:00",
     "kind": "local"
    }
   },
@@ -10789,22 +10765,6 @@
    "name": "Necrozma Dusk Mane",
    "released": {
     "time": "2024-05-30T00:00:00",
-    "kind": "local"
-   }
-  },
-  {
-   "slug": "poipole",
-   "name": "Poipole",
-   "released": {
-    "time": "2026-02-19T00:00:00",
-    "kind": "local"
-   }
-  },
-  {
-   "slug": "naganadel",
-   "name": "Naganadel",
-   "released": {
-    "time": "2026-02-19T00:00:00",
     "kind": "local"
    }
   },

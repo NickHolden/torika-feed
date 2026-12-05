@@ -122,6 +122,397 @@
    }
   },
   {
+   "slug": "bagon",
+   "name": "Bagon",
+   "kind": "raid",
+   "level": 20,
+   "boostedLevel": 25,
+   "floor": 10,
+   "boostedFloor": 10,
+   "start": {
+    "time": "2026-12-08T10:00:00",
+    "kind": "local"
+   },
+   "end": {
+    "time": "2026-12-09T06:00:00",
+    "kind": "local"
+   }
+  },
+  {
+   "slug": "litten",
+   "name": "Litten",
+   "kind": "raid",
+   "level": 20,
+   "boostedLevel": 25,
+   "floor": 10,
+   "boostedFloor": 10,
+   "start": {
+    "time": "2026-12-08T10:00:00",
+    "kind": "local"
+   },
+   "end": {
+    "time": "2026-12-09T06:00:00",
+    "kind": "local"
+   }
+  },
+  {
+   "slug": "frigibax",
+   "name": "Frigibax",
+   "kind": "raid",
+   "level": 20,
+   "boostedLevel": 25,
+   "floor": 10,
+   "boostedFloor": 10,
+   "start": {
+    "time": "2026-12-08T10:00:00",
+    "kind": "local"
+   },
+   "end": {
+    "time": "2026-12-09T06:00:00",
+    "kind": "local"
+   }
+  },
+  {
+   "slug": "raichu",
+   "name": "Raichu",
+   "kind": "raid",
+   "level": 20,
+   "boostedLevel": 25,
+   "floor": 10,
+   "boostedFloor": 10,
+   "start": {
+    "time": "2026-12-08T10:00:00",
+    "kind": "local"
+   },
+   "end": {
+    "time": "2026-12-09T06:00:00",
+    "kind": "local"
+   }
+  },
+  {
+   "slug": "garchomp",
+   "name": "Garchomp",
+   "kind": "raid",
+   "level": 20,
+   "boostedLevel": 25,
+   "floor": 10,
+   "boostedFloor": 10,
+   "start": {
+    "time": "2026-12-08T10:00:00",
+    "kind": "local"
+   },
+   "end": {
+    "time": "2026-12-09T06:00:00",
+    "kind": "local"
+   }
+  },
+  {
+   "slug": "rillaboom",
+   "name": "Rillaboom",
+   "kind": "raid",
+   "level": 20,
+   "boostedLevel": 25,
+   "floor": 10,
+   "boostedFloor": 10,
+   "start": {
+    "time": "2026-12-08T10:00:00",
+    "kind": "local"
+   },
+   "end": {
+    "time": "2026-12-09T06:00:00",
+    "kind": "local"
+   }
+  },
+  {
+   "slug": "regidrago",
+   "name": "Regidrago",
+   "kind": "raid",
+   "level": 20,
+   "boostedLevel": 25,
+   "floor": 10,
+   "boostedFloor": 10,
+   "start": {
+    "time": "2026-12-08T10:00:00",
+    "kind": "local"
+   },
+   "end": {
+    "time": "2026-12-09T06:00:00",
+    "kind": "local"
+   }
+  },
+  {
+   "slug": "slowbro",
+   "name": "Slowbro",
+   "kind": "raid",
+   "level": 20,
+   "boostedLevel": 25,
+   "floor": 10,
+   "boostedFloor": 10,
+   "start": {
+    "time": "2026-12-08T10:00:00",
+    "kind": "local"
+   },
+   "end": {
+    "time": "2026-12-09T06:00:00",
+    "kind": "local"
+   }
+  },
+  {
+   "slug": "bagon",
+   "name": "Bagon",
+   "kind": "raid",
+   "level": 20,
+   "boostedLevel": 25,
+   "floor": 10,
+   "boostedFloor": 10,
+   "start": {
+    "time": "2026-12-09T06:00:00",
+    "kind": "local"
+   },
+   "end": {
+    "time": "2026-12-14T20:00:00",
+    "kind": "local"
+   }
+  },
+  {
+   "slug": "litten",
+   "name": "Litten",
+   "kind": "raid",
+   "level": 20,
+   "boostedLevel": 25,
+   "floor": 10,
+   "boostedFloor": 10,
+   "start": {
+    "time": "2026-12-09T06:00:00",
+    "kind": "local"
+   },
+   "end": {
+    "time": "2026-12-14T20:00:00",
+    "kind": "local"
+   }
+  },
+  {
+   "slug": "frigibax",
+   "name": "Frigibax",
+   "kind": "raid",
+   "level": 20,
+   "boostedLevel": 25,
+   "floor": 10,
+   "boostedFloor": 10,
+   "start": {
+    "time": "2026-12-09T06:00:00",
+    "kind": "local"
+   },
+   "end": {
+    "time": "2026-12-14T20:00:00",
+    "kind": "local"
+   }
+  },
+  {
+   "slug": "raichu",
+   "name": "Raichu",
+   "kind": "raid",
+   "level": 20,
+   "boostedLevel": 25,
+   "floor": 10,
+   "boostedFloor": 10,
+   "start": {
+    "time": "2026-12-09T06:00:00",
+    "kind": "local"
+   },
+   "end": {
+    "time": "2026-12-14T20:00:00",
+    "kind": "local"
+   }
+  },
+  {
+   "slug": "garchomp",
+   "name": "Garchomp",
+   "kind": "raid",
+   "level": 20,
+   "boostedLevel": 25,
+   "floor": 10,
+   "boostedFloor": 10,
+   "start": {
+    "time": "2026-12-09T06:00:00",
+    "kind": "local"
+   },
+   "end": {
+    "time": "2026-12-14T20:00:00",
+    "kind": "local"
+   }
+  },
+  {
+   "slug": "rillaboom",
+   "name": "Rillaboom",
+   "kind": "raid",
+   "level": 20,
+   "boostedLevel": 25,
+   "floor": 10,
+   "boostedFloor": 10,
+   "start": {
+    "time": "2026-12-09T06:00:00",
+    "kind": "local"
+   },
+   "end": {
+    "time": "2026-12-14T20:00:00",
+    "kind": "local"
+   }
+  },
+  {
+   "slug": "latias",
+   "name": "Latias",
+   "kind": "raid",
+   "level": 20,
+   "boostedLevel": 25,
+   "floor": 10,
+   "boostedFloor": 10,
+   "start": {
+    "time": "2026-12-09T06:00:00",
+    "kind": "local"
+   },
+   "end": {
+    "time": "2026-12-14T20:00:00",
+    "kind": "local"
+   }
+  },
+  {
+   "slug": "latios",
+   "name": "Latios",
+   "kind": "raid",
+   "level": 20,
+   "boostedLevel": 25,
+   "floor": 10,
+   "boostedFloor": 10,
+   "start": {
+    "time": "2026-12-09T06:00:00",
+    "kind": "local"
+   },
+   "end": {
+    "time": "2026-12-14T20:00:00",
+    "kind": "local"
+   }
+  },
+  {
+   "slug": "heatran",
+   "name": "Heatran",
+   "kind": "raid",
+   "level": 20,
+   "boostedLevel": 25,
+   "floor": 10,
+   "boostedFloor": 10,
+   "start": {
+    "time": "2026-12-09T06:00:00",
+    "kind": "local"
+   },
+   "end": {
+    "time": "2026-12-14T20:00:00",
+    "kind": "local"
+   }
+  },
+  {
+   "slug": "cobalion",
+   "name": "Cobalion",
+   "kind": "raid",
+   "level": 20,
+   "boostedLevel": 25,
+   "floor": 10,
+   "boostedFloor": 10,
+   "start": {
+    "time": "2026-12-09T06:00:00",
+    "kind": "local"
+   },
+   "end": {
+    "time": "2026-12-14T20:00:00",
+    "kind": "local"
+   }
+  },
+  {
+   "slug": "terrakion",
+   "name": "Terrakion",
+   "kind": "raid",
+   "level": 20,
+   "boostedLevel": 25,
+   "floor": 10,
+   "boostedFloor": 10,
+   "start": {
+    "time": "2026-12-09T06:00:00",
+    "kind": "local"
+   },
+   "end": {
+    "time": "2026-12-14T20:00:00",
+    "kind": "local"
+   }
+  },
+  {
+   "slug": "virizion",
+   "name": "Virizion",
+   "kind": "raid",
+   "level": 20,
+   "boostedLevel": 25,
+   "floor": 10,
+   "boostedFloor": 10,
+   "start": {
+    "time": "2026-12-09T06:00:00",
+    "kind": "local"
+   },
+   "end": {
+    "time": "2026-12-14T20:00:00",
+    "kind": "local"
+   }
+  },
+  {
+   "slug": "regieleki",
+   "name": "Regieleki",
+   "kind": "raid",
+   "level": 20,
+   "boostedLevel": 25,
+   "floor": 10,
+   "boostedFloor": 10,
+   "start": {
+    "time": "2026-12-09T06:00:00",
+    "kind": "local"
+   },
+   "end": {
+    "time": "2026-12-14T20:00:00",
+    "kind": "local"
+   }
+  },
+  {
+   "slug": "regidrago",
+   "name": "Regidrago",
+   "kind": "raid",
+   "level": 20,
+   "boostedLevel": 25,
+   "floor": 10,
+   "boostedFloor": 10,
+   "start": {
+    "time": "2026-12-09T06:00:00",
+    "kind": "local"
+   },
+   "end": {
+    "time": "2026-12-14T20:00:00",
+    "kind": "local"
+   }
+  },
+  {
+   "slug": "gengar",
+   "name": "Gengar",
+   "kind": "raid",
+   "level": 20,
+   "boostedLevel": 25,
+   "floor": 10,
+   "boostedFloor": 10,
+   "start": {
+    "time": "2026-12-09T06:00:00",
+    "kind": "local"
+   },
+   "end": {
+    "time": "2026-12-14T20:00:00",
+    "kind": "local"
+   }
+  },
+  {
    "slug": "dratini-shadow",
    "name": "Shadow Dratini",
    "kind": "raid",
@@ -865,6 +1256,23 @@
    "boostedFloor": null,
    "start": null,
    "end": null
+  },
+  {
+   "slug": "inteleon-gigantamax",
+   "name": "Gigantamax Inteleon",
+   "kind": "max",
+   "level": 20,
+   "boostedLevel": null,
+   "floor": 10,
+   "boostedFloor": null,
+   "start": {
+    "time": "2026-12-05T14:00:00",
+    "kind": "local"
+   },
+   "end": {
+    "time": "2026-12-05T17:00:00",
+    "kind": "local"
+   }
   },
   {
    "slug": "zekrom-shadow",
