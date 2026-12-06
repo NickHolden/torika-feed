@@ -1258,23 +1258,6 @@
    "end": null
   },
   {
-   "slug": "inteleon-gigantamax",
-   "name": "Gigantamax Inteleon",
-   "kind": "max",
-   "level": 20,
-   "boostedLevel": null,
-   "floor": 10,
-   "boostedFloor": null,
-   "start": {
-    "time": "2026-12-05T14:00:00",
-    "kind": "local"
-   },
-   "end": {
-    "time": "2026-12-05T17:00:00",
-    "kind": "local"
-   }
-  },
-  {
    "slug": "zekrom-shadow",
    "name": "Shadow Zekrom",
    "kind": "rocket",

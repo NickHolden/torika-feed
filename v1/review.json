@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "built": "2026-12-05T18:30:04Z",
+ "built": "2026-12-06T18:22:13Z",
  "items": [
   {
    "id": "catalog:label:background.lc-pokelid-gunma:dbe6f116e0eb",
@@ -1606,7 +1606,7 @@
    "firstSeen": "2026-11-25"
   },
   {
-   "id": "events:84d37304.rule.194b25:f0e615a5ede9",
+   "id": "events:84d37304.rule.194b25:5416b7f0d3e0",
    "kind": "auto-read",
    "held": false,
    "origin": {
@@ -1621,14 +1621,14 @@
    "readings": [
     {
      "who": "Both models",
-     "value": "Starting with this event, Mega Slowbro can reach Super Max Level for the first time in Pokémon GO.",
-     "quote": "Starting with this event, Mega Slowbro can reach Super Max Level for the first time in Pokémon GO.",
+     "value": "First, increase Slowbro’s Mega Level to Max, the third level. To progress to Super Max, you’ll need to use Slowbro Mega Energy to power it up; Mega Evolving alone is not enough.",
+     "quote": "First, increase Slowbro’s Mega Level to Max, the third level. To progress to Super Max, you’ll need to use Slowbro Mega Energy to power it up; Mega Evolving alone is not enough.",
      "url": "https://leekduck.com/events/tropical-paradise-2026/"
     }
    ],
-   "value": "Starting with this event, Mega Slowbro can reach Super Max Level for the first time in Pokémon GO.",
+   "value": "First, increase Slowbro’s Mega Level to Max, the third level. To progress to Super Max, you’ll need to use Slowbro Mega Energy to power it up; Mega Evolving alone is not enough.",
    "section": "events",
-   "firstSeen": "2026-11-25"
+   "firstSeen": "2026-12-06"
   },
   {
    "id": "events:84d37304.rule.1fd8fa:051ab65a0df5",

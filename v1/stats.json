@@ -1,7 +1,7 @@
 {
  "gameMaster": {
-  "batchId": "1796156190750",
-  "uploadTime": "1796158910970"
+  "batchId": "1796438739275",
+  "uploadTime": "1796557102684"
  },
  "cpMultipliers": [
   0.094,
@@ -2437,6 +2437,132 @@
    "power": 0,
    "energy": 0,
    "ms": 2500
+  },
+  "MULTI_ATTACK_NORMAL": {
+   "type": "Normal",
+   "fast": false,
+   "power": 125,
+   "energy": -33,
+   "ms": 3000
+  },
+  "MULTI_ATTACK_FIGHTING": {
+   "type": "Fighting",
+   "fast": false,
+   "power": 125,
+   "energy": -33,
+   "ms": 3000
+  },
+  "MULTI_ATTACK_FLYING": {
+   "type": "Flying",
+   "fast": false,
+   "power": 125,
+   "energy": -33,
+   "ms": 3000
+  },
+  "MULTI_ATTACK_POISON": {
+   "type": "Poison",
+   "fast": false,
+   "power": 125,
+   "energy": -33,
+   "ms": 3000
+  },
+  "MULTI_ATTACK_GROUND": {
+   "type": "Ground",
+   "fast": false,
+   "power": 125,
+   "energy": -33,
+   "ms": 3000
+  },
+  "MULTI_ATTACK_ROCK": {
+   "type": "Rock",
+   "fast": false,
+   "power": 125,
+   "energy": -33,
+   "ms": 3000
+  },
+  "MULTI_ATTACK_BUG": {
+   "type": "Bug",
+   "fast": false,
+   "power": 125,
+   "energy": -33,
+   "ms": 3000
+  },
+  "MULTI_ATTACK_GHOST": {
+   "type": "Ghost",
+   "fast": false,
+   "power": 125,
+   "energy": -33,
+   "ms": 3000
+  },
+  "MULTI_ATTACK_STEEL": {
+   "type": "Steel",
+   "fast": false,
+   "power": 125,
+   "energy": -33,
+   "ms": 3000
+  },
+  "MULTI_ATTACK_FIRE": {
+   "type": "Fire",
+   "fast": false,
+   "power": 125,
+   "energy": -33,
+   "ms": 3000
+  },
+  "MULTI_ATTACK_WATER": {
+   "type": "Water",
+   "fast": false,
+   "power": 125,
+   "energy": -33,
+   "ms": 3000
+  },
+  "MULTI_ATTACK_GRASS": {
+   "type": "Grass",
+   "fast": false,
+   "power": 125,
+   "energy": -33,
+   "ms": 3000
+  },
+  "MULTI_ATTACK_ELECTRIC": {
+   "type": "Electric",
+   "fast": false,
+   "power": 125,
+   "energy": -33,
+   "ms": 3000
+  },
+  "MULTI_ATTACK_PSYCHIC": {
+   "type": "Psychic",
+   "fast": false,
+   "power": 125,
+   "energy": -33,
+   "ms": 3000
+  },
+  "MULTI_ATTACK_ICE": {
+   "type": "Ice",
+   "fast": false,
+   "power": 125,
+   "energy": -33,
+   "ms": 3000
+  },
+  "MULTI_ATTACK_DRAGON": {
+   "type": "Dragon",
+   "fast": false,
+   "power": 125,
+   "energy": -33,
+   "ms": 3000
+  },
+  "MULTI_ATTACK_DARK": {
+   "type": "Dark",
+   "fast": false,
+   "power": 125,
+   "energy": -33,
+   "ms": 3000
+  },
+  "MULTI_ATTACK_FAIRY": {
+   "type": "Fairy",
+   "fast": false,
+   "power": 125,
+   "energy": -33,
+   "ms": 3000
   },
   "KOWTOW_CLEAVE": {
    "type": "Dark",
@@ -30805,7 +30931,7 @@
    "evolutions": [
     {
      "slug": "silvally",
-     "candy": 200
+     "candy": 50
     }
    ]
   },
@@ -41043,6 +41169,40 @@
    "eliteFast": [],
    "eliteCharged": [],
    "evolutions": []
+  },
+  {
+   "slug": null,
+   "name": "WOOPER_PALDEA_WINTER_2026_01",
+   "unmatched": true,
+   "source": "WOOPER_PALDEA_WINTER_2026_01",
+   "dex": 194,
+   "attack": 75,
+   "defence": 66,
+   "stamina": 146,
+   "types": [
+    "Poison",
+    "Ground"
+   ],
+   "fast": [
+    "POISON_JAB_FAST",
+    "MUD_SHOT_FAST"
+   ],
+   "charged": [
+    "SLUDGE_WAVE",
+    "DIG",
+    "BODY_SLAM"
+   ],
+   "eliteFast": [],
+   "eliteCharged": [],
+   "evolutions": [
+    {
+     "slug": null,
+     "name": "CLODSIRE_WINTER_2026_01",
+     "unmatched": true,
+     "source": "CLODSIRE_WINTER_2026_01",
+     "candy": 50
+    }
+   ]
   },
   {
    "slug": null,

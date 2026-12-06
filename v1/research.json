@@ -3058,6 +3058,16 @@
     "type": "encounter",
     "shiny": true,
     "cp": {
+     "min": 595,
+     "max": 595
+    },
+    "slug": "honedge",
+    "name": "Honedge"
+   },
+   {
+    "type": "encounter",
+    "shiny": true,
+    "cp": {
      "min": 1249,
      "max": 1249
     },
