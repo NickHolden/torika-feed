@@ -1,6 +1,60 @@
 {
  "categories": [
   {
+   "title": "Pokémon Champions Celebration Event 2026 Tasks",
+   "event": true,
+   "end": {
+    "time": "2026-12-14T20:00:00",
+    "kind": "local"
+   },
+   "tasks": [
+    {
+     "text": "Power up Pokémon 10 times",
+     "rewards": [
+      {
+       "type": "item",
+       "quantity": 2,
+       "name": "Rare Candy",
+       "icon": "art/31e9486f2c9cac50a3efadb5dde11d91.png"
+      }
+     ]
+    },
+    {
+     "text": "Evolve a Pokémon",
+     "rewards": [
+      {
+       "type": "item",
+       "quantity": 2,
+       "name": "Rare Candy",
+       "icon": "art/31e9486f2c9cac50a3efadb5dde11d91.png"
+      }
+     ]
+    },
+    {
+     "text": "Evolve 3 Pokémon",
+     "rewards": [
+      {
+       "type": "item",
+       "quantity": 5,
+       "name": "Rare Candy",
+       "icon": "art/31e9486f2c9cac50a3efadb5dde11d91.png"
+      }
+     ]
+    },
+    {
+     "text": "Win a raid",
+     "rewards": [
+      {
+       "type": "item",
+       "quantity": 2,
+       "name": "Rare Candy",
+       "icon": "art/31e9486f2c9cac50a3efadb5dde11d91.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "title": "Tropical Paradise Tasks",
    "event": true,
    "end": {

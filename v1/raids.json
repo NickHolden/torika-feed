@@ -199,6 +199,240 @@
    }
   },
   {
+   "id": "regidrago-mega-slowbro-december-2026",
+   "title": "Regidrago and Mega Slowbro in Raids",
+   "kind": "regular",
+   "start": {
+    "time": "2026-12-07T20:00:00",
+    "kind": "local"
+   },
+   "end": {
+    "time": "2026-12-08T10:00:00",
+    "kind": "local"
+   },
+   "tiers": [
+    {
+     "tier": "1",
+     "label": "1-Star Raids",
+     "note": null,
+     "bosses": [
+      {
+       "slug": "diglett-alola",
+       "name": "Alolan Diglett",
+       "shiny": true,
+       "types": [
+        "Ground",
+        "Steel"
+       ],
+       "cp": {
+        "min": 352,
+        "max": 389
+       },
+       "boostedCp": {
+        "min": 440,
+        "max": 486
+       },
+       "weather": [
+        "Sunny",
+        "Snow"
+       ],
+       "status": "auto-read"
+      },
+      {
+       "slug": "shellder",
+       "name": "Shellder",
+       "shiny": false,
+       "types": [
+        "Water"
+       ],
+       "cp": {
+        "min": 571,
+        "max": 617
+       },
+       "boostedCp": {
+        "min": 713,
+        "max": 771
+       },
+       "weather": [
+        "Rainy"
+       ],
+       "status": "auto-read"
+      },
+      {
+       "slug": "tangela",
+       "name": "Tangela",
+       "shiny": false,
+       "types": [
+        "Grass"
+       ],
+       "cp": {
+        "min": 1212,
+        "max": 1278
+       },
+       "boostedCp": {
+        "min": 1515,
+        "max": 1598
+       },
+       "weather": [
+        "Sunny"
+       ],
+       "status": "auto-read"
+      },
+      {
+       "slug": "shinx",
+       "name": "Shinx",
+       "shiny": false,
+       "types": [
+        "Electric"
+       ],
+       "cp": {
+        "min": 458,
+        "max": 500
+       },
+       "boostedCp": {
+        "min": 572,
+        "max": 625
+       },
+       "weather": [
+        "Rainy"
+       ],
+       "status": "auto-read"
+      }
+     ]
+    },
+    {
+     "tier": "3",
+     "label": "3-Star Raids",
+     "note": null,
+     "bosses": [
+      {
+       "slug": "exeggutor-alola",
+       "name": "Alolan Exeggutor",
+       "shiny": false,
+       "types": [
+        "Grass",
+        "Dragon"
+       ],
+       "cp": {
+        "min": 1643,
+        "max": 1722
+       },
+       "boostedCp": {
+        "min": 2055,
+        "max": 2153
+       },
+       "weather": [
+        "Sunny",
+        "Windy"
+       ],
+       "status": "auto-read"
+      },
+      {
+       "slug": "rhydon",
+       "name": "Rhydon",
+       "shiny": false,
+       "types": [
+        "Ground",
+        "Rock"
+       ],
+       "cp": {
+        "min": 1736,
+        "max": 1816
+       },
+       "boostedCp": {
+        "min": 2170,
+        "max": 2270
+       },
+       "weather": [
+        "Sunny",
+        "Partly Cloudy"
+       ],
+       "status": "auto-read"
+      },
+      {
+       "slug": "hippowdon",
+       "name": "Hippowdon",
+       "shiny": false,
+       "types": [
+        "Ground"
+       ],
+       "cp": {
+        "min": 1684,
+        "max": 1763
+       },
+       "boostedCp": {
+        "min": 2105,
+        "max": 2204
+       },
+       "weather": [
+        "Sunny"
+       ],
+       "status": "auto-read"
+      }
+     ]
+    },
+    {
+     "tier": "5",
+     "label": "5-Star Raids",
+     "note": null,
+     "bosses": [
+      {
+       "slug": "regidrago",
+       "name": "Regidrago",
+       "shiny": false,
+       "types": [
+        "Dragon"
+       ],
+       "cp": {
+        "min": 1614,
+        "max": 1699
+       },
+       "boostedCp": {
+        "min": 2017,
+        "max": 2124
+       },
+       "weather": [
+        "Windy"
+       ],
+       "status": "auto-read"
+      }
+     ]
+    },
+    {
+     "tier": "mega-raids",
+     "label": "Mega Raids",
+     "note": null,
+     "bosses": [
+      {
+       "slug": "slowbro-mega",
+       "name": "Mega Slowbro",
+       "shiny": false,
+       "types": [
+        "Water",
+        "Psychic"
+       ],
+       "cp": {
+        "min": 1382,
+        "max": 1454
+       },
+       "boostedCp": {
+        "min": 1728,
+        "max": 1817
+       },
+       "weather": [
+        "Rainy",
+        "Windy"
+       ],
+       "status": "auto-read"
+      }
+     ]
+    }
+   ],
+   "fallback": {
+    "status": "auto-read"
+   }
+  },
+  {
    "id": "pokemon-champions-celebration-event-2026-regidrago",
    "title": "Pokémon Champions Celebration Event 2026 (Regidrago)",
    "kind": "regular",
@@ -1146,6 +1380,89 @@
    }
   },
   {
+   "id": "new-years-2027",
+   "title": "New Year's 2027",
+   "kind": "regular",
+   "start": {
+    "time": "2026-12-29T10:00:00",
+    "kind": "local"
+   },
+   "end": {
+    "time": "2027-01-04T20:00:00",
+    "kind": "local"
+   },
+   "tiers": [
+    {
+     "tier": "1",
+     "label": "1-Star Raids",
+     "note": null,
+     "bosses": [
+      {
+       "slug": "pikachu-jan-2023",
+       "name": "Party Top Hat Pikachu",
+       "shiny": true,
+       "types": [
+        "Electric"
+       ],
+       "cp": {
+        "min": 493,
+        "max": 536
+       },
+       "boostedCp": {
+        "min": 616,
+        "max": 670
+       },
+       "weather": [
+        "Rainy"
+       ]
+      },
+      {
+       "slug": "jigglypuff-jan-2024",
+       "name": "Ribbon Jigglypuff",
+       "shiny": true,
+       "types": [
+        "Normal",
+        "Fairy"
+       ],
+       "cp": {
+        "min": 370,
+        "max": 413
+       },
+       "boostedCp": {
+        "min": 463,
+        "max": 517
+       },
+       "weather": [
+        "Partly Cloudy",
+        "Cloudy"
+       ]
+      },
+      {
+       "slug": "hoothoot-jan-2022",
+       "name": "New Year's Hoothoot",
+       "shiny": true,
+       "types": [
+        "Normal",
+        "Flying"
+       ],
+       "cp": {
+        "min": 349,
+        "max": 387
+       },
+       "boostedCp": {
+        "min": 436,
+        "max": 484
+       },
+       "weather": [
+        "Partly Cloudy",
+        "Windy"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "therian-formes-mega-falinks-december-2026",
    "title": "Tornadus, Thundurus, and Landorus (Therian Formes) and Mega Falinks in Raids",
    "kind": "regular",
@@ -1747,6 +2064,16 @@
       }
      ],
      "gigantamax": false
+    }
+   ]
+  },
+  {
+   "tier": 6,
+   "bosses": [
+    {
+     "slug": "inteleon-gigantamax",
+     "name": "Gigantamax Inteleon",
+     "gigantamax": true
     }
    ]
   }

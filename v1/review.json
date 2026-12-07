@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "built": "2026-12-06T18:22:13Z",
+ "built": "2026-12-07T23:26:25Z",
  "items": [
   {
    "id": "catalog:label:background.lc-pokelid-gunma:dbe6f116e0eb",
@@ -1506,6 +1506,56 @@
    "firstSeen": "2026-11-14"
   },
   {
+   "id": "events:713fba21.rule.271b5f:03aeb5ad8082",
+   "kind": "auto-read",
+   "held": false,
+   "origin": {
+    "id": "page:new-years-2027",
+    "title": "New Year's 2027",
+    "note": "The event's own page, read by two models"
+   },
+   "field": "Special rule · A Lucky Exchange!",
+   "order": 5,
+   "answerFormat": "text",
+   "answerHint": "The sentence that states the rule",
+   "readings": [
+    {
+     "who": "Both models",
+     "value": "Starting Tuesday, December 29, 2026, at 10:00 a.m. PST, the number of guaranteed Lucky Pokémon a Trainer can receive from trades increases from 45 to 55.",
+     "quote": "Starting Tuesday, December 29, 2026, at 10:00 a.m. PST, the number of guaranteed Lucky Pokémon a Trainer can receive from trades increases from 45 to 55.",
+     "url": "https://leekduck.com/events/new-years-2027/"
+    }
+   ],
+   "value": "Starting Tuesday, December 29, 2026, at 10:00 a.m. PST, the number of guaranteed Lucky Pokémon a Trainer can receive from trades increases from 45 to 55.",
+   "section": "events",
+   "firstSeen": "2026-12-07"
+  },
+  {
+   "id": "events:713fba21.rule.e87801:ab116459e30c",
+   "kind": "auto-read",
+   "held": false,
+   "origin": {
+    "id": "page:new-years-2027",
+    "title": "New Year's 2027",
+    "note": "The event's own page, read by two models"
+   },
+   "field": "Special rule · Explore with Decor",
+   "order": 6,
+   "answerFormat": "text",
+   "answerHint": "The sentence that states the rule",
+   "readings": [
+    {
+     "who": "Both models",
+     "value": "Festive fireworks will light up the skies during the event.",
+     "quote": "Festive fireworks will light up the skies during the event.",
+     "url": "https://leekduck.com/events/new-years-2027/"
+    }
+   ],
+   "value": "Festive fireworks will light up the skies during the event.",
+   "section": "events",
+   "firstSeen": "2026-12-07"
+  },
+  {
    "id": "events:7750f37c.rule.221417:a027d5bab23b",
    "kind": "auto-read",
    "held": false,
@@ -2216,6 +2266,26 @@
    "firstSeen": "2026-11-26"
   },
   {
+   "id": "raids:fallback.2b251c0a:d9aac102ad7f",
+   "kind": "fallback-read",
+   "held": false,
+   "origin": {
+    "id": "raids:fallback:regidrago-mega-slowbro-december-2026",
+    "title": "Regidrago and Mega Slowbro in Raids",
+    "note": "Read by two models: the parser could not read the page"
+   },
+   "field": "Bosses read by the models",
+   "readings": [
+    {
+     "who": "Claude and GPT",
+     "value": "9 bosses read alike by both models",
+     "url": "https://leekduck.com/raids/regidrago-mega-slowbro-december-2026"
+    }
+   ],
+   "section": "raids",
+   "firstSeen": "2026-12-07"
+  },
+  {
    "id": "raids:fallback.49f35e6e:4fc8e292eb48",
    "kind": "fallback-read",
    "held": false,
@@ -2336,7 +2406,7 @@
    "firstSeen": "2026-11-26"
   },
   {
-   "id": "raids:tier-1:c686157fe188",
+   "id": "raids:tier-5:3c3a23a39b34",
    "kind": "source-disagreement",
    "held": false,
    "origin": {
@@ -2344,23 +2414,23 @@
     "title": "Current raid bosses",
     "note": "LeekDuck against Pokebattler"
    },
-   "field": "1-Star Raids",
+   "field": "5-Star Raids",
    "readings": [
     {
      "who": "LeekDuck",
-     "value": "Alolan Diglett, Frillish, Frillish (Female), Sandygast",
+     "value": "Regidrago",
      "url": "https://leekduck.com/raids/"
     },
     {
      "who": "Pokebattler",
-     "value": "Alolan Diglett, Frillish, Sandygast",
+     "value": "Cobalion, Heatran, Latias, Latios, Regidrago, Regieleki, Terrakion, Virizion",
      "url": "https://www.pokebattler.com/raids"
     }
    ],
    "showing": 0,
    "answerHint": "Boss names, separated by commas",
    "section": "raids",
-   "firstSeen": "2026-12-03"
+   "firstSeen": "2026-12-07"
   }
  ],
  "applied": [

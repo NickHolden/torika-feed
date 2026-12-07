@@ -1120,7 +1120,7 @@
     "Claude",
     "GPT"
    ],
-   "hash": "sha256-02f6245fb1ea3b11ad64f822dd6bb39934df650bf373d8f4cfb66030bbf69e82",
+   "hash": "sha256-b35066ee9f79f13876de4926b60be352b32235215d3fed68fa58dff204777a41",
    "readings": [
     {
      "debuts": [],
@@ -2376,23 +2376,105 @@
     "Claude",
     "GPT"
    ],
-   "hash": "sha256-be81795991b66cfbc198b69138f45a0d6011477f3e039a7efb448abc30c19096",
+   "hash": "sha256-004296c246905e5985ca0f37ec4548bc9a9c7fc3ef20b6864fdc3e902ebacc5f",
    "readings": [
     {
      "debuts": [],
      "featured_attacks": [],
-     "special_rules": [],
+     "special_rules": [
+      {
+       "heading": "A Lucky Exchange!",
+       "quote": "Starting Tuesday, December 29, 2026, at 10:00 a.m. PST, the number of guaranteed Lucky Pokémon a Trainer can receive from trades increases from 45 to 55."
+      },
+      {
+       "heading": "Explore with Decor",
+       "quote": "Festive fireworks will light up the skies during the event."
+      }
+     ],
      "season_groups": []
     },
     {
      "debuts": [],
      "featured_attacks": [],
-     "special_rules": [],
+     "special_rules": [
+      {
+       "heading": "A Lucky Exchange!",
+       "quote": "Starting Tuesday, December 29, 2026, at 10:00 a.m. PST, the number of guaranteed Lucky Pokémon a Trainer can receive from trades increases from 45 to 55."
+      },
+      {
+       "heading": "Explore with Decor",
+       "quote": "Festive fireworks will light up the skies during the event."
+      }
+     ],
      "season_groups": []
     }
    ],
-   "seen": {},
-   "open": []
+   "seen": {
+    "events:713fba21.rule.271b5f:03aeb5ad8082": {
+     "item": {
+      "id": "events:713fba21.rule.271b5f:03aeb5ad8082",
+      "kind": "auto-read",
+      "held": false,
+      "origin": {
+       "id": "page:new-years-2027",
+       "title": "New Year's 2027",
+       "note": "The event's own page, read by two models"
+      },
+      "field": "Special rule · A Lucky Exchange!",
+      "order": 5,
+      "answerFormat": "text",
+      "answerHint": "The sentence that states the rule",
+      "readings": [
+       {
+        "who": "Both models",
+        "value": "Starting Tuesday, December 29, 2026, at 10:00 a.m. PST, the number of guaranteed Lucky Pokémon a Trainer can receive from trades increases from 45 to 55.",
+        "quote": "Starting Tuesday, December 29, 2026, at 10:00 a.m. PST, the number of guaranteed Lucky Pokémon a Trainer can receive from trades increases from 45 to 55.",
+        "url": "https://leekduck.com/events/new-years-2027/"
+       }
+      ],
+      "value": "Starting Tuesday, December 29, 2026, at 10:00 a.m. PST, the number of guaranteed Lucky Pokémon a Trainer can receive from trades increases from 45 to 55."
+     },
+     "meta": {
+      "source": "events:713fba21.rule.271b5f:03aeb5ad8082",
+      "value": "Starting Tuesday, December 29, 2026, at 10:00 a.m. PST, the number of guaranteed Lucky Pokémon a Trainer can receive from trades increases from 45 to 55.",
+      "ja": null
+     }
+    },
+    "events:713fba21.rule.e87801:ab116459e30c": {
+     "item": {
+      "id": "events:713fba21.rule.e87801:ab116459e30c",
+      "kind": "auto-read",
+      "held": false,
+      "origin": {
+       "id": "page:new-years-2027",
+       "title": "New Year's 2027",
+       "note": "The event's own page, read by two models"
+      },
+      "field": "Special rule · Explore with Decor",
+      "order": 6,
+      "answerFormat": "text",
+      "answerHint": "The sentence that states the rule",
+      "readings": [
+       {
+        "who": "Both models",
+        "value": "Festive fireworks will light up the skies during the event.",
+        "quote": "Festive fireworks will light up the skies during the event.",
+        "url": "https://leekduck.com/events/new-years-2027/"
+       }
+      ],
+      "value": "Festive fireworks will light up the skies during the event."
+     },
+     "meta": {
+      "source": "events:713fba21.rule.e87801:ab116459e30c",
+      "value": "Festive fireworks will light up the skies during the event.",
+      "ja": null
+     }
+    }
+   },
+   "open": [
+    "events:713fba21.rule.271b5f:03aeb5ad8082",
+    "events:713fba21.rule.e87801:ab116459e30c"
+   ]
   },
   "go-pass-december-2026": {
    "readers": [
@@ -6249,12 +6331,45 @@
      "step": null,
      "tasks": [
       {
-       "text": "???",
+       "text": "Power up Pokémon 10 times",
        "rewards": [
         {
          "type": "item",
-         "name": "Rare Candy ×?",
-         "quantity": 1,
+         "name": "Rare Candy",
+         "quantity": 2,
+         "image": "https://cdn.leekduck.com/assets/img/items/Rare Candy.png"
+        }
+       ]
+      },
+      {
+       "text": "Evolve a Pokémon",
+       "rewards": [
+        {
+         "type": "item",
+         "name": "Rare Candy",
+         "quantity": 2,
+         "image": "https://cdn.leekduck.com/assets/img/items/Rare Candy.png"
+        }
+       ]
+      },
+      {
+       "text": "Evolve 3 Pokémon",
+       "rewards": [
+        {
+         "type": "item",
+         "name": "Rare Candy",
+         "quantity": 5,
+         "image": "https://cdn.leekduck.com/assets/img/items/Rare Candy.png"
+        }
+       ]
+      },
+      {
+       "text": "Win a raid",
+       "rewards": [
+        {
+         "type": "item",
+         "name": "Rare Candy",
+         "quantity": 2,
          "image": "https://cdn.leekduck.com/assets/img/items/Rare Candy.png"
         }
        ]
@@ -6273,6 +6388,27 @@
     },
     {
      "group": "Wild",
+     "name": "Porygon",
+     "written": "Porygon",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_137_00.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Mudkip",
+     "written": "Mudkip",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_258_00.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Bagon",
+     "written": "Bagon",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_371_00.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
      "name": "Starly",
      "written": "Starly",
      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_396_00.png",
@@ -6280,9 +6416,44 @@
     },
     {
      "group": "Wild",
+     "name": "Cottonee",
+     "written": "Cottonee",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_546_00.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Wimpod",
+     "written": "Wimpod",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm767.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
      "name": "Grookey",
      "written": "Grookey",
      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm810.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Flamigo",
+     "written": "Flamigo",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm973.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Grumpig",
+     "written": "Grumpig",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_326_00.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Flygon",
+     "written": "Flygon",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_330_00.png",
      "shiny": true
     },
     {
@@ -7377,16 +7548,276 @@
    "description": [
     {
      "kind": "text",
-     "text": "The New Year’s 2027 event will take place from December 29 to January 4, 2027. Stay tuned for more details."
+     "text": "Celebrate the start of 2027 with Pokémon GO’s New Year’s event! Choose a branching Timed Research path, battle costumed Pokémon in one-star raids, hatch baby Pokémon from 2 km Eggs, and enjoy a higher guaranteed Lucky trade limit."
+    },
+    {
+     "kind": "text",
+     "text": "The event runs from December 29, 2026 at 10 am to January 4, 2027 at 8 pm local time."
     }
    ],
-   "research": [],
-   "pokemon": [],
+   "research": [
+    {
+     "kind": "field",
+     "title": "Field Research Task Rewards",
+     "step": null,
+     "tasks": [
+      {
+       "text": "???",
+       "rewards": [
+        {
+         "type": "item",
+         "name": "Stardust",
+         "quantity": 2027,
+         "image": "https://cdn.leekduck.com/assets/img/items/Stardust.png"
+        }
+       ]
+      },
+      {
+       "text": "???",
+       "rewards": [
+        {
+         "type": "encounter",
+         "name": "Abra",
+         "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_063_00.png",
+         "shiny": true,
+         "cp": {
+          "min": 534,
+          "max": 575
+         }
+        },
+        {
+         "type": "encounter",
+         "name": "Aipom",
+         "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_190_00.png",
+         "shiny": true,
+         "cp": {
+          "min": 539,
+          "max": 578
+         }
+        },
+        {
+         "type": "encounter",
+         "name": "Popplio",
+         "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm728.icon.png",
+         "shiny": true,
+         "cp": {
+          "min": 448,
+          "max": 483
+         }
+        }
+       ]
+      }
+     ],
+     "rewards": []
+    }
+   ],
+   "pokemon": [
+    {
+     "group": "Eggs",
+     "name": "Pichu",
+     "written": "Pichu",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_172_00.png",
+     "shiny": true
+    },
+    {
+     "group": "Eggs",
+     "name": "Cleffa",
+     "written": "Cleffa",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_173_00.png",
+     "shiny": true
+    },
+    {
+     "group": "Eggs",
+     "name": "Igglybuff",
+     "written": "Igglybuff",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_174_00.png",
+     "shiny": true
+    },
+    {
+     "group": "Eggs",
+     "name": "Togepi",
+     "written": "Togepi",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_175_00.png",
+     "shiny": true
+    },
+    {
+     "group": "Eggs",
+     "name": "Tyrogue",
+     "written": "Tyrogue",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_236_00.png",
+     "shiny": true
+    },
+    {
+     "group": "Eggs",
+     "name": "Smoochum",
+     "written": "Smoochum",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_238_00.png",
+     "shiny": true
+    },
+    {
+     "group": "Eggs",
+     "name": "Elekid",
+     "written": "Elekid",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_239_00.png",
+     "shiny": true
+    },
+    {
+     "group": "Eggs",
+     "name": "Magby",
+     "written": "Magby",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_240_00.png",
+     "shiny": true
+    },
+    {
+     "group": "Eggs",
+     "name": "Azurill",
+     "written": "Azurill",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_298_00.png",
+     "shiny": true
+    },
+    {
+     "group": "Eggs",
+     "name": "Wynaut",
+     "written": "Wynaut",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_360_00.png",
+     "shiny": true
+    },
+    {
+     "group": "Eggs",
+     "name": "Budew",
+     "written": "Budew",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_406_00.png",
+     "shiny": true
+    },
+    {
+     "group": "Eggs",
+     "name": "Chingling",
+     "written": "Chingling",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_433_00.png",
+     "shiny": true
+    },
+    {
+     "group": "Eggs",
+     "name": "Bonsly",
+     "written": "Bonsly",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_438_00.png",
+     "shiny": true
+    },
+    {
+     "group": "Eggs",
+     "name": "Happiny",
+     "written": "Happiny",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_440_00.png",
+     "shiny": true
+    },
+    {
+     "group": "Eggs",
+     "name": "Munchlax",
+     "written": "Munchlax",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_446_00.png",
+     "shiny": true
+    },
+    {
+     "group": "Eggs",
+     "name": "Riolu",
+     "written": "Riolu",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_447_00.png",
+     "shiny": true
+    },
+    {
+     "group": "Eggs",
+     "name": "Mantyke",
+     "written": "Mantyke",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_458_00.png",
+     "shiny": true
+    },
+    {
+     "group": "Eggs",
+     "name": "Toxel",
+     "written": "Toxel",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm848.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Research",
+     "name": "Abra",
+     "written": "Abra",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_063_00.png",
+     "shiny": true
+    },
+    {
+     "group": "Research",
+     "name": "Galarian Mr. Mime",
+     "written": "Galarian Mr. Mime",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_122_31.png",
+     "shiny": true
+    },
+    {
+     "group": "Research",
+     "name": "Aipom",
+     "written": "Aipom",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_190_00.png",
+     "shiny": true
+    },
+    {
+     "group": "Research",
+     "name": "Gardevoir",
+     "written": "Gardevoir",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_282_00.png",
+     "shiny": true
+    },
+    {
+     "group": "Research",
+     "name": "Mamoswine",
+     "written": "Mamoswine",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_473_00.png",
+     "shiny": true
+    },
+    {
+     "group": "Research",
+     "name": "Popplio",
+     "written": "Popplio",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm728.icon.png",
+     "shiny": true
+    }
+   ],
    "shiny": {
-    "notes": [],
-    "pokemon": []
+    "notes": [
+     "There will be an increased chance to encounter Shiny Abra, Shiny Aipom, and Shiny Popplio from Field Research and Timed Research during the event!",
+     "Abra, Aipom, Popplio"
+    ],
+    "pokemon": [
+     {
+      "name": "Abra",
+      "written": "Abra",
+      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_063_00_shiny.png",
+      "shiny": false
+     },
+     {
+      "name": "Aipom",
+      "written": "Aipom",
+      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_190_00_shiny.png",
+      "shiny": false
+     },
+     {
+      "name": "Popplio",
+      "written": "Popplio",
+      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm728.s.icon.png",
+      "shiny": false
+     }
+    ]
    },
-   "bonuses": []
+   "bonuses": [
+    {
+     "title": null,
+     "description": null,
+     "items": [
+      "Increased chance to encounter Shiny Abra",
+      "Shiny Aipom",
+      "and Shiny Popplio from Field Research and Timed Research"
+     ]
+    }
+   ]
   },
   "go-pass-december-2026": {
    "description": [
@@ -11258,10 +11689,6 @@
   "https://cdn.leekduck.com/assets/img/items/Poke Ball.png": {
    "etag": "\"04190467369a08fb887a0b767f4477f9\"",
    "path": "art/ec10e1a5cc6faf5364bc40a98ff2798d.png"
-  },
-  "https://cdn.leekduck.com/assets/img/items/Rare Candy.png": {
-   "etag": "\"870f0c46846bd7b049eb02979cee0b9d\"",
-   "path": "art/8c12268c3deec1373558268fa1ae556b.png"
   },
   "https://cdn.leekduck.com/assets/img/items/Razz Berry.png": {
    "etag": "\"d26335ffd1d5d0318ca8e3447d6ae43e\"",

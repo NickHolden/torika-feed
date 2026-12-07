@@ -123,7 +123,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-2026/",
-     "read": "2026-12-06T18:22:13Z"
+     "read": "2026-12-07T23:26:25Z"
     }
    ],
    "listed": true,
@@ -590,7 +590,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/tropical-paradise-2026/",
-     "read": "2026-12-06T18:22:13Z"
+     "read": "2026-12-07T23:26:25Z"
     }
    ],
    "listed": true,
@@ -686,7 +686,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/max-mondays-2026-12-07/",
-     "read": "2026-12-06T18:22:13Z"
+     "read": "2026-12-07T23:26:25Z"
     }
    ],
    "listed": true,
@@ -752,7 +752,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-edition_master-league-mega-edition-split-1/",
-     "read": "2026-12-06T18:22:13Z"
+     "read": "2026-12-07T23:26:25Z"
     }
    ],
    "listed": true,
@@ -854,7 +854,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/mega-slowbro-in-mega-raids-december-2026/",
-     "read": "2026-12-06T18:22:13Z"
+     "read": "2026-12-07T23:26:25Z"
     }
    ],
    "listed": true,
@@ -920,7 +920,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/regidrago-in-5-star-raid-battles-december-2026/",
-     "read": "2026-12-06T18:22:13Z"
+     "read": "2026-12-07T23:26:25Z"
     }
    ],
    "listed": true,
@@ -974,7 +974,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/raidhour20261209/",
-     "read": "2026-12-06T18:22:13Z"
+     "read": "2026-12-07T23:26:25Z"
     }
    ],
    "listed": true,
@@ -1041,7 +1041,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/pokemonspotlighthour2026-12-10/",
-     "read": "2026-12-06T18:22:13Z"
+     "read": "2026-12-07T23:26:25Z"
     }
    ],
    "listed": true,
@@ -1420,7 +1420,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/december-communityday2026/",
-     "read": "2026-12-06T18:22:13Z"
+     "read": "2026-12-07T23:26:25Z"
     }
    ],
    "listed": true,
@@ -1774,30 +1774,62 @@
    "research": [
     {
      "kind": "field",
-     "title": "Field Research",
+     "title": "Pokémon Champions Celebration Event 2026 Tasks",
      "step": null,
      "tasks": [
       {
-       "text": "???",
+       "text": "Power up Pokémon 10 times",
        "rewards": [
         {
          "type": "item",
-         "name": "Rare Candy ×?",
-         "quantity": 1,
-         "icon": "art/8c12268c3deec1373558268fa1ae556b.png"
+         "quantity": 2,
+         "name": "Rare Candy",
+         "icon": "art/31e9486f2c9cac50a3efadb5dde11d91.png"
+        }
+       ]
+      },
+      {
+       "text": "Evolve a Pokémon",
+       "rewards": [
+        {
+         "type": "item",
+         "quantity": 2,
+         "name": "Rare Candy",
+         "icon": "art/31e9486f2c9cac50a3efadb5dde11d91.png"
+        }
+       ]
+      },
+      {
+       "text": "Evolve 3 Pokémon",
+       "rewards": [
+        {
+         "type": "item",
+         "quantity": 5,
+         "name": "Rare Candy",
+         "icon": "art/31e9486f2c9cac50a3efadb5dde11d91.png"
+        }
+       ]
+      },
+      {
+       "text": "Win a raid",
+       "rewards": [
+        {
+         "type": "item",
+         "quantity": 2,
+         "name": "Rare Candy",
+         "icon": "art/31e9486f2c9cac50a3efadb5dde11d91.png"
         }
        ]
       }
      ],
-     "rewards": [],
-     "from": "page"
+     "rewards": []
     }
    ],
    "sources": [
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/pokemon-champions-celebration-event-2026/",
-     "read": "2026-12-06T18:22:13Z"
+     "read": "2026-12-07T23:26:25Z"
     }
    ],
    "listed": true,
@@ -1879,7 +1911,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/max-mondays-2026-12-14/",
-     "read": "2026-12-06T18:22:13Z"
+     "read": "2026-12-07T23:26:25Z"
     }
    ],
    "listed": true,
@@ -1945,7 +1977,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_mountain-cup-great-league-edition/",
-     "read": "2026-12-06T18:22:13Z"
+     "read": "2026-12-07T23:26:25Z"
     }
    ],
    "listed": true,
@@ -2031,7 +2063,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/mega-gengar-in-mega-raids-december-2026/",
-     "read": "2026-12-06T18:22:13Z"
+     "read": "2026-12-07T23:26:25Z"
     }
    ],
    "listed": true,
@@ -2132,7 +2164,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/pokemon-champions-celebration-5-star-raid-battles-december-2026/",
-     "read": "2026-12-06T18:22:13Z"
+     "read": "2026-12-07T23:26:25Z"
     }
    ],
    "listed": true,
@@ -2190,7 +2222,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/raidhour20261216/",
-     "read": "2026-12-06T18:22:13Z"
+     "read": "2026-12-07T23:26:25Z"
     }
    ],
    "listed": true,
@@ -2293,7 +2325,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/minior-showers-geminids-2026/",
-     "read": "2026-12-06T18:22:13Z"
+     "read": "2026-12-07T23:26:25Z"
     }
    ],
    "listed": true,
@@ -2400,7 +2432,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/pokemonspotlighthour2026-12-17/",
-     "read": "2026-12-06T18:22:13Z"
+     "read": "2026-12-07T23:26:25Z"
     }
    ],
    "listed": true,
@@ -2563,7 +2595,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/clone-special-raid-day-2026/",
-     "read": "2026-12-06T18:22:13Z"
+     "read": "2026-12-07T23:26:25Z"
     }
    ],
    "listed": true,
@@ -2630,7 +2662,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/choose-your-path-daydream-destinations-2026-12-15/",
-     "read": "2026-12-06T18:22:13Z"
+     "read": "2026-12-07T23:26:25Z"
     }
    ],
    "listed": true,
@@ -2708,7 +2740,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/max-mondays-2026-12-21/",
-     "read": "2026-12-06T18:22:13Z"
+     "read": "2026-12-07T23:26:25Z"
     }
    ],
    "listed": true,
@@ -2774,7 +2806,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/gbl-daydream-destinations_ultra-league-mega-edition_holiday-cup-great-league-edition/",
-     "read": "2026-12-06T18:22:13Z"
+     "read": "2026-12-07T23:26:25Z"
     }
    ],
    "listed": true,
@@ -2860,7 +2892,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/ho-oh-in-5-star-raid-battles-december-2026/",
-     "read": "2026-12-06T18:22:13Z"
+     "read": "2026-12-07T23:26:25Z"
     }
    ],
    "listed": true,
@@ -2934,7 +2966,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/mega-skarmory-in-mega-raids-december-2026/",
-     "read": "2026-12-06T18:22:13Z"
+     "read": "2026-12-07T23:26:25Z"
     }
    ],
    "listed": true,
@@ -2980,7 +3012,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/raidhour20261223/",
-     "read": "2026-12-06T18:22:13Z"
+     "read": "2026-12-07T23:26:25Z"
     }
    ],
    "listed": true,
@@ -3047,7 +3079,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/pokemonspotlighthour2026-12-24/",
-     "read": "2026-12-06T18:22:13Z"
+     "read": "2026-12-07T23:26:25Z"
     }
    ],
    "listed": true,
@@ -3126,7 +3158,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/chingling-hatch-day-2026/",
-     "read": "2026-12-06T18:22:13Z"
+     "read": "2026-12-07T23:26:25Z"
     }
    ],
    "listed": true,
@@ -3402,7 +3434,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/winter-holiday-2026/",
-     "read": "2026-12-06T18:22:13Z"
+     "read": "2026-12-07T23:26:25Z"
     }
    ],
    "listed": true,
@@ -3481,7 +3513,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/max-mondays-2026-12-28/",
-     "read": "2026-12-06T18:22:13Z"
+     "read": "2026-12-07T23:26:25Z"
     }
    ],
    "listed": true,
@@ -3547,7 +3579,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/gbl-daydream-destinations_master-league-mega-edition_holiday-cup-great-league-edition/",
-     "read": "2026-12-06T18:22:13Z"
+     "read": "2026-12-07T23:26:25Z"
     }
    ],
    "listed": true,
@@ -3637,7 +3669,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/lugia-in-5-star-raid-battles-december-2026/",
-     "read": "2026-12-06T18:22:13Z"
+     "read": "2026-12-07T23:26:25Z"
     }
    ],
    "listed": true,
@@ -3711,7 +3743,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/mega-glalie-in-mega-raids-december-2026/",
-     "read": "2026-12-06T18:22:13Z"
+     "read": "2026-12-07T23:26:25Z"
     }
    ],
    "listed": true,
@@ -3757,7 +3789,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/raidhour20261230/",
-     "read": "2026-12-06T18:22:13Z"
+     "read": "2026-12-07T23:26:25Z"
     }
    ],
    "listed": true,
@@ -3829,7 +3861,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/pokemonspotlighthour2026-12-31/",
-     "read": "2026-12-06T18:22:13Z"
+     "read": "2026-12-07T23:26:25Z"
     }
    ],
    "listed": true,
@@ -3901,7 +3933,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/duolingo-timed-research-2026/",
-     "read": "2026-12-06T18:22:13Z"
+     "read": "2026-12-07T23:26:25Z"
     }
    ],
    "listed": true,
@@ -3976,7 +4008,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/january-communitydayclassic2027/",
-     "read": "2026-12-06T18:22:13Z"
+     "read": "2026-12-07T23:26:25Z"
     }
    ],
    "listed": true,
@@ -4007,27 +4039,260 @@
    },
    "inPerson": false,
    "venueOffset": null,
-   "bonuses": [],
+   "bonuses": [
+    {
+     "title": null,
+     "description": null,
+     "items": [
+      "Increased chance to encounter Shiny Abra",
+      "Shiny Aipom",
+      "and Shiny Popplio from Field Research and Timed Research"
+     ],
+     "notes": []
+    }
+   ],
    "times": [],
-   "notes": [],
+   "notes": [
+    {
+     "title": "Shiny",
+     "text": "There will be an increased chance to encounter Shiny Abra, Shiny Aipom, and Shiny Popplio from Field Research and Timed Research during the event!"
+    },
+    {
+     "title": "Shiny",
+     "text": "Abra, Aipom, Popplio"
+    }
+   ],
    "daily": null,
    "promoCodes": [],
-   "encounters": [],
-   "research": [],
+   "encounters": [
+    {
+     "group": "Eggs",
+     "pokemon": [
+      {
+       "slug": "pichu",
+       "name": "Pichu",
+       "shiny": true
+      },
+      {
+       "slug": "cleffa",
+       "name": "Cleffa",
+       "shiny": true
+      },
+      {
+       "slug": "igglybuff",
+       "name": "Igglybuff",
+       "shiny": true
+      },
+      {
+       "slug": "togepi",
+       "name": "Togepi",
+       "shiny": true
+      },
+      {
+       "slug": "tyrogue",
+       "name": "Tyrogue",
+       "shiny": true
+      },
+      {
+       "slug": "smoochum",
+       "name": "Smoochum",
+       "shiny": true
+      },
+      {
+       "slug": "elekid",
+       "name": "Elekid",
+       "shiny": true
+      },
+      {
+       "slug": "magby",
+       "name": "Magby",
+       "shiny": true
+      },
+      {
+       "slug": "azurill",
+       "name": "Azurill",
+       "shiny": true
+      },
+      {
+       "slug": "wynaut",
+       "name": "Wynaut",
+       "shiny": true
+      },
+      {
+       "slug": "budew",
+       "name": "Budew",
+       "shiny": true
+      },
+      {
+       "slug": "chingling",
+       "name": "Chingling",
+       "shiny": true
+      },
+      {
+       "slug": "bonsly",
+       "name": "Bonsly",
+       "shiny": true
+      },
+      {
+       "slug": "happiny",
+       "name": "Happiny",
+       "shiny": true
+      },
+      {
+       "slug": "munchlax",
+       "name": "Munchlax",
+       "shiny": true
+      },
+      {
+       "slug": "riolu",
+       "name": "Riolu",
+       "shiny": true
+      },
+      {
+       "slug": "mantyke",
+       "name": "Mantyke",
+       "shiny": true
+      },
+      {
+       "slug": "toxel",
+       "name": "Toxel",
+       "shiny": true
+      }
+     ]
+    },
+    {
+     "group": "Research",
+     "pokemon": [
+      {
+       "slug": "abra",
+       "name": "Abra",
+       "shiny": true
+      },
+      {
+       "slug": "mr-mime-galarian",
+       "name": "Galarian Mr. Mime",
+       "shiny": true
+      },
+      {
+       "slug": "aipom",
+       "name": "Aipom",
+       "shiny": true
+      },
+      {
+       "slug": "gardevoir",
+       "name": "Gardevoir",
+       "shiny": true
+      },
+      {
+       "slug": "mamoswine",
+       "name": "Mamoswine",
+       "shiny": true
+      },
+      {
+       "slug": "popplio",
+       "name": "Popplio",
+       "shiny": true
+      }
+     ]
+    }
+   ],
+   "research": [
+    {
+     "kind": "field",
+     "title": "Field Research Task Rewards",
+     "step": null,
+     "tasks": [
+      {
+       "text": "???",
+       "rewards": [
+        {
+         "type": "item",
+         "name": "Stardust",
+         "quantity": 2027,
+         "icon": "art/8091724025f7c21f1479111875b9a2b4.png"
+        }
+       ]
+      },
+      {
+       "text": "???",
+       "rewards": [
+        {
+         "type": "encounter",
+         "slug": "abra",
+         "name": "Abra",
+         "shiny": true,
+         "cp": {
+          "min": 534,
+          "max": 575
+         }
+        },
+        {
+         "type": "encounter",
+         "slug": "aipom",
+         "name": "Aipom",
+         "shiny": true,
+         "cp": {
+          "min": 539,
+          "max": 578
+         }
+        },
+        {
+         "type": "encounter",
+         "slug": "popplio",
+         "name": "Popplio",
+         "shiny": true,
+         "cp": {
+          "min": 448,
+          "max": 483
+         }
+        }
+       ]
+      }
+     ],
+     "rewards": [],
+     "from": "page"
+    }
+   ],
    "sources": [
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/new-years-2027/",
-     "read": "2026-12-06T18:22:13Z"
+     "read": "2026-12-07T23:26:25Z"
     }
    ],
    "listed": true,
    "description": [
     {
      "kind": "text",
-     "text": "The New Year’s 2027 event will take place from December 29 to January 4, 2027. Stay tuned for more details."
+     "text": "Celebrate the start of 2027 with Pokémon GO’s New Year’s event! Choose a branching Timed Research path, battle costumed Pokémon in one-star raids, hatch baby Pokémon from 2 km Eggs, and enjoy a higher guaranteed Lucky trade limit."
+    },
+    {
+     "kind": "text",
+     "text": "The event runs from December 29, 2026 at 10 am to January 4, 2027 at 8 pm local time."
     }
-   ]
+   ],
+   "freeText": {
+    "debuts": [],
+    "attacks": [],
+    "rules": [
+     {
+      "heading": "A Lucky Exchange!",
+      "value": "Starting Tuesday, December 29, 2026, at 10:00 a.m. PST, the number of guaranteed Lucky Pokémon a Trainer can receive from trades increases from 45 to 55.",
+      "status": "auto-read",
+      "quote": "Starting Tuesday, December 29, 2026, at 10:00 a.m. PST, the number of guaranteed Lucky Pokémon a Trainer can receive from trades increases from 45 to 55.",
+      "url": "https://leekduck.com/events/new-years-2027/"
+     },
+     {
+      "heading": "Explore with Decor",
+      "value": "Festive fireworks will light up the skies during the event.",
+      "status": "auto-read",
+      "quote": "Festive fireworks will light up the skies during the event.",
+      "url": "https://leekduck.com/events/new-years-2027/"
+     }
+    ],
+    "groups": [],
+    "read": true
+   }
   },
   {
    "id": "go-pass-december-2026",
@@ -4106,7 +4371,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/go-pass-december-2026/",
-     "read": "2026-12-06T18:22:13Z"
+     "read": "2026-12-07T23:26:25Z"
     }
    ],
    "listed": true,
@@ -4223,7 +4488,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-edition_master-league-mega-edition-split-2/",
-     "read": "2026-12-06T18:22:13Z"
+     "read": "2026-12-07T23:26:25Z"
     }
    ],
    "listed": true,
@@ -4325,7 +4590,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/shadow-dialga-in-shadow-raids-december-2026/",
-     "read": "2026-12-06T18:22:13Z"
+     "read": "2026-12-07T23:26:25Z"
     }
    ],
    "listed": true,
@@ -4387,7 +4652,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/mega-falinks-in-mega-raids-december-2026/",
-     "read": "2026-12-06T18:22:13Z"
+     "read": "2026-12-07T23:26:25Z"
     }
    ],
    "listed": true,
@@ -4463,7 +4728,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/tornadus-thundurus-landorus-therian-formes-in-5-star-raid-battles-december-2026/",
-     "read": "2026-12-06T18:22:13Z"
+     "read": "2026-12-07T23:26:25Z"
     }
    ],
    "listed": true,
@@ -4517,7 +4782,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/super-mega-raid-day-january-2027/",
-     "read": "2026-12-06T18:22:13Z"
+     "read": "2026-12-07T23:26:25Z"
     }
    ],
    "listed": true,
@@ -4559,7 +4824,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_fighting-cup-great-league-edition/",
-     "read": "2026-12-06T18:22:13Z"
+     "read": "2026-12-07T23:26:25Z"
     }
    ],
    "listed": true,
@@ -4855,7 +5120,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/pokemon-x-adidas-2026/",
-     "read": "2026-12-06T18:22:13Z"
+     "read": "2026-12-07T23:26:25Z"
     }
    ],
    "listed": true,
@@ -4923,7 +5188,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/january-communityday2027/",
-     "read": "2026-12-06T18:22:13Z"
+     "read": "2026-12-07T23:26:25Z"
     }
    ],
    "listed": true,
@@ -4965,7 +5230,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-01-12/",
-     "read": "2026-12-06T18:22:13Z"
+     "read": "2026-12-07T23:26:25Z"
     }
    ],
    "listed": true,
@@ -5030,7 +5295,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/gbl-daydream-destinations_ultra-league-mega-edition_jungle-cup-great-league-edition/",
-     "read": "2026-12-06T18:22:13Z"
+     "read": "2026-12-07T23:26:25Z"
     }
    ],
    "listed": true,
@@ -5096,7 +5361,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/max-battle-day-january-2027/",
-     "read": "2026-12-06T18:22:13Z"
+     "read": "2026-12-07T23:26:25Z"
     }
    ],
    "listed": true,
@@ -5138,7 +5403,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/gbl-daydream-destinations_master-league-mega-edition_master-league/",
-     "read": "2026-12-06T18:22:13Z"
+     "read": "2026-12-07T23:26:25Z"
     }
    ],
    "listed": true,
@@ -5204,7 +5469,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/super-mega-raid-day-january-30-2027/",
-     "read": "2026-12-06T18:22:13Z"
+     "read": "2026-12-07T23:26:25Z"
     }
    ],
    "listed": true,
@@ -5246,7 +5511,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-01-26/",
-     "read": "2026-12-06T18:22:13Z"
+     "read": "2026-12-07T23:26:25Z"
     }
    ],
    "listed": true,
@@ -5311,7 +5576,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-edition_master-league-mega-edition-split-3/",
-     "read": "2026-12-06T18:22:13Z"
+     "read": "2026-12-07T23:26:25Z"
     }
    ],
    "listed": true,
@@ -5393,7 +5658,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/february-communityday2027/",
-     "read": "2026-12-06T18:22:13Z"
+     "read": "2026-12-07T23:26:25Z"
     }
    ],
    "listed": true,
@@ -5435,7 +5700,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_master-league/",
-     "read": "2026-12-06T18:22:13Z"
+     "read": "2026-12-07T23:26:25Z"
     }
    ],
    "listed": true,
@@ -5497,7 +5762,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/raid-day-february-2027/",
-     "read": "2026-12-06T18:22:13Z"
+     "read": "2026-12-07T23:26:25Z"
     }
    ],
    "listed": true,
@@ -5539,7 +5804,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/gbl-daydream-destinations_ultra-league-mega-edition_love-cup-great-league-edition_2027-go-euic-cup/",
-     "read": "2026-12-06T18:22:13Z"
+     "read": "2026-12-07T23:26:25Z"
     }
    ],
    "listed": true,
@@ -6047,7 +6312,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/",
-     "read": "2026-12-06T18:22:13Z"
+     "read": "2026-12-07T23:26:25Z"
     }
    ],
    "listed": true,
@@ -6318,7 +6583,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-kaohsiung-2027/",
-     "read": "2026-12-06T18:22:13Z"
+     "read": "2026-12-07T23:26:25Z"
     }
    ],
    "listed": true,
@@ -6809,7 +7074,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/pokemon-go-tour-alola-los-angeles-2027/",
-     "read": "2026-12-06T18:22:13Z"
+     "read": "2026-12-07T23:26:25Z"
     }
    ],
    "listed": true,
@@ -6912,7 +7177,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-02-16/",
-     "read": "2026-12-06T18:22:13Z"
+     "read": "2026-12-07T23:26:25Z"
     }
    ],
    "listed": true,
@@ -7145,7 +7410,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-los-angeles-2027/",
-     "read": "2026-12-06T18:22:13Z"
+     "read": "2026-12-07T23:26:25Z"
     }
    ],
    "listed": true,
@@ -7233,7 +7498,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/gbl-daydream-destinations_master-league-mega-edition_mega-catch-cup-great-league-edition_2027-go-euic-cup/",
-     "read": "2026-12-06T18:22:13Z"
+     "read": "2026-12-07T23:26:25Z"
     }
    ],
    "listed": true,
@@ -7945,7 +8210,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/",
-     "read": "2026-12-06T18:22:13Z"
+     "read": "2026-12-07T23:26:25Z"
     }
    ],
    "listed": true,
@@ -8333,7 +8598,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/season-25-daydream-destinations/",
-     "read": "2026-12-06T18:22:13Z"
+     "read": "2026-12-07T23:26:25Z"
     }
    ],
    "listed": true,
@@ -8441,7 +8706,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-edition_master-league-mega-edition_mega-catch-cup-great-league-edition/",
-     "read": "2026-12-06T18:22:13Z"
+     "read": "2026-12-07T23:26:25Z"
     }
    ],
    "listed": true,
@@ -8608,7 +8873,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/minior-showers-eta-aquariids-2027/",
-     "read": "2026-12-06T18:22:13Z"
+     "read": "2026-12-07T23:26:25Z"
     }
    ],
    "listed": true,
@@ -8751,7 +9016,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/minior-showers-southern-delta-aquariids-2027/",
-     "read": "2026-12-06T18:22:13Z"
+     "read": "2026-12-07T23:26:25Z"
     }
    ],
    "listed": true,
@@ -8894,7 +9159,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/minior-showers-perseids-2027/",
-     "read": "2026-12-06T18:22:13Z"
+     "read": "2026-12-07T23:26:25Z"
     }
    ],
    "listed": true,

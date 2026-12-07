@@ -122,6 +122,159 @@
    }
   },
   {
+   "slug": "diglett-alola",
+   "name": "Alolan Diglett",
+   "kind": "raid",
+   "level": 20,
+   "boostedLevel": 25,
+   "floor": 10,
+   "boostedFloor": 10,
+   "start": {
+    "time": "2026-12-07T20:00:00",
+    "kind": "local"
+   },
+   "end": {
+    "time": "2026-12-08T10:00:00",
+    "kind": "local"
+   }
+  },
+  {
+   "slug": "shellder",
+   "name": "Shellder",
+   "kind": "raid",
+   "level": 20,
+   "boostedLevel": 25,
+   "floor": 10,
+   "boostedFloor": 10,
+   "start": {
+    "time": "2026-12-07T20:00:00",
+    "kind": "local"
+   },
+   "end": {
+    "time": "2026-12-08T10:00:00",
+    "kind": "local"
+   }
+  },
+  {
+   "slug": "tangela",
+   "name": "Tangela",
+   "kind": "raid",
+   "level": 20,
+   "boostedLevel": 25,
+   "floor": 10,
+   "boostedFloor": 10,
+   "start": {
+    "time": "2026-12-07T20:00:00",
+    "kind": "local"
+   },
+   "end": {
+    "time": "2026-12-08T10:00:00",
+    "kind": "local"
+   }
+  },
+  {
+   "slug": "shinx",
+   "name": "Shinx",
+   "kind": "raid",
+   "level": 20,
+   "boostedLevel": 25,
+   "floor": 10,
+   "boostedFloor": 10,
+   "start": {
+    "time": "2026-12-07T20:00:00",
+    "kind": "local"
+   },
+   "end": {
+    "time": "2026-12-08T10:00:00",
+    "kind": "local"
+   }
+  },
+  {
+   "slug": "exeggutor-alola",
+   "name": "Alolan Exeggutor",
+   "kind": "raid",
+   "level": 20,
+   "boostedLevel": 25,
+   "floor": 10,
+   "boostedFloor": 10,
+   "start": {
+    "time": "2026-12-07T20:00:00",
+    "kind": "local"
+   },
+   "end": {
+    "time": "2026-12-08T10:00:00",
+    "kind": "local"
+   }
+  },
+  {
+   "slug": "rhydon",
+   "name": "Rhydon",
+   "kind": "raid",
+   "level": 20,
+   "boostedLevel": 25,
+   "floor": 10,
+   "boostedFloor": 10,
+   "start": {
+    "time": "2026-12-07T20:00:00",
+    "kind": "local"
+   },
+   "end": {
+    "time": "2026-12-08T10:00:00",
+    "kind": "local"
+   }
+  },
+  {
+   "slug": "hippowdon",
+   "name": "Hippowdon",
+   "kind": "raid",
+   "level": 20,
+   "boostedLevel": 25,
+   "floor": 10,
+   "boostedFloor": 10,
+   "start": {
+    "time": "2026-12-07T20:00:00",
+    "kind": "local"
+   },
+   "end": {
+    "time": "2026-12-08T10:00:00",
+    "kind": "local"
+   }
+  },
+  {
+   "slug": "regidrago",
+   "name": "Regidrago",
+   "kind": "raid",
+   "level": 20,
+   "boostedLevel": 25,
+   "floor": 10,
+   "boostedFloor": 10,
+   "start": {
+    "time": "2026-12-07T20:00:00",
+    "kind": "local"
+   },
+   "end": {
+    "time": "2026-12-08T10:00:00",
+    "kind": "local"
+   }
+  },
+  {
+   "slug": "slowbro",
+   "name": "Slowbro",
+   "kind": "raid",
+   "level": 20,
+   "boostedLevel": 25,
+   "floor": 10,
+   "boostedFloor": 10,
+   "start": {
+    "time": "2026-12-07T20:00:00",
+    "kind": "local"
+   },
+   "end": {
+    "time": "2026-12-08T10:00:00",
+    "kind": "local"
+   }
+  },
+  {
    "slug": "bagon",
    "name": "Bagon",
    "kind": "raid",
@@ -1249,6 +1402,17 @@
      "name": "Toxtricity Low Key"
     }
    ],
+   "kind": "max",
+   "level": 20,
+   "boostedLevel": null,
+   "floor": 10,
+   "boostedFloor": null,
+   "start": null,
+   "end": null
+  },
+  {
+   "slug": "inteleon-gigantamax",
+   "name": "Gigantamax Inteleon",
    "kind": "max",
    "level": 20,
    "boostedLevel": null,
