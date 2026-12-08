@@ -901,24 +901,39 @@
      "rank": 2
     },
     {
-     "slug": "clefable",
-     "name": "Clefable",
+     "slug": "cramorant",
+     "name": "Cramorant",
      "rank": 3
     },
     {
-     "slug": "cramorant",
-     "name": "Cramorant",
+     "slug": "quagsire-shadow",
+     "name": "Shadow Quagsire",
      "rank": 4
+    },
+    {
+     "slug": "quagsire",
+     "name": "Quagsire",
+     "rank": 5
     },
     {
      "slug": "ninetales-shadow",
      "name": "Shadow Ninetales",
-     "rank": 5
+     "rank": 6
+    },
+    {
+     "slug": "clefable",
+     "name": "Clefable",
+     "rank": 7
     },
     {
      "slug": "altaria",
      "name": "Altaria",
-     "rank": 6
+     "rank": 8
+    },
+    {
+     "slug": "lopunny",
+     "name": "Lopunny",
+     "rank": 9
     },
     {
      "slug": null,
@@ -945,36 +960,21 @@
        "name": "Florges Yellow"
       }
      ],
-     "rank": 7
+     "rank": 10
     },
     {
      "slug": "corsola-galarian",
      "name": "Galarian Corsola",
-     "rank": 8
+     "rank": 11
     },
     {
-     "slug": "quagsire",
-     "name": "Quagsire",
-     "rank": 9
-    },
-    {
-     "slug": "quagsire-shadow",
-     "name": "Shadow Quagsire",
-     "rank": 10
+     "slug": "clodsire",
+     "name": "Clodsire",
+     "rank": 12
     },
     {
      "slug": "corviknight",
      "name": "Corviknight",
-     "rank": 11
-    },
-    {
-     "slug": "hydreigon-shadow",
-     "name": "Shadow Hydreigon",
-     "rank": 12
-    },
-    {
-     "slug": "stunfisk-galarian",
-     "name": "Galarian Stunfisk",
      "rank": 13
     },
     {
@@ -983,28 +983,28 @@
      "rank": 14
     },
     {
-     "slug": "dunsparce",
-     "name": "Dunsparce",
+     "slug": "hydreigon-shadow",
+     "name": "Shadow Hydreigon",
      "rank": 15
-    },
-    {
-     "slug": "marowak",
-     "name": "Marowak",
-     "rank": 16
     },
     {
      "slug": "corviknight-shadow",
      "name": "Shadow Corviknight",
-     "rank": 17
+     "rank": 16
     },
     {
      "slug": "vigoroth-shadow",
      "name": "Shadow Vigoroth",
+     "rank": 17
+    },
+    {
+     "slug": "marowak",
+     "name": "Marowak",
      "rank": 18
     },
     {
-     "slug": "clodsire",
-     "name": "Clodsire",
+     "slug": "marowak-shadow",
+     "name": "Shadow Marowak",
      "rank": 19
     },
     {
@@ -1013,8 +1013,8 @@
      "rank": 20
     },
     {
-     "slug": "marowak-shadow",
-     "name": "Shadow Marowak",
+     "slug": "guzzlord",
+     "name": "Guzzlord",
      "rank": 21
     },
     {
@@ -1023,18 +1023,18 @@
      "rank": 22
     },
     {
+     "slug": "toxapex",
+     "name": "Toxapex",
+     "rank": 23
+    },
+    {
      "slug": "altaria-shadow",
      "name": "Shadow Altaria",
-     "rank": 23
+     "rank": 24
     },
     {
      "slug": "sableye-shadow",
      "name": "Shadow Sableye",
-     "rank": 24
-    },
-    {
-     "slug": "stunfisk",
-     "name": "Stunfisk",
      "rank": 25
     },
     {
@@ -1043,118 +1043,118 @@
      "rank": 26
     },
     {
-     "slug": "toxapex",
-     "name": "Toxapex",
+     "slug": "stunfisk",
+     "name": "Stunfisk",
      "rank": 27
-    },
-    {
-     "slug": "lopunny",
-     "name": "Lopunny",
-     "rank": 28
-    },
-    {
-     "slug": "guzzlord",
-     "name": "Guzzlord",
-     "rank": 29
-    },
-    {
-     "slug": "umbreon",
-     "name": "Umbreon",
-     "rank": 30
-    },
-    {
-     "slug": "azumarill",
-     "name": "Azumarill",
-     "rank": 31
     },
     {
      "slug": "fearow",
      "name": "Fearow",
-     "rank": 32
+     "rank": 28
     },
     {
      "slug": "ninetales",
      "name": "Ninetales",
-     "rank": 33
+     "rank": 29
+    },
+    {
+     "slug": "stunfisk-galarian",
+     "name": "Galarian Stunfisk",
+     "rank": 30
     },
     {
      "slug": "annihilape-shadow",
      "name": "Shadow Annihilape",
-     "rank": 34
+     "rank": 31
     },
     {
      "slug": "araquanid",
      "name": "Araquanid",
-     "rank": 35
-    },
-    {
-     "slug": "charjabug",
-     "name": "Charjabug",
-     "rank": 36
-    },
-    {
-     "slug": "deoxys-defense",
-     "name": "Deoxys Defense",
-     "rank": 37
-    },
-    {
-     "slug": "electrode-hisuian",
-     "name": "Hisuian Electrode",
-     "rank": 38
-    },
-    {
-     "slug": "machamp-shadow",
-     "name": "Shadow Machamp",
-     "rank": 39
-    },
-    {
-     "slug": "malamar-shadow",
-     "name": "Shadow Malamar",
-     "rank": 40
-    },
-    {
-     "slug": "sableye",
-     "name": "Sableye",
-     "rank": 41
+     "rank": 32
     },
     {
      "slug": "empoleon",
      "name": "Empoleon",
-     "rank": 42
+     "rank": 33
     },
     {
-     "slug": "charjabug-shadow",
-     "name": "Shadow Charjabug",
-     "rank": 43
+     "slug": "dunsparce",
+     "name": "Dunsparce",
+     "rank": 34
     },
     {
      "slug": "empoleon-shadow",
      "name": "Shadow Empoleon",
-     "rank": 44
+     "rank": 35
     },
     {
-     "slug": "cradily",
-     "name": "Cradily",
-     "rank": 45
+     "slug": "machamp-shadow",
+     "name": "Shadow Machamp",
+     "rank": 36
+    },
+    {
+     "slug": "malamar-shadow",
+     "name": "Shadow Malamar",
+     "rank": 37
+    },
+    {
+     "slug": "umbreon",
+     "name": "Umbreon",
+     "rank": 38
+    },
+    {
+     "slug": "azumarill",
+     "name": "Azumarill",
+     "rank": 39
+    },
+    {
+     "slug": "charjabug",
+     "name": "Charjabug",
+     "rank": 40
+    },
+    {
+     "slug": "electrode-hisuian",
+     "name": "Hisuian Electrode",
+     "rank": 41
     },
     {
      "slug": "feraligatr",
      "name": "Feraligatr",
-     "rank": 46
+     "rank": 42
     },
     {
-     "slug": "furret",
-     "name": "Furret",
-     "rank": 47
+     "slug": "sableye",
+     "name": "Sableye",
+     "rank": 43
+    },
+    {
+     "slug": "araquanid-shadow",
+     "name": "Shadow Araquanid",
+     "rank": 44
+    },
+    {
+     "slug": "deoxys-defense",
+     "name": "Deoxys Defense",
+     "rank": 45
     },
     {
      "slug": "malamar",
      "name": "Malamar",
+     "rank": 46
+    },
+    {
+     "slug": "charjabug-shadow",
+     "name": "Shadow Charjabug",
+     "rank": 47
+    },
+    {
+     "slug": "dondozo",
+     "name": "Dondozo",
      "rank": 48
     },
     {
-     "slug": "thievul",
-     "name": "Thievul",
+     "slug": "mantine",
+     "name": "Mantine",
      "rank": 49
     },
     {
@@ -1163,63 +1163,63 @@
      "rank": 50
     },
     {
-     "slug": "araquanid-shadow",
-     "name": "Shadow Araquanid",
+     "slug": "cradily",
+     "name": "Cradily",
      "rank": 51
     },
     {
-     "slug": "dondozo",
-     "name": "Dondozo",
+     "slug": "furret",
+     "name": "Furret",
      "rank": 52
-    },
-    {
-     "slug": "hippowdon",
-     "name": "Hippowdon",
-     "rank": 53
-    },
-    {
-     "slug": "hydreigon",
-     "name": "Hydreigon",
-     "rank": 54
     },
     {
      "slug": "lapras",
      "name": "Lapras",
-     "rank": 55
+     "rank": 53
     },
     {
-     "slug": "mantine",
-     "name": "Mantine",
-     "rank": 56
+     "slug": "thievul",
+     "name": "Thievul",
+     "rank": 54
+    },
+    {
+     "slug": "hippowdon",
+     "name": "Hippowdon",
+     "rank": 55
     },
     {
      "slug": "medicham",
      "name": "Medicham",
+     "rank": 56
+    },
+    {
+     "slug": "hydreigon",
+     "name": "Hydreigon",
      "rank": 57
-    },
-    {
-     "slug": "cradily-shadow",
-     "name": "Shadow Cradily",
-     "rank": 58
-    },
-    {
-     "slug": "kingdra",
-     "name": "Kingdra",
-     "rank": 59
-    },
-    {
-     "slug": "kingdra-shadow",
-     "name": "Shadow Kingdra",
-     "rank": 60
     },
     {
      "slug": "pyukumuku",
      "name": "Pyukumuku",
+     "rank": 58
+    },
+    {
+     "slug": "blastoise",
+     "name": "Blastoise",
+     "rank": 59
+    },
+    {
+     "slug": "kingdra",
+     "name": "Kingdra",
+     "rank": 60
+    },
+    {
+     "slug": "kingdra-shadow",
+     "name": "Shadow Kingdra",
      "rank": 61
     },
     {
-     "slug": "feraligatr-shadow",
-     "name": "Shadow Feraligatr",
+     "slug": "cradily-shadow",
+     "name": "Shadow Cradily",
      "rank": 62
     },
     {
@@ -1228,103 +1228,103 @@
      "rank": 63
     },
     {
-     "slug": "blastoise",
-     "name": "Blastoise",
+     "slug": "snorlax-shadow",
+     "name": "Shadow Snorlax",
      "rank": 64
     },
     {
-     "slug": "dragonair-shadow",
-     "name": "Shadow Dragonair",
+     "slug": "feraligatr-shadow",
+     "name": "Shadow Feraligatr",
      "rank": 65
-    },
-    {
-     "slug": "jumpluff",
-     "name": "Jumpluff",
-     "rank": 66
-    },
-    {
-     "slug": "mandibuzz",
-     "name": "Mandibuzz",
-     "rank": 67
-    },
-    {
-     "slug": "snorlax-shadow",
-     "name": "Shadow Snorlax",
-     "rank": 68
-    },
-    {
-     "slug": "diggersby",
-     "name": "Diggersby",
-     "rank": 69
-    },
-    {
-     "slug": "gligar",
-     "name": "Gligar",
-     "rank": 70
     },
     {
      "slug": "seismitoad",
      "name": "Seismitoad",
-     "rank": 71
+     "rank": 66
+    },
+    {
+     "slug": "diggersby",
+     "name": "Diggersby",
+     "rank": 67
+    },
+    {
+     "slug": "dragonair-shadow",
+     "name": "Shadow Dragonair",
+     "rank": 68
     },
     {
      "slug": "dusclops-shadow",
      "name": "Shadow Dusclops",
-     "rank": 72
+     "rank": 69
     },
     {
-     "slug": "forretress-shadow",
-     "name": "Shadow Forretress",
-     "rank": 73
+     "slug": "jumpluff",
+     "name": "Jumpluff",
+     "rank": 70
     },
     {
-     "slug": "turtonator",
-     "name": "Turtonator",
-     "rank": 74
-    },
-    {
-     "slug": "lapras-shadow",
-     "name": "Shadow Lapras",
-     "rank": 75
-    },
-    {
-     "slug": "morpeko",
-     "name": "Morpeko",
-     "rank": 76
-    },
-    {
-     "slug": "ninetales-alola",
-     "name": "Alolan Ninetales",
-     "rank": 77
-    },
-    {
-     "slug": "ninetales-alola-shadow",
-     "name": "Shadow Alolan Ninetales",
-     "rank": 78
+     "slug": "mandibuzz",
+     "name": "Mandibuzz",
+     "rank": 71
     },
     {
      "slug": "swampert",
      "name": "Swampert",
-     "rank": 79
+     "rank": 72
+    },
+    {
+     "slug": "turtonator",
+     "name": "Turtonator",
+     "rank": 73
+    },
+    {
+     "slug": "lapras-shadow",
+     "name": "Shadow Lapras",
+     "rank": 74
+    },
+    {
+     "slug": "forretress-shadow",
+     "name": "Shadow Forretress",
+     "rank": 75
+    },
+    {
+     "slug": "muk-alola",
+     "name": "Alolan Muk",
+     "rank": 76
+    },
+    {
+     "slug": "ninetales-alola-shadow",
+     "name": "Shadow Alolan Ninetales",
+     "rank": 77
     },
     {
      "slug": "swampert-shadow",
      "name": "Shadow Swampert",
-     "rank": 80
+     "rank": 78
     },
     {
-     "slug": "forretress",
-     "name": "Forretress",
-     "rank": 81
+     "slug": "morpeko",
+     "name": "Morpeko",
+     "rank": 79
+    },
+    {
+     "slug": "ninetales-alola",
+     "name": "Alolan Ninetales",
+     "rank": 80
     },
     {
      "slug": "machamp",
      "name": "Machamp",
-     "rank": 82
+     "rank": 81
     },
     {
      "slug": "dusknoir-shadow",
      "name": "Shadow Dusknoir",
+     "rank": 82
+    },
+    {
+     "slug": "doublade",
+     "name": "Doublade",
      "rank": 83
     },
     {
@@ -1333,48 +1333,48 @@
      "rank": 84
     },
     {
-     "slug": "muk-alola",
-     "name": "Alolan Muk",
+     "slug": "forretress",
+     "name": "Forretress",
      "rank": 85
     },
     {
-     "slug": "dewgong",
-     "name": "Dewgong",
+     "slug": "gligar",
+     "name": "Gligar",
      "rank": 86
-    },
-    {
-     "slug": "doublade",
-     "name": "Doublade",
-     "rank": 87
     },
     {
      "slug": "moltres-galarian",
      "name": "Galarian Moltres",
-     "rank": 88
+     "rank": 87
     },
     {
      "slug": "aegislash-shield",
      "name": "Aegislash Shield",
+     "rank": 88
+    },
+    {
+     "slug": "dewgong",
+     "name": "Dewgong",
      "rank": 89
+    },
+    {
+     "slug": "muk-alola-shadow",
+     "name": "Shadow Alolan Muk",
+     "rank": 90
+    },
+    {
+     "slug": "flamigo",
+     "name": "Flamigo",
+     "rank": 91
     },
     {
      "slug": "aromatisse",
      "name": "Aromatisse",
-     "rank": 90
+     "rank": 92
     },
     {
      "slug": "pachirisu",
      "name": "Pachirisu",
-     "rank": 91
-    },
-    {
-     "slug": "runerigus",
-     "name": "Runerigus",
-     "rank": 92
-    },
-    {
-     "slug": "shelgon-shadow",
-     "name": "Shadow Shelgon",
      "rank": 93
     },
     {
@@ -1383,8 +1383,8 @@
      "rank": 94
     },
     {
-     "slug": "regidrago",
-     "name": "Regidrago",
+     "slug": "dusknoir",
+     "name": "Dusknoir",
      "rank": 95
     },
     {
@@ -1393,58 +1393,58 @@
      "rank": 96
     },
     {
-     "slug": "muk-alola-shadow",
-     "name": "Shadow Alolan Muk",
+     "slug": "shelgon-shadow",
+     "name": "Shadow Shelgon",
      "rank": 97
     },
     {
-     "slug": "flamigo",
-     "name": "Flamigo",
+     "slug": "castform-sunny",
+     "name": "Castform Sunny",
      "rank": 98
-    },
-    {
-     "slug": "gligar-shadow",
-     "name": "Shadow Gligar",
-     "rank": 99
-    },
-    {
-     "slug": "grumpig",
-     "name": "Grumpig",
-     "rank": 100
-    },
-    {
-     "slug": "oranguru",
-     "name": "Oranguru",
-     "rank": 101
-    },
-    {
-     "slug": "goodra",
-     "name": "Goodra",
-     "rank": 102
     },
     {
      "slug": "gourgeist-large",
      "name": "Gourgeist Large Size",
-     "rank": 103
+     "rank": 99
     },
     {
      "slug": "gourgeist-super",
      "name": "Gourgeist Super Size",
-     "rank": 104
-    },
-    {
-     "slug": "shelgon",
-     "name": "Shelgon",
-     "rank": 105
-    },
-    {
-     "slug": "dusknoir",
-     "name": "Dusknoir",
-     "rank": 106
+     "rank": 100
     },
     {
      "slug": "greninja-shadow",
      "name": "Shadow Greninja",
+     "rank": 101
+    },
+    {
+     "slug": "grumpig",
+     "name": "Grumpig",
+     "rank": 102
+    },
+    {
+     "slug": "oranguru",
+     "name": "Oranguru",
+     "rank": 103
+    },
+    {
+     "slug": "regidrago",
+     "name": "Regidrago",
+     "rank": 104
+    },
+    {
+     "slug": "runerigus",
+     "name": "Runerigus",
+     "rank": 105
+    },
+    {
+     "slug": "gligar-shadow",
+     "name": "Shadow Gligar",
+     "rank": 106
+    },
+    {
+     "slug": "weezing-galarian-shadow",
+     "name": "Shadow Galarian Weezing",
      "rank": 107
     },
     {
@@ -1458,13 +1458,13 @@
      "rank": 109
     },
     {
-     "slug": "castform-sunny",
-     "name": "Castform Sunny",
+     "slug": "registeel",
+     "name": "Registeel",
      "rank": 110
     },
     {
-     "slug": "jumpluff-shadow",
-     "name": "Shadow Jumpluff",
+     "slug": "seaking",
+     "name": "Seaking",
      "rank": 111
     },
     {
@@ -1478,8 +1478,8 @@
      "rank": 113
     },
     {
-     "slug": "registeel",
-     "name": "Registeel",
+     "slug": "jumpluff-shadow",
+     "name": "Shadow Jumpluff",
      "rank": 114
     },
     {
@@ -1488,38 +1488,38 @@
      "rank": 115
     },
     {
-     "slug": "seaking",
-     "name": "Seaking",
+     "slug": "spidops",
+     "name": "Spidops",
      "rank": 116
     },
     {
-     "slug": "steelix-shadow",
-     "name": "Shadow Steelix",
+     "slug": "shelgon",
+     "name": "Shelgon",
      "rank": 117
-    },
-    {
-     "slug": "weezing-galarian-shadow",
-     "name": "Shadow Galarian Weezing",
-     "rank": 118
-    },
-    {
-     "slug": "samurott",
-     "name": "Samurott",
-     "rank": 119
-    },
-    {
-     "slug": "spidops",
-     "name": "Spidops",
-     "rank": 120
     },
     {
      "slug": "wartortle",
      "name": "Wartortle",
+     "rank": 118
+    },
+    {
+     "slug": "milotic",
+     "name": "Milotic",
+     "rank": 119
+    },
+    {
+     "slug": "steelix-shadow",
+     "name": "Shadow Steelix",
+     "rank": 120
+    },
+    {
+     "slug": "goodra",
+     "name": "Goodra",
      "rank": 121
     },
     {
-     "slug": "morgrem",
-     "name": "Morgrem",
+     "slug": "samurott",
+     "name": "Samurott",
      "rank": 122
     },
     {
@@ -1533,28 +1533,28 @@
      "rank": 124
     },
     {
-     "slug": "cresselia",
-     "name": "Cresselia",
+     "slug": "weezing-galarian",
+     "name": "Galarian Weezing",
      "rank": 125
-    },
-    {
-     "slug": "sliggoo",
-     "name": "Sliggoo",
-     "rank": 126
     },
     {
      "slug": "giratina-altered-shadow",
      "name": "Shadow Giratina Altered",
+     "rank": 126
+    },
+    {
+     "slug": "politoed-shadow",
+     "name": "Shadow Politoed",
      "rank": 127
     },
     {
-     "slug": "milotic",
-     "name": "Milotic",
+     "slug": "drapion",
+     "name": "Drapion",
      "rank": 128
     },
     {
-     "slug": "weezing-galarian",
-     "name": "Galarian Weezing",
+     "slug": "pelipper",
+     "name": "Pelipper",
      "rank": 129
     },
     {
@@ -1563,283 +1563,283 @@
      "rank": 130
     },
     {
-     "slug": "eelektrik",
-     "name": "Eelektrik",
+     "slug": "cresselia",
+     "name": "Cresselia",
      "rank": 131
-    },
-    {
-     "slug": "piloswine",
-     "name": "Piloswine",
-     "rank": 132
-    },
-    {
-     "slug": "kommo-o",
-     "name": "Kommo-o",
-     "rank": 133
-    },
-    {
-     "slug": "carbink",
-     "name": "Carbink",
-     "rank": 134
     },
     {
      "slug": "miltank",
      "name": "Miltank",
-     "rank": 135
+     "rank": 132
     },
     {
-     "slug": "walrein",
-     "name": "Walrein",
-     "rank": 136
-    },
-    {
-     "slug": "bellibolt",
-     "name": "Bellibolt",
-     "rank": 137
-    },
-    {
-     "slug": "dragalge",
-     "name": "Dragalge",
-     "rank": 138
-    },
-    {
-     "slug": "spiritomb",
-     "name": "Spiritomb",
-     "rank": 139
-    },
-    {
-     "slug": "drapion",
-     "name": "Drapion",
-     "rank": 140
-    },
-    {
-     "slug": "pelipper",
-     "name": "Pelipper",
-     "rank": 141
-    },
-    {
-     "slug": "sealeo",
-     "name": "Sealeo",
-     "rank": 142
-    },
-    {
-     "slug": "starmie-shadow",
-     "name": "Shadow Starmie",
-     "rank": 143
+     "slug": "sliggoo",
+     "name": "Sliggoo",
+     "rank": 133
     },
     {
      "slug": "togekiss",
      "name": "Togekiss",
-     "rank": 144
+     "rank": 134
     },
     {
-     "slug": "greninja",
-     "name": "Greninja",
-     "rank": 145
+     "slug": "eelektrik",
+     "name": "Eelektrik",
+     "rank": 135
     },
     {
-     "slug": "politoed-shadow",
-     "name": "Shadow Politoed",
-     "rank": 146
+     "slug": "piloswine",
+     "name": "Piloswine",
+     "rank": 136
     },
     {
-     "slug": "solrock",
-     "name": "Solrock",
-     "rank": 147
+     "slug": "sealeo",
+     "name": "Sealeo",
+     "rank": 137
     },
     {
-     "slug": "togetic",
-     "name": "Togetic",
-     "rank": 148
-    },
-    {
-     "slug": "torkoal",
-     "name": "Torkoal",
-     "rank": 149
-    },
-    {
-     "slug": "minior",
-     "name": "Minior",
-     "rank": 150
-    },
-    {
-     "slug": "murkrow-shadow",
-     "name": "Shadow Murkrow",
-     "rank": 151
-    },
-    {
-     "slug": "persian",
-     "name": "Persian",
-     "rank": 152
-    },
-    {
-     "slug": "cofagrigus",
-     "name": "Cofagrigus",
-     "rank": 153
-    },
-    {
-     "slug": "froslass",
-     "name": "Froslass",
-     "rank": 154
-    },
-    {
-     "slug": "golisopod",
-     "name": "Golisopod",
-     "rank": 155
+     "slug": "kommo-o",
+     "name": "Kommo-o",
+     "rank": 138
     },
     {
      "slug": "politoed",
      "name": "Politoed",
-     "rank": 156
+     "rank": 139
     },
     {
-     "slug": "steelix",
-     "name": "Steelix",
-     "rank": 157
+     "slug": "starmie-shadow",
+     "name": "Shadow Starmie",
+     "rank": 140
     },
     {
-     "slug": "throh",
-     "name": "Throh",
-     "rank": 158
+     "slug": "walrein",
+     "name": "Walrein",
+     "rank": 141
     },
     {
-     "slug": "aurorus",
-     "name": "Aurorus",
-     "rank": 159
+     "slug": "dragalge",
+     "name": "Dragalge",
+     "rank": 142
     },
     {
-     "slug": "golisopod-shadow",
-     "name": "Shadow Golisopod",
-     "rank": 160
-    },
-    {
-     "slug": "cofagrigus-shadow",
-     "name": "Shadow Cofagrigus",
-     "rank": 161
-    },
-    {
-     "slug": "hakamo-o",
-     "name": "Hakamo-o",
-     "rank": 162
+     "slug": "golisopod",
+     "name": "Golisopod",
+     "rank": 143
     },
     {
      "slug": "milotic-shadow",
      "name": "Shadow Milotic",
-     "rank": 163
+     "rank": 144
+    },
+    {
+     "slug": "morgrem",
+     "name": "Morgrem",
+     "rank": 145
+    },
+    {
+     "slug": "bellibolt",
+     "name": "Bellibolt",
+     "rank": 146
+    },
+    {
+     "slug": "carbink",
+     "name": "Carbink",
+     "rank": 147
+    },
+    {
+     "slug": "cofagrigus",
+     "name": "Cofagrigus",
+     "rank": 148
     },
     {
      "slug": "qwilfish-hisuian",
      "name": "Hisuian Qwilfish",
-     "rank": 164
+     "rank": 149
+    },
+    {
+     "slug": "spiritomb",
+     "name": "Spiritomb",
+     "rank": 150
     },
     {
      "slug": "swalot",
      "name": "Swalot",
-     "rank": 165
+     "rank": 151
     },
     {
-     "slug": "walrein-shadow",
-     "name": "Shadow Walrein",
-     "rank": 166
-    },
-    {
-     "slug": "zweilous",
-     "name": "Zweilous",
-     "rank": 167
-    },
-    {
-     "slug": "latias",
-     "name": "Latias",
-     "rank": 168
-    },
-    {
-     "slug": "lickilicky",
-     "name": "Lickilicky",
-     "rank": 169
-    },
-    {
-     "slug": "metang-shadow",
-     "name": "Shadow Metang",
-     "rank": 170
-    },
-    {
-     "slug": "starmie",
-     "name": "Starmie",
-     "rank": 171
+     "slug": "torkoal",
+     "name": "Torkoal",
+     "rank": 152
     },
     {
      "slug": "wartortle-shadow",
      "name": "Shadow Wartortle",
-     "rank": 172
+     "rank": 153
     },
     {
-     "slug": "toucannon",
-     "name": "Toucannon",
-     "rank": 173
+     "slug": "cofagrigus-shadow",
+     "name": "Shadow Cofagrigus",
+     "rank": 154
     },
     {
-     "slug": "wobbuffet",
-     "name": "Wobbuffet",
-     "rank": 174
+     "slug": "greninja",
+     "name": "Greninja",
+     "rank": 155
     },
     {
      "slug": "grumpig-shadow",
      "name": "Shadow Grumpig",
-     "rank": 175
+     "rank": 156
     },
     {
-     "slug": "metang",
-     "name": "Metang",
-     "rank": 176
+     "slug": "qwilfish-shadow",
+     "name": "Shadow Qwilfish",
+     "rank": 157
     },
     {
-     "slug": "toucannon-shadow",
-     "name": "Shadow Toucannon",
-     "rank": 177
+     "slug": "solrock",
+     "name": "Solrock",
+     "rank": 158
     },
     {
-     "slug": "zweilous-shadow",
-     "name": "Shadow Zweilous",
-     "rank": 178
+     "slug": "golisopod-shadow",
+     "name": "Shadow Golisopod",
+     "rank": 159
     },
     {
-     "slug": "lunatone",
-     "name": "Lunatone",
-     "rank": 179
+     "slug": "minior",
+     "name": "Minior",
+     "rank": 160
     },
     {
-     "slug": "persian-shadow",
-     "name": "Shadow Persian",
-     "rank": 180
+     "slug": "murkrow-shadow",
+     "name": "Shadow Murkrow",
+     "rank": 161
+    },
+    {
+     "slug": "togetic",
+     "name": "Togetic",
+     "rank": 162
     },
     {
      "slug": "primeape-shadow",
      "name": "Shadow Primeape",
-     "rank": 181
+     "rank": 163
     },
     {
-     "slug": "coalossal",
-     "name": "Coalossal",
-     "rank": 182
+     "slug": "froslass",
+     "name": "Froslass",
+     "rank": 164
     },
     {
-     "slug": "drampa",
-     "name": "Drampa",
-     "rank": 183
+     "slug": "starmie",
+     "name": "Starmie",
+     "rank": 165
     },
     {
-     "slug": "sylveon",
-     "name": "Sylveon",
-     "rank": 184
+     "slug": "toucannon",
+     "name": "Toucannon",
+     "rank": 166
     },
     {
-     "slug": "wormadam-trash",
-     "name": "Wormadam Trash",
-     "rank": 185
+     "slug": "metang",
+     "name": "Metang",
+     "rank": 167
+    },
+    {
+     "slug": "metang-shadow",
+     "name": "Shadow Metang",
+     "rank": 168
+    },
+    {
+     "slug": "persian",
+     "name": "Persian",
+     "rank": 169
+    },
+    {
+     "slug": "steelix",
+     "name": "Steelix",
+     "rank": 170
+    },
+    {
+     "slug": "walrein-shadow",
+     "name": "Shadow Walrein",
+     "rank": 171
+    },
+    {
+     "slug": "toucannon-shadow",
+     "name": "Shadow Toucannon",
+     "rank": 172
+    },
+    {
+     "slug": "zweilous",
+     "name": "Zweilous",
+     "rank": 173
+    },
+    {
+     "slug": "aurorus",
+     "name": "Aurorus",
+     "rank": 174
+    },
+    {
+     "slug": "hakamo-o",
+     "name": "Hakamo-o",
+     "rank": 175
+    },
+    {
+     "slug": "lickilicky",
+     "name": "Lickilicky",
+     "rank": 176
+    },
+    {
+     "slug": "lunatone",
+     "name": "Lunatone",
+     "rank": 177
+    },
+    {
+     "slug": "rapidash-shadow",
+     "name": "Shadow Rapidash",
+     "rank": 178
     },
     {
      "slug": "dubwool",
      "name": "Dubwool",
+     "rank": 179
+    },
+    {
+     "slug": "lumineon",
+     "name": "Lumineon",
+     "rank": 180
+    },
+    {
+     "slug": "marowak-alola-shadow",
+     "name": "Shadow Alolan Marowak",
+     "rank": 181
+    },
+    {
+     "slug": "mawile",
+     "name": "Mawile",
+     "rank": 182
+    },
+    {
+     "slug": "throh",
+     "name": "Throh",
+     "rank": 183
+    },
+    {
+     "slug": "coalossal",
+     "name": "Coalossal",
+     "rank": 184
+    },
+    {
+     "slug": "dewott",
+     "name": "Dewott",
+     "rank": 185
+    },
+    {
+     "slug": "latias",
+     "name": "Latias",
      "rank": 186
     },
     {
@@ -1848,28 +1848,28 @@
      "rank": 187
     },
     {
-     "slug": "piloswine-shadow",
-     "name": "Shadow Piloswine",
+     "slug": "marowak-alola",
+     "name": "Alolan Marowak",
      "rank": 188
     },
     {
-     "slug": "cetitan",
-     "name": "Cetitan",
+     "slug": "nidoqueen",
+     "name": "Nidoqueen",
      "rank": 189
     },
     {
-     "slug": "lurantis-shadow",
-     "name": "Shadow Lurantis",
+     "slug": "orthworm",
+     "name": "Orthworm",
      "rank": 190
     },
     {
-     "slug": "mawile",
-     "name": "Mawile",
+     "slug": "poliwrath",
+     "name": "Poliwrath",
      "rank": 191
     },
     {
-     "slug": "qwilfish-shadow",
-     "name": "Shadow Qwilfish",
+     "slug": "zweilous-shadow",
+     "name": "Shadow Zweilous",
      "rank": 192
     },
     {
@@ -1878,29 +1878,9 @@
      "rank": 193
     },
     {
-     "slug": "crustle",
-     "name": "Crustle",
-     "rank": 194
-    },
-    {
-     "slug": "dewott",
-     "name": "Dewott",
-     "rank": 195
-    },
-    {
-     "slug": "raichu",
-     "name": "Raichu",
-     "rank": 196
-    },
-    {
      "slug": "articuno",
      "name": "Articuno",
-     "rank": 197
-    },
-    {
-     "slug": "emolga",
-     "name": "Emolga",
-     "rank": 198
+     "rank": 194
     },
     {
      "slug": null,
@@ -1915,167 +1895,67 @@
        "name": "Gastrodon West Sea"
       }
      ],
+     "rank": 195
+    },
+    {
+     "slug": "wobbuffet",
+     "name": "Wobbuffet",
+     "rank": 196
+    },
+    {
+     "slug": "wormadam-trash",
+     "name": "Wormadam Trash",
+     "rank": 197
+    },
+    {
+     "slug": "persian-shadow",
+     "name": "Shadow Persian",
+     "rank": 198
+    },
+    {
+     "slug": "sylveon",
+     "name": "Sylveon",
      "rank": 199
-    },
-    {
-     "slug": "bastiodon",
-     "name": "Bastiodon",
-     "rank": 200
-    },
-    {
-     "slug": "lumineon",
-     "name": "Lumineon",
-     "rank": 201
-    },
-    {
-     "slug": "machoke-shadow",
-     "name": "Shadow Machoke",
-     "rank": 202
-    },
-    {
-     "slug": "marowak-alola",
-     "name": "Alolan Marowak",
-     "rank": 203
-    },
-    {
-     "slug": "marowak-alola-shadow",
-     "name": "Shadow Alolan Marowak",
-     "rank": 204
-    },
-    {
-     "slug": "gogoat",
-     "name": "Gogoat",
-     "rank": 205
-    },
-    {
-     "slug": "overqwil",
-     "name": "Overqwil",
-     "rank": 206
     },
     {
      "slug": "blastoise-shadow",
      "name": "Shadow Blastoise",
-     "rank": 207
-    },
-    {
-     "slug": "nidoqueen",
-     "name": "Nidoqueen",
-     "rank": 208
-    },
-    {
-     "slug": "orthworm",
-     "name": "Orthworm",
-     "rank": 209
-    },
-    {
-     "slug": "primeape",
-     "name": "Primeape",
-     "rank": 210
-    },
-    {
-     "slug": "rapidash-shadow",
-     "name": "Shadow Rapidash",
-     "rank": 211
-    },
-    {
-     "slug": "victreebel-shadow",
-     "name": "Shadow Victreebel",
-     "rank": 212
-    },
-    {
-     "slug": "houndoom-shadow",
-     "name": "Shadow Houndoom",
-     "rank": 213
-    },
-    {
-     "slug": null,
-     "name": "Maushold",
-     "candidates": [
-      {
-       "slug": "maushold-family-of-four",
-       "name": "Maushold Family Of Four"
-      },
-      {
-       "slug": "maushold-family-of-three",
-       "name": "Maushold Family Of Three"
-      }
-     ],
-     "rank": 214
-    },
-    {
-     "slug": "palossand",
-     "name": "Palossand",
-     "rank": 215
-    },
-    {
-     "slug": "poliwrath",
-     "name": "Poliwrath",
-     "rank": 216
-    },
-    {
-     "slug": "castform-rainy",
-     "name": "Castform Rainy",
-     "rank": 217
+     "rank": 200
     },
     {
      "slug": "charizard-shadow",
      "name": "Shadow Charizard",
-     "rank": 218
+     "rank": 201
     },
     {
-     "slug": "linoone",
-     "name": "Linoone",
-     "rank": 219
+     "slug": "emolga",
+     "name": "Emolga",
+     "rank": 202
     },
     {
-     "slug": "mawile-shadow",
-     "name": "Shadow Mawile",
-     "rank": 220
+     "slug": "primeape",
+     "name": "Primeape",
+     "rank": 203
     },
     {
-     "slug": "sealeo-shadow",
-     "name": "Shadow Sealeo",
-     "rank": 221
+     "slug": "drampa",
+     "name": "Drampa",
+     "rank": 204
     },
     {
-     "slug": "abomasnow-shadow",
-     "name": "Shadow Abomasnow",
-     "rank": 222
+     "slug": "lurantis-shadow",
+     "name": "Shadow Lurantis",
+     "rank": 205
     },
     {
-     "slug": "dragonite-shadow",
-     "name": "Shadow Dragonite",
-     "rank": 223
+     "slug": "machoke-shadow",
+     "name": "Shadow Machoke",
+     "rank": 206
     },
     {
-     "slug": "raikou",
-     "name": "Raikou",
-     "rank": 224
-    },
-    {
-     "slug": "skarmory",
-     "name": "Skarmory",
-     "rank": 225
-    },
-    {
-     "slug": "abomasnow",
-     "name": "Abomasnow",
-     "rank": 226
-    },
-    {
-     "slug": "dartrix",
-     "name": "Dartrix",
-     "rank": 227
-    },
-    {
-     "slug": "samurott-shadow",
-     "name": "Shadow Samurott",
-     "rank": 228
-    },
-    {
-     "slug": "slurpuff",
-     "name": "Slurpuff",
-     "rank": 229
+     "slug": "overqwil",
+     "name": "Overqwil",
+     "rank": 207
     },
     {
      "slug": null,
@@ -2090,611 +1970,731 @@
        "name": "Toxtricity Low Key"
       }
      ],
-     "rank": 230
+     "rank": 208
     },
     {
-     "slug": "claydol",
-     "name": "Claydol",
-     "rank": 231
+     "slug": "bastiodon",
+     "name": "Bastiodon",
+     "rank": 209
     },
     {
-     "slug": "froslass-shadow",
-     "name": "Shadow Froslass",
-     "rank": 232
+     "slug": "cetitan",
+     "name": "Cetitan",
+     "rank": 210
     },
     {
-     "slug": "sandslash-alola",
-     "name": "Alolan Sandslash",
-     "rank": 233
+     "slug": "crustle",
+     "name": "Crustle",
+     "rank": 211
     },
     {
-     "slug": "ampharos",
-     "name": "Ampharos",
-     "rank": 234
+     "slug": "mawile-shadow",
+     "name": "Shadow Mawile",
+     "rank": 212
     },
     {
-     "slug": "amoonguss",
-     "name": "Amoonguss",
-     "rank": 235
+     "slug": "castform-rainy",
+     "name": "Castform Rainy",
+     "rank": 213
     },
     {
-     "slug": "latias-shadow",
-     "name": "Shadow Latias",
-     "rank": 236
+     "slug": "gogoat",
+     "name": "Gogoat",
+     "rank": 214
     },
     {
-     "slug": "pangoro",
-     "name": "Pangoro",
-     "rank": 237
+     "slug": "piloswine-shadow",
+     "name": "Shadow Piloswine",
+     "rank": 215
     },
     {
-     "slug": "victreebel",
-     "name": "Victreebel",
-     "rank": 238
+     "slug": "sealeo-shadow",
+     "name": "Shadow Sealeo",
+     "rank": 216
     },
     {
-     "slug": "greedent",
-     "name": "Greedent",
-     "rank": 239
-    },
-    {
-     "slug": "primarina",
-     "name": "Primarina",
-     "rank": 240
+     "slug": "skarmory",
+     "name": "Skarmory",
+     "rank": 217
     },
     {
      "slug": "tentacruel",
      "name": "Tentacruel",
-     "rank": 241
+     "rank": 218
     },
     {
-     "slug": "arbok-shadow",
-     "name": "Shadow Arbok",
-     "rank": 242
+     "slug": "houndoom-shadow",
+     "name": "Shadow Houndoom",
+     "rank": 219
     },
     {
-     "slug": "bronzong",
-     "name": "Bronzong",
-     "rank": 243
+     "slug": null,
+     "name": "Maushold",
+     "candidates": [
+      {
+       "slug": "maushold-family-of-four",
+       "name": "Maushold Family Of Four"
+      },
+      {
+       "slug": "maushold-family-of-three",
+       "name": "Maushold Family Of Three"
+      }
+     ],
+     "rank": 220
     },
     {
-     "slug": "flaaffy",
-     "name": "Flaaffy",
-     "rank": 244
+     "slug": "raichu",
+     "name": "Raichu",
+     "rank": 221
+    },
+    {
+     "slug": "victreebel-shadow",
+     "name": "Shadow Victreebel",
+     "rank": 222
+    },
+    {
+     "slug": "raikou",
+     "name": "Raikou",
+     "rank": 223
+    },
+    {
+     "slug": "sandslash-alola",
+     "name": "Alolan Sandslash",
+     "rank": 224
+    },
+    {
+     "slug": "dragonite-shadow",
+     "name": "Shadow Dragonite",
+     "rank": 225
     },
     {
      "slug": "hawlucha",
      "name": "Hawlucha",
-     "rank": 245
+     "rank": 226
     },
     {
-     "slug": "hippopotas",
-     "name": "Hippopotas",
-     "rank": 246
+     "slug": "linoone",
+     "name": "Linoone",
+     "rank": 227
     },
     {
-     "slug": "hypno",
-     "name": "Hypno",
-     "rank": 247
+     "slug": "palossand",
+     "name": "Palossand",
+     "rank": 228
     },
     {
-     "slug": "klefki",
-     "name": "Klefki",
-     "rank": 248
+     "slug": "bronzong",
+     "name": "Bronzong",
+     "rank": 229
     },
     {
-     "slug": "teddiursa-shadow",
-     "name": "Shadow Teddiursa",
-     "rank": 249
+     "slug": "froslass-shadow",
+     "name": "Shadow Froslass",
+     "rank": 230
     },
     {
-     "slug": "aurorus-shadow",
-     "name": "Shadow Aurorus",
-     "rank": 250
-    },
-    {
-     "slug": "diggersby-shadow",
-     "name": "Shadow Diggersby",
-     "rank": 251
-    },
-    {
-     "slug": "throh-shadow",
-     "name": "Shadow Throh",
-     "rank": 252
-    },
-    {
-     "slug": "bellossom",
-     "name": "Bellossom",
-     "rank": 253
+     "slug": "arbok-shadow",
+     "name": "Shadow Arbok",
+     "rank": 231
     },
     {
      "slug": "blaziken-shadow",
      "name": "Shadow Blaziken",
-     "rank": 254
+     "rank": 232
+    },
+    {
+     "slug": "pangoro",
+     "name": "Pangoro",
+     "rank": 233
+    },
+    {
+     "slug": "samurott-shadow",
+     "name": "Shadow Samurott",
+     "rank": 234
+    },
+    {
+     "slug": "teddiursa-shadow",
+     "name": "Shadow Teddiursa",
+     "rank": 235
+    },
+    {
+     "slug": "victreebel",
+     "name": "Victreebel",
+     "rank": 236
+    },
+    {
+     "slug": "abomasnow-shadow",
+     "name": "Shadow Abomasnow",
+     "rank": 237
+    },
+    {
+     "slug": "amoonguss",
+     "name": "Amoonguss",
+     "rank": 238
+    },
+    {
+     "slug": "dartrix",
+     "name": "Dartrix",
+     "rank": 239
+    },
+    {
+     "slug": "flaaffy",
+     "name": "Flaaffy",
+     "rank": 240
+    },
+    {
+     "slug": "slurpuff",
+     "name": "Slurpuff",
+     "rank": 241
+    },
+    {
+     "slug": "ampharos",
+     "name": "Ampharos",
+     "rank": 242
+    },
+    {
+     "slug": "latias-shadow",
+     "name": "Shadow Latias",
+     "rank": 243
+    },
+    {
+     "slug": "abomasnow",
+     "name": "Abomasnow",
+     "rank": 244
+    },
+    {
+     "slug": "claydol",
+     "name": "Claydol",
+     "rank": 245
     },
     {
      "slug": "croconaw",
      "name": "Croconaw",
-     "rank": 255
-    },
-    {
-     "slug": "gallade-shadow",
-     "name": "Shadow Gallade",
-     "rank": 256
-    },
-    {
-     "slug": "pidgeot",
-     "name": "Pidgeot",
-     "rank": 257
-    },
-    {
-     "slug": "electabuzz-shadow",
-     "name": "Shadow Electabuzz",
-     "rank": 258
+     "rank": 246
     },
     {
      "slug": "magnezone-shadow",
      "name": "Shadow Magnezone",
-     "rank": 259
+     "rank": 247
     },
     {
-     "slug": "gliscor",
-     "name": "Gliscor",
-     "rank": 260
+     "slug": "primarina",
+     "name": "Primarina",
+     "rank": 248
     },
     {
-     "slug": "raichu-alola",
-     "name": "Alolan Raichu",
-     "rank": 261
+     "slug": "aurorus-shadow",
+     "name": "Shadow Aurorus",
+     "rank": 249
     },
     {
-     "slug": "sandslash-alola-shadow",
-     "name": "Shadow Alolan Sandslash",
-     "rank": 262
+     "slug": "diggersby-shadow",
+     "name": "Shadow Diggersby",
+     "rank": 250
     },
     {
-     "slug": "zeraora",
-     "name": "Zeraora",
-     "rank": 263
+     "slug": "hypno",
+     "name": "Hypno",
+     "rank": 251
     },
     {
-     "slug": "dodrio",
-     "name": "Dodrio",
-     "rank": 264
+     "slug": "klefki",
+     "name": "Klefki",
+     "rank": 252
     },
     {
-     "slug": "ledian",
-     "name": "Ledian",
-     "rank": 265
+     "slug": "pidgeot",
+     "name": "Pidgeot",
+     "rank": 253
     },
     {
-     "slug": "pangoro-shadow",
-     "name": "Shadow Pangoro",
-     "rank": 266
+     "slug": "greedent",
+     "name": "Greedent",
+     "rank": 254
     },
     {
-     "slug": "scizor-shadow",
-     "name": "Shadow Scizor",
-     "rank": 267
+     "slug": "hippopotas",
+     "name": "Hippopotas",
+     "rank": 255
     },
     {
-     "slug": "kecleon",
-     "name": "Kecleon",
-     "rank": 268
+     "slug": "throh-shadow",
+     "name": "Shadow Throh",
+     "rank": 256
     },
     {
-     "slug": "quaquaval",
-     "name": "Quaquaval",
-     "rank": 269
+     "slug": "gallade-shadow",
+     "name": "Shadow Gallade",
+     "rank": 257
     },
     {
-     "slug": "raikou-shadow",
-     "name": "Shadow Raikou",
-     "rank": 270
-    },
-    {
-     "slug": "ursaluna",
-     "name": "Ursaluna",
-     "rank": 271
-    },
-    {
-     "slug": "arbok",
-     "name": "Arbok",
-     "rank": 272
+     "slug": "bellossom",
+     "name": "Bellossom",
+     "rank": 258
     },
     {
      "slug": "centiskorch",
      "name": "Centiskorch",
-     "rank": 273
+     "rank": 259
     },
     {
-     "slug": "garganacl",
-     "name": "Garganacl",
-     "rank": 274
+     "slug": "quaquaval",
+     "name": "Quaquaval",
+     "rank": 260
+    },
+    {
+     "slug": "arbok",
+     "name": "Arbok",
+     "rank": 261
     },
     {
      "slug": "grafaiai",
      "name": "Grafaiai",
-     "rank": 275
+     "rank": 262
     },
     {
-     "slug": "gurdurr-shadow",
-     "name": "Shadow Gurdurr",
-     "rank": 276
-    },
-    {
-     "slug": "mightyena-shadow",
-     "name": "Shadow Mightyena",
-     "rank": 277
-    },
-    {
-     "slug": "salamence-shadow",
-     "name": "Shadow Salamence",
-     "rank": 278
-    },
-    {
-     "slug": "skarmory-shadow",
-     "name": "Shadow Skarmory",
-     "rank": 279
-    },
-    {
-     "slug": "trevenant-shadow",
-     "name": "Shadow Trevenant",
-     "rank": 280
-    },
-    {
-     "slug": "articuno-shadow",
-     "name": "Shadow Articuno",
-     "rank": 281
-    },
-    {
-     "slug": "scizor",
-     "name": "Scizor",
-     "rank": 282
-    },
-    {
-     "slug": "castform",
-     "name": "Castform",
-     "rank": 283
-    },
-    {
-     "slug": "lickitung",
-     "name": "Lickitung",
-     "rank": 284
-    },
-    {
-     "slug": "nidoqueen-shadow",
-     "name": "Shadow Nidoqueen",
-     "rank": 285
-    },
-    {
-     "slug": "pidgeot-shadow",
-     "name": "Shadow Pidgeot",
-     "rank": 286
-    },
-    {
-     "slug": "blaziken",
-     "name": "Blaziken",
-     "rank": 287
-    },
-    {
-     "slug": "lurantis",
-     "name": "Lurantis",
-     "rank": 288
+     "slug": "raichu-alola",
+     "name": "Alolan Raichu",
+     "rank": 263
     },
     {
      "slug": "rapidash",
      "name": "Rapidash",
-     "rank": 289
+     "rank": 264
     },
     {
-     "slug": "regirock",
-     "name": "Regirock",
-     "rank": 290
+     "slug": "blaziken",
+     "name": "Blaziken",
+     "rank": 265
+    },
+    {
+     "slug": "electabuzz-shadow",
+     "name": "Shadow Electabuzz",
+     "rank": 266
+    },
+    {
+     "slug": "ledian",
+     "name": "Ledian",
+     "rank": 267
+    },
+    {
+     "slug": "pidgeot-shadow",
+     "name": "Shadow Pidgeot",
+     "rank": 268
+    },
+    {
+     "slug": "skarmory-shadow",
+     "name": "Shadow Skarmory",
+     "rank": 269
+    },
+    {
+     "slug": "zeraora",
+     "name": "Zeraora",
+     "rank": 270
+    },
+    {
+     "slug": "garganacl",
+     "name": "Garganacl",
+     "rank": 271
+    },
+    {
+     "slug": "pangoro-shadow",
+     "name": "Shadow Pangoro",
+     "rank": 272
+    },
+    {
+     "slug": "raikou-shadow",
+     "name": "Shadow Raikou",
+     "rank": 273
+    },
+    {
+     "slug": "sandslash-alola-shadow",
+     "name": "Shadow Alolan Sandslash",
+     "rank": 274
+    },
+    {
+     "slug": "scizor-shadow",
+     "name": "Shadow Scizor",
+     "rank": 275
     },
     {
      "slug": "jirachi",
      "name": "Jirachi",
-     "rank": 291
+     "rank": 276
     },
     {
-     "slug": "magnezone",
-     "name": "Magnezone",
-     "rank": 292
+     "slug": "nidoqueen-shadow",
+     "name": "Shadow Nidoqueen",
+     "rank": 277
     },
     {
-     "slug": "pawmot",
-     "name": "Pawmot",
-     "rank": 293
-    },
-    {
-     "slug": "zapdos-shadow",
-     "name": "Shadow Zapdos",
-     "rank": 294
-    },
-    {
-     "slug": "avalugg",
-     "name": "Avalugg",
-     "rank": 295
-    },
-    {
-     "slug": "electabuzz",
-     "name": "Electabuzz",
-     "rank": 296
+     "slug": "regirock",
+     "name": "Regirock",
+     "rank": 278
     },
     {
      "slug": "rufflet",
      "name": "Rufflet",
-     "rank": 297
+     "rank": 279
     },
     {
-     "slug": "teddiursa",
-     "name": "Teddiursa",
-     "rank": 298
+     "slug": "kecleon",
+     "name": "Kecleon",
+     "rank": 280
     },
     {
-     "slug": "castform-snowy",
-     "name": "Castform Snowy",
-     "rank": 299
+     "slug": "pawmot",
+     "name": "Pawmot",
+     "rank": 281
     },
     {
-     "slug": "fletchinder-shadow",
-     "name": "Shadow Fletchinder",
-     "rank": 300
+     "slug": "dodrio",
+     "name": "Dodrio",
+     "rank": 282
     },
     {
-     "slug": "hypno-shadow",
-     "name": "Shadow Hypno",
-     "rank": 301
+     "slug": "gurdurr-shadow",
+     "name": "Shadow Gurdurr",
+     "rank": 283
     },
     {
-     "slug": "aipom",
-     "name": "Aipom",
-     "rank": 302
+     "slug": "ursaluna",
+     "name": "Ursaluna",
+     "rank": 284
     },
     {
-     "slug": "aipom-shadow",
-     "name": "Shadow Aipom",
-     "rank": 303
+     "slug": "articuno-shadow",
+     "name": "Shadow Articuno",
+     "rank": 285
     },
     {
-     "slug": "bombirdier",
-     "name": "Bombirdier",
-     "rank": 304
-    },
-    {
-     "slug": "charizard",
-     "name": "Charizard",
-     "rank": 305
-    },
-    {
-     "slug": "conkeldurr",
-     "name": "Conkeldurr",
-     "rank": 306
-    },
-    {
-     "slug": "dudunsparce",
-     "name": "Dudunsparce",
-     "rank": 307
-    },
-    {
-     "slug": "machoke",
-     "name": "Machoke",
-     "rank": 308
-    },
-    {
-     "slug": "slowbro",
-     "name": "Slowbro",
-     "rank": 309
-    },
-    {
-     "slug": "volbeat",
-     "name": "Volbeat",
-     "rank": 310
-    },
-    {
-     "slug": "darmanitan-standard-shadow",
-     "name": "Shadow Darmanitan Standard",
-     "rank": 311
-    },
-    {
-     "slug": "gurdurr",
-     "name": "Gurdurr",
-     "rank": 312
-    },
-    {
-     "slug": "timburr",
-     "name": "Timburr",
-     "rank": 313
-    },
-    {
-     "slug": "conkeldurr-shadow",
-     "name": "Shadow Conkeldurr",
-     "rank": 314
-    },
-    {
-     "slug": "dedenne",
-     "name": "Dedenne",
-     "rank": 315
-    },
-    {
-     "slug": "gliscor-shadow",
-     "name": "Shadow Gliscor",
-     "rank": 316
-    },
-    {
-     "slug": "gyarados-shadow",
-     "name": "Shadow Gyarados",
-     "rank": 317
-    },
-    {
-     "slug": "kingambit",
-     "name": "Kingambit",
-     "rank": 318
-    },
-    {
-     "slug": "mightyena",
-     "name": "Mightyena",
-     "rank": 319
-    },
-    {
-     "slug": "noctowl",
-     "name": "Noctowl",
-     "rank": 320
-    },
-    {
-     "slug": "bellossom-shadow",
-     "name": "Shadow Bellossom",
-     "rank": 321
-    },
-    {
-     "slug": "cresselia-shadow",
-     "name": "Shadow Cresselia",
-     "rank": 322
-    },
-    {
-     "slug": "grimmsnarl",
-     "name": "Grimmsnarl",
-     "rank": 323
-    },
-    {
-     "slug": "mamoswine-shadow",
-     "name": "Shadow Mamoswine",
-     "rank": 324
-    },
-    {
-     "slug": "nidorina",
-     "name": "Nidorina",
-     "rank": 325
+     "slug": "gliscor",
+     "name": "Gliscor",
+     "rank": 286
     },
     {
      "slug": "qwilfish",
      "name": "Qwilfish",
-     "rank": 326
+     "rank": 287
     },
     {
-     "slug": "trevenant",
-     "name": "Trevenant",
-     "rank": 327
+     "slug": "salamence-shadow",
+     "name": "Shadow Salamence",
+     "rank": 288
     },
     {
-     "slug": "trumbeak-shadow",
-     "name": "Shadow Trumbeak",
-     "rank": 328
+     "slug": "scizor",
+     "name": "Scizor",
+     "rank": 289
     },
     {
-     "slug": "whimsicott",
-     "name": "Whimsicott",
-     "rank": 329
+     "slug": "magnezone",
+     "name": "Magnezone",
+     "rank": 290
     },
     {
-     "slug": "arctibax",
-     "name": "Arctibax",
-     "rank": 330
+     "slug": "slowbro",
+     "name": "Slowbro",
+     "rank": 291
     },
     {
-     "slug": "crustle-shadow",
-     "name": "Shadow Crustle",
-     "rank": 331
+     "slug": "trevenant-shadow",
+     "name": "Shadow Trevenant",
+     "rank": 292
     },
     {
-     "slug": "tinkatuff",
-     "name": "Tinkatuff",
-     "rank": 332
+     "slug": "charizard",
+     "name": "Charizard",
+     "rank": 293
     },
     {
-     "slug": "amoonguss-shadow",
-     "name": "Shadow Amoonguss",
-     "rank": 333
+     "slug": "conkeldurr",
+     "name": "Conkeldurr",
+     "rank": 294
     },
     {
-     "slug": "chesnaught",
-     "name": "Chesnaught",
-     "rank": 334
+     "slug": "hypno-shadow",
+     "name": "Shadow Hypno",
+     "rank": 295
+    },
+    {
+     "slug": "kingambit",
+     "name": "Kingambit",
+     "rank": 296
+    },
+    {
+     "slug": "lurantis",
+     "name": "Lurantis",
+     "rank": 297
+    },
+    {
+     "slug": "mightyena-shadow",
+     "name": "Shadow Mightyena",
+     "rank": 298
+    },
+    {
+     "slug": "noctowl",
+     "name": "Noctowl",
+     "rank": 299
+    },
+    {
+     "slug": "teddiursa",
+     "name": "Teddiursa",
+     "rank": 300
+    },
+    {
+     "slug": "aipom",
+     "name": "Aipom",
+     "rank": 301
+    },
+    {
+     "slug": "avalugg",
+     "name": "Avalugg",
+     "rank": 302
+    },
+    {
+     "slug": "bombirdier",
+     "name": "Bombirdier",
+     "rank": 303
+    },
+    {
+     "slug": "machoke",
+     "name": "Machoke",
+     "rank": 304
+    },
+    {
+     "slug": "timburr",
+     "name": "Timburr",
+     "rank": 305
+    },
+    {
+     "slug": "castform",
+     "name": "Castform",
+     "rank": 306
+    },
+    {
+     "slug": "lickitung",
+     "name": "Lickitung",
+     "rank": 307
     },
     {
      "slug": "poliwrath-shadow",
      "name": "Shadow Poliwrath",
-     "rank": 335
+     "rank": 308
     },
     {
-     "slug": "pyroar",
-     "name": "Pyroar",
-     "rank": 336
+     "slug": "conkeldurr-shadow",
+     "name": "Shadow Conkeldurr",
+     "rank": 309
     },
     {
-     "slug": "wailmer",
-     "name": "Wailmer",
-     "rank": 337
+     "slug": "gurdurr",
+     "name": "Gurdurr",
+     "rank": 310
     },
     {
-     "slug": "dewgong-shadow",
-     "name": "Shadow Dewgong",
-     "rank": 338
-    },
-    {
-     "slug": "dewott-shadow",
-     "name": "Shadow Dewott",
-     "rank": 339
+     "slug": "gyarados-shadow",
+     "name": "Shadow Gyarados",
+     "rank": 311
     },
     {
      "slug": "mew",
      "name": "Mew",
-     "rank": 340
+     "rank": 312
     },
     {
-     "slug": "urshifu-single-strike",
-     "name": "Urshifu Single Strike",
-     "rank": 341
+     "slug": "aipom-shadow",
+     "name": "Shadow Aipom",
+     "rank": 313
     },
     {
-     "slug": "venusaur",
-     "name": "Venusaur",
-     "rank": 342
+     "slug": "dudunsparce",
+     "name": "Dudunsparce",
+     "rank": 314
     },
     {
      "slug": "emboar-shadow",
      "name": "Shadow Emboar",
-     "rank": 343
+     "rank": 315
+    },
+    {
+     "slug": "fletchinder-shadow",
+     "name": "Shadow Fletchinder",
+     "rank": 316
     },
     {
      "slug": "gallade",
      "name": "Gallade",
-     "rank": 344
-    },
-    {
-     "slug": "lanturn",
-     "name": "Lanturn",
-     "rank": 345
-    },
-    {
-     "slug": "litleo",
-     "name": "Litleo",
-     "rank": 346
-    },
-    {
-     "slug": "munchlax",
-     "name": "Munchlax",
-     "rank": 347
-    },
-    {
-     "slug": "murkrow",
-     "name": "Murkrow",
-     "rank": 348
+     "rank": 317
     },
     {
      "slug": "palkia-shadow",
      "name": "Shadow Palkia",
-     "rank": 349
+     "rank": 318
+    },
+    {
+     "slug": "pyroar",
+     "name": "Pyroar",
+     "rank": 319
+    },
+    {
+     "slug": "volbeat",
+     "name": "Volbeat",
+     "rank": 320
+    },
+    {
+     "slug": "electabuzz",
+     "name": "Electabuzz",
+     "rank": 321
+    },
+    {
+     "slug": "munchlax",
+     "name": "Munchlax",
+     "rank": 322
+    },
+    {
+     "slug": "tinkatuff",
+     "name": "Tinkatuff",
+     "rank": 323
+    },
+    {
+     "slug": "trevenant",
+     "name": "Trevenant",
+     "rank": 324
+    },
+    {
+     "slug": "trumbeak-shadow",
+     "name": "Shadow Trumbeak",
+     "rank": 325
+    },
+    {
+     "slug": "venusaur",
+     "name": "Venusaur",
+     "rank": 326
+    },
+    {
+     "slug": "amoonguss-shadow",
+     "name": "Shadow Amoonguss",
+     "rank": 327
+    },
+    {
+     "slug": "darmanitan-standard-shadow",
+     "name": "Shadow Darmanitan Standard",
+     "rank": 328
+    },
+    {
+     "slug": "arctibax",
+     "name": "Arctibax",
+     "rank": 329
+    },
+    {
+     "slug": "cresselia-shadow",
+     "name": "Shadow Cresselia",
+     "rank": 330
+    },
+    {
+     "slug": "dewgong-shadow",
+     "name": "Shadow Dewgong",
+     "rank": 331
+    },
+    {
+     "slug": "lanturn",
+     "name": "Lanturn",
+     "rank": 332
+    },
+    {
+     "slug": "litleo",
+     "name": "Litleo",
+     "rank": 333
+    },
+    {
+     "slug": "nidoking",
+     "name": "Nidoking",
+     "rank": 334
+    },
+    {
+     "slug": "nidorina",
+     "name": "Nidorina",
+     "rank": 335
+    },
+    {
+     "slug": "wailmer",
+     "name": "Wailmer",
+     "rank": 336
     },
     {
      "slug": "armarouge",
      "name": "Armarouge",
+     "rank": 337
+    },
+    {
+     "slug": "dewott-shadow",
+     "name": "Shadow Dewott",
+     "rank": 338
+    },
+    {
+     "slug": "zapdos-shadow",
+     "name": "Shadow Zapdos",
+     "rank": 339
+    },
+    {
+     "slug": "castform-snowy",
+     "name": "Castform Snowy",
+     "rank": 340
+    },
+    {
+     "slug": "chesnaught",
+     "name": "Chesnaught",
+     "rank": 341
+    },
+    {
+     "slug": "crustle-shadow",
+     "name": "Shadow Crustle",
+     "rank": 342
+    },
+    {
+     "slug": "mightyena",
+     "name": "Mightyena",
+     "rank": 343
+    },
+    {
+     "slug": "bellossom-shadow",
+     "name": "Shadow Bellossom",
+     "rank": 344
+    },
+    {
+     "slug": "oinkologne",
+     "name": "Oinkologne",
+     "rank": 345
+    },
+    {
+     "slug": "trumbeak",
+     "name": "Trumbeak",
+     "rank": 346
+    },
+    {
+     "slug": "urshifu-single-strike",
+     "name": "Urshifu Single Strike",
+     "rank": 347
+    },
+    {
+     "slug": "grimmsnarl",
+     "name": "Grimmsnarl",
+     "rank": 348
+    },
+    {
+     "slug": "uxie",
+     "name": "Uxie",
+     "rank": 349
+    },
+    {
+     "slug": "whimsicott",
+     "name": "Whimsicott",
      "rank": 350
     },
     {
-     "slug": "eelektross",
-     "name": "Eelektross",
+     "slug": "dedenne",
+     "name": "Dedenne",
      "rank": 351
     },
     {
@@ -2703,58 +2703,58 @@
      "rank": 352
     },
     {
-     "slug": "toedscruel",
-     "name": "Toedscruel",
+     "slug": "mamoswine-shadow",
+     "name": "Shadow Mamoswine",
      "rank": 353
     },
     {
-     "slug": "trumbeak",
-     "name": "Trumbeak",
+     "slug": "marshtomp-shadow",
+     "name": "Shadow Marshtomp",
      "rank": 354
     },
     {
-     "slug": "uxie",
-     "name": "Uxie",
+     "slug": "murkrow",
+     "name": "Murkrow",
      "rank": 355
     },
     {
-     "slug": "amaura-shadow",
-     "name": "Shadow Amaura",
+     "slug": "palossand-shadow",
+     "name": "Shadow Palossand",
      "rank": 356
     },
     {
-     "slug": "cetoddle",
-     "name": "Cetoddle",
+     "slug": "staraptor-shadow",
+     "name": "Shadow Staraptor",
      "rank": 357
-    },
-    {
-     "slug": "nidoking",
-     "name": "Nidoking",
-     "rank": 358
-    },
-    {
-     "slug": "oinkologne",
-     "name": "Oinkologne",
-     "rank": 359
-    },
-    {
-     "slug": "ursaring-shadow",
-     "name": "Shadow Ursaring",
-     "rank": 360
     },
     {
      "slug": "zekrom-shadow",
      "name": "Shadow Zekrom",
+     "rank": 358
+    },
+    {
+     "slug": "amaura-shadow",
+     "name": "Shadow Amaura",
+     "rank": 359
+    },
+    {
+     "slug": "fletchinder",
+     "name": "Fletchinder",
+     "rank": 360
+    },
+    {
+     "slug": "lampent-shadow",
+     "name": "Shadow Lampent",
      "rank": 361
     },
     {
-     "slug": "dhelmise",
-     "name": "Dhelmise",
+     "slug": "registeel-shadow",
+     "name": "Shadow Registeel",
      "rank": 362
     },
     {
-     "slug": "servine",
-     "name": "Servine",
+     "slug": "toedscruel",
+     "name": "Toedscruel",
      "rank": 363
     },
     {
@@ -2763,354 +2763,379 @@
      "rank": 364
     },
     {
-     "slug": "flaaffy-shadow",
-     "name": "Shadow Flaaffy",
+     "slug": "venusaur-shadow",
+     "name": "Shadow Venusaur",
      "rank": 365
     },
     {
-     "slug": "fletchinder",
-     "name": "Fletchinder",
+     "slug": "cetoddle",
+     "name": "Cetoddle",
      "rank": 366
-    },
-    {
-     "slug": "palossand-shadow",
-     "name": "Shadow Palossand",
-     "rank": 367
-    },
-    {
-     "slug": "claydol-shadow",
-     "name": "Shadow Claydol",
-     "rank": 368
-    },
-    {
-     "slug": "venusaur-shadow",
-     "name": "Shadow Venusaur",
-     "rank": 369
-    },
-    {
-     "slug": "emboar",
-     "name": "Emboar",
-     "rank": 370
-    },
-    {
-     "slug": "genesect-normal",
-     "name": "Genesect Normal",
-     "rank": 371
-    },
-    {
-     "slug": "staraptor-shadow",
-     "name": "Shadow Staraptor",
-     "rank": 372
-    },
-    {
-     "slug": "armaldo-shadow",
-     "name": "Shadow Armaldo",
-     "rank": 373
     },
     {
      "slug": "drifblim-shadow",
      "name": "Shadow Drifblim",
-     "rank": 374
+     "rank": 367
     },
     {
-     "slug": "golurk-shadow",
-     "name": "Shadow Golurk",
-     "rank": 375
-    },
-    {
-     "slug": "gyarados",
-     "name": "Gyarados",
-     "rank": 376
-    },
-    {
-     "slug": "lampent-shadow",
-     "name": "Shadow Lampent",
-     "rank": 377
-    },
-    {
-     "slug": "marshtomp-shadow",
-     "name": "Shadow Marshtomp",
-     "rank": 378
-    },
-    {
-     "slug": "timburr-shadow",
-     "name": "Shadow Timburr",
-     "rank": 379
-    },
-    {
-     "slug": "zapdos",
-     "name": "Zapdos",
-     "rank": 380
-    },
-    {
-     "slug": "golbat",
-     "name": "Golbat",
-     "rank": 381
-    },
-    {
-     "slug": "spinda",
-     "name": "Spinda",
-     "rank": 382
-    },
-    {
-     "slug": "aerodactyl-shadow",
-     "name": "Shadow Aerodactyl",
-     "rank": 383
-    },
-    {
-     "slug": "electivire-shadow",
-     "name": "Shadow Electivire",
-     "rank": 384
-    },
-    {
-     "slug": "latios-shadow",
-     "name": "Shadow Latios",
-     "rank": 385
-    },
-    {
-     "slug": "nidorina-shadow",
-     "name": "Shadow Nidorina",
-     "rank": 386
+     "slug": "eelektross",
+     "name": "Eelektross",
+     "rank": 368
     },
     {
      "slug": "slowbro-shadow",
      "name": "Shadow Slowbro",
-     "rank": 387
+     "rank": 369
     },
     {
-     "slug": "ariados",
-     "name": "Ariados",
-     "rank": 388
+     "slug": "ursaring-shadow",
+     "name": "Shadow Ursaring",
+     "rank": 370
     },
     {
-     "slug": "camerupt",
-     "name": "Camerupt",
-     "rank": 389
+     "slug": "emboar",
+     "name": "Emboar",
+     "rank": 371
     },
     {
-     "slug": "marshtomp",
-     "name": "Marshtomp",
-     "rank": 390
+     "slug": "flaaffy-shadow",
+     "name": "Shadow Flaaffy",
+     "rank": 372
     },
     {
-     "slug": "raticate-alola",
-     "name": "Alolan Raticate",
-     "rank": 391
-    },
-    {
-     "slug": "croconaw-shadow",
-     "name": "Shadow Croconaw",
-     "rank": 392
-    },
-    {
-     "slug": "dragonite",
-     "name": "Dragonite",
-     "rank": 393
-    },
-    {
-     "slug": "drilbur-shadow",
-     "name": "Shadow Drilbur",
-     "rank": 394
-    },
-    {
-     "slug": "farfetchd-galarian",
-     "name": "Galarian Farfetch’d",
-     "rank": 395
-    },
-    {
-     "slug": "klang",
-     "name": "Klang",
-     "rank": 396
-    },
-    {
-     "slug": "meganium",
-     "name": "Meganium",
-     "rank": 397
-    },
-    {
-     "slug": "orbeetle",
-     "name": "Orbeetle",
-     "rank": 398
-    },
-    {
-     "slug": "registeel-shadow",
-     "name": "Shadow Registeel",
-     "rank": 399
-    },
-    {
-     "slug": "decidueye-hisuian",
-     "name": "Hisuian Decidueye",
-     "rank": 400
-    },
-    {
-     "slug": "hariyama",
-     "name": "Hariyama",
-     "rank": 401
-    },
-    {
-     "slug": "ledian-shadow",
-     "name": "Shadow Ledian",
-     "rank": 402
-    },
-    {
-     "slug": "lileep",
-     "name": "Lileep",
-     "rank": 403
-    },
-    {
-     "slug": "magcargo",
-     "name": "Magcargo",
-     "rank": 404
-    },
-    {
-     "slug": "serperior",
-     "name": "Serperior",
-     "rank": 405
-    },
-    {
-     "slug": "shiinotic",
-     "name": "Shiinotic",
-     "rank": 406
-    },
-    {
-     "slug": "blacephalon",
-     "name": "Blacephalon",
-     "rank": 407
-    },
-    {
-     "slug": "boltund",
-     "name": "Boltund",
-     "rank": 408
-    },
-    {
-     "slug": "nidoking-shadow",
-     "name": "Shadow Nidoking",
-     "rank": 409
+     "slug": "gliscor-shadow",
+     "name": "Shadow Gliscor",
+     "rank": 373
     },
     {
      "slug": "tentacruel-shadow",
      "name": "Shadow Tentacruel",
-     "rank": 410
+     "rank": 374
     },
     {
-     "slug": "victini",
-     "name": "Victini",
-     "rank": 411
+     "slug": "dhelmise",
+     "name": "Dhelmise",
+     "rank": 375
     },
     {
-     "slug": "wobbuffet-shadow",
-     "name": "Shadow Wobbuffet",
-     "rank": 412
+     "slug": "genesect-normal",
+     "name": "Genesect Normal",
+     "rank": 376
     },
     {
-     "slug": "chesnaught-shadow",
-     "name": "Shadow Chesnaught",
-     "rank": 413
+     "slug": "ariados",
+     "name": "Ariados",
+     "rank": 377
     },
     {
-     "slug": "heracross",
-     "name": "Heracross",
-     "rank": 414
+     "slug": "blacephalon",
+     "name": "Blacephalon",
+     "rank": 378
     },
     {
-     "slug": "magnemite-shadow",
-     "name": "Shadow Magnemite",
-     "rank": 415
+     "slug": "gyarados",
+     "name": "Gyarados",
+     "rank": 379
     },
     {
      "slug": "salazzle",
      "name": "Salazzle",
-     "rank": 416
+     "rank": 380
+    },
+    {
+     "slug": "victini",
+     "name": "Victini",
+     "rank": 381
+    },
+    {
+     "slug": "claydol-shadow",
+     "name": "Shadow Claydol",
+     "rank": 382
+    },
+    {
+     "slug": "hariyama",
+     "name": "Hariyama",
+     "rank": 383
+    },
+    {
+     "slug": "marshtomp",
+     "name": "Marshtomp",
+     "rank": 384
+    },
+    {
+     "slug": "orbeetle",
+     "name": "Orbeetle",
+     "rank": 385
+    },
+    {
+     "slug": "servine",
+     "name": "Servine",
+     "rank": 386
+    },
+    {
+     "slug": "timburr-shadow",
+     "name": "Shadow Timburr",
+     "rank": 387
+    },
+    {
+     "slug": "croconaw-shadow",
+     "name": "Shadow Croconaw",
+     "rank": 388
+    },
+    {
+     "slug": "electivire-shadow",
+     "name": "Shadow Electivire",
+     "rank": 389
+    },
+    {
+     "slug": "golbat",
+     "name": "Golbat",
+     "rank": 390
+    },
+    {
+     "slug": "magcargo",
+     "name": "Magcargo",
+     "rank": 391
     },
     {
      "slug": "slowking-galarian",
      "name": "Galarian Slowking",
-     "rank": 417
+     "rank": 392
+    },
+    {
+     "slug": "zapdos",
+     "name": "Zapdos",
+     "rank": 393
+    },
+    {
+     "slug": "decidueye-hisuian",
+     "name": "Hisuian Decidueye",
+     "rank": 394
+    },
+    {
+     "slug": "golurk-shadow",
+     "name": "Shadow Golurk",
+     "rank": 395
+    },
+    {
+     "slug": "ledian-shadow",
+     "name": "Shadow Ledian",
+     "rank": 396
+    },
+    {
+     "slug": "nidorina-shadow",
+     "name": "Shadow Nidorina",
+     "rank": 397
     },
     {
      "slug": "drifblim",
      "name": "Drifblim",
-     "rank": 418
-    },
-    {
-     "slug": "electrode",
-     "name": "Electrode",
-     "rank": 419
+     "rank": 398
     },
     {
      "slug": "girafarig-shadow",
      "name": "Shadow Girafarig",
-     "rank": 420
+     "rank": 399
     },
     {
-     "slug": "amaura",
-     "name": "Amaura",
-     "rank": 421
+     "slug": "klang",
+     "name": "Klang",
+     "rank": 400
     },
     {
-     "slug": "gardevoir",
-     "name": "Gardevoir",
-     "rank": 422
+     "slug": "latios-shadow",
+     "name": "Shadow Latios",
+     "rank": 401
     },
     {
-     "slug": "hitmonlee-shadow",
-     "name": "Shadow Hitmonlee",
-     "rank": 423
+     "slug": "meganium",
+     "name": "Meganium",
+     "rank": 402
     },
     {
-     "slug": "latios",
-     "name": "Latios",
-     "rank": 424
+     "slug": "armaldo-shadow",
+     "name": "Shadow Armaldo",
+     "rank": 403
     },
     {
-     "slug": "pumpkaboo-super",
-     "name": "Pumpkaboo Super Size",
-     "rank": 425
+     "slug": "crobat",
+     "name": "Crobat",
+     "rank": 404
     },
     {
-     "slug": "samurott-hisuian",
-     "name": "Hisuian Samurott",
-     "rank": 426
+     "slug": "farfetchd-galarian",
+     "name": "Galarian Farfetch’d",
+     "rank": 405
     },
     {
-     "slug": "sudowoodo",
-     "name": "Sudowoodo",
-     "rank": 427
+     "slug": "magnemite-shadow",
+     "name": "Shadow Magnemite",
+     "rank": 406
     },
     {
-     "slug": "typhlosion",
-     "name": "Typhlosion",
-     "rank": 428
+     "slug": "camerupt",
+     "name": "Camerupt",
+     "rank": 407
     },
     {
-     "slug": "farfetchd",
-     "name": "Farfetch’d",
-     "rank": 429
+     "slug": "lampent",
+     "name": "Lampent",
+     "rank": 408
     },
     {
-     "slug": "lokix",
-     "name": "Lokix",
-     "rank": 430
+     "slug": "lileep",
+     "name": "Lileep",
+     "rank": 409
     },
     {
-     "slug": "roserade",
-     "name": "Roserade",
-     "rank": 431
+     "slug": "nidoking-shadow",
+     "name": "Shadow Nidoking",
+     "rank": 410
     },
     {
-     "slug": "vikavolt-shadow",
-     "name": "Shadow Vikavolt",
-     "rank": 432
+     "slug": "serperior",
+     "name": "Serperior",
+     "rank": 411
     },
     {
      "slug": "wailord",
      "name": "Wailord",
-     "rank": 433
+     "rank": 412
+    },
+    {
+     "slug": "aerodactyl-shadow",
+     "name": "Shadow Aerodactyl",
+     "rank": 413
+    },
+    {
+     "slug": "boltund",
+     "name": "Boltund",
+     "rank": 414
+    },
+    {
+     "slug": "golbat-shadow",
+     "name": "Shadow Golbat",
+     "rank": 415
+    },
+    {
+     "slug": "dragonite",
+     "name": "Dragonite",
+     "rank": 416
+    },
+    {
+     "slug": "electrode",
+     "name": "Electrode",
+     "rank": 417
+    },
+    {
+     "slug": "magneton-shadow",
+     "name": "Shadow Magneton",
+     "rank": 418
+    },
+    {
+     "slug": "swanna",
+     "name": "Swanna",
+     "rank": 419
+    },
+    {
+     "slug": "chesnaught-shadow",
+     "name": "Shadow Chesnaught",
+     "rank": 420
+    },
+    {
+     "slug": "heracross",
+     "name": "Heracross",
+     "rank": 421
+    },
+    {
+     "slug": "latios",
+     "name": "Latios",
+     "rank": 422
+    },
+    {
+     "slug": "skuntank",
+     "name": "Skuntank",
+     "rank": 423
+    },
+    {
+     "slug": "sudowoodo",
+     "name": "Sudowoodo",
+     "rank": 424
+    },
+    {
+     "slug": "typhlosion",
+     "name": "Typhlosion",
+     "rank": 425
     },
     {
      "slug": "avalugg-hisuian",
      "name": "Hisuian Avalugg",
+     "rank": 426
+    },
+    {
+     "slug": "girafarig",
+     "name": "Girafarig",
+     "rank": 427
+    },
+    {
+     "slug": "hariyama-shadow",
+     "name": "Shadow Hariyama",
+     "rank": 428
+    },
+    {
+     "slug": "hitmonlee-shadow",
+     "name": "Shadow Hitmonlee",
+     "rank": 429
+    },
+    {
+     "slug": "skeledirge",
+     "name": "Skeledirge",
+     "rank": 430
+    },
+    {
+     "slug": "spinda",
+     "name": "Spinda",
+     "rank": 431
+    },
+    {
+     "slug": "delphox",
+     "name": "Delphox",
+     "rank": 432
+    },
+    {
+     "slug": "mismagius",
+     "name": "Mismagius",
+     "rank": 433
+    },
+    {
+     "slug": "naclstack",
+     "name": "Naclstack",
      "rank": 434
+    },
+    {
+     "slug": "pumpkaboo-super",
+     "name": "Pumpkaboo Super Size",
+     "rank": 435
+    },
+    {
+     "slug": "raticate-alola",
+     "name": "Alolan Raticate",
+     "rank": 436
+    },
+    {
+     "slug": "roserade",
+     "name": "Roserade",
+     "rank": 437
+    },
+    {
+     "slug": "samurott-hisuian",
+     "name": "Hisuian Samurott",
+     "rank": 438
+    },
+    {
+     "slug": "drilbur-shadow",
+     "name": "Shadow Drilbur",
+     "rank": 439
     },
     {
      "slug": null,
@@ -3157,201 +3182,176 @@
        "name": "Furfrou Star"
       }
      ],
-     "rank": 435
-    },
-    {
-     "slug": "houndoom",
-     "name": "Houndoom",
-     "rank": 436
-    },
-    {
-     "slug": "kangaskhan",
-     "name": "Kangaskhan",
-     "rank": 437
-    },
-    {
-     "slug": "landorus-incarnate-shadow",
-     "name": "Shadow Landorus Incarnate",
-     "rank": 438
-    },
-    {
-     "slug": "magneton-shadow",
-     "name": "Shadow Magneton",
-     "rank": 439
-    },
-    {
-     "slug": "mismagius",
-     "name": "Mismagius",
      "rank": 440
     },
     {
-     "slug": "naclstack",
-     "name": "Naclstack",
+     "slug": "amaura",
+     "name": "Amaura",
      "rank": 441
-    },
-    {
-     "slug": "salamence",
-     "name": "Salamence",
-     "rank": 442
-    },
-    {
-     "slug": "swanna",
-     "name": "Swanna",
-     "rank": 443
-    },
-    {
-     "slug": "audino",
-     "name": "Audino",
-     "rank": 444
-    },
-    {
-     "slug": "delphox",
-     "name": "Delphox",
-     "rank": 445
-    },
-    {
-     "slug": "hariyama-shadow",
-     "name": "Shadow Hariyama",
-     "rank": 446
-    },
-    {
-     "slug": "lampent",
-     "name": "Lampent",
-     "rank": 447
-    },
-    {
-     "slug": "skuntank",
-     "name": "Skuntank",
-     "rank": 448
-    },
-    {
-     "slug": "vespiquen",
-     "name": "Vespiquen",
-     "rank": 449
-    },
-    {
-     "slug": "crobat",
-     "name": "Crobat",
-     "rank": 450
-    },
-    {
-     "slug": "electrode-shadow",
-     "name": "Shadow Electrode",
-     "rank": 451
-    },
-    {
-     "slug": "golbat-shadow",
-     "name": "Shadow Golbat",
-     "rank": 452
-    },
-    {
-     "slug": "golem-alola",
-     "name": "Alolan Golem",
-     "rank": 453
-    },
-    {
-     "slug": "machop-shadow",
-     "name": "Shadow Machop",
-     "rank": 454
-    },
-    {
-     "slug": "sceptile-shadow",
-     "name": "Shadow Sceptile",
-     "rank": 455
-    },
-    {
-     "slug": "bastiodon-shadow",
-     "name": "Shadow Bastiodon",
-     "rank": 456
-    },
-    {
-     "slug": "mamoswine",
-     "name": "Mamoswine",
-     "rank": 457
-    },
-    {
-     "slug": "sandslash",
-     "name": "Sandslash",
-     "rank": 458
-    },
-    {
-     "slug": "shiinotic-shadow",
-     "name": "Shadow Shiinotic",
-     "rank": 459
-    },
-    {
-     "slug": "tapu-fini",
-     "name": "Tapu Fini",
-     "rank": 460
-    },
-    {
-     "slug": "barbaracle",
-     "name": "Barbaracle",
-     "rank": 461
-    },
-    {
-     "slug": "golem-alola-shadow",
-     "name": "Shadow Alolan Golem",
-     "rank": 462
-    },
-    {
-     "slug": "squawkabilly",
-     "name": "Squawkabilly",
-     "rank": 463
     },
     {
      "slug": "combusken-shadow",
      "name": "Shadow Combusken",
-     "rank": 464
+     "rank": 442
     },
     {
-     "slug": "dachsbun",
-     "name": "Dachsbun",
-     "rank": 465
-    },
-    {
-     "slug": "girafarig",
-     "name": "Girafarig",
-     "rank": 466
-    },
-    {
-     "slug": "golurk",
-     "name": "Golurk",
-     "rank": 467
-    },
-    {
-     "slug": "skeledirge",
-     "name": "Skeledirge",
-     "rank": 468
-    },
-    {
-     "slug": "darmanitan-standard",
-     "name": "Darmanitan Standard",
-     "rank": 469
-    },
-    {
-     "slug": "electivire",
-     "name": "Electivire",
-     "rank": 470
+     "slug": "farfetchd",
+     "name": "Farfetch’d",
+     "rank": 443
     },
     {
      "slug": "gengar-shadow",
      "name": "Shadow Gengar",
-     "rank": 471
+     "rank": 444
     },
     {
-     "slug": "swanna-shadow",
-     "name": "Shadow Swanna",
-     "rank": 472
+     "slug": "lokix",
+     "name": "Lokix",
+     "rank": 445
+    },
+    {
+     "slug": "shiinotic",
+     "name": "Shiinotic",
+     "rank": 446
+    },
+    {
+     "slug": "vikavolt-shadow",
+     "name": "Shadow Vikavolt",
+     "rank": 447
     },
     {
      "slug": "frillish",
      "name": "Frillish",
-     "rank": 473
+     "rank": 448
+    },
+    {
+     "slug": "golem-alola",
+     "name": "Alolan Golem",
+     "rank": 449
+    },
+    {
+     "slug": "machop-shadow",
+     "name": "Shadow Machop",
+     "rank": 450
+    },
+    {
+     "slug": "squawkabilly",
+     "name": "Squawkabilly",
+     "rank": 451
+    },
+    {
+     "slug": "tapu-fini",
+     "name": "Tapu Fini",
+     "rank": 452
+    },
+    {
+     "slug": "wobbuffet-shadow",
+     "name": "Shadow Wobbuffet",
+     "rank": 453
+    },
+    {
+     "slug": "electrode-shadow",
+     "name": "Shadow Electrode",
+     "rank": 454
+    },
+    {
+     "slug": "gardevoir",
+     "name": "Gardevoir",
+     "rank": 455
+    },
+    {
+     "slug": "golurk",
+     "name": "Golurk",
+     "rank": 456
+    },
+    {
+     "slug": "hitmontop",
+     "name": "Hitmontop",
+     "rank": 457
+    },
+    {
+     "slug": "kangaskhan",
+     "name": "Kangaskhan",
+     "rank": 458
+    },
+    {
+     "slug": "toxicroak",
+     "name": "Toxicroak",
+     "rank": 459
+    },
+    {
+     "slug": "houndoom",
+     "name": "Houndoom",
+     "rank": 460
+    },
+    {
+     "slug": "whiscash",
+     "name": "Whiscash",
+     "rank": 461
+    },
+    {
+     "slug": "barbaracle",
+     "name": "Barbaracle",
+     "rank": 462
+    },
+    {
+     "slug": "salamence",
+     "name": "Salamence",
+     "rank": 463
+    },
+    {
+     "slug": "scrafty",
+     "name": "Scrafty",
+     "rank": 464
+    },
+    {
+     "slug": "swanna-shadow",
+     "name": "Shadow Swanna",
+     "rank": 465
+    },
+    {
+     "slug": "vespiquen",
+     "name": "Vespiquen",
+     "rank": 466
+    },
+    {
+     "slug": "graveler-alola",
+     "name": "Alolan Graveler",
+     "rank": 467
+    },
+    {
+     "slug": "sandslash",
+     "name": "Sandslash",
+     "rank": 468
     },
     {
      "slug": "staraptor",
      "name": "Staraptor",
+     "rank": 469
+    },
+    {
+     "slug": "audino",
+     "name": "Audino",
+     "rank": 470
+    },
+    {
+     "slug": "crobat-shadow",
+     "name": "Shadow Crobat",
+     "rank": 471
+    },
+    {
+     "slug": "hippopotas-shadow",
+     "name": "Shadow Hippopotas",
+     "rank": 472
+    },
+    {
+     "slug": "sceptile-shadow",
+     "name": "Shadow Sceptile",
+     "rank": 473
+    },
+    {
+     "slug": "toxicroak-shadow",
+     "name": "Shadow Toxicroak",
      "rank": 474
     },
     {
@@ -3360,373 +3360,373 @@
      "rank": 475
     },
     {
-     "slug": "hippopotas-shadow",
-     "name": "Shadow Hippopotas",
+     "slug": "bastiodon-shadow",
+     "name": "Shadow Bastiodon",
      "rank": 476
-    },
-    {
-     "slug": "kartana",
-     "name": "Kartana",
-     "rank": 477
-    },
-    {
-     "slug": "persian-alola",
-     "name": "Alolan Persian",
-     "rank": 478
-    },
-    {
-     "slug": "whiscash",
-     "name": "Whiscash",
-     "rank": 479
-    },
-    {
-     "slug": "incineroar",
-     "name": "Incineroar",
-     "rank": 480
-    },
-    {
-     "slug": "regice",
-     "name": "Regice",
-     "rank": 481
-    },
-    {
-     "slug": "thundurus-incarnate-shadow",
-     "name": "Shadow Thundurus Incarnate",
-     "rank": 482
-    },
-    {
-     "slug": "excadrill-shadow",
-     "name": "Shadow Excadrill",
-     "rank": 483
-    },
-    {
-     "slug": "gabite-shadow",
-     "name": "Shadow Gabite",
-     "rank": 484
-    },
-    {
-     "slug": "hitmontop",
-     "name": "Hitmontop",
-     "rank": 485
-    },
-    {
-     "slug": "ursaring",
-     "name": "Ursaring",
-     "rank": 486
     },
     {
      "slug": "carracosta",
      "name": "Carracosta",
-     "rank": 487
+     "rank": 477
+    },
+    {
+     "slug": "golem-alola-shadow",
+     "name": "Shadow Alolan Golem",
+     "rank": 478
+    },
+    {
+     "slug": "electivire",
+     "name": "Electivire",
+     "rank": 479
+    },
+    {
+     "slug": "kartana",
+     "name": "Kartana",
+     "rank": 480
+    },
+    {
+     "slug": "landorus-incarnate-shadow",
+     "name": "Shadow Landorus Incarnate",
+     "rank": 481
+    },
+    {
+     "slug": "darmanitan-standard",
+     "name": "Darmanitan Standard",
+     "rank": 482
     },
     {
      "slug": "glalie",
      "name": "Glalie",
-     "rank": 488
+     "rank": 483
+    },
+    {
+     "slug": "persian-alola",
+     "name": "Alolan Persian",
+     "rank": 484
+    },
+    {
+     "slug": "regice",
+     "name": "Regice",
+     "rank": 485
+    },
+    {
+     "slug": "dachsbun",
+     "name": "Dachsbun",
+     "rank": 486
     },
     {
      "slug": "goodra-hisuian",
      "name": "Hisuian Goodra",
-     "rank": 489
-    },
-    {
-     "slug": "graveler-alola",
-     "name": "Alolan Graveler",
-     "rank": 490
-    },
-    {
-     "slug": "meowscarada",
-     "name": "Meowscarada",
-     "rank": 491
-    },
-    {
-     "slug": "scrafty",
-     "name": "Scrafty",
-     "rank": 492
-    },
-    {
-     "slug": "toxicroak",
-     "name": "Toxicroak",
-     "rank": 493
-    },
-    {
-     "slug": "servine-shadow",
-     "name": "Shadow Servine",
-     "rank": 494
-    },
-    {
-     "slug": "zygarde-fifty-percent",
-     "name": "Zygarde Fifty Percent",
-     "rank": 495
-    },
-    {
-     "slug": "landorus-incarnate",
-     "name": "Landorus Incarnate",
-     "rank": 496
-    },
-    {
-     "slug": "crobat-shadow",
-     "name": "Shadow Crobat",
-     "rank": 497
-    },
-    {
-     "slug": "gabite",
-     "name": "Gabite",
-     "rank": 498
+     "rank": 487
     },
     {
      "slug": "machop",
      "name": "Machop",
-     "rank": 499
+     "rank": 488
     },
     {
-     "slug": "graveler-alola-shadow",
-     "name": "Shadow Alolan Graveler",
-     "rank": 500
+     "slug": "excadrill-shadow",
+     "name": "Shadow Excadrill",
+     "rank": 489
     },
     {
-     "slug": "hitmonlee",
-     "name": "Hitmonlee",
-     "rank": 501
+     "slug": "gabite-shadow",
+     "name": "Shadow Gabite",
+     "rank": 490
     },
     {
-     "slug": "togedemaru",
-     "name": "Togedemaru",
-     "rank": 502
+     "slug": "incineroar",
+     "name": "Incineroar",
+     "rank": 491
     },
     {
-     "slug": "toxicroak-shadow",
-     "name": "Shadow Toxicroak",
-     "rank": 503
-    },
-    {
-     "slug": "aerodactyl",
-     "name": "Aerodactyl",
-     "rank": 504
-    },
-    {
-     "slug": "armaldo",
-     "name": "Armaldo",
-     "rank": 505
-    },
-    {
-     "slug": "drilbur",
-     "name": "Drilbur",
-     "rank": 506
-    },
-    {
-     "slug": "flygon-shadow",
-     "name": "Shadow Flygon",
-     "rank": 507
+     "slug": "mamoswine",
+     "name": "Mamoswine",
+     "rank": 492
     },
     {
      "slug": "muk",
      "name": "Muk",
-     "rank": 508
+     "rank": 493
     },
     {
-     "slug": "pawniard",
-     "name": "Pawniard",
-     "rank": 509
+     "slug": "shiinotic-shadow",
+     "name": "Shadow Shiinotic",
+     "rank": 494
     },
     {
-     "slug": "vullaby",
-     "name": "Vullaby",
-     "rank": 510
-    },
-    {
-     "slug": "bruxish",
-     "name": "Bruxish",
-     "rank": 511
-    },
-    {
-     "slug": "combusken",
-     "name": "Combusken",
-     "rank": 512
-    },
-    {
-     "slug": "magneton",
-     "name": "Magneton",
-     "rank": 513
-    },
-    {
-     "slug": "pumpkaboo-large",
-     "name": "Pumpkaboo Large Size",
-     "rank": 514
-    },
-    {
-     "slug": "wailmer-shadow",
-     "name": "Shadow Wailmer",
-     "rank": 515
-    },
-    {
-     "slug": "camerupt-shadow",
-     "name": "Shadow Camerupt",
-     "rank": 516
-    },
-    {
-     "slug": "lileep-shadow",
-     "name": "Shadow Lileep",
-     "rank": 517
-    },
-    {
-     "slug": "sandshrew-alola-shadow",
-     "name": "Shadow Alolan Sandshrew",
-     "rank": 518
-    },
-    {
-     "slug": "tangrowth-shadow",
-     "name": "Shadow Tangrowth",
-     "rank": 519
-    },
-    {
-     "slug": "galvantula",
-     "name": "Galvantula",
-     "rank": 520
-    },
-    {
-     "slug": "lucario",
-     "name": "Lucario",
-     "rank": 521
-    },
-    {
-     "slug": "mismagius-shadow",
-     "name": "Shadow Mismagius",
-     "rank": 522
-    },
-    {
-     "slug": "ceruledge",
-     "name": "Ceruledge",
-     "rank": 523
-    },
-    {
-     "slug": "flygon",
-     "name": "Flygon",
-     "rank": 524
-    },
-    {
-     "slug": "passimian",
-     "name": "Passimian",
-     "rank": 525
-    },
-    {
-     "slug": "zapdos-galarian",
-     "name": "Galarian Zapdos",
-     "rank": 526
+     "slug": "thundurus-incarnate-shadow",
+     "name": "Shadow Thundurus Incarnate",
+     "rank": 495
     },
     {
      "slug": "braixen-shadow",
      "name": "Shadow Braixen",
-     "rank": 527
+     "rank": 496
     },
     {
-     "slug": "delphox-shadow",
-     "name": "Shadow Delphox",
-     "rank": 528
+     "slug": "servine-shadow",
+     "name": "Shadow Servine",
+     "rank": 497
     },
     {
-     "slug": "garchomp-shadow",
-     "name": "Shadow Garchomp",
-     "rank": 529
+     "slug": "bruxish",
+     "name": "Bruxish",
+     "rank": 498
     },
     {
-     "slug": "tangrowth",
-     "name": "Tangrowth",
-     "rank": 530
+     "slug": "ceruledge",
+     "name": "Ceruledge",
+     "rank": 499
     },
     {
-     "slug": "carracosta-shadow",
-     "name": "Shadow Carracosta",
-     "rank": 531
+     "slug": "hitmonlee",
+     "name": "Hitmonlee",
+     "rank": 500
     },
     {
-     "slug": "druddigon",
-     "name": "Druddigon",
-     "rank": 532
+     "slug": "mismagius-shadow",
+     "name": "Shadow Mismagius",
+     "rank": 501
+    },
+    {
+     "slug": "zapdos-galarian",
+     "name": "Galarian Zapdos",
+     "rank": 502
+    },
+    {
+     "slug": "lucario",
+     "name": "Lucario",
+     "rank": 503
+    },
+    {
+     "slug": "magneton",
+     "name": "Magneton",
+     "rank": 504
+    },
+    {
+     "slug": "zygarde-fifty-percent",
+     "name": "Zygarde Fifty Percent",
+     "rank": 505
+    },
+    {
+     "slug": "graveler-alola-shadow",
+     "name": "Shadow Alolan Graveler",
+     "rank": 506
+    },
+    {
+     "slug": "meowscarada",
+     "name": "Meowscarada",
+     "rank": 507
     },
     {
      "slug": "swoobat",
      "name": "Swoobat",
-     "rank": 533
+     "rank": 508
     },
     {
-     "slug": "decidueye",
-     "name": "Decidueye",
-     "rank": 534
+     "slug": "wailmer-shadow",
+     "name": "Shadow Wailmer",
+     "rank": 509
     },
     {
-     "slug": "kleavor",
-     "name": "Kleavor",
-     "rank": 535
-    },
-    {
-     "slug": "relicanth",
-     "name": "Relicanth",
-     "rank": 536
-    },
-    {
-     "slug": "sirfetchd",
-     "name": "Sirfetch’d",
-     "rank": 537
-    },
-    {
-     "slug": "zoroark-hisuian",
-     "name": "Hisuian Zoroark",
-     "rank": 538
+     "slug": "combusken",
+     "name": "Combusken",
+     "rank": 510
     },
     {
      "slug": "grimer",
      "name": "Grimer",
-     "rank": 539
+     "rank": 511
     },
     {
-     "slug": "illumise",
-     "name": "Illumise",
-     "rank": 540
+     "slug": "landorus-incarnate",
+     "name": "Landorus Incarnate",
+     "rank": 512
     },
     {
-     "slug": "sandshrew-alola",
-     "name": "Alolan Sandshrew",
-     "rank": 541
+     "slug": "togedemaru",
+     "name": "Togedemaru",
+     "rank": 513
     },
     {
-     "slug": "excadrill",
-     "name": "Excadrill",
-     "rank": 542
+     "slug": "ursaring",
+     "name": "Ursaring",
+     "rank": 514
     },
     {
-     "slug": "sceptile",
-     "name": "Sceptile",
-     "rank": 543
+     "slug": "gabite",
+     "name": "Gabite",
+     "rank": 515
     },
     {
-     "slug": "sawk-shadow",
-     "name": "Shadow Sawk",
-     "rank": 544
+     "slug": "passimian",
+     "name": "Passimian",
+     "rank": 516
+    },
+    {
+     "slug": "pawniard",
+     "name": "Pawniard",
+     "rank": 517
+    },
+    {
+     "slug": "pumpkaboo-large",
+     "name": "Pumpkaboo Large Size",
+     "rank": 518
+    },
+    {
+     "slug": "relicanth",
+     "name": "Relicanth",
+     "rank": 519
+    },
+    {
+     "slug": "vullaby",
+     "name": "Vullaby",
+     "rank": 520
+    },
+    {
+     "slug": "aerodactyl",
+     "name": "Aerodactyl",
+     "rank": 521
+    },
+    {
+     "slug": "flygon-shadow",
+     "name": "Shadow Flygon",
+     "rank": 522
+    },
+    {
+     "slug": "lileep-shadow",
+     "name": "Shadow Lileep",
+     "rank": 523
+    },
+    {
+     "slug": "sandshrew-alola-shadow",
+     "name": "Shadow Alolan Sandshrew",
+     "rank": 524
     },
     {
      "slug": "xatu-shadow",
      "name": "Shadow Xatu",
-     "rank": 545
+     "rank": 525
     },
     {
-     "slug": "comfey",
-     "name": "Comfey",
-     "rank": 546
+     "slug": "armaldo",
+     "name": "Armaldo",
+     "rank": 526
     },
     {
-     "slug": "garchomp",
-     "name": "Garchomp",
-     "rank": 547
+     "slug": "delphox-shadow",
+     "name": "Shadow Delphox",
+     "rank": 527
     },
     {
-     "slug": "pancham-shadow",
-     "name": "Shadow Pancham",
-     "rank": 548
+     "slug": "drilbur",
+     "name": "Drilbur",
+     "rank": 528
+    },
+    {
+     "slug": "sirfetchd",
+     "name": "Sirfetch’d",
+     "rank": 529
     },
     {
      "slug": "slowbro-galarian",
      "name": "Galarian Slowbro",
+     "rank": 530
+    },
+    {
+     "slug": "camerupt-shadow",
+     "name": "Shadow Camerupt",
+     "rank": 531
+    },
+    {
+     "slug": "pancham-shadow",
+     "name": "Shadow Pancham",
+     "rank": 532
+    },
+    {
+     "slug": "zoroark-hisuian",
+     "name": "Hisuian Zoroark",
+     "rank": 533
+    },
+    {
+     "slug": "carracosta-shadow",
+     "name": "Shadow Carracosta",
+     "rank": 534
+    },
+    {
+     "slug": "quaxwell",
+     "name": "Quaxwell",
+     "rank": 535
+    },
+    {
+     "slug": "tangrowth",
+     "name": "Tangrowth",
+     "rank": 536
+    },
+    {
+     "slug": "galvantula",
+     "name": "Galvantula",
+     "rank": 537
+    },
+    {
+     "slug": "grimer-shadow",
+     "name": "Shadow Grimer",
+     "rank": 538
+    },
+    {
+     "slug": "illumise",
+     "name": "Illumise",
+     "rank": 539
+    },
+    {
+     "slug": "muk-shadow",
+     "name": "Shadow Muk",
+     "rank": 540
+    },
+    {
+     "slug": "tangrowth-shadow",
+     "name": "Shadow Tangrowth",
+     "rank": 541
+    },
+    {
+     "slug": "decidueye",
+     "name": "Decidueye",
+     "rank": 542
+    },
+    {
+     "slug": "excadrill",
+     "name": "Excadrill",
+     "rank": 543
+    },
+    {
+     "slug": "flygon",
+     "name": "Flygon",
+     "rank": 544
+    },
+    {
+     "slug": "sandshrew-alola",
+     "name": "Alolan Sandshrew",
+     "rank": 545
+    },
+    {
+     "slug": "sawk-shadow",
+     "name": "Shadow Sawk",
+     "rank": 546
+    },
+    {
+     "slug": "skuntank-shadow",
+     "name": "Shadow Skuntank",
+     "rank": 547
+    },
+    {
+     "slug": "magnemite",
+     "name": "Magnemite",
+     "rank": 548
+    },
+    {
+     "slug": "pancham",
+     "name": "Pancham",
      "rank": 549
     },
     {
@@ -3735,148 +3735,148 @@
      "rank": 550
     },
     {
-     "slug": "tyrunt-shadow",
-     "name": "Shadow Tyrunt",
+     "slug": "garchomp-shadow",
+     "name": "Shadow Garchomp",
      "rank": 551
-    },
-    {
-     "slug": "ferrothorn",
-     "name": "Ferrothorn",
-     "rank": 552
-    },
-    {
-     "slug": "grimer-shadow",
-     "name": "Shadow Grimer",
-     "rank": 553
-    },
-    {
-     "slug": "magnemite",
-     "name": "Magnemite",
-     "rank": 554
-    },
-    {
-     "slug": "muk-shadow",
-     "name": "Shadow Muk",
-     "rank": 555
-    },
-    {
-     "slug": "vikavolt",
-     "name": "Vikavolt",
-     "rank": 556
-    },
-    {
-     "slug": "xatu",
-     "name": "Xatu",
-     "rank": 557
-    },
-    {
-     "slug": "beartic",
-     "name": "Beartic",
-     "rank": 558
-    },
-    {
-     "slug": "pancham",
-     "name": "Pancham",
-     "rank": 559
-    },
-    {
-     "slug": "quaxwell",
-     "name": "Quaxwell",
-     "rank": 560
-    },
-    {
-     "slug": "skuntank-shadow",
-     "name": "Shadow Skuntank",
-     "rank": 561
-    },
-    {
-     "slug": "wormadam-sandy",
-     "name": "Wormadam Sandy",
-     "rank": 562
-    },
-    {
-     "slug": "baxcalibur",
-     "name": "Baxcalibur",
-     "rank": 563
-    },
-    {
-     "slug": "tyrunt",
-     "name": "Tyrunt",
-     "rank": 564
-    },
-    {
-     "slug": "aggron",
-     "name": "Aggron",
-     "rank": 565
-    },
-    {
-     "slug": "flapple",
-     "name": "Flapple",
-     "rank": 566
-    },
-    {
-     "slug": "regirock-shadow",
-     "name": "Shadow Regirock",
-     "rank": 567
-    },
-    {
-     "slug": "sandshrew",
-     "name": "Sandshrew",
-     "rank": 568
-    },
-    {
-     "slug": "sandslash-shadow",
-     "name": "Shadow Sandslash",
-     "rank": 569
-    },
-    {
-     "slug": "suicune",
-     "name": "Suicune",
-     "rank": 570
-    },
-    {
-     "slug": "torterra",
-     "name": "Torterra",
-     "rank": 571
-    },
-    {
-     "slug": "vaporeon",
-     "name": "Vaporeon",
-     "rank": 572
-    },
-    {
-     "slug": "dipplin",
-     "name": "Dipplin",
-     "rank": 573
-    },
-    {
-     "slug": "quilladin",
-     "name": "Quilladin",
-     "rank": 574
-    },
-    {
-     "slug": "gigalith-shadow",
-     "name": "Shadow Gigalith",
-     "rank": 575
-    },
-    {
-     "slug": "giratina-origin",
-     "name": "Giratina Origin",
-     "rank": 576
-    },
-    {
-     "slug": "graveler-shadow",
-     "name": "Shadow Graveler",
-     "rank": 577
     },
     {
      "slug": "haunter",
      "name": "Haunter",
+     "rank": 552
+    },
+    {
+     "slug": "vaporeon",
+     "name": "Vaporeon",
+     "rank": 553
+    },
+    {
+     "slug": "xatu",
+     "name": "Xatu",
+     "rank": 554
+    },
+    {
+     "slug": "aggron",
+     "name": "Aggron",
+     "rank": 555
+    },
+    {
+     "slug": "kleavor",
+     "name": "Kleavor",
+     "rank": 556
+    },
+    {
+     "slug": "regirock-shadow",
+     "name": "Shadow Regirock",
+     "rank": 557
+    },
+    {
+     "slug": "sceptile",
+     "name": "Sceptile",
+     "rank": 558
+    },
+    {
+     "slug": "druddigon",
+     "name": "Druddigon",
+     "rank": 559
+    },
+    {
+     "slug": "tyrunt-shadow",
+     "name": "Shadow Tyrunt",
+     "rank": 560
+    },
+    {
+     "slug": "beartic",
+     "name": "Beartic",
+     "rank": 561
+    },
+    {
+     "slug": "slowpoke",
+     "name": "Slowpoke",
+     "rank": 562
+    },
+    {
+     "slug": "comfey",
+     "name": "Comfey",
+     "rank": 563
+    },
+    {
+     "slug": "ferrothorn",
+     "name": "Ferrothorn",
+     "rank": 564
+    },
+    {
+     "slug": "magmar-shadow",
+     "name": "Shadow Magmar",
+     "rank": 565
+    },
+    {
+     "slug": "suicune",
+     "name": "Suicune",
+     "rank": 566
+    },
+    {
+     "slug": "gigalith-shadow",
+     "name": "Shadow Gigalith",
+     "rank": 567
+    },
+    {
+     "slug": "wormadam-sandy",
+     "name": "Wormadam Sandy",
+     "rank": 568
+    },
+    {
+     "slug": "baxcalibur",
+     "name": "Baxcalibur",
+     "rank": 569
+    },
+    {
+     "slug": "garchomp",
+     "name": "Garchomp",
+     "rank": 570
+    },
+    {
+     "slug": "noctowl-shadow",
+     "name": "Shadow Noctowl",
+     "rank": 571
+    },
+    {
+     "slug": "beedrill-shadow",
+     "name": "Shadow Beedrill",
+     "rank": 572
+    },
+    {
+     "slug": "sandslash-shadow",
+     "name": "Shadow Sandslash",
+     "rank": 573
+    },
+    {
+     "slug": "scolipede",
+     "name": "Scolipede",
+     "rank": 574
+    },
+    {
+     "slug": "giratina-origin",
+     "name": "Giratina Origin",
+     "rank": 575
+    },
+    {
+     "slug": "quilladin",
+     "name": "Quilladin",
+     "rank": 576
+    },
+    {
+     "slug": "sandshrew",
+     "name": "Sandshrew",
+     "rank": 577
+    },
+    {
+     "slug": "torterra",
+     "name": "Torterra",
      "rank": 578
     },
     {
-     "slug": "barraskewda",
-     "name": "Barraskewda",
+     "slug": "vikavolt",
+     "name": "Vikavolt",
      "rank": 579
     },
     {
@@ -3885,668 +3885,668 @@
      "rank": 580
     },
     {
-     "slug": "galvantula-shadow",
-     "name": "Shadow Galvantula",
-     "rank": 581
-    },
-    {
-     "slug": "geodude-alola-shadow",
-     "name": "Shadow Alolan Geodude",
-     "rank": 582
-    },
-    {
-     "slug": "golett-shadow",
-     "name": "Shadow Golett",
-     "rank": 583
-    },
-    {
-     "slug": "pumpkaboo-average",
-     "name": "Pumpkaboo Average Size",
-     "rank": 584
-    },
-    {
-     "slug": "magmar-shadow",
-     "name": "Shadow Magmar",
-     "rank": 585
-    },
-    {
-     "slug": "herdier",
-     "name": "Herdier",
-     "rank": 586
-    },
-    {
-     "slug": "mienshao",
-     "name": "Mienshao",
-     "rank": 587
-    },
-    {
-     "slug": "noctowl-shadow",
-     "name": "Shadow Noctowl",
-     "rank": 588
-    },
-    {
-     "slug": "slowpoke",
-     "name": "Slowpoke",
-     "rank": 589
-    },
-    {
-     "slug": "kabutops-shadow",
-     "name": "Shadow Kabutops",
-     "rank": 590
-    },
-    {
-     "slug": "quilladin-shadow",
-     "name": "Shadow Quilladin",
-     "rank": 591
-    },
-    {
-     "slug": "reshiram-shadow",
-     "name": "Shadow Reshiram",
-     "rank": 592
-    },
-    {
-     "slug": "rhyperior-shadow",
-     "name": "Shadow Rhyperior",
-     "rank": 593
-    },
-    {
-     "slug": "sandshrew-shadow",
-     "name": "Shadow Sandshrew",
-     "rank": 594
-    },
-    {
      "slug": "grimer-alola",
      "name": "Alolan Grimer",
-     "rank": 595
-    },
-    {
-     "slug": "growlithe-hisuian",
-     "name": "Hisuian Growlithe",
-     "rank": 596
-    },
-    {
-     "slug": "thundurus-incarnate",
-     "name": "Thundurus Incarnate",
-     "rank": 597
-    },
-    {
-     "slug": "gothitelle",
-     "name": "Gothitelle",
-     "rank": 598
-    },
-    {
-     "slug": "lugia-shadow",
-     "name": "Shadow Lugia",
-     "rank": 599
-    },
-    {
-     "slug": "scolipede",
-     "name": "Scolipede",
-     "rank": 600
-    },
-    {
-     "slug": "bewear-shadow",
-     "name": "Shadow Bewear",
-     "rank": 601
-    },
-    {
-     "slug": "haxorus-shadow",
-     "name": "Shadow Haxorus",
-     "rank": 602
-    },
-    {
-     "slug": "rapidash-galarian",
-     "name": "Galarian Rapidash",
-     "rank": 603
-    },
-    {
-     "slug": "ferrothorn-shadow",
-     "name": "Shadow Ferrothorn",
-     "rank": 604
-    },
-    {
-     "slug": "fraxure-shadow",
-     "name": "Shadow Fraxure",
-     "rank": 605
-    },
-    {
-     "slug": "kabutops",
-     "name": "Kabutops",
-     "rank": 606
-    },
-    {
-     "slug": "lairon",
-     "name": "Lairon",
-     "rank": 607
+     "rank": 581
     },
     {
      "slug": "larvesta",
      "name": "Larvesta",
-     "rank": 608
+     "rank": 582
     },
     {
-     "slug": "magmortar-shadow",
-     "name": "Shadow Magmortar",
-     "rank": 609
+     "slug": "mienshao",
+     "name": "Mienshao",
+     "rank": 583
     },
     {
-     "slug": "meganium-shadow",
-     "name": "Shadow Meganium",
-     "rank": 610
+     "slug": "tyrunt",
+     "name": "Tyrunt",
+     "rank": 584
+    },
+    {
+     "slug": "barraskewda",
+     "name": "Barraskewda",
+     "rank": 585
+    },
+    {
+     "slug": "gothitelle",
+     "name": "Gothitelle",
+     "rank": 586
     },
     {
      "slug": "palpitoad",
      "name": "Palpitoad",
-     "rank": 611
+     "rank": 587
     },
     {
      "slug": "probopass",
      "name": "Probopass",
-     "rank": 612
+     "rank": 588
     },
     {
-     "slug": "tyranitar",
-     "name": "Tyranitar",
-     "rank": 613
+     "slug": "herdier",
+     "name": "Herdier",
+     "rank": 589
     },
     {
-     "slug": "axew-shadow",
-     "name": "Shadow Axew",
-     "rank": 614
+     "slug": "magmortar-shadow",
+     "name": "Shadow Magmortar",
+     "rank": 590
     },
     {
-     "slug": "leavanny",
-     "name": "Leavanny",
-     "rank": 615
-    },
-    {
-     "slug": "perrserker",
-     "name": "Perrserker",
-     "rank": 616
-    },
-    {
-     "slug": "tyranitar-shadow",
-     "name": "Shadow Tyranitar",
-     "rank": 617
-    },
-    {
-     "slug": "beedrill-shadow",
-     "name": "Shadow Beedrill",
-     "rank": 618
-    },
-    {
-     "slug": "rayquaza",
-     "name": "Rayquaza",
-     "rank": 619
-    },
-    {
-     "slug": "wormadam-plant",
-     "name": "Wormadam Plant",
-     "rank": 620
-    },
-    {
-     "slug": "alomomola",
-     "name": "Alomomola",
-     "rank": 621
-    },
-    {
-     "slug": "geodude-alola",
-     "name": "Alolan Geodude",
-     "rank": 622
-    },
-    {
-     "slug": "hitmontop-shadow",
-     "name": "Shadow Hitmontop",
-     "rank": 623
-    },
-    {
-     "slug": "kabuto",
-     "name": "Kabuto",
-     "rank": 624
-    },
-    {
-     "slug": "shiftry-shadow",
-     "name": "Shadow Shiftry",
-     "rank": 625
-    },
-    {
-     "slug": "weezing",
-     "name": "Weezing",
-     "rank": 626
-    },
-    {
-     "slug": "zebstrika-shadow",
-     "name": "Shadow Zebstrika",
-     "rank": 627
-    },
-    {
-     "slug": "braixen",
-     "name": "Braixen",
-     "rank": 628
-    },
-    {
-     "slug": "honchkrow-shadow",
-     "name": "Shadow Honchkrow",
-     "rank": 629
-    },
-    {
-     "slug": "whiscash-shadow",
-     "name": "Shadow Whiscash",
-     "rank": 630
+     "slug": "reshiram-shadow",
+     "name": "Shadow Reshiram",
+     "rank": 591
     },
     {
      "slug": "aggron-shadow",
      "name": "Shadow Aggron",
-     "rank": 631
+     "rank": 592
+    },
+    {
+     "slug": "alomomola",
+     "name": "Alomomola",
+     "rank": 593
     },
     {
      "slug": "flareon",
      "name": "Flareon",
-     "rank": 632
+     "rank": 594
     },
     {
-     "slug": "scyther-shadow",
-     "name": "Shadow Scyther",
-     "rank": 633
+     "slug": "geodude-alola-shadow",
+     "name": "Shadow Alolan Geodude",
+     "rank": 595
     },
     {
-     "slug": "suicune-shadow",
-     "name": "Shadow Suicune",
-     "rank": 634
+     "slug": "kabutops-shadow",
+     "name": "Shadow Kabutops",
+     "rank": 596
     },
     {
-     "slug": "carkol",
-     "name": "Carkol",
-     "rank": 635
+     "slug": "lairon",
+     "name": "Lairon",
+     "rank": 597
     },
     {
-     "slug": "glalie-shadow",
-     "name": "Shadow Glalie",
-     "rank": 636
+     "slug": "leavanny",
+     "name": "Leavanny",
+     "rank": 598
     },
     {
-     "slug": "sawk",
-     "name": "Sawk",
-     "rank": 637
+     "slug": "pumpkaboo-average",
+     "name": "Pumpkaboo Average Size",
+     "rank": 599
     },
     {
-     "slug": "celebi",
-     "name": "Celebi",
-     "rank": 638
+     "slug": "braixen",
+     "name": "Braixen",
+     "rank": 600
     },
     {
-     "slug": "torterra-shadow",
-     "name": "Shadow Torterra",
-     "rank": 639
+     "slug": "flapple",
+     "name": "Flapple",
+     "rank": 601
     },
     {
-     "slug": "absol-shadow",
-     "name": "Shadow Absol",
-     "rank": 640
+     "slug": "graveler-shadow",
+     "name": "Shadow Graveler",
+     "rank": 602
+    },
+    {
+     "slug": "growlithe-hisuian",
+     "name": "Hisuian Growlithe",
+     "rank": 603
+    },
+    {
+     "slug": "lugia-shadow",
+     "name": "Shadow Lugia",
+     "rank": 604
+    },
+    {
+     "slug": "golett-shadow",
+     "name": "Shadow Golett",
+     "rank": 605
+    },
+    {
+     "slug": "hitmontop-shadow",
+     "name": "Shadow Hitmontop",
+     "rank": 606
+    },
+    {
+     "slug": "perrserker",
+     "name": "Perrserker",
+     "rank": 607
+    },
+    {
+     "slug": "quilladin-shadow",
+     "name": "Shadow Quilladin",
+     "rank": 608
+    },
+    {
+     "slug": "sandshrew-shadow",
+     "name": "Shadow Sandshrew",
+     "rank": 609
+    },
+    {
+     "slug": "weezing",
+     "name": "Weezing",
+     "rank": 610
+    },
+    {
+     "slug": "bewear-shadow",
+     "name": "Shadow Bewear",
+     "rank": 611
+    },
+    {
+     "slug": "dipplin",
+     "name": "Dipplin",
+     "rank": 612
+    },
+    {
+     "slug": "galvantula-shadow",
+     "name": "Shadow Galvantula",
+     "rank": 613
+    },
+    {
+     "slug": "kabutops",
+     "name": "Kabutops",
+     "rank": 614
     },
     {
      "slug": "charmeleon-shadow",
      "name": "Shadow Charmeleon",
-     "rank": 641
+     "rank": 615
     },
     {
-     "slug": "graveler",
-     "name": "Graveler",
-     "rank": 642
+     "slug": "kabuto",
+     "name": "Kabuto",
+     "rank": 616
     },
     {
-     "slug": "monferno-shadow",
-     "name": "Shadow Monferno",
-     "rank": 643
+     "slug": "meganium-shadow",
+     "name": "Shadow Meganium",
+     "rank": 617
     },
     {
-     "slug": "rhyperior",
-     "name": "Rhyperior",
-     "rank": 644
+     "slug": "thundurus-incarnate",
+     "name": "Thundurus Incarnate",
+     "rank": 618
     },
     {
-     "slug": "typhlosion-hisuian",
-     "name": "Hisuian Typhlosion",
-     "rank": 645
+     "slug": "tyranitar-shadow",
+     "name": "Shadow Tyranitar",
+     "rank": 619
     },
     {
-     "slug": "bibarel",
-     "name": "Bibarel",
-     "rank": 646
+     "slug": "whiscash-shadow",
+     "name": "Shadow Whiscash",
+     "rank": 620
     },
     {
-     "slug": "cryogonal",
-     "name": "Cryogonal",
-     "rank": 647
+     "slug": "haxorus-shadow",
+     "name": "Shadow Haxorus",
+     "rank": 621
     },
     {
-     "slug": "omastar-shadow",
-     "name": "Shadow Omastar",
-     "rank": 648
-    },
-    {
-     "slug": "pawmo",
-     "name": "Pawmo",
-     "rank": 649
+     "slug": "rhyperior-shadow",
+     "name": "Shadow Rhyperior",
+     "rank": 622
     },
     {
      "slug": "gengar",
      "name": "Gengar",
-     "rank": 650
+     "rank": 623
     },
     {
-     "slug": "wailord-shadow",
-     "name": "Shadow Wailord",
-     "rank": 651
+     "slug": "zebstrika-shadow",
+     "name": "Shadow Zebstrika",
+     "rank": 624
     },
     {
-     "slug": "beedrill",
-     "name": "Beedrill",
-     "rank": 652
+     "slug": "axew-shadow",
+     "name": "Shadow Axew",
+     "rank": 625
     },
     {
-     "slug": "bewear",
-     "name": "Bewear",
-     "rank": 653
+     "slug": "ferrothorn-shadow",
+     "name": "Shadow Ferrothorn",
+     "rank": 626
     },
     {
-     "slug": "cinderace",
-     "name": "Cinderace",
-     "rank": 654
+     "slug": "fraxure-shadow",
+     "name": "Shadow Fraxure",
+     "rank": 627
     },
     {
-     "slug": "honchkrow",
-     "name": "Honchkrow",
-     "rank": 655
+     "slug": "geodude-alola",
+     "name": "Alolan Geodude",
+     "rank": 628
     },
     {
-     "slug": "lugia",
-     "name": "Lugia",
-     "rank": 656
+     "slug": "monferno-shadow",
+     "name": "Shadow Monferno",
+     "rank": 629
+    },
+    {
+     "slug": "scyther-shadow",
+     "name": "Shadow Scyther",
+     "rank": 630
     },
     {
      "slug": "scolipede-shadow",
      "name": "Shadow Scolipede",
-     "rank": 657
-    },
-    {
-     "slug": "crocalor",
-     "name": "Crocalor",
-     "rank": 658
-    },
-    {
-     "slug": "pinsir-shadow",
-     "name": "Shadow Pinsir",
-     "rank": 659
+     "rank": 631
     },
     {
      "slug": "tauros-paldea-aqua",
      "name": "Paldean Tauros Aqua",
-     "rank": 660
+     "rank": 632
     },
     {
-     "slug": "fraxure",
-     "name": "Fraxure",
-     "rank": 661
+     "slug": "tyranitar",
+     "name": "Tyranitar",
+     "rank": 633
     },
     {
-     "slug": "golett",
-     "name": "Golett",
-     "rank": 662
+     "slug": "beedrill",
+     "name": "Beedrill",
+     "rank": 634
     },
     {
-     "slug": "kabuto-shadow",
-     "name": "Shadow Kabuto",
-     "rank": 663
+     "slug": "cinderace",
+     "name": "Cinderace",
+     "rank": 635
     },
     {
-     "slug": "mienfoo",
-     "name": "Mienfoo",
-     "rank": 664
+     "slug": "sawk",
+     "name": "Sawk",
+     "rank": 636
     },
     {
-     "slug": "misdreavus",
-     "name": "Misdreavus",
-     "rank": 665
+     "slug": "bewear",
+     "name": "Bewear",
+     "rank": 637
     },
     {
      "slug": "nidorino",
      "name": "Nidorino",
-     "rank": 666
+     "rank": 638
     },
     {
-     "slug": "weepinbell-shadow",
-     "name": "Shadow Weepinbell",
-     "rank": 667
+     "slug": "rayquaza",
+     "name": "Rayquaza",
+     "rank": 639
     },
     {
-     "slug": "cacturne-shadow",
-     "name": "Shadow Cacturne",
-     "rank": 668
+     "slug": "suicune-shadow",
+     "name": "Shadow Suicune",
+     "rank": 640
     },
     {
-     "slug": "chimecho",
-     "name": "Chimecho",
-     "rank": 669
+     "slug": "wailord-shadow",
+     "name": "Shadow Wailord",
+     "rank": 641
+    },
+    {
+     "slug": "glalie-shadow",
+     "name": "Shadow Glalie",
+     "rank": 642
+    },
+    {
+     "slug": "typhlosion-hisuian",
+     "name": "Hisuian Typhlosion",
+     "rank": 643
+    },
+    {
+     "slug": "bibarel",
+     "name": "Bibarel",
+     "rank": 644
+    },
+    {
+     "slug": "celebi",
+     "name": "Celebi",
+     "rank": 645
+    },
+    {
+     "slug": "misdreavus",
+     "name": "Misdreavus",
+     "rank": 646
+    },
+    {
+     "slug": "omastar-shadow",
+     "name": "Shadow Omastar",
+     "rank": 647
+    },
+    {
+     "slug": "torterra-shadow",
+     "name": "Shadow Torterra",
+     "rank": 648
+    },
+    {
+     "slug": "shiftry-shadow",
+     "name": "Shadow Shiftry",
+     "rank": 649
+    },
+    {
+     "slug": "carkol",
+     "name": "Carkol",
+     "rank": 650
     },
     {
      "slug": "golduck",
      "name": "Golduck",
-     "rank": 670
+     "rank": 651
     },
     {
-     "slug": "escavalier",
-     "name": "Escavalier",
-     "rank": 671
+     "slug": "graveler",
+     "name": "Graveler",
+     "rank": 652
     },
     {
-     "slug": "grimer-alola-shadow",
-     "name": "Shadow Alolan Grimer",
-     "rank": 672
-    },
-    {
-     "slug": "haunter-shadow",
-     "name": "Shadow Haunter",
-     "rank": 673
-    },
-    {
-     "slug": "kilowattrel",
-     "name": "Kilowattrel",
-     "rank": 674
-    },
-    {
-     "slug": "probopass-shadow",
-     "name": "Shadow Probopass",
-     "rank": 675
-    },
-    {
-     "slug": "tauros-paldea-combat",
-     "name": "Paldean Tauros Combat",
-     "rank": 676
-    },
-    {
-     "slug": "vibrava-shadow",
-     "name": "Shadow Vibrava",
-     "rank": 677
-    },
-    {
-     "slug": "axew",
-     "name": "Axew",
-     "rank": 678
-    },
-    {
-     "slug": "corvisquire",
-     "name": "Corvisquire",
-     "rank": 679
-    },
-    {
-     "slug": "magmar",
-     "name": "Magmar",
-     "rank": 680
-    },
-    {
-     "slug": "manectric",
-     "name": "Manectric",
-     "rank": 681
-    },
-    {
-     "slug": "monferno",
-     "name": "Monferno",
-     "rank": 682
-    },
-    {
-     "slug": "ponyta-shadow",
-     "name": "Shadow Ponyta",
-     "rank": 683
-    },
-    {
-     "slug": "wyrdeer",
-     "name": "Wyrdeer",
-     "rank": 684
-    },
-    {
-     "slug": "hydrapple",
-     "name": "Hydrapple",
-     "rank": 685
-    },
-    {
-     "slug": "venomoth",
-     "name": "Venomoth",
-     "rank": 686
-    },
-    {
-     "slug": "venomoth-shadow",
-     "name": "Shadow Venomoth",
-     "rank": 687
-    },
-    {
-     "slug": "articuno-galarian",
-     "name": "Galarian Articuno",
-     "rank": 688
-    },
-    {
-     "slug": "gigalith",
-     "name": "Gigalith",
-     "rank": 689
-    },
-    {
-     "slug": "lairon-shadow",
-     "name": "Shadow Lairon",
-     "rank": 690
-    },
-    {
-     "slug": "misdreavus-shadow",
-     "name": "Shadow Misdreavus",
-     "rank": 691
-    },
-    {
-     "slug": "pignite",
-     "name": "Pignite",
-     "rank": 692
-    },
-    {
-     "slug": "serperior-shadow",
-     "name": "Shadow Serperior",
-     "rank": 693
-    },
-    {
-     "slug": "zoroark",
-     "name": "Zoroark",
-     "rank": 694
-    },
-    {
-     "slug": "houndstone",
-     "name": "Houndstone",
-     "rank": 695
-    },
-    {
-     "slug": "pumpkaboo-small",
-     "name": "Pumpkaboo Small Size",
-     "rank": 696
+     "slug": "honchkrow-shadow",
+     "name": "Shadow Honchkrow",
+     "rank": 653
     },
     {
      "slug": "quilava-shadow",
      "name": "Shadow Quilava",
-     "rank": 697
+     "rank": 654
     },
     {
-     "slug": "vibrava",
-     "name": "Vibrava",
-     "rank": 698
+     "slug": "rapidash-galarian",
+     "name": "Galarian Rapidash",
+     "rank": 655
     },
     {
-     "slug": "escavalier-shadow",
-     "name": "Shadow Escavalier",
-     "rank": 699
+     "slug": "tauros-paldea-combat",
+     "name": "Paldean Tauros Combat",
+     "rank": 656
     },
     {
-     "slug": "frigibax",
-     "name": "Frigibax",
-     "rank": 700
+     "slug": "wormadam-plant",
+     "name": "Wormadam Plant",
+     "rank": 657
     },
     {
-     "slug": "moltres",
-     "name": "Moltres",
-     "rank": 701
+     "slug": "chimecho",
+     "name": "Chimecho",
+     "rank": 658
     },
     {
-     "slug": "moltres-shadow",
-     "name": "Shadow Moltres",
-     "rank": 702
+     "slug": "haunter-shadow",
+     "name": "Shadow Haunter",
+     "rank": 659
     },
     {
-     "slug": "bayleef",
-     "name": "Bayleef",
-     "rank": 703
+     "slug": "rhyperior",
+     "name": "Rhyperior",
+     "rank": 660
     },
     {
-     "slug": "chansey",
-     "name": "Chansey",
-     "rank": 704
+     "slug": "wyrdeer",
+     "name": "Wyrdeer",
+     "rank": 661
     },
     {
-     "slug": "floatzel",
-     "name": "Floatzel",
-     "rank": 705
+     "slug": "absol-shadow",
+     "name": "Shadow Absol",
+     "rank": 662
     },
     {
-     "slug": "heatran-shadow",
-     "name": "Shadow Heatran",
-     "rank": 706
+     "slug": "crocalor",
+     "name": "Crocalor",
+     "rank": 663
     },
     {
-     "slug": "omastar",
-     "name": "Omastar",
-     "rank": 707
+     "slug": "grimer-alola-shadow",
+     "name": "Shadow Alolan Grimer",
+     "rank": 664
     },
     {
-     "slug": "regice-shadow",
-     "name": "Shadow Regice",
-     "rank": 708
+     "slug": "honchkrow",
+     "name": "Honchkrow",
+     "rank": 665
     },
     {
-     "slug": "shiftry",
-     "name": "Shiftry",
-     "rank": 709
+     "slug": "lairon-shadow",
+     "name": "Shadow Lairon",
+     "rank": 666
     },
     {
-     "slug": "crawdaunt",
-     "name": "Crawdaunt",
-     "rank": 710
+     "slug": "monferno",
+     "name": "Monferno",
+     "rank": 667
     },
     {
-     "slug": "gothitelle-shadow",
-     "name": "Shadow Gothitelle",
-     "rank": 711
+     "slug": "probopass-shadow",
+     "name": "Shadow Probopass",
+     "rank": 668
     },
     {
-     "slug": "hatterene",
-     "name": "Hatterene",
-     "rank": 712
+     "slug": "weepinbell-shadow",
+     "name": "Shadow Weepinbell",
+     "rank": 669
+    },
+    {
+     "slug": "kabuto-shadow",
+     "name": "Shadow Kabuto",
+     "rank": 670
+    },
+    {
+     "slug": "lugia",
+     "name": "Lugia",
+     "rank": 671
+    },
+    {
+     "slug": "mienfoo",
+     "name": "Mienfoo",
+     "rank": 672
+    },
+    {
+     "slug": "ponyta-shadow",
+     "name": "Shadow Ponyta",
+     "rank": 673
+    },
+    {
+     "slug": "venomoth",
+     "name": "Venomoth",
+     "rank": 674
+    },
+    {
+     "slug": "cryogonal",
+     "name": "Cryogonal",
+     "rank": 675
+    },
+    {
+     "slug": "golett",
+     "name": "Golett",
+     "rank": 676
+    },
+    {
+     "slug": "nidorino-shadow",
+     "name": "Shadow Nidorino",
+     "rank": 677
+    },
+    {
+     "slug": "magmar",
+     "name": "Magmar",
+     "rank": 678
+    },
+    {
+     "slug": "pignite",
+     "name": "Pignite",
+     "rank": 679
     },
     {
      "slug": "slowpoke-shadow",
      "name": "Shadow Slowpoke",
+     "rank": 680
+    },
+    {
+     "slug": "corvisquire",
+     "name": "Corvisquire",
+     "rank": 681
+    },
+    {
+     "slug": "fraxure",
+     "name": "Fraxure",
+     "rank": 682
+    },
+    {
+     "slug": "heatran-shadow",
+     "name": "Shadow Heatran",
+     "rank": 683
+    },
+    {
+     "slug": "omastar",
+     "name": "Omastar",
+     "rank": 684
+    },
+    {
+     "slug": "pawmo",
+     "name": "Pawmo",
+     "rank": 685
+    },
+    {
+     "slug": "pinsir-shadow",
+     "name": "Shadow Pinsir",
+     "rank": 686
+    },
+    {
+     "slug": "golduck-shadow",
+     "name": "Shadow Golduck",
+     "rank": 687
+    },
+    {
+     "slug": "manectric",
+     "name": "Manectric",
+     "rank": 688
+    },
+    {
+     "slug": "venomoth-shadow",
+     "name": "Shadow Venomoth",
+     "rank": 689
+    },
+    {
+     "slug": "zangoose",
+     "name": "Zangoose",
+     "rank": 690
+    },
+    {
+     "slug": "cacturne-shadow",
+     "name": "Shadow Cacturne",
+     "rank": 691
+    },
+    {
+     "slug": "escavalier",
+     "name": "Escavalier",
+     "rank": 692
+    },
+    {
+     "slug": "kilowattrel",
+     "name": "Kilowattrel",
+     "rank": 693
+    },
+    {
+     "slug": "moltres",
+     "name": "Moltres",
+     "rank": 694
+    },
+    {
+     "slug": "articuno-galarian",
+     "name": "Galarian Articuno",
+     "rank": 695
+    },
+    {
+     "slug": "misdreavus-shadow",
+     "name": "Shadow Misdreavus",
+     "rank": 696
+    },
+    {
+     "slug": "vibrava",
+     "name": "Vibrava",
+     "rank": 697
+    },
+    {
+     "slug": "floatzel",
+     "name": "Floatzel",
+     "rank": 698
+    },
+    {
+     "slug": "gigalith",
+     "name": "Gigalith",
+     "rank": 699
+    },
+    {
+     "slug": "houndstone",
+     "name": "Houndstone",
+     "rank": 700
+    },
+    {
+     "slug": "regice-shadow",
+     "name": "Shadow Regice",
+     "rank": 701
+    },
+    {
+     "slug": "sneasler",
+     "name": "Sneasler",
+     "rank": 702
+    },
+    {
+     "slug": "vibrava-shadow",
+     "name": "Shadow Vibrava",
+     "rank": 703
+    },
+    {
+     "slug": "axew",
+     "name": "Axew",
+     "rank": 704
+    },
+    {
+     "slug": "celesteela",
+     "name": "Celesteela",
+     "rank": 705
+    },
+    {
+     "slug": "chansey",
+     "name": "Chansey",
+     "rank": 706
+    },
+    {
+     "slug": "gothitelle-shadow",
+     "name": "Shadow Gothitelle",
+     "rank": 707
+    },
+    {
+     "slug": "quilava",
+     "name": "Quilava",
+     "rank": 708
+    },
+    {
+     "slug": "serperior-shadow",
+     "name": "Shadow Serperior",
+     "rank": 709
+    },
+    {
+     "slug": "escavalier-shadow",
+     "name": "Shadow Escavalier",
+     "rank": 710
+    },
+    {
+     "slug": "bayleef",
+     "name": "Bayleef",
+     "rank": 711
+    },
+    {
+     "slug": "moltres-shadow",
+     "name": "Shadow Moltres",
+     "rank": 712
+    },
+    {
+     "slug": "slowpoke-galarian",
+     "name": "Galarian Slowpoke",
      "rank": 713
     },
     {
@@ -4555,184 +4555,254 @@
      "rank": 714
     },
     {
-     "slug": "celesteela",
-     "name": "Celesteela",
+     "slug": "crawdaunt",
+     "name": "Crawdaunt",
      "rank": 715
-    },
-    {
-     "slug": "golduck-shadow",
-     "name": "Shadow Golduck",
-     "rank": 716
-    },
-    {
-     "slug": "gholdengo",
-     "name": "Gholdengo",
-     "rank": 717
-    },
-    {
-     "slug": "raticate-alola-shadow",
-     "name": "Shadow Alolan Raticate",
-     "rank": 718
-    },
-    {
-     "slug": "chatot",
-     "name": "Chatot",
-     "rank": 719
-    },
-    {
-     "slug": "houndour-shadow",
-     "name": "Shadow Houndour",
-     "rank": 720
-    },
-    {
-     "slug": "nidorino-shadow",
-     "name": "Shadow Nidorino",
-     "rank": 721
-    },
-    {
-     "slug": "quilava",
-     "name": "Quilava",
-     "rank": 722
-    },
-    {
-     "slug": "sneasler",
-     "name": "Sneasler",
-     "rank": 723
-    },
-    {
-     "slug": "cacturne",
-     "name": "Cacturne",
-     "rank": 724
-    },
-    {
-     "slug": "drifloon-shadow",
-     "name": "Shadow Drifloon",
-     "rank": 725
-    },
-    {
-     "slug": "obstagoon-shadow",
-     "name": "Shadow Obstagoon",
-     "rank": 726
-    },
-    {
-     "slug": "sandaconda",
-     "name": "Sandaconda",
-     "rank": 727
-    },
-    {
-     "slug": "spritzee",
-     "name": "Spritzee",
-     "rank": 728
-    },
-    {
-     "slug": "staravia",
-     "name": "Staravia",
-     "rank": 729
-    },
-    {
-     "slug": "swadloon",
-     "name": "Swadloon",
-     "rank": 730
     },
     {
      "slug": "hattrem",
      "name": "Hattrem",
-     "rank": 731
+     "rank": 716
     },
     {
-     "slug": "slowpoke-galarian",
-     "name": "Galarian Slowpoke",
-     "rank": 732
+     "slug": "sandaconda",
+     "name": "Sandaconda",
+     "rank": 717
+    },
+    {
+     "slug": "zoroark",
+     "name": "Zoroark",
+     "rank": 718
+    },
+    {
+     "slug": "frigibax",
+     "name": "Frigibax",
+     "rank": 719
+    },
+    {
+     "slug": "hatterene",
+     "name": "Hatterene",
+     "rank": 720
+    },
+    {
+     "slug": "hydrapple",
+     "name": "Hydrapple",
+     "rank": 721
+    },
+    {
+     "slug": "pumpkaboo-small",
+     "name": "Pumpkaboo Small Size",
+     "rank": 722
+    },
+    {
+     "slug": "staravia",
+     "name": "Staravia",
+     "rank": 723
     },
     {
      "slug": "weepinbell",
      "name": "Weepinbell",
-     "rank": 733
+     "rank": 724
     },
     {
-     "slug": "bibarel-shadow",
-     "name": "Shadow Bibarel",
-     "rank": 734
+     "slug": "gholdengo",
+     "name": "Gholdengo",
+     "rank": 725
     },
     {
-     "slug": "dialga-shadow",
-     "name": "Shadow Dialga",
-     "rank": 735
-    },
-    {
-     "slug": "growlithe-shadow",
-     "name": "Shadow Growlithe",
-     "rank": 736
-    },
-    {
-     "slug": "kricketune",
-     "name": "Kricketune",
-     "rank": 737
+     "slug": "drifloon-shadow",
+     "name": "Shadow Drifloon",
+     "rank": 726
     },
     {
      "slug": "magby",
      "name": "Magby",
-     "rank": 738
+     "rank": 727
     },
     {
-     "slug": "magmortar",
-     "name": "Magmortar",
-     "rank": 739
-    },
-    {
-     "slug": "regieleki",
-     "name": "Regieleki",
-     "rank": 740
+     "slug": "obstagoon-shadow",
+     "name": "Shadow Obstagoon",
+     "rank": 728
     },
     {
      "slug": "slowking",
      "name": "Slowking",
-     "rank": 741
+     "rank": 729
     },
     {
-     "slug": "absol",
-     "name": "Absol",
-     "rank": 742
+     "slug": "chatot",
+     "name": "Chatot",
+     "rank": 730
     },
     {
-     "slug": "grotle",
-     "name": "Grotle",
-     "rank": 743
+     "slug": "raticate-alola-shadow",
+     "name": "Shadow Alolan Raticate",
+     "rank": 731
+    },
+    {
+     "slug": "dialga-shadow",
+     "name": "Shadow Dialga",
+     "rank": 732
     },
     {
      "slug": "huntail",
      "name": "Huntail",
-     "rank": 744
+     "rank": 733
+    },
+    {
+     "slug": "magmortar",
+     "name": "Magmortar",
+     "rank": 734
+    },
+    {
+     "slug": "shiftry",
+     "name": "Shiftry",
+     "rank": 735
     },
     {
      "slug": "sneasler-shadow",
      "name": "Shadow Sneasler",
-     "rank": 745
+     "rank": 736
     },
     {
-     "slug": "parasect",
-     "name": "Parasect",
-     "rank": 746
+     "slug": "swadloon",
+     "name": "Swadloon",
+     "rank": 737
     },
     {
-     "slug": "smoochum",
-     "name": "Smoochum",
-     "rank": 747
+     "slug": "growlithe-shadow",
+     "name": "Shadow Growlithe",
+     "rank": 738
+    },
+    {
+     "slug": "houndour-shadow",
+     "name": "Shadow Houndour",
+     "rank": 739
     },
     {
      "slug": "aron",
      "name": "Aron",
-     "rank": 748
+     "rank": 740
+    },
+    {
+     "slug": "bibarel-shadow",
+     "name": "Shadow Bibarel",
+     "rank": 741
     },
     {
      "slug": "corvisquire-shadow",
      "name": "Shadow Corvisquire",
+     "rank": 742
+    },
+    {
+     "slug": "regieleki",
+     "name": "Regieleki",
+     "rank": 743
+    },
+    {
+     "slug": "heatran",
+     "name": "Heatran",
+     "rank": 744
+    },
+    {
+     "slug": "cacturne",
+     "name": "Cacturne",
+     "rank": 745
+    },
+    {
+     "slug": "kricketune",
+     "name": "Kricketune",
+     "rank": 746
+    },
+    {
+     "slug": "metagross",
+     "name": "Metagross",
+     "rank": 747
+    },
+    {
+     "slug": "purugly",
+     "name": "Purugly",
+     "rank": 748
+    },
+    {
+     "slug": "smoochum",
+     "name": "Smoochum",
      "rank": 749
+    },
+    {
+     "slug": "charmeleon",
+     "name": "Charmeleon",
+     "rank": 750
+    },
+    {
+     "slug": "weezing-shadow",
+     "name": "Shadow Weezing",
+     "rank": 751
+    },
+    {
+     "slug": "absol",
+     "name": "Absol",
+     "rank": 752
+    },
+    {
+     "slug": "stufful",
+     "name": "Stufful",
+     "rank": 753
+    },
+    {
+     "slug": "grotle",
+     "name": "Grotle",
+     "rank": 754
     },
     {
      "slug": "maschiff",
      "name": "Maschiff",
-     "rank": 750
+     "rank": 755
+    },
+    {
+     "slug": "seviper",
+     "name": "Seviper",
+     "rank": 756
+    },
+    {
+     "slug": "mudsdale",
+     "name": "Mudsdale",
+     "rank": 757
+    },
+    {
+     "slug": "parasect",
+     "name": "Parasect",
+     "rank": 758
+    },
+    {
+     "slug": "drifloon",
+     "name": "Drifloon",
+     "rank": 759
+    },
+    {
+     "slug": "sneasel-hisuian",
+     "name": "Hisuian Sneasel",
+     "rank": 760
+    },
+    {
+     "slug": "karrablast-shadow",
+     "name": "Shadow Karrablast",
+     "rank": 761
+    },
+    {
+     "slug": "pignite-shadow",
+     "name": "Shadow Pignite",
+     "rank": 762
+    },
+    {
+     "slug": "ponyta",
+     "name": "Ponyta",
+     "rank": 763
+    },
+    {
+     "slug": "bouffalant",
+     "name": "Bouffalant",
+     "rank": 764
     },
     {
      "slug": null,
@@ -4755,52 +4825,167 @@
        "name": "Sawsbuck Winter"
       }
      ],
-     "rank": 751
+     "rank": 765
     },
     {
-     "slug": "stufful",
-     "name": "Stufful",
-     "rank": 752
+     "slug": "anorith-shadow",
+     "name": "Shadow Anorith",
+     "rank": 766
     },
     {
-     "slug": "charmeleon",
-     "name": "Charmeleon",
-     "rank": 753
+     "slug": "obstagoon",
+     "name": "Obstagoon",
+     "rank": 767
     },
     {
-     "slug": "mudsdale",
-     "name": "Mudsdale",
-     "rank": 754
+     "slug": "scyther",
+     "name": "Scyther",
+     "rank": 768
     },
     {
-     "slug": "purugly",
-     "name": "Purugly",
-     "rank": 755
+     "slug": "spritzee",
+     "name": "Spritzee",
+     "rank": 769
     },
     {
      "slug": "tsareena",
      "name": "Tsareena",
-     "rank": 756
+     "rank": 770
     },
     {
-     "slug": "drifloon",
-     "name": "Drifloon",
-     "rank": 757
-    },
-    {
-     "slug": "metagross",
-     "name": "Metagross",
-     "rank": 758
-    },
-    {
-     "slug": "zangoose",
-     "name": "Zangoose",
-     "rank": 759
+     "slug": "elekid",
+     "name": "Elekid",
+     "rank": 771
     },
     {
      "slug": "haxorus",
      "name": "Haxorus",
-     "rank": 760
+     "rank": 772
+    },
+    {
+     "slug": "tirtouga",
+     "name": "Tirtouga",
+     "rank": 773
+    },
+    {
+     "slug": "grapploct",
+     "name": "Grapploct",
+     "rank": 774
+    },
+    {
+     "slug": "mr-rime",
+     "name": "Mr. Rime",
+     "rank": 775
+    },
+    {
+     "slug": "thwackey",
+     "name": "Thwackey",
+     "rank": 776
+    },
+    {
+     "slug": "grovyle",
+     "name": "Grovyle",
+     "rank": 777
+    },
+    {
+     "slug": "tauros-paldea-blaze",
+     "name": "Paldean Tauros Blaze",
+     "rank": 778
+    },
+    {
+     "slug": "bayleef-shadow",
+     "name": "Shadow Bayleef",
+     "rank": 779
+    },
+    {
+     "slug": "darumaka-shadow",
+     "name": "Shadow Darumaka",
+     "rank": 780
+    },
+    {
+     "slug": "espurr",
+     "name": "Espurr",
+     "rank": 781
+    },
+    {
+     "slug": "growlithe",
+     "name": "Growlithe",
+     "rank": 782
+    },
+    {
+     "slug": "corsola",
+     "name": "Corsola",
+     "rank": 783
+    },
+    {
+     "slug": "leafeon",
+     "name": "Leafeon",
+     "rank": 784
+    },
+    {
+     "slug": "heatmor",
+     "name": "Heatmor",
+     "rank": 785
+    },
+    {
+     "slug": "mankey-shadow",
+     "name": "Shadow Mankey",
+     "rank": 786
+    },
+    {
+     "slug": "durant",
+     "name": "Durant",
+     "rank": 787
+    },
+    {
+     "slug": "slowking-shadow",
+     "name": "Shadow Slowking",
+     "rank": 788
+    },
+    {
+     "slug": "espathra",
+     "name": "Espathra",
+     "rank": 789
+    },
+    {
+     "slug": "pinsir",
+     "name": "Pinsir",
+     "rank": 790
+    },
+    {
+     "slug": "grotle-shadow",
+     "name": "Shadow Grotle",
+     "rank": 791
+    },
+    {
+     "slug": "luxray",
+     "name": "Luxray",
+     "rank": 792
+    },
+    {
+     "slug": "sneasel-hisuian-shadow",
+     "name": "Shadow Hisuian Sneasel",
+     "rank": 793
+    },
+    {
+     "slug": "arcanine-shadow",
+     "name": "Shadow Arcanine",
+     "rank": 794
+    },
+    {
+     "slug": "buzzwole",
+     "name": "Buzzwole",
+     "rank": 795
+    },
+    {
+     "slug": "stufful-shadow",
+     "name": "Shadow Stufful",
+     "rank": 796
+    },
+    {
+     "slug": "volcanion",
+     "name": "Volcanion",
+     "rank": 797
     },
     {
      "slug": null,
@@ -4827,301 +5012,116 @@
        "name": "Floette Yellow"
       }
      ],
-     "rank": 761
-    },
-    {
-     "slug": "heatran",
-     "name": "Heatran",
-     "rank": 762
-    },
-    {
-     "slug": "seviper",
-     "name": "Seviper",
-     "rank": 763
-    },
-    {
-     "slug": "anorith-shadow",
-     "name": "Shadow Anorith",
-     "rank": 764
-    },
-    {
-     "slug": "weezing-shadow",
-     "name": "Shadow Weezing",
-     "rank": 765
-    },
-    {
-     "slug": "karrablast-shadow",
-     "name": "Shadow Karrablast",
-     "rank": 766
-    },
-    {
-     "slug": "grovyle",
-     "name": "Grovyle",
-     "rank": 767
-    },
-    {
-     "slug": "obstagoon",
-     "name": "Obstagoon",
-     "rank": 768
-    },
-    {
-     "slug": "scyther",
-     "name": "Scyther",
-     "rank": 769
-    },
-    {
-     "slug": "elekid",
-     "name": "Elekid",
-     "rank": 770
-    },
-    {
-     "slug": "pignite-shadow",
-     "name": "Shadow Pignite",
-     "rank": 771
-    },
-    {
-     "slug": "bayleef-shadow",
-     "name": "Shadow Bayleef",
-     "rank": 772
-    },
-    {
-     "slug": "leafeon",
-     "name": "Leafeon",
-     "rank": 773
-    },
-    {
-     "slug": "thwackey",
-     "name": "Thwackey",
-     "rank": 774
-    },
-    {
-     "slug": "mr-rime",
-     "name": "Mr. Rime",
-     "rank": 775
-    },
-    {
-     "slug": "ponyta",
-     "name": "Ponyta",
-     "rank": 776
-    },
-    {
-     "slug": "sneasel-hisuian",
-     "name": "Hisuian Sneasel",
-     "rank": 777
-    },
-    {
-     "slug": "tirtouga",
-     "name": "Tirtouga",
-     "rank": 778
-    },
-    {
-     "slug": "grapploct",
-     "name": "Grapploct",
-     "rank": 779
-    },
-    {
-     "slug": "luxray",
-     "name": "Luxray",
-     "rank": 780
-    },
-    {
-     "slug": "pinsir",
-     "name": "Pinsir",
-     "rank": 781
-    },
-    {
-     "slug": "tauros-paldea-blaze",
-     "name": "Paldean Tauros Blaze",
-     "rank": 782
-    },
-    {
-     "slug": "durant",
-     "name": "Durant",
-     "rank": 783
-    },
-    {
-     "slug": "grotle-shadow",
-     "name": "Shadow Grotle",
-     "rank": 784
-    },
-    {
-     "slug": "mankey-shadow",
-     "name": "Shadow Mankey",
-     "rank": 785
-    },
-    {
-     "slug": "espurr",
-     "name": "Espurr",
-     "rank": 786
-    },
-    {
-     "slug": "corsola",
-     "name": "Corsola",
-     "rank": 787
-    },
-    {
-     "slug": "darumaka-shadow",
-     "name": "Shadow Darumaka",
-     "rank": 788
-    },
-    {
-     "slug": "espathra",
-     "name": "Espathra",
-     "rank": 789
-    },
-    {
-     "slug": "heatmor",
-     "name": "Heatmor",
-     "rank": 790
-    },
-    {
-     "slug": "buzzwole",
-     "name": "Buzzwole",
-     "rank": 791
-    },
-    {
-     "slug": "tyrantrum",
-     "name": "Tyrantrum",
-     "rank": 792
-    },
-    {
-     "slug": "arcanine-shadow",
-     "name": "Shadow Arcanine",
-     "rank": 793
-    },
-    {
-     "slug": "growlithe",
-     "name": "Growlithe",
-     "rank": 794
-    },
-    {
-     "slug": "floragato",
-     "name": "Floragato",
-     "rank": 795
-    },
-    {
-     "slug": "oddish-shadow",
-     "name": "Shadow Oddish",
-     "rank": 796
-    },
-    {
-     "slug": "rotom",
-     "name": "Rotom",
-     "rank": 797
-    },
-    {
-     "slug": "stufful-shadow",
-     "name": "Shadow Stufful",
      "rank": 798
-    },
-    {
-     "slug": "slowking-shadow",
-     "name": "Shadow Slowking",
-     "rank": 799
-    },
-    {
-     "slug": "appletun",
-     "name": "Appletun",
-     "rank": 800
-    },
-    {
-     "slug": "metagross-shadow",
-     "name": "Shadow Metagross",
-     "rank": 801
-    },
-    {
-     "slug": "oddish",
-     "name": "Oddish",
-     "rank": 802
-    },
-    {
-     "slug": "hitmonchan",
-     "name": "Hitmonchan",
-     "rank": 803
-    },
-    {
-     "slug": "tyrantrum-shadow",
-     "name": "Shadow Tyrantrum",
-     "rank": 804
     },
     {
      "slug": "chandelure-shadow",
      "name": "Shadow Chandelure",
-     "rank": 805
+     "rank": 799
     },
     {
-     "slug": "cherrim-sunny",
-     "name": "Cherrim Sunny",
-     "rank": 806
-    },
-    {
-     "slug": "ivysaur",
-     "name": "Ivysaur",
-     "rank": 807
-    },
-    {
-     "slug": "sneasel-hisuian-shadow",
-     "name": "Shadow Hisuian Sneasel",
-     "rank": 808
-    },
-    {
-     "slug": "buneary",
-     "name": "Buneary",
-     "rank": 809
-    },
-    {
-     "slug": "mr-mime",
-     "name": "Mr. Mime",
-     "rank": 810
-    },
-    {
-     "slug": "purugly-shadow",
-     "name": "Shadow Purugly",
-     "rank": 811
-    },
-    {
-     "slug": "staravia-shadow",
-     "name": "Shadow Staravia",
-     "rank": 812
-    },
-    {
-     "slug": "arcanine",
-     "name": "Arcanine",
-     "rank": 813
+     "slug": "hitmonchan",
+     "name": "Hitmonchan",
+     "rank": 800
     },
     {
      "slug": "mantyke",
      "name": "Mantyke",
-     "rank": 814
+     "rank": 801
     },
     {
-     "slug": "noivern",
-     "name": "Noivern",
-     "rank": 815
+     "slug": "tyrantrum",
+     "name": "Tyrantrum",
+     "rank": 802
     },
     {
-     "slug": "donphan",
-     "name": "Donphan",
-     "rank": 816
+     "slug": "ivysaur",
+     "name": "Ivysaur",
+     "rank": 803
     },
     {
-     "slug": "volcanion",
-     "name": "Volcanion",
-     "rank": 817
+     "slug": "metagross-shadow",
+     "name": "Shadow Metagross",
+     "rank": 804
+    },
+    {
+     "slug": "floragato",
+     "name": "Floragato",
+     "rank": 805
+    },
+    {
+     "slug": "oddish",
+     "name": "Oddish",
+     "rank": 806
+    },
+    {
+     "slug": "rotom",
+     "name": "Rotom",
+     "rank": 807
+    },
+    {
+     "slug": "arcanine",
+     "name": "Arcanine",
+     "rank": 808
     },
     {
      "slug": "darumaka",
      "name": "Darumaka",
-     "rank": 818
+     "rank": 809
     },
     {
-     "slug": "dolliv",
-     "name": "Dolliv",
-     "rank": 819
+     "slug": "oddish-shadow",
+     "name": "Shadow Oddish",
+     "rank": 810
+    },
+    {
+     "slug": "staravia-shadow",
+     "name": "Shadow Staravia",
+     "rank": 811
+    },
+    {
+     "slug": "tyrantrum-shadow",
+     "name": "Shadow Tyrantrum",
+     "rank": 812
+    },
+    {
+     "slug": "purugly-shadow",
+     "name": "Shadow Purugly",
+     "rank": 813
+    },
+    {
+     "slug": "mr-mime",
+     "name": "Mr. Mime",
+     "rank": 814
+    },
+    {
+     "slug": "donphan",
+     "name": "Donphan",
+     "rank": 815
     },
     {
      "slug": "eldegoss",
      "name": "Eldegoss",
+     "rank": 816
+    },
+    {
+     "slug": "mesprit",
+     "name": "Mesprit",
+     "rank": 817
+    },
+    {
+     "slug": "appletun",
+     "name": "Appletun",
+     "rank": 818
+    },
+    {
+     "slug": "buneary",
+     "name": "Buneary",
+     "rank": 819
+    },
+    {
+     "slug": "mankey",
+     "name": "Mankey",
      "rank": 820
     },
     {
@@ -5130,119 +5130,74 @@
      "rank": 821
     },
     {
-     "slug": "swellow",
-     "name": "Swellow",
+     "slug": "cherrim-sunny",
+     "name": "Cherrim Sunny",
      "rank": 822
-    },
-    {
-     "slug": "grovyle-shadow",
-     "name": "Shadow Grovyle",
-     "rank": 823
-    },
-    {
-     "slug": "mudbray",
-     "name": "Mudbray",
-     "rank": 824
-    },
-    {
-     "slug": "mesprit",
-     "name": "Mesprit",
-     "rank": 825
-    },
-    {
-     "slug": "bouffalant",
-     "name": "Bouffalant",
-     "rank": 826
-    },
-    {
-     "slug": "mr-mime-galarian",
-     "name": "Galarian Mr. Mime",
-     "rank": 827
-    },
-    {
-     "slug": "pidgeotto",
-     "name": "Pidgeotto",
-     "rank": 828
     },
     {
      "slug": "stunky",
      "name": "Stunky",
-     "rank": 829
+     "rank": 823
     },
     {
-     "slug": "mankey",
-     "name": "Mankey",
-     "rank": 830
+     "slug": "swellow",
+     "name": "Swellow",
+     "rank": 824
     },
     {
-     "slug": "drakloak",
-     "name": "Drakloak",
-     "rank": 831
+     "slug": "mr-mime-galarian",
+     "name": "Galarian Mr. Mime",
+     "rank": 825
     },
     {
-     "slug": "luxray-shadow",
-     "name": "Shadow Luxray",
-     "rank": 832
-    },
-    {
-     "slug": "meowstic",
-     "name": "Meowstic",
-     "rank": 833
-    },
-    {
-     "slug": "porygon",
-     "name": "Porygon",
-     "rank": 834
-    },
-    {
-     "slug": "brambleghast",
-     "name": "Brambleghast",
-     "rank": 835
-    },
-    {
-     "slug": "pidgeotto-shadow",
-     "name": "Shadow Pidgeotto",
-     "rank": 836
+     "slug": "mudbray",
+     "name": "Mudbray",
+     "rank": 826
     },
     {
      "slug": "torracat",
      "name": "Torracat",
-     "rank": 837
+     "rank": 827
     },
     {
-     "slug": "watchog",
-     "name": "Watchog",
-     "rank": 838
+     "slug": "noivern",
+     "name": "Noivern",
+     "rank": 828
     },
     {
-     "slug": "watchog-shadow",
-     "name": "Shadow Watchog",
-     "rank": 839
+     "slug": "pidgeotto",
+     "name": "Pidgeotto",
+     "rank": 829
     },
     {
-     "slug": "beheeyem",
-     "name": "Beheeyem",
-     "rank": 840
+     "slug": "dolliv",
+     "name": "Dolliv",
+     "rank": 830
     },
     {
-     "slug": "donphan-shadow",
-     "name": "Shadow Donphan",
-     "rank": 841
+     "slug": "grovyle-shadow",
+     "name": "Shadow Grovyle",
+     "rank": 831
     },
     {
      "slug": "hitmonchan-shadow",
      "name": "Shadow Hitmonchan",
-     "rank": 842
+     "rank": 832
+    },
+    {
+     "slug": "koffing",
+     "name": "Koffing",
+     "rank": 833
+    },
+    {
+     "slug": "meowstic",
+     "name": "Meowstic",
+     "rank": 834
     },
     {
      "slug": "ambipom-shadow",
      "name": "Shadow Ambipom",
-     "rank": 843
-    },
-    {
-     "slug": "sharpedo-shadow",
-     "name": "Shadow Sharpedo",
-     "rank": 844
+     "rank": 835
     },
     {
      "slug": null,
@@ -5261,52 +5216,102 @@
        "name": "Basculin White Striped"
       }
      ],
-     "rank": 845
+     "rank": 836
+    },
+    {
+     "slug": "drakloak",
+     "name": "Drakloak",
+     "rank": 837
+    },
+    {
+     "slug": "watchog-shadow",
+     "name": "Shadow Watchog",
+     "rank": 838
+    },
+    {
+     "slug": "donphan-shadow",
+     "name": "Shadow Donphan",
+     "rank": 839
     },
     {
      "slug": "espeon",
      "name": "Espeon",
-     "rank": 846
+     "rank": 840
     },
     {
-     "slug": "gothorita",
-     "name": "Gothorita",
-     "rank": 847
+     "slug": "luxray-shadow",
+     "name": "Shadow Luxray",
+     "rank": 841
     },
     {
-     "slug": "masquerain",
-     "name": "Masquerain",
-     "rank": 848
+     "slug": "sliggoo-hisuian",
+     "name": "Hisuian Sliggoo",
+     "rank": 842
     },
     {
-     "slug": "boldore-shadow",
-     "name": "Shadow Boldore",
-     "rank": 849
-    },
-    {
-     "slug": "bergmite",
-     "name": "Bergmite",
-     "rank": 850
+     "slug": "watchog",
+     "name": "Watchog",
+     "rank": 843
     },
     {
      "slug": "chandelure",
      "name": "Chandelure",
+     "rank": 844
+    },
+    {
+     "slug": "gothorita",
+     "name": "Gothorita",
+     "rank": 845
+    },
+    {
+     "slug": "sharpedo-shadow",
+     "name": "Shadow Sharpedo",
+     "rank": 846
+    },
+    {
+     "slug": "aron-shadow",
+     "name": "Shadow Aron",
+     "rank": 847
+    },
+    {
+     "slug": "beheeyem",
+     "name": "Beheeyem",
+     "rank": 848
+    },
+    {
+     "slug": "pidgeotto-shadow",
+     "name": "Shadow Pidgeotto",
+     "rank": 849
+    },
+    {
+     "slug": "ho-oh",
+     "name": "Ho-Oh",
+     "rank": 850
+    },
+    {
+     "slug": "karrablast",
+     "name": "Karrablast",
      "rank": 851
     },
     {
-     "slug": "gumshoos",
-     "name": "Gumshoos",
+     "slug": "sandygast-shadow",
+     "name": "Shadow Sandygast",
      "rank": 852
     },
     {
-     "slug": "koffing",
-     "name": "Koffing",
+     "slug": "boldore-shadow",
+     "name": "Shadow Boldore",
      "rank": 853
     },
     {
-     "slug": "mabosstiff",
-     "name": "Mabosstiff",
+     "slug": "dustox",
+     "name": "Dustox",
      "rank": 854
+    },
+    {
+     "slug": "garbodor-shadow",
+     "name": "Shadow Garbodor",
+     "rank": 855
     },
     {
      "slug": null,
@@ -5321,21 +5326,16 @@
        "name": "Polteageist Phony"
       }
      ],
-     "rank": 855
-    },
-    {
-     "slug": "sandygast-shadow",
-     "name": "Shadow Sandygast",
      "rank": 856
     },
     {
-     "slug": "sliggoo-hisuian",
-     "name": "Hisuian Sliggoo",
+     "slug": "prinplup",
+     "name": "Prinplup",
      "rank": 857
     },
     {
-     "slug": "sneasel-shadow",
-     "name": "Shadow Sneasel",
+     "slug": "tirtouga-shadow",
+     "name": "Shadow Tirtouga",
      "rank": 858
     },
     {
@@ -5344,164 +5344,54 @@
      "rank": 859
     },
     {
-     "slug": "exeggutor-alola",
-     "name": "Alolan Exeggutor",
+     "slug": "brambleghast",
+     "name": "Brambleghast",
      "rank": 860
     },
     {
-     "slug": "karrablast",
-     "name": "Karrablast",
+     "slug": "mabosstiff",
+     "name": "Mabosstiff",
      "rank": 861
     },
     {
-     "slug": "jolteon",
-     "name": "Jolteon",
+     "slug": "masquerain",
+     "name": "Masquerain",
      "rank": 862
     },
     {
-     "slug": "prinplup",
-     "name": "Prinplup",
+     "slug": "porygon",
+     "name": "Porygon",
      "rank": 863
     },
     {
-     "slug": "tirtouga-shadow",
-     "name": "Shadow Tirtouga",
+     "slug": "bergmite",
+     "name": "Bergmite",
      "rank": 864
-    },
-    {
-     "slug": "garbodor-shadow",
-     "name": "Shadow Garbodor",
-     "rank": 865
-    },
-    {
-     "slug": "loudred",
-     "name": "Loudred",
-     "rank": 866
     },
     {
      "slug": "boldore",
      "name": "Boldore",
-     "rank": 867
-    },
-    {
-     "slug": "aron-shadow",
-     "name": "Shadow Aron",
-     "rank": 868
-    },
-    {
-     "slug": "delcatty",
-     "name": "Delcatty",
-     "rank": 869
-    },
-    {
-     "slug": "exeggutor-shadow",
-     "name": "Shadow Exeggutor",
-     "rank": 870
-    },
-    {
-     "slug": "ho-oh",
-     "name": "Ho-Oh",
-     "rank": 871
-    },
-    {
-     "slug": "linoone-galarian",
-     "name": "Galarian Linoone",
-     "rank": 872
-    },
-    {
-     "slug": "omanyte",
-     "name": "Omanyte",
-     "rank": 873
-    },
-    {
-     "slug": "poipole",
-     "name": "Poipole",
-     "rank": 874
-    },
-    {
-     "slug": "sandygast",
-     "name": "Sandygast",
-     "rank": 875
-    },
-    {
-     "slug": "scraggy",
-     "name": "Scraggy",
-     "rank": 876
-    },
-    {
-     "slug": "exeggutor-alola-shadow",
-     "name": "Shadow Alolan Exeggutor",
-     "rank": 877
-    },
-    {
-     "slug": "falinks",
-     "name": "Falinks",
-     "rank": 878
-    },
-    {
-     "slug": "garbodor",
-     "name": "Garbodor",
-     "rank": 879
+     "rank": 865
     },
     {
      "slug": "kubfu",
      "name": "Kubfu",
-     "rank": 880
+     "rank": 866
     },
     {
-     "slug": "anorith",
-     "name": "Anorith",
-     "rank": 881
-    },
-    {
-     "slug": "frosmoth",
-     "name": "Frosmoth",
-     "rank": 882
+     "slug": "gumshoos",
+     "name": "Gumshoos",
+     "rank": 867
     },
     {
      "slug": "klawf",
      "name": "Klawf",
-     "rank": 883
+     "rank": 868
     },
     {
-     "slug": "krookodile",
-     "name": "Krookodile",
-     "rank": 884
-    },
-    {
-     "slug": "linoone-galarian-shadow",
-     "name": "Shadow Galarian Linoone",
-     "rank": 885
-    },
-    {
-     "slug": "gloom",
-     "name": "Gloom",
-     "rank": 886
-    },
-    {
-     "slug": "houndour",
-     "name": "Houndour",
-     "rank": 887
-    },
-    {
-     "slug": "rhyhorn-shadow",
-     "name": "Shadow Rhyhorn",
-     "rank": 888
-    },
-    {
-     "slug": "stunky-shadow",
-     "name": "Shadow Stunky",
-     "rank": 889
-    },
-    {
-     "slug": "stoutland",
-     "name": "Stoutland",
-     "rank": 890
-    },
-    {
-     "slug": "dustox",
-     "name": "Dustox",
-     "rank": 891
+     "slug": "poipole",
+     "name": "Poipole",
+     "rank": 869
     },
     {
      "slug": null,
@@ -5516,241 +5406,351 @@
        "name": "Shellos West Sea"
       }
      ],
-     "rank": 892
+     "rank": 870
     },
     {
-     "slug": "vanillish",
-     "name": "Vanillish",
-     "rank": 893
+     "slug": "falinks",
+     "name": "Falinks",
+     "rank": 871
     },
     {
-     "slug": "exploud",
-     "name": "Exploud",
-     "rank": 894
+     "slug": "omanyte",
+     "name": "Omanyte",
+     "rank": 872
+    },
+    {
+     "slug": "garbodor",
+     "name": "Garbodor",
+     "rank": 873
+    },
+    {
+     "slug": "jolteon",
+     "name": "Jolteon",
+     "rank": 874
+    },
+    {
+     "slug": "loudred",
+     "name": "Loudred",
+     "rank": 875
+    },
+    {
+     "slug": "sandygast",
+     "name": "Sandygast",
+     "rank": 876
+    },
+    {
+     "slug": "sneasel-shadow",
+     "name": "Shadow Sneasel",
+     "rank": 877
+    },
+    {
+     "slug": "scraggy",
+     "name": "Scraggy",
+     "rank": 878
+    },
+    {
+     "slug": "stunky-shadow",
+     "name": "Shadow Stunky",
+     "rank": 879
+    },
+    {
+     "slug": "anorith",
+     "name": "Anorith",
+     "rank": 880
     },
     {
      "slug": "skrelp",
      "name": "Skrelp",
-     "rank": 895
+     "rank": 881
     },
     {
-     "slug": "totodile",
-     "name": "Totodile",
-     "rank": 896
+     "slug": "exeggutor-shadow",
+     "name": "Shadow Exeggutor",
+     "rank": 882
+    },
+    {
+     "slug": "rhyhorn-shadow",
+     "name": "Shadow Rhyhorn",
+     "rank": 883
+    },
+    {
+     "slug": "exeggutor-alola",
+     "name": "Alolan Exeggutor",
+     "rank": 884
+    },
+    {
+     "slug": "linoone-galarian-shadow",
+     "name": "Shadow Galarian Linoone",
+     "rank": 885
+    },
+    {
+     "slug": "stoutland",
+     "name": "Stoutland",
+     "rank": 886
+    },
+    {
+     "slug": "delcatty",
+     "name": "Delcatty",
+     "rank": 887
+    },
+    {
+     "slug": "frosmoth",
+     "name": "Frosmoth",
+     "rank": 888
+    },
+    {
+     "slug": "gloom",
+     "name": "Gloom",
+     "rank": 889
+    },
+    {
+     "slug": "houndour",
+     "name": "Houndour",
+     "rank": 890
     },
     {
      "slug": "inteleon",
      "name": "Inteleon",
-     "rank": 897
+     "rank": 891
     },
     {
-     "slug": "raticate",
-     "name": "Raticate",
-     "rank": 898
+     "slug": "linoone-galarian",
+     "name": "Galarian Linoone",
+     "rank": 892
     },
     {
-     "slug": "exeggutor",
-     "name": "Exeggutor",
-     "rank": 899
+     "slug": "totodile",
+     "name": "Totodile",
+     "rank": 893
     },
     {
-     "slug": "sharpedo",
-     "name": "Sharpedo",
-     "rank": 900
-    },
-    {
-     "slug": "totodile-shadow",
-     "name": "Shadow Totodile",
-     "rank": 901
-    },
-    {
-     "slug": "urshifu-rapid-strike",
-     "name": "Urshifu Rapid Strike",
-     "rank": 902
-    },
-    {
-     "slug": "zygarde-ten-percent",
-     "name": "Zygarde Ten Percent",
-     "rank": 903
+     "slug": "krookodile",
+     "name": "Krookodile",
+     "rank": 894
     },
     {
      "slug": "ivysaur-shadow",
      "name": "Shadow Ivysaur",
-     "rank": 904
+     "rank": 895
+    },
+    {
+     "slug": "raticate",
+     "name": "Raticate",
+     "rank": 896
+    },
+    {
+     "slug": "urshifu-rapid-strike",
+     "name": "Urshifu Rapid Strike",
+     "rank": 897
     },
     {
      "slug": "omanyte-shadow",
      "name": "Shadow Omanyte",
-     "rank": 905
+     "rank": 898
     },
     {
-     "slug": "cloyster",
-     "name": "Cloyster",
-     "rank": 906
-    },
-    {
-     "slug": "sneasel",
-     "name": "Sneasel",
-     "rank": 907
-    },
-    {
-     "slug": "snubbull",
-     "name": "Snubbull",
-     "rank": 908
-    },
-    {
-     "slug": "gloom-shadow",
-     "name": "Shadow Gloom",
-     "rank": 909
-    },
-    {
-     "slug": "rhyhorn",
-     "name": "Rhyhorn",
-     "rank": 910
-    },
-    {
-     "slug": "tauros",
-     "name": "Tauros",
-     "rank": 911
-    },
-    {
-     "slug": "beautifly",
-     "name": "Beautifly",
-     "rank": 912
+     "slug": "sharpedo",
+     "name": "Sharpedo",
+     "rank": 899
     },
     {
      "slug": "honedge",
      "name": "Honedge",
-     "rank": 913
+     "rank": 900
     },
     {
-     "slug": "snubbull-shadow",
-     "name": "Shadow Snubbull",
-     "rank": 914
+     "slug": "exeggutor-alola-shadow",
+     "name": "Shadow Alolan Exeggutor",
+     "rank": 901
     },
     {
-     "slug": "minun",
-     "name": "Minun",
-     "rank": 915
+     "slug": "exploud",
+     "name": "Exploud",
+     "rank": 902
+    },
+    {
+     "slug": "cloyster",
+     "name": "Cloyster",
+     "rank": 903
+    },
+    {
+     "slug": "totodile-shadow",
+     "name": "Shadow Totodile",
+     "rank": 904
     },
     {
      "slug": "poliwhirl",
      "name": "Poliwhirl",
-     "rank": 916
+     "rank": 905
     },
     {
-     "slug": "darumaka-galarian",
-     "name": "Galarian Darumaka",
-     "rank": 917
+     "slug": "vanillish",
+     "name": "Vanillish",
+     "rank": 906
     },
     {
-     "slug": "entei",
-     "name": "Entei",
-     "rank": 918
+     "slug": "rhyhorn",
+     "name": "Rhyhorn",
+     "rank": 907
+    },
+    {
+     "slug": "tauros",
+     "name": "Tauros",
+     "rank": 908
+    },
+    {
+     "slug": "exeggutor",
+     "name": "Exeggutor",
+     "rank": 909
     },
     {
      "slug": "entei-shadow",
      "name": "Shadow Entei",
-     "rank": 919
+     "rank": 910
     },
     {
-     "slug": "koffing-shadow",
-     "name": "Shadow Koffing",
-     "rank": 920
+     "slug": "minun",
+     "name": "Minun",
+     "rank": 911
+    },
+    {
+     "slug": "sneasel",
+     "name": "Sneasel",
+     "rank": 912
     },
     {
      "slug": "bisharp",
      "name": "Bisharp",
-     "rank": 921
+     "rank": 913
     },
     {
-     "slug": "carnivine",
-     "name": "Carnivine",
-     "rank": 922
-    },
-    {
-     "slug": "noivern-shadow",
-     "name": "Shadow Noivern",
-     "rank": 923
-    },
-    {
-     "slug": "gothorita-shadow",
-     "name": "Shadow Gothorita",
-     "rank": 924
-    },
-    {
-     "slug": "rotom-mow",
-     "name": "Rotom Mow",
-     "rank": 925
-    },
-    {
-     "slug": "breloom",
-     "name": "Breloom",
-     "rank": 926
-    },
-    {
-     "slug": "cubone",
-     "name": "Cubone",
-     "rank": 927
-    },
-    {
-     "slug": "exploud-shadow",
-     "name": "Shadow Exploud",
-     "rank": 928
-    },
-    {
-     "slug": "raboot",
-     "name": "Raboot",
-     "rank": 929
-    },
-    {
-     "slug": "ribombee",
-     "name": "Ribombee",
-     "rank": 930
-    },
-    {
-     "slug": "silicobra",
-     "name": "Silicobra",
-     "rank": 931
+     "slug": "gloom-shadow",
+     "name": "Shadow Gloom",
+     "rank": 914
     },
     {
      "slug": "tentacool",
      "name": "Tentacool",
-     "rank": 932
+     "rank": 915
+    },
+    {
+     "slug": "beautifly",
+     "name": "Beautifly",
+     "rank": 916
+    },
+    {
+     "slug": "entei",
+     "name": "Entei",
+     "rank": 917
+    },
+    {
+     "slug": "gothorita-shadow",
+     "name": "Shadow Gothorita",
+     "rank": 918
+    },
+    {
+     "slug": "koffing-shadow",
+     "name": "Shadow Koffing",
+     "rank": 919
+    },
+    {
+     "slug": "zygarde-ten-percent",
+     "name": "Zygarde Ten Percent",
+     "rank": 920
+    },
+    {
+     "slug": "cubone",
+     "name": "Cubone",
+     "rank": 921
+    },
+    {
+     "slug": "raboot",
+     "name": "Raboot",
+     "rank": 922
+    },
+    {
+     "slug": "snubbull",
+     "name": "Snubbull",
+     "rank": 923
+    },
+    {
+     "slug": "silicobra",
+     "name": "Silicobra",
+     "rank": 924
+    },
+    {
+     "slug": "breloom",
+     "name": "Breloom",
+     "rank": 925
+    },
+    {
+     "slug": "snubbull-shadow",
+     "name": "Shadow Snubbull",
+     "rank": 926
     },
     {
      "slug": "bonsly",
      "name": "Bonsly",
-     "rank": 933
+     "rank": 927
     },
     {
-     "slug": "cursola",
-     "name": "Cursola",
-     "rank": 934
-    },
-    {
-     "slug": "krokorok",
-     "name": "Krokorok",
-     "rank": 935
-    },
-    {
-     "slug": "pupitar",
-     "name": "Pupitar",
-     "rank": 936
+     "slug": "carnivine",
+     "name": "Carnivine",
+     "rank": 928
     },
     {
      "slug": "cubone-shadow",
      "name": "Shadow Cubone",
-     "rank": 937
+     "rank": 929
     },
     {
-     "slug": "snover",
-     "name": "Snover",
-     "rank": 938
+     "slug": "darumaka-galarian",
+     "name": "Galarian Darumaka",
+     "rank": 930
+    },
+    {
+     "slug": "noivern-shadow",
+     "name": "Shadow Noivern",
+     "rank": 931
+    },
+    {
+     "slug": "exploud-shadow",
+     "name": "Shadow Exploud",
+     "rank": 932
+    },
+    {
+     "slug": "pupitar",
+     "name": "Pupitar",
+     "rank": 933
     },
     {
      "slug": "raticate-shadow",
      "name": "Shadow Raticate",
+     "rank": 934
+    },
+    {
+     "slug": "snover",
+     "name": "Snover",
+     "rank": 935
+    },
+    {
+     "slug": "alakazam",
+     "name": "Alakazam",
+     "rank": 936
+    },
+    {
+     "slug": "cursola",
+     "name": "Cursola",
+     "rank": 937
+    },
+    {
+     "slug": "krokorok",
+     "name": "Krokorok",
+     "rank": 938
+    },
+    {
+     "slug": "rotom-mow",
+     "name": "Rotom Mow",
      "rank": 939
     },
     {
@@ -5759,18 +5759,18 @@
      "rank": 940
     },
     {
-     "slug": "alakazam",
-     "name": "Alakazam",
+     "slug": "ribombee",
+     "name": "Ribombee",
      "rank": 941
     },
     {
-     "slug": "banette",
-     "name": "Banette",
+     "slug": "ho-oh-shadow",
+     "name": "Shadow Ho-Oh",
      "rank": 942
     },
     {
-     "slug": "granbull-shadow",
-     "name": "Shadow Granbull",
+     "slug": "tentacool-shadow",
+     "name": "Shadow Tentacool",
      "rank": 943
     },
     {
@@ -5779,18 +5779,18 @@
      "rank": 944
     },
     {
-     "slug": "accelgor-shadow",
-     "name": "Shadow Accelgor",
+     "slug": "prinplup-shadow",
+     "name": "Shadow Prinplup",
      "rank": 945
     },
     {
-     "slug": "phanpy",
-     "name": "Phanpy",
+     "slug": "revavroom",
+     "name": "Revavroom",
      "rank": 946
     },
     {
-     "slug": "prinplup-shadow",
-     "name": "Shadow Prinplup",
+     "slug": "banette",
+     "name": "Banette",
      "rank": 947
     },
     {
@@ -5804,363 +5804,363 @@
      "rank": 949
     },
     {
-     "slug": "snover-shadow",
-     "name": "Shadow Snover",
+     "slug": "klinklang",
+     "name": "Klinklang",
      "rank": 950
     },
     {
-     "slug": "ho-oh-shadow",
-     "name": "Shadow Ho-Oh",
+     "slug": "accelgor-shadow",
+     "name": "Shadow Accelgor",
      "rank": 951
     },
     {
-     "slug": "rotom-fan",
-     "name": "Rotom Fan",
+     "slug": "phanpy",
+     "name": "Phanpy",
      "rank": 952
-    },
-    {
-     "slug": "groudon-shadow",
-     "name": "Shadow Groudon",
-     "rank": 953
-    },
-    {
-     "slug": "klinklang",
-     "name": "Klinklang",
-     "rank": 954
-    },
-    {
-     "slug": "toedscool",
-     "name": "Toedscool",
-     "rank": 955
-    },
-    {
-     "slug": "kyogre-shadow",
-     "name": "Shadow Kyogre",
-     "rank": 956
     },
     {
      "slug": "porygon2",
      "name": "Porygon2",
-     "rank": 957
-    },
-    {
-     "slug": "tentacool-shadow",
-     "name": "Shadow Tentacool",
-     "rank": 958
-    },
-    {
-     "slug": "vileplume-shadow",
-     "name": "Shadow Vileplume",
-     "rank": 959
-    },
-    {
-     "slug": "duraludon",
-     "name": "Duraludon",
-     "rank": 960
-    },
-    {
-     "slug": "revavroom",
-     "name": "Revavroom",
-     "rank": 961
-    },
-    {
-     "slug": "simisage",
-     "name": "Simisage",
-     "rank": 962
-    },
-    {
-     "slug": "luxio",
-     "name": "Luxio",
-     "rank": 963
-    },
-    {
-     "slug": "pupitar-shadow",
-     "name": "Shadow Pupitar",
-     "rank": 964
-    },
-    {
-     "slug": "loudred-shadow",
-     "name": "Shadow Loudred",
-     "rank": 965
-    },
-    {
-     "slug": "musharna",
-     "name": "Musharna",
-     "rank": 966
-    },
-    {
-     "slug": "nuzleaf-shadow",
-     "name": "Shadow Nuzleaf",
-     "rank": 967
-    },
-    {
-     "slug": "blissey",
-     "name": "Blissey",
-     "rank": 968
-    },
-    {
-     "slug": "drowzee",
-     "name": "Drowzee",
-     "rank": 969
-    },
-    {
-     "slug": "heliolisk",
-     "name": "Heliolisk",
-     "rank": 970
-    },
-    {
-     "slug": "kingler",
-     "name": "Kingler",
-     "rank": 971
-    },
-    {
-     "slug": "lilligant-hisuian",
-     "name": "Hisuian Lilligant",
-     "rank": 972
-    },
-    {
-     "slug": "lycanroc-midday",
-     "name": "Lycanroc Midday",
-     "rank": 973
-    },
-    {
-     "slug": "seel",
-     "name": "Seel",
-     "rank": 974
-    },
-    {
-     "slug": "goldeen",
-     "name": "Goldeen",
-     "rank": 975
-    },
-    {
-     "slug": "nuzleaf",
-     "name": "Nuzleaf",
-     "rank": 976
-    },
-    {
-     "slug": "skorupi-shadow",
-     "name": "Shadow Skorupi",
-     "rank": 977
-    },
-    {
-     "slug": "arboliva",
-     "name": "Arboliva",
-     "rank": 978
+     "rank": 953
     },
     {
      "slug": "poliwhirl-shadow",
      "name": "Shadow Poliwhirl",
-     "rank": 979
+     "rank": 954
     },
     {
-     "slug": "exeggcute-shadow",
-     "name": "Shadow Exeggcute",
-     "rank": 980
+     "slug": "seel",
+     "name": "Seel",
+     "rank": 955
+    },
+    {
+     "slug": "vileplume-shadow",
+     "name": "Shadow Vileplume",
+     "rank": 956
+    },
+    {
+     "slug": "drowzee",
+     "name": "Drowzee",
+     "rank": 957
+    },
+    {
+     "slug": "kyogre-shadow",
+     "name": "Shadow Kyogre",
+     "rank": 958
+    },
+    {
+     "slug": "rotom-fan",
+     "name": "Rotom Fan",
+     "rank": 959
+    },
+    {
+     "slug": "snover-shadow",
+     "name": "Shadow Snover",
+     "rank": 960
+    },
+    {
+     "slug": "toedscool",
+     "name": "Toedscool",
+     "rank": 961
+    },
+    {
+     "slug": "goldeen",
+     "name": "Goldeen",
+     "rank": 962
+    },
+    {
+     "slug": "granbull-shadow",
+     "name": "Shadow Granbull",
+     "rank": 963
+    },
+    {
+     "slug": "luxio",
+     "name": "Luxio",
+     "rank": 964
+    },
+    {
+     "slug": "lycanroc-midday",
+     "name": "Lycanroc Midday",
+     "rank": 965
+    },
+    {
+     "slug": "pupitar-shadow",
+     "name": "Shadow Pupitar",
+     "rank": 966
+    },
+    {
+     "slug": "simisage",
+     "name": "Simisage",
+     "rank": 967
+    },
+    {
+     "slug": "groudon-shadow",
+     "name": "Shadow Groudon",
+     "rank": 968
+    },
+    {
+     "slug": "loudred-shadow",
+     "name": "Shadow Loudred",
+     "rank": 969
+    },
+    {
+     "slug": "musharna",
+     "name": "Musharna",
+     "rank": 970
+    },
+    {
+     "slug": "skorupi-shadow",
+     "name": "Shadow Skorupi",
+     "rank": 971
+    },
+    {
+     "slug": "duraludon",
+     "name": "Duraludon",
+     "rank": 972
+    },
+    {
+     "slug": "blissey",
+     "name": "Blissey",
+     "rank": 973
     },
     {
      "slug": "luxio-shadow",
      "name": "Shadow Luxio",
-     "rank": 981
+     "rank": 974
     },
     {
-     "slug": "trapinch",
-     "name": "Trapinch",
-     "rank": 982
-    },
-    {
-     "slug": "weavile-shadow",
-     "name": "Shadow Weavile",
-     "rank": 983
-    },
-    {
-     "slug": "diancie",
-     "name": "Diancie",
-     "rank": 984
-    },
-    {
-     "slug": "weavile",
-     "name": "Weavile",
-     "rank": 985
-    },
-    {
-     "slug": "cloyster-shadow",
-     "name": "Shadow Cloyster",
-     "rank": 986
-    },
-    {
-     "slug": "ponyta-galarian",
-     "name": "Galarian Ponyta",
-     "rank": 987
+     "slug": "heliolisk",
+     "name": "Heliolisk",
+     "rank": 975
     },
     {
      "slug": "infernape",
      "name": "Infernape",
-     "rank": 988
+     "rank": 976
     },
     {
-     "slug": "dragapult",
-     "name": "Dragapult",
-     "rank": 989
+     "slug": "exeggcute-shadow",
+     "name": "Shadow Exeggcute",
+     "rank": 977
     },
     {
-     "slug": "tangela-shadow",
-     "name": "Shadow Tangela",
-     "rank": 990
+     "slug": "lilligant-hisuian",
+     "name": "Hisuian Lilligant",
+     "rank": 978
     },
     {
-     "slug": "trapinch-shadow",
-     "name": "Shadow Trapinch",
-     "rank": 991
+     "slug": "cloyster-shadow",
+     "name": "Shadow Cloyster",
+     "rank": 979
     },
     {
-     "slug": "archen-shadow",
-     "name": "Shadow Archen",
-     "rank": 992
+     "slug": "trapinch",
+     "name": "Trapinch",
+     "rank": 980
     },
     {
-     "slug": "granbull",
-     "name": "Granbull",
-     "rank": 993
+     "slug": "weavile-shadow",
+     "name": "Shadow Weavile",
+     "rank": 981
     },
     {
-     "slug": "tangela",
-     "name": "Tangela",
-     "rank": 994
+     "slug": "diancie",
+     "name": "Diancie",
+     "rank": 982
     },
     {
-     "slug": "jynx",
-     "name": "Jynx",
-     "rank": 995
+     "slug": "nuzleaf-shadow",
+     "name": "Shadow Nuzleaf",
+     "rank": 983
     },
     {
-     "slug": "rotom-wash",
-     "name": "Rotom Wash",
-     "rank": 996
+     "slug": "arboliva",
+     "name": "Arboliva",
+     "rank": 984
     },
     {
-     "slug": "simipour",
-     "name": "Simipour",
-     "rank": 997
-    },
-    {
-     "slug": "yanma",
-     "name": "Yanma",
-     "rank": 998
-    },
-    {
-     "slug": "manectric-shadow",
-     "name": "Shadow Manectric",
-     "rank": 999
-    },
-    {
-     "slug": "pineco",
-     "name": "Pineco",
-     "rank": 1000
-    },
-    {
-     "slug": "ambipom",
-     "name": "Ambipom",
-     "rank": 1001
-    },
-    {
-     "slug": "exeggcute",
-     "name": "Exeggcute",
-     "rank": 1002
+     "slug": "nuzleaf",
+     "name": "Nuzleaf",
+     "rank": 985
     },
     {
      "slug": "skorupi",
      "name": "Skorupi",
-     "rank": 1003
+     "rank": 986
     },
     {
-     "slug": "infernape-shadow",
-     "name": "Shadow Infernape",
-     "rank": 1004
+     "slug": "trapinch-shadow",
+     "name": "Shadow Trapinch",
+     "rank": 987
     },
     {
-     "slug": "archeops-shadow",
-     "name": "Shadow Archeops",
-     "rank": 1005
+     "slug": "weavile",
+     "name": "Weavile",
+     "rank": 988
     },
     {
-     "slug": "seel-shadow",
-     "name": "Shadow Seel",
-     "rank": 1006
+     "slug": "jynx",
+     "name": "Jynx",
+     "rank": 989
+    },
+    {
+     "slug": "ponyta-galarian",
+     "name": "Galarian Ponyta",
+     "rank": 990
     },
     {
      "slug": "simisear",
      "name": "Simisear",
-     "rank": 1007
+     "rank": 991
     },
     {
-     "slug": "liepard-shadow",
-     "name": "Shadow Liepard",
-     "rank": 1008
+     "slug": "rotom-wash",
+     "name": "Rotom Wash",
+     "rank": 992
     },
     {
-     "slug": "banette-shadow",
-     "name": "Shadow Banette",
-     "rank": 1009
+     "slug": "dragapult",
+     "name": "Dragapult",
+     "rank": 993
+    },
+    {
+     "slug": "infernape-shadow",
+     "name": "Shadow Infernape",
+     "rank": 994
+    },
+    {
+     "slug": "manectric-shadow",
+     "name": "Shadow Manectric",
+     "rank": 995
+    },
+    {
+     "slug": "tangela",
+     "name": "Tangela",
+     "rank": 996
+    },
+    {
+     "slug": "exeggcute",
+     "name": "Exeggcute",
+     "rank": 997
+    },
+    {
+     "slug": "seel-shadow",
+     "name": "Shadow Seel",
+     "rank": 998
+    },
+    {
+     "slug": "tangela-shadow",
+     "name": "Shadow Tangela",
+     "rank": 999
+    },
+    {
+     "slug": "yanma",
+     "name": "Yanma",
+     "rank": 1000
+    },
+    {
+     "slug": "archen-shadow",
+     "name": "Shadow Archen",
+     "rank": 1001
+    },
+    {
+     "slug": "simipour",
+     "name": "Simipour",
+     "rank": 1002
+    },
+    {
+     "slug": "granbull",
+     "name": "Granbull",
+     "rank": 1003
+    },
+    {
+     "slug": "pineco",
+     "name": "Pineco",
+     "rank": 1004
+    },
+    {
+     "slug": "ambipom",
+     "name": "Ambipom",
+     "rank": 1005
     },
     {
      "slug": "darmanitan-galarian-standard",
      "name": "Galarian Darmanitan Standard",
-     "rank": 1010
+     "rank": 1006
     },
     {
      "slug": "tranquill",
      "name": "Tranquill",
-     "rank": 1011
+     "rank": 1007
+    },
+    {
+     "slug": "archeops-shadow",
+     "name": "Shadow Archeops",
+     "rank": 1008
     },
     {
      "slug": "dugtrio-alola-shadow",
      "name": "Shadow Alolan Dugtrio",
-     "rank": 1012
-    },
-    {
-     "slug": "shaymin",
-     "name": "Shaymin",
-     "rank": 1013
+     "rank": 1009
     },
     {
      "slug": "drowzee-shadow",
      "name": "Shadow Drowzee",
-     "rank": 1014
+     "rank": 1010
     },
     {
-     "slug": "arcanine-hisuian",
-     "name": "Hisuian Arcanine",
-     "rank": 1015
+     "slug": "banette-shadow",
+     "name": "Shadow Banette",
+     "rank": 1011
     },
     {
      "slug": "kingler-shadow",
      "name": "Shadow Kingler",
-     "rank": 1016
+     "rank": 1012
+    },
+    {
+     "slug": "liepard-shadow",
+     "name": "Shadow Liepard",
+     "rank": 1013
     },
     {
      "slug": "oricorio-pompom",
      "name": "Oricorio Pompom",
-     "rank": 1017
+     "rank": 1014
+    },
+    {
+     "slug": "shaymin",
+     "name": "Shaymin",
+     "rank": 1015
     },
     {
      "slug": "swellow-shadow",
      "name": "Shadow Swellow",
-     "rank": 1018
-    },
-    {
-     "slug": "porygon2-shadow",
-     "name": "Shadow Porygon2",
-     "rank": 1019
-    },
-    {
-     "slug": "stonjourner",
-     "name": "Stonjourner",
-     "rank": 1020
+     "rank": 1016
     },
     {
      "slug": "onix",
      "name": "Onix",
+     "rank": 1017
+    },
+    {
+     "slug": "whirlipede",
+     "name": "Whirlipede",
+     "rank": 1018
+    },
+    {
+     "slug": "arcanine-hisuian",
+     "name": "Hisuian Arcanine",
+     "rank": 1019
+    },
+    {
+     "slug": "chinchou",
+     "name": "Chinchou",
+     "rank": 1020
+    },
+    {
+     "slug": "porygon2-shadow",
+     "name": "Shadow Porygon2",
      "rank": 1021
     },
     {
@@ -6169,48 +6169,48 @@
      "rank": 1022
     },
     {
-     "slug": "liepard",
-     "name": "Liepard",
-     "rank": 1023
-    },
-    {
-     "slug": "lycanroc-dusk",
-     "name": "Lycanroc Dusk",
-     "rank": 1024
-    },
-    {
-     "slug": "crabominable",
-     "name": "Crabominable",
-     "rank": 1025
-    },
-    {
      "slug": "fuecoco",
      "name": "Fuecoco",
-     "rank": 1026
-    },
-    {
-     "slug": "whirlipede",
-     "name": "Whirlipede",
-     "rank": 1027
-    },
-    {
-     "slug": "archen",
-     "name": "Archen",
-     "rank": 1028
-    },
-    {
-     "slug": "swirlix",
-     "name": "Swirlix",
-     "rank": 1029
-    },
-    {
-     "slug": "chinchou",
-     "name": "Chinchou",
-     "rank": 1030
+     "rank": 1023
     },
     {
      "slug": "azelf",
      "name": "Azelf",
+     "rank": 1024
+    },
+    {
+     "slug": "clamperl",
+     "name": "Clamperl",
+     "rank": 1025
+    },
+    {
+     "slug": "crabominable",
+     "name": "Crabominable",
+     "rank": 1026
+    },
+    {
+     "slug": "lycanroc-dusk",
+     "name": "Lycanroc Dusk",
+     "rank": 1027
+    },
+    {
+     "slug": "liepard",
+     "name": "Liepard",
+     "rank": 1028
+    },
+    {
+     "slug": "archen",
+     "name": "Archen",
+     "rank": 1029
+    },
+    {
+     "slug": "stonjourner",
+     "name": "Stonjourner",
+     "rank": 1030
+    },
+    {
+     "slug": "swirlix",
+     "name": "Swirlix",
      "rank": 1031
     },
     {
@@ -6219,9 +6219,24 @@
      "rank": 1032
     },
     {
-     "slug": "clamperl",
-     "name": "Clamperl",
+     "slug": "corphish-shadow",
+     "name": "Shadow Corphish",
      "rank": 1033
+    },
+    {
+     "slug": "dugtrio-alola",
+     "name": "Alolan Dugtrio",
+     "rank": 1034
+    },
+    {
+     "slug": "elgyem",
+     "name": "Elgyem",
+     "rank": 1035
+    },
+    {
+     "slug": "lombre",
+     "name": "Lombre",
+     "rank": 1036
     },
     {
      "slug": null,
@@ -6244,21 +6259,6 @@
        "name": "Deerling Winter"
       }
      ],
-     "rank": 1034
-    },
-    {
-     "slug": "corphish-shadow",
-     "name": "Shadow Corphish",
-     "rank": 1035
-    },
-    {
-     "slug": "rampardos-shadow",
-     "name": "Shadow Rampardos",
-     "rank": 1036
-    },
-    {
-     "slug": "dugtrio-alola",
-     "name": "Alolan Dugtrio",
      "rank": 1037
     },
     {
@@ -6267,74 +6267,59 @@
      "rank": 1038
     },
     {
-     "slug": "elgyem",
-     "name": "Elgyem",
+     "slug": "kingler",
+     "name": "Kingler",
      "rank": 1039
-    },
-    {
-     "slug": "lombre",
-     "name": "Lombre",
-     "rank": 1040
     },
     {
      "slug": "pineco-shadow",
      "name": "Shadow Pineco",
+     "rank": 1040
+    },
+    {
+     "slug": "rampardos-shadow",
+     "name": "Shadow Rampardos",
      "rank": 1041
-    },
-    {
-     "slug": "heliolisk-shadow",
-     "name": "Shadow Heliolisk",
-     "rank": 1042
-    },
-    {
-     "slug": "braviary",
-     "name": "Braviary",
-     "rank": 1043
-    },
-    {
-     "slug": "yanmega",
-     "name": "Yanmega",
-     "rank": 1044
-    },
-    {
-     "slug": "dwebble-shadow",
-     "name": "Shadow Dwebble",
-     "rank": 1045
-    },
-    {
-     "slug": "dugtrio",
-     "name": "Dugtrio",
-     "rank": 1046
-    },
-    {
-     "slug": "krabby-shadow",
-     "name": "Shadow Krabby",
-     "rank": 1047
-    },
-    {
-     "slug": "dugtrio-shadow",
-     "name": "Shadow Dugtrio",
-     "rank": 1048
     },
     {
      "slug": "indeedee-female",
      "name": "Indeedee Female",
-     "rank": 1049
+     "rank": 1042
+    },
+    {
+     "slug": "yanmega",
+     "name": "Yanmega",
+     "rank": 1043
+    },
+    {
+     "slug": "braviary",
+     "name": "Braviary",
+     "rank": 1044
+    },
+    {
+     "slug": "krabby-shadow",
+     "name": "Shadow Krabby",
+     "rank": 1045
+    },
+    {
+     "slug": "heliolisk-shadow",
+     "name": "Shadow Heliolisk",
+     "rank": 1046
     },
     {
      "slug": "onix-shadow",
      "name": "Shadow Onix",
-     "rank": 1050
+     "rank": 1047
     },
     {
-     "slug": "phanpy-shadow",
-     "name": "Shadow Phanpy",
-     "rank": 1051
+     "slug": "oricorio-baile",
+     "name": "Oricorio Baile",
+     "rank": 1048
     },
     {
-     "slug": "rowlet",
-     "name": "Rowlet",
-     "rank": 1052
+     "slug": "dwebble-shadow",
+     "name": "Shadow Dwebble",
+     "rank": 1049
     },
     {
      "slug": null,
@@ -6421,66 +6406,81 @@
        "name": "Vivillon Tundra"
       }
      ],
-     "rank": 1053
-    },
-    {
-     "slug": "reuniclus-shadow",
-     "name": "Shadow Reuniclus",
-     "rank": 1054
-    },
-    {
-     "slug": "tranquill-shadow",
-     "name": "Shadow Tranquill",
-     "rank": 1055
+     "rank": 1050
     },
     {
      "slug": "bulbasaur",
      "name": "Bulbasaur",
-     "rank": 1056
-    },
-    {
-     "slug": "cinccino",
-     "name": "Cinccino",
-     "rank": 1057
-    },
-    {
-     "slug": "plusle",
-     "name": "Plusle",
-     "rank": 1058
-    },
-    {
-     "slug": "popplio",
-     "name": "Popplio",
-     "rank": 1059
+     "rank": 1051
     },
     {
      "slug": "clauncher",
      "name": "Clauncher",
-     "rank": 1060
+     "rank": 1052
+    },
+    {
+     "slug": "popplio",
+     "name": "Popplio",
+     "rank": 1053
+    },
+    {
+     "slug": "rowlet",
+     "name": "Rowlet",
+     "rank": 1054
     },
     {
      "slug": "corphish",
      "name": "Corphish",
-     "rank": 1061
-    },
-    {
-     "slug": "sunflora",
-     "name": "Sunflora",
-     "rank": 1062
+     "rank": 1055
     },
     {
      "slug": "bulbasaur-shadow",
      "name": "Shadow Bulbasaur",
+     "rank": 1056
+    },
+    {
+     "slug": "dugtrio",
+     "name": "Dugtrio",
+     "rank": 1057
+    },
+    {
+     "slug": "phanpy-shadow",
+     "name": "Shadow Phanpy",
+     "rank": 1058
+    },
+    {
+     "slug": "tranquill-shadow",
+     "name": "Shadow Tranquill",
+     "rank": 1059
+    },
+    {
+     "slug": "plusle",
+     "name": "Plusle",
+     "rank": 1060
+    },
+    {
+     "slug": "dugtrio-shadow",
+     "name": "Shadow Dugtrio",
+     "rank": 1061
+    },
+    {
+     "slug": "cinccino",
+     "name": "Cinccino",
+     "rank": 1062
+    },
+    {
+     "slug": "reuniclus-shadow",
+     "name": "Shadow Reuniclus",
      "rank": 1063
     },
     {
-     "slug": "oricorio-baile",
-     "name": "Oricorio Baile",
+     "slug": "oricorio-sensu",
+     "name": "Oricorio Sensu",
      "rank": 1064
     },
     {
-     "slug": "vanilluxe",
-     "name": "Vanilluxe",
+     "slug": "mewtwo-shadow",
+     "name": "Shadow Mewtwo",
      "rank": 1065
     },
     {
@@ -6489,43 +6489,43 @@
      "rank": 1066
     },
     {
-     "slug": "golem",
-     "name": "Golem",
+     "slug": "whirlipede-shadow",
+     "name": "Shadow Whirlipede",
      "rank": 1067
     },
     {
-     "slug": "mewtwo-shadow",
-     "name": "Shadow Mewtwo",
+     "slug": "vanilluxe",
+     "name": "Vanilluxe",
      "rank": 1068
+    },
+    {
+     "slug": "golem",
+     "name": "Golem",
+     "rank": 1069
     },
     {
      "slug": "mothim",
      "name": "Mothim",
-     "rank": 1069
+     "rank": 1070
     },
     {
-     "slug": "oricorio-sensu",
-     "name": "Oricorio Sensu",
-     "rank": 1070
+     "slug": "sunflora",
+     "name": "Sunflora",
+     "rank": 1071
     },
     {
      "slug": "tatsugiri-curly",
      "name": "Tatsugiri Curly",
-     "rank": 1071
+     "rank": 1072
     },
     {
      "slug": "tatsugiri-droopy",
      "name": "Tatsugiri Droopy",
-     "rank": 1072
+     "rank": 1073
     },
     {
      "slug": "tatsugiri-stretchy",
      "name": "Tatsugiri Stretchy",
-     "rank": 1073
-    },
-    {
-     "slug": "chespin-shadow",
-     "name": "Shadow Chespin",
      "rank": 1074
     },
     {
@@ -6534,78 +6534,78 @@
      "rank": 1075
     },
     {
-     "slug": "whirlipede-shadow",
-     "name": "Shadow Whirlipede",
+     "slug": "chespin-shadow",
+     "name": "Shadow Chespin",
      "rank": 1076
-    },
-    {
-     "slug": "krabby",
-     "name": "Krabby",
-     "rank": 1077
-    },
-    {
-     "slug": "rhydon",
-     "name": "Rhydon",
-     "rank": 1078
     },
     {
      "slug": "drizzile",
      "name": "Drizzile",
+     "rank": 1077
+    },
+    {
+     "slug": "krabby",
+     "name": "Krabby",
+     "rank": 1078
+    },
+    {
+     "slug": "rhydon",
+     "name": "Rhydon",
      "rank": 1079
-    },
-    {
-     "slug": "rotom-frost",
-     "name": "Rotom Frost",
-     "rank": 1080
-    },
-    {
-     "slug": "seadra",
-     "name": "Seadra",
-     "rank": 1081
     },
     {
      "slug": "stantler",
      "name": "Stantler",
-     "rank": 1082
+     "rank": 1080
     },
     {
      "slug": "piplup",
      "name": "Piplup",
-     "rank": 1083
+     "rank": 1081
     },
     {
-     "slug": "chespin",
-     "name": "Chespin",
-     "rank": 1084
-    },
-    {
-     "slug": "maractus",
-     "name": "Maractus",
-     "rank": 1085
-    },
-    {
-     "slug": "braviary-hisuian",
-     "name": "Hisuian Braviary",
-     "rank": 1086
-    },
-    {
-     "slug": "crabrawler",
-     "name": "Crabrawler",
-     "rank": 1087
-    },
-    {
-     "slug": "komala",
-     "name": "Komala",
-     "rank": 1088
-    },
-    {
-     "slug": "roselia",
-     "name": "Roselia",
-     "rank": 1089
+     "slug": "rotom-frost",
+     "name": "Rotom Frost",
+     "rank": 1082
     },
     {
      "slug": "kadabra-shadow",
      "name": "Shadow Kadabra",
+     "rank": 1083
+    },
+    {
+     "slug": "crabrawler",
+     "name": "Crabrawler",
+     "rank": 1084
+    },
+    {
+     "slug": "seadra",
+     "name": "Seadra",
+     "rank": 1085
+    },
+    {
+     "slug": "gorebyss",
+     "name": "Gorebyss",
+     "rank": 1086
+    },
+    {
+     "slug": "roselia",
+     "name": "Roselia",
+     "rank": 1087
+    },
+    {
+     "slug": "chespin",
+     "name": "Chespin",
+     "rank": 1088
+    },
+    {
+     "slug": "octillery",
+     "name": "Octillery",
+     "rank": 1089
+    },
+    {
+     "slug": "braviary-hisuian",
+     "name": "Hisuian Braviary",
      "rank": 1090
     },
     {
@@ -6614,88 +6614,88 @@
      "rank": 1091
     },
     {
-     "slug": "octillery",
-     "name": "Octillery",
+     "slug": "komala",
+     "name": "Komala",
      "rank": 1092
     },
     {
-     "slug": "gorebyss",
-     "name": "Gorebyss",
+     "slug": "maractus",
+     "name": "Maractus",
      "rank": 1093
-    },
-    {
-     "slug": "glimmet",
-     "name": "Glimmet",
-     "rank": 1094
     },
     {
      "slug": "oricorio-pau",
      "name": "Oricorio Pau",
+     "rank": 1094
+    },
+    {
+     "slug": "glimmet",
+     "name": "Glimmet",
      "rank": 1095
-    },
-    {
-     "slug": "rampardos",
-     "name": "Rampardos",
-     "rank": 1096
-    },
-    {
-     "slug": "roggenrola-shadow",
-     "name": "Shadow Roggenrola",
-     "rank": 1097
-    },
-    {
-     "slug": "accelgor",
-     "name": "Accelgor",
-     "rank": 1098
     },
     {
      "slug": "stantler-shadow",
      "name": "Shadow Stantler",
-     "rank": 1099
+     "rank": 1096
     },
     {
-     "slug": "frogadier",
-     "name": "Frogadier",
-     "rank": 1100
-    },
-    {
-     "slug": "glaceon",
-     "name": "Glaceon",
-     "rank": 1101
-    },
-    {
-     "slug": "cherrim-overcast",
-     "name": "Cherrim Overcast",
-     "rank": 1102
-    },
-    {
-     "slug": "clawitzer",
-     "name": "Clawitzer",
-     "rank": 1103
-    },
-    {
-     "slug": "shaymin-sky",
-     "name": "Shaymin Sky",
-     "rank": 1104
+     "slug": "rampardos",
+     "name": "Rampardos",
+     "rank": 1097
     },
     {
      "slug": "varoom",
      "name": "Varoom",
-     "rank": 1105
+     "rank": 1098
     },
     {
-     "slug": "lycanroc-midnight",
-     "name": "Lycanroc Midnight",
-     "rank": 1106
+     "slug": "frogadier",
+     "name": "Frogadier",
+     "rank": 1099
     },
     {
-     "slug": "sigilyph",
-     "name": "Sigilyph",
-     "rank": 1107
+     "slug": "clawitzer",
+     "name": "Clawitzer",
+     "rank": 1100
+    },
+    {
+     "slug": "roggenrola-shadow",
+     "name": "Shadow Roggenrola",
+     "rank": 1101
+    },
+    {
+     "slug": "accelgor",
+     "name": "Accelgor",
+     "rank": 1102
+    },
+    {
+     "slug": "naganadel",
+     "name": "Naganadel",
+     "rank": 1103
     },
     {
      "slug": "stakataka",
      "name": "Stakataka",
+     "rank": 1104
+    },
+    {
+     "slug": "lycanroc-midnight",
+     "name": "Lycanroc Midnight",
+     "rank": 1105
+    },
+    {
+     "slug": "glaceon",
+     "name": "Glaceon",
+     "rank": 1106
+    },
+    {
+     "slug": "shaymin-sky",
+     "name": "Shaymin Sky",
+     "rank": 1107
+    },
+    {
+     "slug": "sigilyph",
+     "name": "Sigilyph",
      "rank": 1108
     },
     {
@@ -6704,74 +6704,104 @@
      "rank": 1109
     },
     {
-     "slug": "naganadel",
-     "name": "Naganadel",
+     "slug": "cherrim-overcast",
+     "name": "Cherrim Overcast",
      "rank": 1110
-    },
-    {
-     "slug": "geodude",
-     "name": "Geodude",
-     "rank": 1111
-    },
-    {
-     "slug": "roggenrola",
-     "name": "Roggenrola",
-     "rank": 1112
-    },
-    {
-     "slug": "deoxys-speed",
-     "name": "Deoxys Speed",
-     "rank": 1113
-    },
-    {
-     "slug": "golem-shadow",
-     "name": "Shadow Golem",
-     "rank": 1114
-    },
-    {
-     "slug": "piplup-shadow",
-     "name": "Shadow Piplup",
-     "rank": 1115
     },
     {
      "slug": "hoopa-confined",
      "name": "Hoopa Confined",
-     "rank": 1116
+     "rank": 1111
     },
     {
-     "slug": "unfezant",
-     "name": "Unfezant",
-     "rank": 1117
+     "slug": "piplup-shadow",
+     "name": "Shadow Piplup",
+     "rank": 1112
+    },
+    {
+     "slug": "roggenrola",
+     "name": "Roggenrola",
+     "rank": 1113
     },
     {
      "slug": "wugtrio",
      "name": "Wugtrio",
-     "rank": 1118
+     "rank": 1114
     },
     {
-     "slug": "frogadier-shadow",
-     "name": "Shadow Frogadier",
-     "rank": 1119
+     "slug": "geodude",
+     "name": "Geodude",
+     "rank": 1115
+    },
+    {
+     "slug": "golem-shadow",
+     "name": "Shadow Golem",
+     "rank": 1116
+    },
+    {
+     "slug": "deoxys-speed",
+     "name": "Deoxys Speed",
+     "rank": 1117
+    },
+    {
+     "slug": "unfezant",
+     "name": "Unfezant",
+     "rank": 1118
     },
     {
      "slug": "cranidos-shadow",
      "name": "Shadow Cranidos",
+     "rank": 1119
+    },
+    {
+     "slug": "frogadier-shadow",
+     "name": "Shadow Frogadier",
      "rank": 1120
-    },
-    {
-     "slug": "nosepass",
-     "name": "Nosepass",
-     "rank": 1121
-    },
-    {
-     "slug": "seadra-shadow",
-     "name": "Shadow Seadra",
-     "rank": 1122
     },
     {
      "slug": "dottler",
      "name": "Dottler",
+     "rank": 1121
+    },
+    {
+     "slug": "nosepass",
+     "name": "Nosepass",
+     "rank": 1122
+    },
+    {
+     "slug": "seadra-shadow",
+     "name": "Shadow Seadra",
      "rank": 1123
+    },
+    {
+     "slug": "tornadus-incarnate",
+     "name": "Tornadus Incarnate",
+     "rank": 1124
+    },
+    {
+     "slug": "nosepass-shadow",
+     "name": "Shadow Nosepass",
+     "rank": 1125
+    },
+    {
+     "slug": "reuniclus",
+     "name": "Reuniclus",
+     "rank": 1126
+    },
+    {
+     "slug": "ferroseed",
+     "name": "Ferroseed",
+     "rank": 1127
+    },
+    {
+     "slug": "turtwig",
+     "name": "Turtwig",
+     "rank": 1128
+    },
+    {
+     "slug": "tornadus-incarnate-shadow",
+     "name": "Shadow Tornadus Incarnate",
+     "rank": 1129
     },
     {
      "slug": null,
@@ -6798,36 +6828,6 @@
        "name": "Flabébé Yellow"
       }
      ],
-     "rank": 1124
-    },
-    {
-     "slug": "nosepass-shadow",
-     "name": "Shadow Nosepass",
-     "rank": 1125
-    },
-    {
-     "slug": "tornadus-incarnate",
-     "name": "Tornadus Incarnate",
-     "rank": 1126
-    },
-    {
-     "slug": "turtwig",
-     "name": "Turtwig",
-     "rank": 1127
-    },
-    {
-     "slug": "reuniclus",
-     "name": "Reuniclus",
-     "rank": 1128
-    },
-    {
-     "slug": "ferroseed",
-     "name": "Ferroseed",
-     "rank": 1129
-    },
-    {
-     "slug": "tornadus-incarnate-shadow",
-     "name": "Shadow Tornadus Incarnate",
      "rank": 1130
     },
     {
@@ -6851,13 +6851,13 @@
      "rank": 1134
     },
     {
-     "slug": "turtwig-shadow",
-     "name": "Shadow Turtwig",
+     "slug": "indeedee",
+     "name": "Indeedee",
      "rank": 1135
     },
     {
-     "slug": "indeedee",
-     "name": "Indeedee",
+     "slug": "turtwig-shadow",
+     "name": "Shadow Turtwig",
      "rank": 1136
     },
     {
@@ -6866,13 +6866,13 @@
      "rank": 1137
     },
     {
-     "slug": "lilligant",
-     "name": "Lilligant",
+     "slug": "butterfree-shadow",
+     "name": "Shadow Butterfree",
      "rank": 1138
     },
     {
-     "slug": "butterfree-shadow",
-     "name": "Shadow Butterfree",
+     "slug": "lilligant",
+     "name": "Lilligant",
      "rank": 1139
     },
     {
@@ -6881,13 +6881,13 @@
      "rank": 1140
     },
     {
-     "slug": "duosion-shadow",
-     "name": "Shadow Duosion",
+     "slug": "ferroseed-shadow",
+     "name": "Shadow Ferroseed",
      "rank": 1141
     },
     {
-     "slug": "ferroseed-shadow",
-     "name": "Shadow Ferroseed",
+     "slug": "duosion-shadow",
+     "name": "Shadow Duosion",
      "rank": 1142
     },
     {
@@ -6896,13 +6896,13 @@
      "rank": 1143
     },
     {
-     "slug": "skiddo",
-     "name": "Skiddo",
+     "slug": "solosis-shadow",
+     "name": "Shadow Solosis",
      "rank": 1144
     },
     {
-     "slug": "solosis-shadow",
-     "name": "Shadow Solosis",
+     "slug": "skiddo",
+     "name": "Skiddo",
      "rank": 1145
     },
     {
@@ -6936,13 +6936,13 @@
      "rank": 1151
     },
     {
-     "slug": "spoink",
-     "name": "Spoink",
+     "slug": "spoink-shadow",
+     "name": "Shadow Spoink",
      "rank": 1152
     },
     {
-     "slug": "spoink-shadow",
-     "name": "Shadow Spoink",
+     "slug": "spoink",
+     "name": "Spoink",
      "rank": 1153
     },
     {

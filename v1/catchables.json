@@ -9,127 +9,6 @@
    "floor": 10,
    "boostedFloor": 10,
    "start": {
-    "time": "2026-12-02T06:00:00",
-    "kind": "local"
-   },
-   "end": {
-    "time": "2026-12-07T20:00:00",
-    "kind": "local"
-   }
-  },
-  {
-   "slug": "frillish",
-   "name": "Frillish",
-   "kind": "raid",
-   "level": 20,
-   "boostedLevel": 25,
-   "floor": 10,
-   "boostedFloor": 10,
-   "start": {
-    "time": "2026-12-02T06:00:00",
-    "kind": "local"
-   },
-   "end": {
-    "time": "2026-12-07T20:00:00",
-    "kind": "local"
-   }
-  },
-  {
-   "slug": null,
-   "name": "Frillish (Female)",
-   "unmatched": true,
-   "source": "Frillish (Female)",
-   "kind": "raid",
-   "level": 20,
-   "boostedLevel": 25,
-   "floor": 10,
-   "boostedFloor": 10,
-   "start": {
-    "time": "2026-12-02T06:00:00",
-    "kind": "local"
-   },
-   "end": {
-    "time": "2026-12-07T20:00:00",
-    "kind": "local"
-   }
-  },
-  {
-   "slug": "sandygast",
-   "name": "Sandygast",
-   "kind": "raid",
-   "level": 20,
-   "boostedLevel": 25,
-   "floor": 10,
-   "boostedFloor": 10,
-   "start": {
-    "time": "2026-12-02T06:00:00",
-    "kind": "local"
-   },
-   "end": {
-    "time": "2026-12-07T20:00:00",
-    "kind": "local"
-   }
-  },
-  {
-   "slug": "pyukumuku",
-   "name": "Pyukumuku",
-   "kind": "raid",
-   "level": 20,
-   "boostedLevel": 25,
-   "floor": 10,
-   "boostedFloor": 10,
-   "start": {
-    "time": "2026-12-02T06:00:00",
-    "kind": "local"
-   },
-   "end": {
-    "time": "2026-12-07T20:00:00",
-    "kind": "local"
-   }
-  },
-  {
-   "slug": "regidrago",
-   "name": "Regidrago",
-   "kind": "raid",
-   "level": 20,
-   "boostedLevel": 25,
-   "floor": 10,
-   "boostedFloor": 10,
-   "start": {
-    "time": "2026-12-02T06:00:00",
-    "kind": "local"
-   },
-   "end": {
-    "time": "2026-12-07T20:00:00",
-    "kind": "local"
-   }
-  },
-  {
-   "slug": "slowbro",
-   "name": "Slowbro",
-   "kind": "raid",
-   "level": 20,
-   "boostedLevel": 25,
-   "floor": 10,
-   "boostedFloor": 10,
-   "start": {
-    "time": "2026-12-02T06:00:00",
-    "kind": "local"
-   },
-   "end": {
-    "time": "2026-12-07T20:00:00",
-    "kind": "local"
-   }
-  },
-  {
-   "slug": "diglett-alola",
-   "name": "Alolan Diglett",
-   "kind": "raid",
-   "level": 20,
-   "boostedLevel": 25,
-   "floor": 10,
-   "boostedFloor": 10,
-   "start": {
     "time": "2026-12-07T20:00:00",
     "kind": "local"
    },
@@ -2412,171 +2291,6 @@
    "end": null
   },
   {
-   "slug": "tangela",
-   "name": "Tangela",
-   "kind": "research",
-   "level": 15,
-   "boostedLevel": null,
-   "floor": 10,
-   "boostedFloor": null,
-   "start": null,
-   "end": {
-    "time": "2026-12-07T20:00:00",
-    "kind": "local"
-   }
-  },
-  {
-   "slug": "shroomish",
-   "name": "Shroomish",
-   "kind": "research",
-   "level": 15,
-   "boostedLevel": null,
-   "floor": 10,
-   "boostedFloor": null,
-   "start": null,
-   "end": {
-    "time": "2026-12-07T20:00:00",
-    "kind": "local"
-   }
-  },
-  {
-   "slug": "bounsweet",
-   "name": "Bounsweet",
-   "kind": "research",
-   "level": 15,
-   "boostedLevel": null,
-   "floor": 10,
-   "boostedFloor": null,
-   "start": null,
-   "end": {
-    "time": "2026-12-07T20:00:00",
-    "kind": "local"
-   }
-  },
-  {
-   "slug": "psyduck",
-   "name": "Psyduck",
-   "kind": "research",
-   "level": 15,
-   "boostedLevel": null,
-   "floor": 10,
-   "boostedFloor": null,
-   "start": null,
-   "end": null
-  },
-  {
-   "slug": "tentacool",
-   "name": "Tentacool",
-   "kind": "research",
-   "level": 15,
-   "boostedLevel": null,
-   "floor": 10,
-   "boostedFloor": null,
-   "start": null,
-   "end": {
-    "time": "2026-12-07T20:00:00",
-    "kind": "local"
-   }
-  },
-  {
-   "slug": "shellder",
-   "name": "Shellder",
-   "kind": "research",
-   "level": 15,
-   "boostedLevel": null,
-   "floor": 10,
-   "boostedFloor": null,
-   "start": null,
-   "end": {
-    "time": "2026-12-07T20:00:00",
-    "kind": "local"
-   }
-  },
-  {
-   "slug": "slowbro",
-   "name": "Slowbro",
-   "kind": "research",
-   "level": 15,
-   "boostedLevel": null,
-   "floor": 10,
-   "boostedFloor": null,
-   "start": null,
-   "end": {
-    "time": "2026-12-07T20:00:00",
-    "kind": "local"
-   }
-  },
-  {
-   "slug": "ludicolo",
-   "name": "Ludicolo",
-   "kind": "research",
-   "level": 15,
-   "boostedLevel": null,
-   "floor": 10,
-   "boostedFloor": null,
-   "start": null,
-   "end": {
-    "time": "2026-12-07T20:00:00",
-    "kind": "local"
-   }
-  },
-  {
-   "slug": "breloom",
-   "name": "Breloom",
-   "kind": "research",
-   "level": 15,
-   "boostedLevel": null,
-   "floor": 10,
-   "boostedFloor": null,
-   "start": null,
-   "end": {
-    "time": "2026-12-07T20:00:00",
-    "kind": "local"
-   }
-  },
-  {
-   "slug": "cloyster",
-   "name": "Cloyster",
-   "kind": "research",
-   "level": 15,
-   "boostedLevel": null,
-   "floor": 10,
-   "boostedFloor": null,
-   "start": null,
-   "end": {
-    "time": "2026-12-07T20:00:00",
-    "kind": "local"
-   }
-  },
-  {
-   "slug": "staryu",
-   "name": "Staryu",
-   "kind": "research",
-   "level": 15,
-   "boostedLevel": null,
-   "floor": 10,
-   "boostedFloor": null,
-   "start": null,
-   "end": {
-    "time": "2026-12-07T20:00:00",
-    "kind": "local"
-   }
-  },
-  {
-   "slug": "starmie",
-   "name": "Starmie",
-   "kind": "research",
-   "level": 15,
-   "boostedLevel": null,
-   "floor": 10,
-   "boostedFloor": null,
-   "start": null,
-   "end": {
-    "time": "2026-12-07T20:00:00",
-    "kind": "local"
-   }
-  },
-  {
    "slug": "magikarp",
    "name": "Magikarp",
    "kind": "research",
@@ -2634,6 +2348,17 @@
   {
    "slug": "axew",
    "name": "Axew",
+   "kind": "research",
+   "level": 15,
+   "boostedLevel": null,
+   "floor": 10,
+   "boostedFloor": null,
+   "start": null,
+   "end": null
+  },
+  {
+   "slug": "psyduck",
+   "name": "Psyduck",
    "kind": "research",
    "level": 15,
    "boostedLevel": null,

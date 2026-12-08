@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "built": "2026-12-07T23:26:25Z",
+ "built": "2026-12-08T21:37:27Z",
  "items": [
   {
    "id": "catalog:label:background.lc-pokelid-gunma:dbe6f116e0eb",
@@ -1901,56 +1901,6 @@
    "firstSeen": "2026-11-14"
   },
   {
-   "id": "events:c9c03342.rule.4a308c:bd458555f7f9",
-   "kind": "auto-read",
-   "held": false,
-   "origin": {
-    "id": "page:gigantamax-inteleon-max-battle-day-2026",
-    "title": "Gigantamax Inteleon Max Battle Day",
-    "note": "The event's own page, read by two models"
-   },
-   "field": "Special rule · Where can I find Max Battles?",
-   "order": 6,
-   "answerFormat": "text",
-   "answerHint": "The sentence that states the rule",
-   "readings": [
-    {
-     "who": "Both models",
-     "value": "Max Battles appear at Power Spots and require teamwork. Use the Pokémon GO Map to find active battles and locations where battles may appear during the event.",
-     "quote": "Max Battles appear at Power Spots and require teamwork. Use the Pokémon GO Map to find active battles and locations where battles may appear during the event.",
-     "url": "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-2026/"
-    }
-   ],
-   "value": "Max Battles appear at Power Spots and require teamwork. Use the Pokémon GO Map to find active battles and locations where battles may appear during the event.",
-   "section": "events",
-   "firstSeen": "2026-11-26"
-  },
-  {
-   "id": "events:c9c03342.rule.a860be:28bbdfed9bd7",
-   "kind": "auto-read",
-   "held": false,
-   "origin": {
-    "id": "page:gigantamax-inteleon-max-battle-day-2026",
-    "title": "Gigantamax Inteleon Max Battle Day",
-    "note": "The event's own page, read by two models"
-   },
-   "field": "Special rule · Featured Pokémon",
-   "order": 5,
-   "answerFormat": "text",
-   "answerHint": "The sentence that states the rule",
-   "readings": [
-    {
-     "who": "Both models",
-     "value": "The following Pokémon will appear in six-star Max Battles!",
-     "quote": "The following Pokémon will appear in six-star Max Battles!",
-     "url": "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-2026/"
-    }
-   ],
-   "value": "The following Pokémon will appear in six-star Max Battles!",
-   "section": "events",
-   "firstSeen": "2026-11-26"
-  },
-  {
    "id": "events:cb50e86f.rule.1472be:3076f434d46a",
    "kind": "auto-read",
    "held": false,
@@ -2286,26 +2236,6 @@
    "firstSeen": "2026-12-07"
   },
   {
-   "id": "raids:fallback.49f35e6e:4fc8e292eb48",
-   "kind": "fallback-read",
-   "held": false,
-   "origin": {
-    "id": "raids:fallback:tropical-paradise-2026-regidrago",
-    "title": "Tropical Paradise 2026 (Regidrago)",
-    "note": "Read by two models: the parser could not read the page"
-   },
-   "field": "Bosses read by the models",
-   "readings": [
-    {
-     "who": "Claude and GPT",
-     "value": "7 bosses read alike by both models",
-     "url": "https://leekduck.com/raids/tropical-paradise-2026-regidrago"
-    }
-   ],
-   "section": "raids",
-   "firstSeen": "2026-11-26"
-  },
-  {
    "id": "raids:fallback.80c8f3bb:99b85eb369ef",
    "kind": "fallback-read",
    "held": false,
@@ -2404,33 +2334,6 @@
    ],
    "section": "raids",
    "firstSeen": "2026-11-26"
-  },
-  {
-   "id": "raids:tier-5:3c3a23a39b34",
-   "kind": "source-disagreement",
-   "held": false,
-   "origin": {
-    "id": "raids",
-    "title": "Current raid bosses",
-    "note": "LeekDuck against Pokebattler"
-   },
-   "field": "5-Star Raids",
-   "readings": [
-    {
-     "who": "LeekDuck",
-     "value": "Regidrago",
-     "url": "https://leekduck.com/raids/"
-    },
-    {
-     "who": "Pokebattler",
-     "value": "Cobalion, Heatran, Latias, Latios, Regidrago, Regieleki, Terrakion, Virizion",
-     "url": "https://www.pokebattler.com/raids"
-    }
-   ],
-   "showing": 0,
-   "answerHint": "Boss names, separated by commas",
-   "section": "raids",
-   "firstSeen": "2026-12-07"
   }
  ],
  "applied": [

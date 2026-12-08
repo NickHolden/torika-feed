@@ -9,111 +9,6 @@
   }
  },
  "pages": {
-  "gigantamax-inteleon-max-battle-day-2026": {
-   "readers": [
-    "Claude",
-    "GPT"
-   ],
-   "hash": "sha256-b918c022c86fb99e36c64cb3ce87093ada641b65a2511e00087c1deab1a3c39b",
-   "readings": [
-    {
-     "debuts": [],
-     "featured_attacks": [],
-     "special_rules": [
-      {
-       "heading": "Featured Pokémon",
-       "quote": "The following Pokémon will appear in six-star Max Battles!"
-      },
-      {
-       "heading": "Where can I find Max Battles?",
-       "quote": "Max Battles appear at Power Spots and require teamwork. Use the Pokémon GO Map to find active battles and locations where battles may appear during the event."
-      }
-     ],
-     "season_groups": []
-    },
-    {
-     "debuts": [],
-     "featured_attacks": [],
-     "special_rules": [
-      {
-       "heading": "Featured Pokémon",
-       "quote": "The following Pokémon will appear in six-star Max Battles!"
-      },
-      {
-       "heading": "Where can I find Max Battles?",
-       "quote": "Max Battles appear at Power Spots and require teamwork. Use the Pokémon GO Map to find active battles and locations where battles may appear during the event."
-      }
-     ],
-     "season_groups": []
-    }
-   ],
-   "seen": {
-    "events:c9c03342.rule.a860be:28bbdfed9bd7": {
-     "item": {
-      "id": "events:c9c03342.rule.a860be:28bbdfed9bd7",
-      "kind": "auto-read",
-      "held": false,
-      "origin": {
-       "id": "page:gigantamax-inteleon-max-battle-day-2026",
-       "title": "Gigantamax Inteleon Max Battle Day",
-       "note": "The event's own page, read by two models"
-      },
-      "field": "Special rule · Featured Pokémon",
-      "order": 5,
-      "answerFormat": "text",
-      "answerHint": "The sentence that states the rule",
-      "readings": [
-       {
-        "who": "Both models",
-        "value": "The following Pokémon will appear in six-star Max Battles!",
-        "quote": "The following Pokémon will appear in six-star Max Battles!",
-        "url": "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-2026/"
-       }
-      ],
-      "value": "The following Pokémon will appear in six-star Max Battles!"
-     },
-     "meta": {
-      "source": "events:c9c03342.rule.a860be:28bbdfed9bd7",
-      "value": "The following Pokémon will appear in six-star Max Battles!",
-      "ja": null
-     }
-    },
-    "events:c9c03342.rule.4a308c:bd458555f7f9": {
-     "item": {
-      "id": "events:c9c03342.rule.4a308c:bd458555f7f9",
-      "kind": "auto-read",
-      "held": false,
-      "origin": {
-       "id": "page:gigantamax-inteleon-max-battle-day-2026",
-       "title": "Gigantamax Inteleon Max Battle Day",
-       "note": "The event's own page, read by two models"
-      },
-      "field": "Special rule · Where can I find Max Battles?",
-      "order": 6,
-      "answerFormat": "text",
-      "answerHint": "The sentence that states the rule",
-      "readings": [
-       {
-        "who": "Both models",
-        "value": "Max Battles appear at Power Spots and require teamwork. Use the Pokémon GO Map to find active battles and locations where battles may appear during the event.",
-        "quote": "Max Battles appear at Power Spots and require teamwork. Use the Pokémon GO Map to find active battles and locations where battles may appear during the event.",
-        "url": "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-2026/"
-       }
-      ],
-      "value": "Max Battles appear at Power Spots and require teamwork. Use the Pokémon GO Map to find active battles and locations where battles may appear during the event."
-     },
-     "meta": {
-      "source": "events:c9c03342.rule.4a308c:bd458555f7f9",
-      "value": "Max Battles appear at Power Spots and require teamwork. Use the Pokémon GO Map to find active battles and locations where battles may appear during the event.",
-      "ja": null
-     }
-    }
-   },
-   "open": [
-    "events:c9c03342.rule.a860be:28bbdfed9bd7",
-    "events:c9c03342.rule.4a308c:bd458555f7f9"
-   ]
-  },
   "tropical-paradise-2026": {
    "readers": [
     "Claude",
@@ -404,7 +299,7 @@
     "Claude",
     "GPT"
    ],
-   "hash": "sha256-257e1eee75f1fec0337623b1b96966840db601db8c5c8aff038d534af0bab597",
+   "hash": "sha256-9f6ccebc836c50834077d50f32c1d8cbb78c79fae8da37c5170ef7b8bb1ef131",
    "readings": [
     {
      "debuts": [],
@@ -5358,60 +5253,6 @@
   }
  },
  "parsed": {
-  "gigantamax-inteleon-max-battle-day-2026": {
-   "description": [
-    {
-     "kind": "text",
-     "text": "The Gigantamax Inteleon Max Battle Day event will take place on December 5, 2026 from 2 pm to 5 pm local time."
-    }
-   ],
-   "research": [],
-   "pokemon": [],
-   "shiny": {
-    "notes": [
-     "Shiny Gigantamax Inteleon will be released with the start of the event.",
-     "Gigantamax Inteleon"
-    ],
-    "pokemon": [
-     {
-      "name": "Gigantamax Inteleon",
-      "written": "Gigantamax Inteleon",
-      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm818.fGIGANTAMAX.s.icon.png",
-      "shiny": false
-     }
-    ]
-   },
-   "bonuses": [
-    {
-     "title": null,
-     "description": null,
-     "items": [
-      "Max Particle collection limit increased to 1,600",
-      "All Power Spots will host Gigantamax Battles",
-      "Power Spots will refresh more frequently",
-      "Additional Power Spots will be active",
-      "8× Max Particles from Power Spots",
-      "Up to three Special Trades for the day",
-      "From December 4 at 4:00 p.m. to December 5 at 8:00 p.m. PST (GMT −8), the daily Remote Raid limit will increase from 10 to 20"
-     ]
-    },
-    {
-     "title": null,
-     "description": null,
-     "items": [
-      "2× Max Particles from exploring*",
-      "1/4 Adventuring distance to receive Max Particles**"
-     ]
-    },
-    {
-     "title": "Event Ticket",
-     "description": null,
-     "items": [
-      "2× XP from Max Battles"
-     ]
-    }
-   ]
-  },
   "tropical-paradise-2026": {
    "description": [
     {
@@ -5903,7 +5744,7 @@
    "description": [
     {
      "kind": "text",
-     "text": "A Raid Hour is scheduled from 6:00 p.m. to 7:00 p.m. local time. The featured raid boss has not been announced yet. During this hour there will be an increased number of five-star raids."
+     "text": "A Raid Hour featuring Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki, and Regidrago is scheduled from 6:00 p.m. to 7:00 p.m. local time. During this hour there will be an increased number of five-star raids."
     }
    ],
    "research": [],
