@@ -2,494 +2,6 @@
  "source": "fork",
  "events": [
   {
-   "id": "tropical-paradise-2026",
-   "name": "Tropical Paradise",
-   "type": "event",
-   "types": [
-    "event"
-   ],
-   "heading": "Event",
-   "link": "https://leekduck.com/events/tropical-paradise-2026/",
-   "image": "https://cdn.leekduck.com/assets/img/events/tropical-paradise-2026.jpg",
-   "start": {
-    "time": "2026-12-01T10:00:00",
-    "kind": "local"
-   },
-   "end": {
-    "time": "2026-12-07T20:00:00",
-    "kind": "local"
-   },
-   "inPerson": false,
-   "venueOffset": null,
-   "bonuses": [
-    {
-     "title": "Tier 1 – Rank 10",
-     "description": "Reach Major Milestones on GO Pass: Tropical Paradise to unlock these bonuses.",
-     "items": [
-      "2× Raid XP"
-     ],
-     "notes": []
-    },
-    {
-     "title": "Tier 2 – Rank 20",
-     "description": null,
-     "items": [
-      "5× Mega Energy for exploring with Slowpoke, Slowbro, or Slowking as your buddy after Mega Evolving Slowbro at least once"
-     ],
-     "notes": []
-    }
-   ],
-   "times": [
-    {
-     "label": "Wild",
-     "detail": null,
-     "when": [
-      {
-       "date": "December 4",
-       "endDate": "December 7",
-       "from": "10:00 a.m.",
-       "to": "8:00 p.m.",
-       "allDay": false,
-       "everyDay": false
-      }
-     ]
-    }
-   ],
-   "notes": [
-    {
-     "title": "Wild",
-     "text": "The following Pokémon will appear in the wild, along with other event-themed Pokémon."
-    },
-    {
-     "title": "Wild",
-     "text": "You might even encounter Snorlax!"
-    },
-    {
-     "title": "Wild",
-     "text": "Additional Pokémon will be featured at different times during the event."
-    },
-    {
-     "title": "Wild",
-     "text": "You might even encounter Alolan Exeggutor!"
-    },
-    {
-     "title": "Shiny",
-     "text": "Pyukumuku will be available in its Shiny variant from its debut!"
-    },
-    {
-     "title": "Shiny",
-     "text": "Pyukumuku"
-    }
-   ],
-   "daily": null,
-   "promoCodes": [],
-   "encounters": [
-    {
-     "group": "Wild",
-     "pokemon": [
-      {
-       "slug": "slowpoke",
-       "name": "Slowpoke",
-       "shiny": true
-      },
-      {
-       "slug": "shellder",
-       "name": "Shellder",
-       "shiny": true
-      },
-      {
-       "slug": "wingull",
-       "name": "Wingull",
-       "shiny": true
-      },
-      {
-       "slug": "slakoth",
-       "name": "Slakoth",
-       "shiny": true
-      },
-      {
-       "slug": "rowlet",
-       "name": "Rowlet",
-       "shiny": true
-      },
-      {
-       "slug": "litten",
-       "name": "Litten",
-       "shiny": true
-      },
-      {
-       "slug": "popplio",
-       "name": "Popplio",
-       "shiny": true
-      },
-      {
-       "slug": "sandygast",
-       "name": "Sandygast",
-       "shiny": true
-      },
-      {
-       "slug": "snorlax",
-       "name": "Snorlax",
-       "shiny": true
-      },
-      {
-       "slug": "hoppip",
-       "name": "Hoppip",
-       "shiny": true
-      },
-      {
-       "slug": "lotad",
-       "name": "Lotad",
-       "shiny": true
-      },
-      {
-       "slug": "shroomish",
-       "name": "Shroomish",
-       "shiny": true
-      },
-      {
-       "slug": "cherubi",
-       "name": "Cherubi",
-       "shiny": true
-      },
-      {
-       "slug": "exeggutor-alola",
-       "name": "Alolan Exeggutor",
-       "shiny": true
-      }
-     ]
-    },
-    {
-     "group": "Raids",
-     "pokemon": [
-      {
-       "slug": "diglett-alola",
-       "name": "Alolan Diglett",
-       "shiny": true
-      },
-      {
-       "slug": "frillish",
-       "name": "Frillish",
-       "shiny": true
-      },
-      {
-       "slug": "sandygast",
-       "name": "Sandygast",
-       "shiny": true
-      },
-      {
-       "slug": "pyukumuku",
-       "name": "Pyukumuku",
-       "shiny": true
-      }
-     ]
-    },
-    {
-     "group": "Mega Raids",
-     "pokemon": [
-      {
-       "slug": "slowbro-mega",
-       "name": "Mega Slowbro",
-       "shiny": true
-      }
-     ]
-    },
-    {
-     "group": "Research",
-     "pokemon": [
-      {
-       "slug": "tangela",
-       "name": "Tangela",
-       "shiny": true
-      },
-      {
-       "slug": "shroomish",
-       "name": "Shroomish",
-       "shiny": true
-      },
-      {
-       "slug": "bounsweet",
-       "name": "Bounsweet",
-       "shiny": true
-      },
-      {
-       "slug": "psyduck",
-       "name": "Psyduck",
-       "shiny": true
-      },
-      {
-       "slug": "tentacool",
-       "name": "Tentacool",
-       "shiny": true
-      },
-      {
-       "slug": "shellder",
-       "name": "Shellder",
-       "shiny": true
-      },
-      {
-       "slug": "slowbro",
-       "name": "Slowbro",
-       "shiny": true
-      },
-      {
-       "slug": "ludicolo",
-       "name": "Ludicolo",
-       "shiny": true
-      },
-      {
-       "slug": "breloom",
-       "name": "Breloom",
-       "shiny": true
-      },
-      {
-       "slug": "cloyster",
-       "name": "Cloyster",
-       "shiny": true
-      },
-      {
-       "slug": "staryu",
-       "name": "Staryu",
-       "shiny": true
-      },
-      {
-       "slug": "starmie",
-       "name": "Starmie",
-       "shiny": true
-      }
-     ]
-    }
-   ],
-   "research": [
-    {
-     "kind": "field",
-     "title": "Tropical Paradise Tasks",
-     "step": null,
-     "tasks": [
-      {
-       "text": "Catch 10 Grass-type Pokémon",
-       "rewards": [
-        {
-         "type": "encounter",
-         "shiny": true,
-         "cp": {
-          "min": 909,
-          "max": 959
-         },
-         "slug": "tangela",
-         "name": "Tangela"
-        },
-        {
-         "type": "encounter",
-         "shiny": true,
-         "cp": {
-          "min": 316,
-          "max": 347
-         },
-         "slug": "shroomish",
-         "name": "Shroomish"
-        },
-        {
-         "type": "encounter",
-         "shiny": true,
-         "cp": {
-          "min": 178,
-          "max": 201
-         },
-         "slug": "bounsweet",
-         "name": "Bounsweet"
-        }
-       ]
-      },
-      {
-       "text": "Catch 10 Water-type Pokémon",
-       "rewards": [
-        {
-         "type": "encounter",
-         "shiny": true,
-         "cp": {
-          "min": 439,
-          "max": 474
-         },
-         "slug": "psyduck",
-         "name": "Psyduck"
-        },
-        {
-         "type": "encounter",
-         "shiny": true,
-         "cp": {
-          "min": 411,
-          "max": 446
-         },
-         "slug": "tentacool",
-         "name": "Tentacool"
-        },
-        {
-         "type": "encounter",
-         "shiny": true,
-         "cp": {
-          "min": 428,
-          "max": 463
-         },
-         "slug": "shellder",
-         "name": "Shellder"
-        }
-       ]
-      },
-      {
-       "text": "Catch 20 Grass- or Water-type Pokémon",
-       "rewards": [
-        {
-         "type": "encounter",
-         "shiny": true,
-         "cp": {
-          "min": 1037,
-          "max": 1090
-         },
-         "slug": "slowbro",
-         "name": "Slowbro"
-        },
-        {
-         "type": "encounter",
-         "shiny": true,
-         "cp": {
-          "min": 944,
-          "max": 995
-         },
-         "slug": "ludicolo",
-         "name": "Ludicolo"
-        },
-        {
-         "type": "encounter",
-         "shiny": true,
-         "cp": {
-          "min": 1071,
-          "max": 1126
-         },
-         "slug": "breloom",
-         "name": "Breloom"
-        }
-       ]
-      },
-      {
-       "text": "Power up Water-type Pokémon 10 times",
-       "rewards": [
-        {
-         "type": "resource",
-         "quantity": 25,
-         "name": "Slowbro Mega Energy",
-         "icon": "art/21b1092c54acbc207e31f68636e5af33.png"
-        }
-       ]
-      },
-      {
-       "text": "Win a raid",
-       "rewards": [
-        {
-         "type": "encounter",
-         "shiny": true,
-         "cp": {
-          "min": 428,
-          "max": 463
-         },
-         "slug": "shellder",
-         "name": "Shellder"
-        },
-        {
-         "type": "encounter",
-         "shiny": true,
-         "cp": {
-          "min": 1037,
-          "max": 1092
-         },
-         "slug": "cloyster",
-         "name": "Cloyster"
-        },
-        {
-         "type": "encounter",
-         "shiny": true,
-         "cp": {
-          "min": 459,
-          "max": 495
-         },
-         "slug": "staryu",
-         "name": "Staryu"
-        },
-        {
-         "type": "encounter",
-         "shiny": true,
-         "cp": {
-          "min": 1053,
-          "max": 1107
-         },
-         "slug": "starmie",
-         "name": "Starmie"
-        }
-       ]
-      }
-     ],
-     "rewards": []
-    }
-   ],
-   "sources": [
-    {
-     "name": "LeekDuck",
-     "url": "https://leekduck.com/events/tropical-paradise-2026/",
-     "read": "2026-12-08T21:37:27Z"
-    }
-   ],
-   "listed": true,
-   "description": [
-    {
-     "kind": "text",
-     "text": "Pyukumuku makes its Pokémon GO debut, and Mega Slowbro can reach the Super Max Mega Level for the first time! Enjoy event-themed wild encounters, raids, and Field Research, plus rewards and bonuses from the event GO Pass."
-    },
-    {
-     "kind": "text",
-     "text": "Tropical Paradise runs from Tuesday, December 1, at 10:00 a.m. to Monday, December 7, 2026, at 8:00 p.m. local time."
-    }
-   ],
-   "freeText": {
-    "debuts": [
-     {
-      "kind": "pokemon",
-      "value": [
-       "Pyukumuku"
-      ],
-      "status": "auto-read",
-      "quote": "Pyukumuku, originally discovered in the Alola region, makes its Pokémon GO debut. It will be available in three-star raids and from the event GO Pass, and it can be Shiny if you’re lucky!",
-      "url": "https://leekduck.com/events/tropical-paradise-2026/"
-     }
-    ],
-    "attacks": [],
-    "rules": [
-     {
-      "heading": "Attack Availability Update",
-      "value": "Starting with this event, Pyukumuku can learn the Fast Attack Soak.",
-      "status": "auto-read",
-      "quote": "Starting with this event, Pyukumuku can learn the Fast Attack Soak.",
-      "url": "https://leekduck.com/events/tropical-paradise-2026/"
-     },
-     {
-      "heading": "Mega Slowbro: Super Max Level",
-      "value": "First, increase Slowbro’s Mega Level to Max, the third level. To progress to Super Max, you’ll need to use Slowbro Mega Energy to power it up; Mega Evolving alone is not enough.",
-      "status": "auto-read",
-      "quote": "First, increase Slowbro’s Mega Level to Max, the third level. To progress to Super Max, you’ll need to use Slowbro Mega Energy to power it up; Mega Evolving alone is not enough.",
-      "url": "https://leekduck.com/events/tropical-paradise-2026/"
-     },
-     {
-      "heading": "Chilling Water+",
-      "value": "Slowbro can now use the additional Charged Attack Chilling Water+ while Mega Evolved. Its power increases with the Pokémon’s Mega Level.",
-      "status": "auto-read",
-      "quote": "Slowbro can now use the additional Charged Attack Chilling Water+ while Mega Evolved. Its power increases with the Pokémon’s Mega Level.",
-      "url": "https://leekduck.com/events/tropical-paradise-2026/"
-     }
-    ],
-    "groups": [],
-    "read": true
-   }
-  },
-  {
    "id": "max-mondays-2026-12-07",
    "name": "Dynamax Deino during Max Monday",
    "type": "max-mondays",
@@ -531,7 +43,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/max-mondays-2026-12-07/",
-     "read": "2026-12-08T21:37:27Z"
+     "read": "2026-12-10T00:25:46Z"
     }
    ],
    "listed": true,
@@ -597,7 +109,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-edition_master-league-mega-edition-split-1/",
-     "read": "2026-12-08T21:37:27Z"
+     "read": "2026-12-10T00:25:46Z"
     }
    ],
    "listed": true,
@@ -699,7 +211,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/mega-slowbro-in-mega-raids-december-2026/",
-     "read": "2026-12-08T21:37:27Z"
+     "read": "2026-12-10T00:25:46Z"
     }
    ],
    "listed": true,
@@ -765,7 +277,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/regidrago-in-5-star-raid-battles-december-2026/",
-     "read": "2026-12-08T21:37:27Z"
+     "read": "2026-12-10T00:25:46Z"
     }
    ],
    "listed": true,
@@ -819,7 +331,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/raidhour20261209/",
-     "read": "2026-12-08T21:37:27Z"
+     "read": "2026-12-10T00:25:46Z"
     }
    ],
    "listed": true,
@@ -886,7 +398,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/pokemonspotlighthour2026-12-10/",
-     "read": "2026-12-08T21:37:27Z"
+     "read": "2026-12-10T00:25:46Z"
     }
    ],
    "listed": true,
@@ -1265,7 +777,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/december-communityday2026/",
-     "read": "2026-12-08T21:37:27Z"
+     "read": "2026-12-10T00:25:46Z"
     }
    ],
    "listed": true,
@@ -1714,7 +1226,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/pokemon-champions-celebration-event-2026/",
-     "read": "2026-12-08T21:37:27Z"
+     "read": "2026-12-10T00:25:46Z"
     }
    ],
    "listed": true,
@@ -1796,7 +1308,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/max-mondays-2026-12-14/",
-     "read": "2026-12-08T21:37:27Z"
+     "read": "2026-12-10T00:25:46Z"
     }
    ],
    "listed": true,
@@ -1862,7 +1374,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_mountain-cup-great-league-edition/",
-     "read": "2026-12-08T21:37:27Z"
+     "read": "2026-12-10T00:25:46Z"
     }
    ],
    "listed": true,
@@ -1948,7 +1460,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/mega-gengar-in-mega-raids-december-2026/",
-     "read": "2026-12-08T21:37:27Z"
+     "read": "2026-12-10T00:25:46Z"
     }
    ],
    "listed": true,
@@ -2049,7 +1561,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/pokemon-champions-celebration-5-star-raid-battles-december-2026/",
-     "read": "2026-12-08T21:37:27Z"
+     "read": "2026-12-10T00:25:46Z"
     }
    ],
    "listed": true,
@@ -2107,7 +1619,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/raidhour20261216/",
-     "read": "2026-12-08T21:37:27Z"
+     "read": "2026-12-10T00:25:46Z"
     }
    ],
    "listed": true,
@@ -2210,7 +1722,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/minior-showers-geminids-2026/",
-     "read": "2026-12-08T21:37:27Z"
+     "read": "2026-12-10T00:25:46Z"
     }
    ],
    "listed": true,
@@ -2317,7 +1829,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/pokemonspotlighthour2026-12-17/",
-     "read": "2026-12-08T21:37:27Z"
+     "read": "2026-12-10T00:25:46Z"
     }
    ],
    "listed": true,
@@ -2480,7 +1992,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/clone-special-raid-day-2026/",
-     "read": "2026-12-08T21:37:27Z"
+     "read": "2026-12-10T00:25:46Z"
     }
    ],
    "listed": true,
@@ -2547,7 +2059,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/choose-your-path-daydream-destinations-2026-12-15/",
-     "read": "2026-12-08T21:37:27Z"
+     "read": "2026-12-10T00:25:46Z"
     }
    ],
    "listed": true,
@@ -2625,7 +2137,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/max-mondays-2026-12-21/",
-     "read": "2026-12-08T21:37:27Z"
+     "read": "2026-12-10T00:25:46Z"
     }
    ],
    "listed": true,
@@ -2691,7 +2203,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/gbl-daydream-destinations_ultra-league-mega-edition_holiday-cup-great-league-edition/",
-     "read": "2026-12-08T21:37:27Z"
+     "read": "2026-12-10T00:25:46Z"
     }
    ],
    "listed": true,
@@ -2777,7 +2289,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/ho-oh-in-5-star-raid-battles-december-2026/",
-     "read": "2026-12-08T21:37:27Z"
+     "read": "2026-12-10T00:25:46Z"
     }
    ],
    "listed": true,
@@ -2851,7 +2363,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/mega-skarmory-in-mega-raids-december-2026/",
-     "read": "2026-12-08T21:37:27Z"
+     "read": "2026-12-10T00:25:46Z"
     }
    ],
    "listed": true,
@@ -2897,7 +2409,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/raidhour20261223/",
-     "read": "2026-12-08T21:37:27Z"
+     "read": "2026-12-10T00:25:46Z"
     }
    ],
    "listed": true,
@@ -2964,7 +2476,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/pokemonspotlighthour2026-12-24/",
-     "read": "2026-12-08T21:37:27Z"
+     "read": "2026-12-10T00:25:46Z"
     }
    ],
    "listed": true,
@@ -3043,7 +2555,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/chingling-hatch-day-2026/",
-     "read": "2026-12-08T21:37:27Z"
+     "read": "2026-12-10T00:25:46Z"
     }
    ],
    "listed": true,
@@ -3319,7 +2831,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/winter-holiday-2026/",
-     "read": "2026-12-08T21:37:27Z"
+     "read": "2026-12-10T00:25:46Z"
     }
    ],
    "listed": true,
@@ -3398,7 +2910,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/max-mondays-2026-12-28/",
-     "read": "2026-12-08T21:37:27Z"
+     "read": "2026-12-10T00:25:46Z"
     }
    ],
    "listed": true,
@@ -3464,7 +2976,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/gbl-daydream-destinations_master-league-mega-edition_holiday-cup-great-league-edition/",
-     "read": "2026-12-08T21:37:27Z"
+     "read": "2026-12-10T00:25:46Z"
     }
    ],
    "listed": true,
@@ -3554,7 +3066,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/lugia-in-5-star-raid-battles-december-2026/",
-     "read": "2026-12-08T21:37:27Z"
+     "read": "2026-12-10T00:25:46Z"
     }
    ],
    "listed": true,
@@ -3628,7 +3140,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/mega-glalie-in-mega-raids-december-2026/",
-     "read": "2026-12-08T21:37:27Z"
+     "read": "2026-12-10T00:25:46Z"
     }
    ],
    "listed": true,
@@ -3674,7 +3186,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/raidhour20261230/",
-     "read": "2026-12-08T21:37:27Z"
+     "read": "2026-12-10T00:25:46Z"
     }
    ],
    "listed": true,
@@ -3746,7 +3258,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/pokemonspotlighthour2026-12-31/",
-     "read": "2026-12-08T21:37:27Z"
+     "read": "2026-12-10T00:25:46Z"
     }
    ],
    "listed": true,
@@ -3818,7 +3330,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/duolingo-timed-research-2026/",
-     "read": "2026-12-08T21:37:27Z"
+     "read": "2026-12-10T00:25:46Z"
     }
    ],
    "listed": true,
@@ -3893,7 +3405,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/january-communitydayclassic2027/",
-     "read": "2026-12-08T21:37:27Z"
+     "read": "2026-12-10T00:25:46Z"
     }
    ],
    "listed": true,
@@ -4052,7 +3564,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/new-years-2027/",
-     "read": "2026-12-08T21:37:27Z"
+     "read": "2026-12-10T00:25:46Z"
     }
    ],
    "listed": true,
@@ -4166,7 +3678,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/go-pass-december-2026/",
-     "read": "2026-12-08T21:37:27Z"
+     "read": "2026-12-10T00:25:46Z"
     }
    ],
    "listed": true,
@@ -4283,7 +3795,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-edition_master-league-mega-edition-split-2/",
-     "read": "2026-12-08T21:37:27Z"
+     "read": "2026-12-10T00:25:46Z"
     }
    ],
    "listed": true,
@@ -4385,7 +3897,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/shadow-dialga-in-shadow-raids-december-2026/",
-     "read": "2026-12-08T21:37:27Z"
+     "read": "2026-12-10T00:25:46Z"
     }
    ],
    "listed": true,
@@ -4447,7 +3959,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/mega-falinks-in-mega-raids-december-2026/",
-     "read": "2026-12-08T21:37:27Z"
+     "read": "2026-12-10T00:25:46Z"
     }
    ],
    "listed": true,
@@ -4523,7 +4035,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/tornadus-thundurus-landorus-therian-formes-in-5-star-raid-battles-december-2026/",
-     "read": "2026-12-08T21:37:27Z"
+     "read": "2026-12-10T00:25:46Z"
     }
    ],
    "listed": true,
@@ -4577,7 +4089,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/super-mega-raid-day-january-2027/",
-     "read": "2026-12-08T21:37:27Z"
+     "read": "2026-12-10T00:25:46Z"
     }
    ],
    "listed": true,
@@ -4619,7 +4131,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_fighting-cup-great-league-edition/",
-     "read": "2026-12-08T21:37:27Z"
+     "read": "2026-12-10T00:25:46Z"
     }
    ],
    "listed": true,
@@ -4915,7 +4427,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/pokemon-x-adidas-2026/",
-     "read": "2026-12-08T21:37:27Z"
+     "read": "2026-12-10T00:25:46Z"
     }
    ],
    "listed": true,
@@ -4983,7 +4495,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/january-communityday2027/",
-     "read": "2026-12-08T21:37:27Z"
+     "read": "2026-12-10T00:25:46Z"
     }
    ],
    "listed": true,
@@ -5025,7 +4537,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-01-12/",
-     "read": "2026-12-08T21:37:27Z"
+     "read": "2026-12-10T00:25:46Z"
     }
    ],
    "listed": true,
@@ -5090,7 +4602,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/gbl-daydream-destinations_ultra-league-mega-edition_jungle-cup-great-league-edition/",
-     "read": "2026-12-08T21:37:27Z"
+     "read": "2026-12-10T00:25:46Z"
     }
    ],
    "listed": true,
@@ -5156,7 +4668,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/max-battle-day-january-2027/",
-     "read": "2026-12-08T21:37:27Z"
+     "read": "2026-12-10T00:25:46Z"
     }
    ],
    "listed": true,
@@ -5198,7 +4710,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/gbl-daydream-destinations_master-league-mega-edition_master-league/",
-     "read": "2026-12-08T21:37:27Z"
+     "read": "2026-12-10T00:25:46Z"
     }
    ],
    "listed": true,
@@ -5264,7 +4776,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/super-mega-raid-day-january-30-2027/",
-     "read": "2026-12-08T21:37:27Z"
+     "read": "2026-12-10T00:25:46Z"
     }
    ],
    "listed": true,
@@ -5306,7 +4818,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-01-26/",
-     "read": "2026-12-08T21:37:27Z"
+     "read": "2026-12-10T00:25:46Z"
     }
    ],
    "listed": true,
@@ -5371,7 +4883,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-edition_master-league-mega-edition-split-3/",
-     "read": "2026-12-08T21:37:27Z"
+     "read": "2026-12-10T00:25:46Z"
     }
    ],
    "listed": true,
@@ -5453,7 +4965,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/february-communityday2027/",
-     "read": "2026-12-08T21:37:27Z"
+     "read": "2026-12-10T00:25:46Z"
     }
    ],
    "listed": true,
@@ -5495,7 +5007,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_master-league/",
-     "read": "2026-12-08T21:37:27Z"
+     "read": "2026-12-10T00:25:46Z"
     }
    ],
    "listed": true,
@@ -5557,7 +5069,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/raid-day-february-2027/",
-     "read": "2026-12-08T21:37:27Z"
+     "read": "2026-12-10T00:25:46Z"
     }
    ],
    "listed": true,
@@ -5599,7 +5111,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/gbl-daydream-destinations_ultra-league-mega-edition_love-cup-great-league-edition_2027-go-euic-cup/",
-     "read": "2026-12-08T21:37:27Z"
+     "read": "2026-12-10T00:25:46Z"
     }
    ],
    "listed": true,
@@ -6107,7 +5619,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/",
-     "read": "2026-12-08T21:37:27Z"
+     "read": "2026-12-10T00:25:46Z"
     }
    ],
    "listed": true,
@@ -6378,7 +5890,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-kaohsiung-2027/",
-     "read": "2026-12-08T21:37:27Z"
+     "read": "2026-12-10T00:25:46Z"
     }
    ],
    "listed": true,
@@ -6869,7 +6381,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/pokemon-go-tour-alola-los-angeles-2027/",
-     "read": "2026-12-08T21:37:27Z"
+     "read": "2026-12-10T00:25:46Z"
     }
    ],
    "listed": true,
@@ -6972,7 +6484,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-02-16/",
-     "read": "2026-12-08T21:37:27Z"
+     "read": "2026-12-10T00:25:46Z"
     }
    ],
    "listed": true,
@@ -7205,7 +6717,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-los-angeles-2027/",
-     "read": "2026-12-08T21:37:27Z"
+     "read": "2026-12-10T00:25:46Z"
     }
    ],
    "listed": true,
@@ -7293,7 +6805,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/gbl-daydream-destinations_master-league-mega-edition_mega-catch-cup-great-league-edition_2027-go-euic-cup/",
-     "read": "2026-12-08T21:37:27Z"
+     "read": "2026-12-10T00:25:46Z"
     }
    ],
    "listed": true,
@@ -8005,7 +7517,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/",
-     "read": "2026-12-08T21:37:27Z"
+     "read": "2026-12-10T00:25:46Z"
     }
    ],
    "listed": true,
@@ -8393,7 +7905,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/season-25-daydream-destinations/",
-     "read": "2026-12-08T21:37:27Z"
+     "read": "2026-12-10T00:25:46Z"
     }
    ],
    "listed": true,
@@ -8501,7 +8013,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-edition_master-league-mega-edition_mega-catch-cup-great-league-edition/",
-     "read": "2026-12-08T21:37:27Z"
+     "read": "2026-12-10T00:25:46Z"
     }
    ],
    "listed": true,
@@ -8668,7 +8180,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/minior-showers-eta-aquariids-2027/",
-     "read": "2026-12-08T21:37:27Z"
+     "read": "2026-12-10T00:25:46Z"
     }
    ],
    "listed": true,
@@ -8811,7 +8323,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/minior-showers-southern-delta-aquariids-2027/",
-     "read": "2026-12-08T21:37:27Z"
+     "read": "2026-12-10T00:25:46Z"
     }
    ],
    "listed": true,
@@ -8954,7 +8466,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/minior-showers-perseids-2027/",
-     "read": "2026-12-08T21:37:27Z"
+     "read": "2026-12-10T00:25:46Z"
     }
    ],
    "listed": true,
@@ -8998,6 +8510,494 @@
       "status": "auto-read",
       "quote": "Minior can appear during the following meteor showers each year. Each shower begins at 5:00 p.m. on its first day and ends at 11:59 p.m. on its last day, in local time.",
       "url": "https://leekduck.com/events/minior-showers-perseids-2027/"
+     }
+    ],
+    "groups": [],
+    "read": true
+   }
+  },
+  {
+   "id": "tropical-paradise-2026",
+   "name": "Tropical Paradise",
+   "type": "event",
+   "types": [
+    "event"
+   ],
+   "heading": "Event",
+   "link": "https://leekduck.com/events/tropical-paradise-2026/",
+   "image": "https://cdn.leekduck.com/assets/img/events/tropical-paradise-2026.jpg",
+   "start": {
+    "time": "2026-12-01T10:00:00",
+    "kind": "local"
+   },
+   "end": {
+    "time": "2026-12-07T20:00:00",
+    "kind": "local"
+   },
+   "inPerson": false,
+   "venueOffset": null,
+   "bonuses": [
+    {
+     "title": "Tier 1 – Rank 10",
+     "description": "Reach Major Milestones on GO Pass: Tropical Paradise to unlock these bonuses.",
+     "items": [
+      "2× Raid XP"
+     ],
+     "notes": []
+    },
+    {
+     "title": "Tier 2 – Rank 20",
+     "description": null,
+     "items": [
+      "5× Mega Energy for exploring with Slowpoke, Slowbro, or Slowking as your buddy after Mega Evolving Slowbro at least once"
+     ],
+     "notes": []
+    }
+   ],
+   "times": [
+    {
+     "label": "Wild",
+     "detail": null,
+     "when": [
+      {
+       "date": "December 4",
+       "endDate": "December 7",
+       "from": "10:00 a.m.",
+       "to": "8:00 p.m.",
+       "allDay": false,
+       "everyDay": false
+      }
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "title": "Wild",
+     "text": "The following Pokémon will appear in the wild, along with other event-themed Pokémon."
+    },
+    {
+     "title": "Wild",
+     "text": "You might even encounter Snorlax!"
+    },
+    {
+     "title": "Wild",
+     "text": "Additional Pokémon will be featured at different times during the event."
+    },
+    {
+     "title": "Wild",
+     "text": "You might even encounter Alolan Exeggutor!"
+    },
+    {
+     "title": "Shiny",
+     "text": "Pyukumuku will be available in its Shiny variant from its debut!"
+    },
+    {
+     "title": "Shiny",
+     "text": "Pyukumuku"
+    }
+   ],
+   "daily": null,
+   "promoCodes": [],
+   "encounters": [
+    {
+     "group": "Wild",
+     "pokemon": [
+      {
+       "slug": "slowpoke",
+       "name": "Slowpoke",
+       "shiny": true
+      },
+      {
+       "slug": "shellder",
+       "name": "Shellder",
+       "shiny": true
+      },
+      {
+       "slug": "wingull",
+       "name": "Wingull",
+       "shiny": true
+      },
+      {
+       "slug": "slakoth",
+       "name": "Slakoth",
+       "shiny": true
+      },
+      {
+       "slug": "rowlet",
+       "name": "Rowlet",
+       "shiny": true
+      },
+      {
+       "slug": "litten",
+       "name": "Litten",
+       "shiny": true
+      },
+      {
+       "slug": "popplio",
+       "name": "Popplio",
+       "shiny": true
+      },
+      {
+       "slug": "sandygast",
+       "name": "Sandygast",
+       "shiny": true
+      },
+      {
+       "slug": "snorlax",
+       "name": "Snorlax",
+       "shiny": true
+      },
+      {
+       "slug": "hoppip",
+       "name": "Hoppip",
+       "shiny": true
+      },
+      {
+       "slug": "lotad",
+       "name": "Lotad",
+       "shiny": true
+      },
+      {
+       "slug": "shroomish",
+       "name": "Shroomish",
+       "shiny": true
+      },
+      {
+       "slug": "cherubi",
+       "name": "Cherubi",
+       "shiny": true
+      },
+      {
+       "slug": "exeggutor-alola",
+       "name": "Alolan Exeggutor",
+       "shiny": true
+      }
+     ]
+    },
+    {
+     "group": "Raids",
+     "pokemon": [
+      {
+       "slug": "diglett-alola",
+       "name": "Alolan Diglett",
+       "shiny": true
+      },
+      {
+       "slug": "frillish",
+       "name": "Frillish",
+       "shiny": true
+      },
+      {
+       "slug": "sandygast",
+       "name": "Sandygast",
+       "shiny": true
+      },
+      {
+       "slug": "pyukumuku",
+       "name": "Pyukumuku",
+       "shiny": true
+      }
+     ]
+    },
+    {
+     "group": "Mega Raids",
+     "pokemon": [
+      {
+       "slug": "slowbro-mega",
+       "name": "Mega Slowbro",
+       "shiny": true
+      }
+     ]
+    },
+    {
+     "group": "Research",
+     "pokemon": [
+      {
+       "slug": "tangela",
+       "name": "Tangela",
+       "shiny": true
+      },
+      {
+       "slug": "shroomish",
+       "name": "Shroomish",
+       "shiny": true
+      },
+      {
+       "slug": "bounsweet",
+       "name": "Bounsweet",
+       "shiny": true
+      },
+      {
+       "slug": "psyduck",
+       "name": "Psyduck",
+       "shiny": true
+      },
+      {
+       "slug": "tentacool",
+       "name": "Tentacool",
+       "shiny": true
+      },
+      {
+       "slug": "shellder",
+       "name": "Shellder",
+       "shiny": true
+      },
+      {
+       "slug": "slowbro",
+       "name": "Slowbro",
+       "shiny": true
+      },
+      {
+       "slug": "ludicolo",
+       "name": "Ludicolo",
+       "shiny": true
+      },
+      {
+       "slug": "breloom",
+       "name": "Breloom",
+       "shiny": true
+      },
+      {
+       "slug": "cloyster",
+       "name": "Cloyster",
+       "shiny": true
+      },
+      {
+       "slug": "staryu",
+       "name": "Staryu",
+       "shiny": true
+      },
+      {
+       "slug": "starmie",
+       "name": "Starmie",
+       "shiny": true
+      }
+     ]
+    }
+   ],
+   "research": [
+    {
+     "kind": "field",
+     "title": "Tropical Paradise Tasks",
+     "step": null,
+     "tasks": [
+      {
+       "text": "Catch 10 Grass-type Pokémon",
+       "rewards": [
+        {
+         "type": "encounter",
+         "shiny": true,
+         "cp": {
+          "min": 909,
+          "max": 959
+         },
+         "slug": "tangela",
+         "name": "Tangela"
+        },
+        {
+         "type": "encounter",
+         "shiny": true,
+         "cp": {
+          "min": 316,
+          "max": 347
+         },
+         "slug": "shroomish",
+         "name": "Shroomish"
+        },
+        {
+         "type": "encounter",
+         "shiny": true,
+         "cp": {
+          "min": 178,
+          "max": 201
+         },
+         "slug": "bounsweet",
+         "name": "Bounsweet"
+        }
+       ]
+      },
+      {
+       "text": "Catch 10 Water-type Pokémon",
+       "rewards": [
+        {
+         "type": "encounter",
+         "shiny": true,
+         "cp": {
+          "min": 439,
+          "max": 474
+         },
+         "slug": "psyduck",
+         "name": "Psyduck"
+        },
+        {
+         "type": "encounter",
+         "shiny": true,
+         "cp": {
+          "min": 411,
+          "max": 446
+         },
+         "slug": "tentacool",
+         "name": "Tentacool"
+        },
+        {
+         "type": "encounter",
+         "shiny": true,
+         "cp": {
+          "min": 428,
+          "max": 463
+         },
+         "slug": "shellder",
+         "name": "Shellder"
+        }
+       ]
+      },
+      {
+       "text": "Catch 20 Grass- or Water-type Pokémon",
+       "rewards": [
+        {
+         "type": "encounter",
+         "shiny": true,
+         "cp": {
+          "min": 1037,
+          "max": 1090
+         },
+         "slug": "slowbro",
+         "name": "Slowbro"
+        },
+        {
+         "type": "encounter",
+         "shiny": true,
+         "cp": {
+          "min": 944,
+          "max": 995
+         },
+         "slug": "ludicolo",
+         "name": "Ludicolo"
+        },
+        {
+         "type": "encounter",
+         "shiny": true,
+         "cp": {
+          "min": 1071,
+          "max": 1126
+         },
+         "slug": "breloom",
+         "name": "Breloom"
+        }
+       ]
+      },
+      {
+       "text": "Power up Water-type Pokémon 10 times",
+       "rewards": [
+        {
+         "type": "resource",
+         "quantity": 25,
+         "name": "Slowbro Mega Energy",
+         "icon": "art/21b1092c54acbc207e31f68636e5af33.png"
+        }
+       ]
+      },
+      {
+       "text": "Win a raid",
+       "rewards": [
+        {
+         "type": "encounter",
+         "shiny": true,
+         "cp": {
+          "min": 428,
+          "max": 463
+         },
+         "slug": "shellder",
+         "name": "Shellder"
+        },
+        {
+         "type": "encounter",
+         "shiny": true,
+         "cp": {
+          "min": 1037,
+          "max": 1092
+         },
+         "slug": "cloyster",
+         "name": "Cloyster"
+        },
+        {
+         "type": "encounter",
+         "shiny": true,
+         "cp": {
+          "min": 459,
+          "max": 495
+         },
+         "slug": "staryu",
+         "name": "Staryu"
+        },
+        {
+         "type": "encounter",
+         "shiny": true,
+         "cp": {
+          "min": 1053,
+          "max": 1107
+         },
+         "slug": "starmie",
+         "name": "Starmie"
+        }
+       ]
+      }
+     ],
+     "rewards": []
+    }
+   ],
+   "sources": [
+    {
+     "name": "LeekDuck",
+     "url": "https://leekduck.com/events/tropical-paradise-2026/",
+     "read": "2026-12-08T21:37:27Z"
+    }
+   ],
+   "listed": false,
+   "description": [
+    {
+     "kind": "text",
+     "text": "Pyukumuku makes its Pokémon GO debut, and Mega Slowbro can reach the Super Max Mega Level for the first time! Enjoy event-themed wild encounters, raids, and Field Research, plus rewards and bonuses from the event GO Pass."
+    },
+    {
+     "kind": "text",
+     "text": "Tropical Paradise runs from Tuesday, December 1, at 10:00 a.m. to Monday, December 7, 2026, at 8:00 p.m. local time."
+    }
+   ],
+   "freeText": {
+    "debuts": [
+     {
+      "kind": "pokemon",
+      "value": [
+       "Pyukumuku"
+      ],
+      "status": "auto-read",
+      "quote": "Pyukumuku, originally discovered in the Alola region, makes its Pokémon GO debut. It will be available in three-star raids and from the event GO Pass, and it can be Shiny if you’re lucky!",
+      "url": "https://leekduck.com/events/tropical-paradise-2026/"
+     }
+    ],
+    "attacks": [],
+    "rules": [
+     {
+      "heading": "Attack Availability Update",
+      "value": "Starting with this event, Pyukumuku can learn the Fast Attack Soak.",
+      "status": "auto-read",
+      "quote": "Starting with this event, Pyukumuku can learn the Fast Attack Soak.",
+      "url": "https://leekduck.com/events/tropical-paradise-2026/"
+     },
+     {
+      "heading": "Mega Slowbro: Super Max Level",
+      "value": "First, increase Slowbro’s Mega Level to Max, the third level. To progress to Super Max, you’ll need to use Slowbro Mega Energy to power it up; Mega Evolving alone is not enough.",
+      "status": "auto-read",
+      "quote": "First, increase Slowbro’s Mega Level to Max, the third level. To progress to Super Max, you’ll need to use Slowbro Mega Energy to power it up; Mega Evolving alone is not enough.",
+      "url": "https://leekduck.com/events/tropical-paradise-2026/"
+     },
+     {
+      "heading": "Chilling Water+",
+      "value": "Slowbro can now use the additional Charged Attack Chilling Water+ while Mega Evolved. Its power increases with the Pokémon’s Mega Level.",
+      "status": "auto-read",
+      "quote": "Slowbro can now use the additional Charged Attack Chilling Water+ while Mega Evolved. Its power increases with the Pokémon’s Mega Level.",
+      "url": "https://leekduck.com/events/tropical-paradise-2026/"
      }
     ],
     "groups": [],

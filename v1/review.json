@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "built": "2026-12-08T21:37:27Z",
+ "built": "2026-12-10T00:25:46Z",
  "items": [
   {
    "id": "catalog:label:background.lc-pokelid-gunma:dbe6f116e0eb",
@@ -1631,106 +1631,6 @@
    "firstSeen": "2026-11-17"
   },
   {
-   "id": "events:84d37304.debut.pokemon:c260b7f9bc18",
-   "kind": "auto-read",
-   "held": false,
-   "origin": {
-    "id": "page:tropical-paradise-2026",
-    "title": "Tropical Paradise",
-    "note": "The event's own page, read by two models"
-   },
-   "field": "Pokémon debuts",
-   "order": 1,
-   "answerFormat": "names",
-   "answerHint": "Names, separated by ;",
-   "readings": [
-    {
-     "who": "Both models",
-     "value": "Pyukumuku",
-     "quote": "Pyukumuku, originally discovered in the Alola region, makes its Pokémon GO debut. It will be available in three-star raids and from the event GO Pass, and it can be Shiny if you’re lucky!",
-     "url": "https://leekduck.com/events/tropical-paradise-2026/"
-    }
-   ],
-   "value": "Pyukumuku",
-   "section": "events",
-   "firstSeen": "2026-11-25"
-  },
-  {
-   "id": "events:84d37304.rule.194b25:5416b7f0d3e0",
-   "kind": "auto-read",
-   "held": false,
-   "origin": {
-    "id": "page:tropical-paradise-2026",
-    "title": "Tropical Paradise",
-    "note": "The event's own page, read by two models"
-   },
-   "field": "Special rule · Mega Slowbro: Super Max Level",
-   "order": 6,
-   "answerFormat": "text",
-   "answerHint": "The sentence that states the rule",
-   "readings": [
-    {
-     "who": "Both models",
-     "value": "First, increase Slowbro’s Mega Level to Max, the third level. To progress to Super Max, you’ll need to use Slowbro Mega Energy to power it up; Mega Evolving alone is not enough.",
-     "quote": "First, increase Slowbro’s Mega Level to Max, the third level. To progress to Super Max, you’ll need to use Slowbro Mega Energy to power it up; Mega Evolving alone is not enough.",
-     "url": "https://leekduck.com/events/tropical-paradise-2026/"
-    }
-   ],
-   "value": "First, increase Slowbro’s Mega Level to Max, the third level. To progress to Super Max, you’ll need to use Slowbro Mega Energy to power it up; Mega Evolving alone is not enough.",
-   "section": "events",
-   "firstSeen": "2026-12-06"
-  },
-  {
-   "id": "events:84d37304.rule.1fd8fa:051ab65a0df5",
-   "kind": "auto-read",
-   "held": false,
-   "origin": {
-    "id": "page:tropical-paradise-2026",
-    "title": "Tropical Paradise",
-    "note": "The event's own page, read by two models"
-   },
-   "field": "Special rule · Attack Availability Update",
-   "order": 5,
-   "answerFormat": "text",
-   "answerHint": "The sentence that states the rule",
-   "readings": [
-    {
-     "who": "Both models",
-     "value": "Starting with this event, Pyukumuku can learn the Fast Attack Soak.",
-     "quote": "Starting with this event, Pyukumuku can learn the Fast Attack Soak.",
-     "url": "https://leekduck.com/events/tropical-paradise-2026/"
-    }
-   ],
-   "value": "Starting with this event, Pyukumuku can learn the Fast Attack Soak.",
-   "section": "events",
-   "firstSeen": "2026-11-25"
-  },
-  {
-   "id": "events:84d37304.rule.31ca18:7e402de2bbb8",
-   "kind": "auto-read",
-   "held": false,
-   "origin": {
-    "id": "page:tropical-paradise-2026",
-    "title": "Tropical Paradise",
-    "note": "The event's own page, read by two models"
-   },
-   "field": "Special rule · Chilling Water+",
-   "order": 7,
-   "answerFormat": "text",
-   "answerHint": "The sentence that states the rule",
-   "readings": [
-    {
-     "who": "Both models",
-     "value": "Slowbro can now use the additional Charged Attack Chilling Water+ while Mega Evolved. Its power increases with the Pokémon’s Mega Level.",
-     "quote": "Slowbro can now use the additional Charged Attack Chilling Water+ while Mega Evolved. Its power increases with the Pokémon’s Mega Level.",
-     "url": "https://leekduck.com/events/tropical-paradise-2026/"
-    }
-   ],
-   "value": "Slowbro can now use the additional Charged Attack Chilling Water+ while Mega Evolved. Its power increases with the Pokémon’s Mega Level.",
-   "section": "events",
-   "firstSeen": "2026-11-25"
-  },
-  {
    "id": "events:979624b9.debut.pokemon:d445bb1bc6d2",
    "kind": "model-disagreement",
    "held": true,
@@ -2216,26 +2116,6 @@
    "firstSeen": "2026-11-26"
   },
   {
-   "id": "raids:fallback.2b251c0a:d9aac102ad7f",
-   "kind": "fallback-read",
-   "held": false,
-   "origin": {
-    "id": "raids:fallback:regidrago-mega-slowbro-december-2026",
-    "title": "Regidrago and Mega Slowbro in Raids",
-    "note": "Read by two models: the parser could not read the page"
-   },
-   "field": "Bosses read by the models",
-   "readings": [
-    {
-     "who": "Claude and GPT",
-     "value": "9 bosses read alike by both models",
-     "url": "https://leekduck.com/raids/regidrago-mega-slowbro-december-2026"
-    }
-   ],
-   "section": "raids",
-   "firstSeen": "2026-12-07"
-  },
-  {
    "id": "raids:fallback.80c8f3bb:99b85eb369ef",
    "kind": "fallback-read",
    "held": false,
@@ -2310,26 +2190,6 @@
      "who": "Claude and GPT",
      "value": "4 bosses read alike by both models",
      "url": "https://leekduck.com/raids/therian-formes-mega-falinks-december-2026"
-    }
-   ],
-   "section": "raids",
-   "firstSeen": "2026-11-26"
-  },
-  {
-   "id": "raids:fallback.da090b13:c47d11b139df",
-   "kind": "fallback-read",
-   "held": false,
-   "origin": {
-    "id": "raids:fallback:pokemon-champions-celebration-event-2026-regidrago",
-    "title": "Pokémon Champions Celebration Event 2026 (Regidrago)",
-    "note": "Read by two models: the parser could not read the page"
-   },
-   "field": "Bosses read by the models",
-   "readings": [
-    {
-     "who": "Claude and GPT",
-     "value": "8 bosses read alike by both models",
-     "url": "https://leekduck.com/raids/pokemon-champions-celebration-event-2026-regidrago"
     }
    ],
    "section": "raids",
