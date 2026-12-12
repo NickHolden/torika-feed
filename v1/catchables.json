@@ -256,6 +256,159 @@
    }
   },
   {
+   "slug": "latias",
+   "name": "Latias",
+   "kind": "raid",
+   "level": 20,
+   "boostedLevel": 25,
+   "floor": 10,
+   "boostedFloor": 10,
+   "start": {
+    "time": "2026-12-14T20:00:00",
+    "kind": "local"
+   },
+   "end": {
+    "time": "2026-12-15T22:00:00",
+    "kind": "local"
+   }
+  },
+  {
+   "slug": "latios",
+   "name": "Latios",
+   "kind": "raid",
+   "level": 20,
+   "boostedLevel": 25,
+   "floor": 10,
+   "boostedFloor": 10,
+   "start": {
+    "time": "2026-12-14T20:00:00",
+    "kind": "local"
+   },
+   "end": {
+    "time": "2026-12-15T22:00:00",
+    "kind": "local"
+   }
+  },
+  {
+   "slug": "heatran",
+   "name": "Heatran",
+   "kind": "raid",
+   "level": 20,
+   "boostedLevel": 25,
+   "floor": 10,
+   "boostedFloor": 10,
+   "start": {
+    "time": "2026-12-14T20:00:00",
+    "kind": "local"
+   },
+   "end": {
+    "time": "2026-12-15T22:00:00",
+    "kind": "local"
+   }
+  },
+  {
+   "slug": "cobalion",
+   "name": "Cobalion",
+   "kind": "raid",
+   "level": 20,
+   "boostedLevel": 25,
+   "floor": 10,
+   "boostedFloor": 10,
+   "start": {
+    "time": "2026-12-14T20:00:00",
+    "kind": "local"
+   },
+   "end": {
+    "time": "2026-12-15T22:00:00",
+    "kind": "local"
+   }
+  },
+  {
+   "slug": "terrakion",
+   "name": "Terrakion",
+   "kind": "raid",
+   "level": 20,
+   "boostedLevel": 25,
+   "floor": 10,
+   "boostedFloor": 10,
+   "start": {
+    "time": "2026-12-14T20:00:00",
+    "kind": "local"
+   },
+   "end": {
+    "time": "2026-12-15T22:00:00",
+    "kind": "local"
+   }
+  },
+  {
+   "slug": "virizion",
+   "name": "Virizion",
+   "kind": "raid",
+   "level": 20,
+   "boostedLevel": 25,
+   "floor": 10,
+   "boostedFloor": 10,
+   "start": {
+    "time": "2026-12-14T20:00:00",
+    "kind": "local"
+   },
+   "end": {
+    "time": "2026-12-15T22:00:00",
+    "kind": "local"
+   }
+  },
+  {
+   "slug": "regieleki",
+   "name": "Regieleki",
+   "kind": "raid",
+   "level": 20,
+   "boostedLevel": 25,
+   "floor": 10,
+   "boostedFloor": 10,
+   "start": {
+    "time": "2026-12-14T20:00:00",
+    "kind": "local"
+   },
+   "end": {
+    "time": "2026-12-15T22:00:00",
+    "kind": "local"
+   }
+  },
+  {
+   "slug": "regidrago",
+   "name": "Regidrago",
+   "kind": "raid",
+   "level": 20,
+   "boostedLevel": 25,
+   "floor": 10,
+   "boostedFloor": 10,
+   "start": {
+    "time": "2026-12-14T20:00:00",
+    "kind": "local"
+   },
+   "end": {
+    "time": "2026-12-15T22:00:00",
+    "kind": "local"
+   }
+  },
+  {
+   "slug": "gengar",
+   "name": "Gengar",
+   "kind": "raid",
+   "level": 20,
+   "boostedLevel": 25,
+   "floor": 10,
+   "boostedFloor": 10,
+   "start": {
+    "time": "2026-12-14T20:00:00",
+    "kind": "local"
+   },
+   "end": {
+    "time": "2026-12-15T22:00:00",
+    "kind": "local"
+   }
+  },
+  {
    "slug": "dratini-shadow",
    "name": "Shadow Dratini",
    "kind": "raid",
@@ -2002,6 +2155,193 @@
    "end": null
   },
   {
+   "slug": "vulpix",
+   "name": "Vulpix",
+   "kind": "research",
+   "level": 15,
+   "boostedLevel": null,
+   "floor": 10,
+   "boostedFloor": null,
+   "start": null,
+   "end": null
+  },
+  {
+   "slug": "vulpix-alola",
+   "name": "Alolan Vulpix",
+   "kind": "research",
+   "level": 15,
+   "boostedLevel": null,
+   "floor": 10,
+   "boostedFloor": null,
+   "start": null,
+   "end": {
+    "time": "2026-12-13T17:00:00",
+    "kind": "local"
+   }
+  },
+  {
+   "slug": "piplup",
+   "name": "Piplup",
+   "kind": "research",
+   "level": 15,
+   "boostedLevel": null,
+   "floor": 10,
+   "boostedFloor": null,
+   "start": null,
+   "end": {
+    "time": "2026-12-13T17:00:00",
+    "kind": "local"
+   }
+  },
+  {
+   "slug": "gible",
+   "name": "Gible",
+   "kind": "research",
+   "level": 15,
+   "boostedLevel": null,
+   "floor": 10,
+   "boostedFloor": null,
+   "start": null,
+   "end": null
+  },
+  {
+   "slug": "zorua",
+   "name": "Zorua",
+   "kind": "research",
+   "level": 15,
+   "boostedLevel": null,
+   "floor": 10,
+   "boostedFloor": null,
+   "start": null,
+   "end": {
+    "time": "2026-12-13T17:00:00",
+    "kind": "local"
+   }
+  },
+  {
+   "slug": "pawniard",
+   "name": "Pawniard",
+   "kind": "research",
+   "level": 15,
+   "boostedLevel": null,
+   "floor": 10,
+   "boostedFloor": null,
+   "start": null,
+   "end": {
+    "time": "2026-12-13T17:00:00",
+    "kind": "local"
+   }
+  },
+  {
+   "slug": "deino",
+   "name": "Deino",
+   "kind": "research",
+   "level": 15,
+   "boostedLevel": null,
+   "floor": 10,
+   "boostedFloor": null,
+   "start": null,
+   "end": {
+    "time": "2026-12-13T17:00:00",
+    "kind": "local"
+   }
+  },
+  {
+   "slug": "grookey",
+   "name": "Grookey",
+   "kind": "research",
+   "level": 15,
+   "boostedLevel": null,
+   "floor": 10,
+   "boostedFloor": null,
+   "start": null,
+   "end": {
+    "time": "2026-12-13T17:00:00",
+    "kind": "local"
+   }
+  },
+  {
+   "slug": "scorbunny",
+   "name": "Scorbunny",
+   "kind": "research",
+   "level": 15,
+   "boostedLevel": null,
+   "floor": 10,
+   "boostedFloor": null,
+   "start": null,
+   "end": {
+    "time": "2026-12-13T17:00:00",
+    "kind": "local"
+   }
+  },
+  {
+   "slug": "sobble",
+   "name": "Sobble",
+   "kind": "research",
+   "level": 15,
+   "boostedLevel": null,
+   "floor": 10,
+   "boostedFloor": null,
+   "start": null,
+   "end": {
+    "time": "2026-12-13T17:00:00",
+    "kind": "local"
+   }
+  },
+  {
+   "slug": "nickit",
+   "name": "Nickit",
+   "kind": "research",
+   "level": 15,
+   "boostedLevel": null,
+   "floor": 10,
+   "boostedFloor": null,
+   "start": null,
+   "end": {
+    "time": "2026-12-13T17:00:00",
+    "kind": "local"
+   }
+  },
+  {
+   "slug": "lechonk",
+   "name": "Lechonk",
+   "kind": "research",
+   "level": 15,
+   "boostedLevel": null,
+   "floor": 10,
+   "boostedFloor": null,
+   "start": null,
+   "end": null
+  },
+  {
+   "slug": "tinkatink",
+   "name": "Tinkatink",
+   "kind": "research",
+   "level": 15,
+   "boostedLevel": null,
+   "floor": 10,
+   "boostedFloor": null,
+   "start": null,
+   "end": {
+    "time": "2026-12-13T17:00:00",
+    "kind": "local"
+   }
+  },
+  {
+   "slug": "frigibax",
+   "name": "Frigibax",
+   "kind": "research",
+   "level": 15,
+   "boostedLevel": null,
+   "floor": 10,
+   "boostedFloor": null,
+   "start": null,
+   "end": {
+    "time": "2026-12-13T17:00:00",
+    "kind": "local"
+   }
+  },
+  {
    "slug": "magikarp",
    "name": "Magikarp",
    "kind": "research",
@@ -2257,17 +2597,6 @@
   {
    "slug": "wooloo",
    "name": "Wooloo",
-   "kind": "research",
-   "level": 15,
-   "boostedLevel": null,
-   "floor": 10,
-   "boostedFloor": null,
-   "start": null,
-   "end": null
-  },
-  {
-   "slug": "vulpix",
-   "name": "Vulpix",
    "kind": "research",
    "level": 15,
    "boostedLevel": null,
@@ -2541,17 +2870,6 @@
    "end": null
   },
   {
-   "slug": "lechonk",
-   "name": "Lechonk",
-   "kind": "research",
-   "level": 15,
-   "boostedLevel": null,
-   "floor": 10,
-   "boostedFloor": null,
-   "start": null,
-   "end": null
-  },
-  {
    "slug": "spearow",
    "name": "Spearow",
    "kind": "research",
@@ -2631,17 +2949,6 @@
   {
    "slug": "larvitar",
    "name": "Larvitar",
-   "kind": "research",
-   "level": 15,
-   "boostedLevel": null,
-   "floor": 10,
-   "boostedFloor": null,
-   "start": null,
-   "end": null
-  },
-  {
-   "slug": "gible",
-   "name": "Gible",
    "kind": "research",
    "level": 15,
    "boostedLevel": null,

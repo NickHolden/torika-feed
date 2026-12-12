@@ -55,6 +55,461 @@
    ]
   },
   {
+   "title": "December Community Day 2026 Tasks",
+   "event": true,
+   "end": {
+    "time": "2026-12-13T17:00:00",
+    "kind": "local"
+   },
+   "tasks": [
+    {
+     "text": "Catch 3 Pokémon",
+     "rewards": [
+      {
+       "type": "encounter",
+       "shiny": true,
+       "cp": {
+        "min": 347,
+        "max": 378
+       },
+       "slug": "vulpix",
+       "name": "Vulpix"
+      },
+      {
+       "type": "encounter",
+       "shiny": true,
+       "cp": {
+        "min": 347,
+        "max": 378
+       },
+       "slug": "vulpix-alola",
+       "name": "Alolan Vulpix"
+      },
+      {
+       "type": "encounter",
+       "shiny": true,
+       "cp": {
+        "min": 426,
+        "max": 460
+       },
+       "slug": "piplup",
+       "name": "Piplup"
+      },
+      {
+       "type": "encounter",
+       "shiny": true,
+       "cp": {
+        "min": 441,
+        "max": 477
+       },
+       "slug": "gible",
+       "name": "Gible"
+      },
+      {
+       "type": "encounter",
+       "shiny": true,
+       "cp": {
+        "min": 466,
+        "max": 503
+       },
+       "slug": "zorua",
+       "name": "Zorua"
+      },
+      {
+       "type": "encounter",
+       "shiny": true,
+       "cp": {
+        "min": 574,
+        "max": 614
+       },
+       "slug": "pawniard",
+       "name": "Pawniard"
+      },
+      {
+       "type": "encounter",
+       "shiny": true,
+       "cp": {
+        "min": 420,
+        "max": 455
+       },
+       "slug": "deino",
+       "name": "Deino"
+      },
+      {
+       "type": "encounter",
+       "shiny": true,
+       "cp": {
+        "min": 430,
+        "max": 465
+       },
+       "slug": "grookey",
+       "name": "Grookey"
+      },
+      {
+       "type": "encounter",
+       "shiny": true,
+       "cp": {
+        "min": 434,
+        "max": 470
+       },
+       "slug": "scorbunny",
+       "name": "Scorbunny"
+      },
+      {
+       "type": "encounter",
+       "shiny": true,
+       "cp": {
+        "min": 434,
+        "max": 470
+       },
+       "slug": "sobble",
+       "name": "Sobble"
+      },
+      {
+       "type": "encounter",
+       "shiny": true,
+       "cp": {
+        "min": 278,
+        "max": 306
+       },
+       "slug": "nickit",
+       "name": "Nickit"
+      },
+      {
+       "type": "encounter",
+       "shiny": true,
+       "cp": {
+        "min": 285,
+        "max": 314
+       },
+       "slug": "lechonk",
+       "name": "Lechonk"
+      },
+      {
+       "type": "encounter",
+       "shiny": true,
+       "cp": {
+        "min": 337,
+        "max": 368
+       },
+       "slug": "tinkatink",
+       "name": "Tinkatink"
+      },
+      {
+       "type": "encounter",
+       "shiny": true,
+       "cp": {
+        "min": 496,
+        "max": 534
+       },
+       "slug": "frigibax",
+       "name": "Frigibax"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "December Community Day 2026 - Special backgrounds Tasks",
+   "event": true,
+   "end": {
+    "time": "2026-12-13T17:00:00",
+    "kind": "local"
+   },
+   "tasks": [
+    {
+     "text": "Catch 5 Pokémon while in a party",
+     "rewards": [
+      {
+       "type": "encounter",
+       "shiny": true,
+       "cp": {
+        "min": 347,
+        "max": 378
+       },
+       "slug": "vulpix",
+       "name": "Vulpix"
+      },
+      {
+       "type": "encounter",
+       "shiny": true,
+       "cp": {
+        "min": 347,
+        "max": 378
+       },
+       "slug": "vulpix-alola",
+       "name": "Alolan Vulpix"
+      },
+      {
+       "type": "encounter",
+       "shiny": true,
+       "cp": {
+        "min": 426,
+        "max": 460
+       },
+       "slug": "piplup",
+       "name": "Piplup"
+      },
+      {
+       "type": "encounter",
+       "shiny": true,
+       "cp": {
+        "min": 441,
+        "max": 477
+       },
+       "slug": "gible",
+       "name": "Gible"
+      },
+      {
+       "type": "encounter",
+       "shiny": true,
+       "cp": {
+        "min": 466,
+        "max": 503
+       },
+       "slug": "zorua",
+       "name": "Zorua"
+      },
+      {
+       "type": "encounter",
+       "shiny": true,
+       "cp": {
+        "min": 574,
+        "max": 614
+       },
+       "slug": "pawniard",
+       "name": "Pawniard"
+      },
+      {
+       "type": "encounter",
+       "shiny": true,
+       "cp": {
+        "min": 420,
+        "max": 455
+       },
+       "slug": "deino",
+       "name": "Deino"
+      },
+      {
+       "type": "encounter",
+       "shiny": true,
+       "cp": {
+        "min": 430,
+        "max": 465
+       },
+       "slug": "grookey",
+       "name": "Grookey"
+      },
+      {
+       "type": "encounter",
+       "shiny": true,
+       "cp": {
+        "min": 434,
+        "max": 470
+       },
+       "slug": "scorbunny",
+       "name": "Scorbunny"
+      },
+      {
+       "type": "encounter",
+       "shiny": true,
+       "cp": {
+        "min": 434,
+        "max": 470
+       },
+       "slug": "sobble",
+       "name": "Sobble"
+      },
+      {
+       "type": "encounter",
+       "shiny": true,
+       "cp": {
+        "min": 278,
+        "max": 306
+       },
+       "slug": "nickit",
+       "name": "Nickit"
+      },
+      {
+       "type": "encounter",
+       "shiny": true,
+       "cp": {
+        "min": 285,
+        "max": 314
+       },
+       "slug": "lechonk",
+       "name": "Lechonk"
+      },
+      {
+       "type": "encounter",
+       "shiny": true,
+       "cp": {
+        "min": 337,
+        "max": 368
+       },
+       "slug": "tinkatink",
+       "name": "Tinkatink"
+      },
+      {
+       "type": "encounter",
+       "shiny": true,
+       "cp": {
+        "min": 496,
+        "max": 534
+       },
+       "slug": "frigibax",
+       "name": "Frigibax"
+      }
+     ]
+    },
+    {
+     "text": "Catch 50 Pokémon",
+     "rewards": [
+      {
+       "type": "encounter",
+       "shiny": true,
+       "cp": {
+        "min": 347,
+        "max": 378
+       },
+       "slug": "vulpix",
+       "name": "Vulpix"
+      },
+      {
+       "type": "encounter",
+       "shiny": true,
+       "cp": {
+        "min": 347,
+        "max": 378
+       },
+       "slug": "vulpix-alola",
+       "name": "Alolan Vulpix"
+      },
+      {
+       "type": "encounter",
+       "shiny": true,
+       "cp": {
+        "min": 426,
+        "max": 460
+       },
+       "slug": "piplup",
+       "name": "Piplup"
+      },
+      {
+       "type": "encounter",
+       "shiny": true,
+       "cp": {
+        "min": 441,
+        "max": 477
+       },
+       "slug": "gible",
+       "name": "Gible"
+      },
+      {
+       "type": "encounter",
+       "shiny": true,
+       "cp": {
+        "min": 466,
+        "max": 503
+       },
+       "slug": "zorua",
+       "name": "Zorua"
+      },
+      {
+       "type": "encounter",
+       "shiny": true,
+       "cp": {
+        "min": 574,
+        "max": 614
+       },
+       "slug": "pawniard",
+       "name": "Pawniard"
+      },
+      {
+       "type": "encounter",
+       "shiny": true,
+       "cp": {
+        "min": 420,
+        "max": 455
+       },
+       "slug": "deino",
+       "name": "Deino"
+      },
+      {
+       "type": "encounter",
+       "shiny": true,
+       "cp": {
+        "min": 430,
+        "max": 465
+       },
+       "slug": "grookey",
+       "name": "Grookey"
+      },
+      {
+       "type": "encounter",
+       "shiny": true,
+       "cp": {
+        "min": 434,
+        "max": 470
+       },
+       "slug": "scorbunny",
+       "name": "Scorbunny"
+      },
+      {
+       "type": "encounter",
+       "shiny": true,
+       "cp": {
+        "min": 434,
+        "max": 470
+       },
+       "slug": "sobble",
+       "name": "Sobble"
+      },
+      {
+       "type": "encounter",
+       "shiny": true,
+       "cp": {
+        "min": 278,
+        "max": 306
+       },
+       "slug": "nickit",
+       "name": "Nickit"
+      },
+      {
+       "type": "encounter",
+       "shiny": true,
+       "cp": {
+        "min": 285,
+        "max": 314
+       },
+       "slug": "lechonk",
+       "name": "Lechonk"
+      },
+      {
+       "type": "encounter",
+       "shiny": true,
+       "cp": {
+        "min": 337,
+        "max": 368
+       },
+       "slug": "tinkatink",
+       "name": "Tinkatink"
+      },
+      {
+       "type": "encounter",
+       "shiny": true,
+       "cp": {
+        "min": 496,
+        "max": 534
+       },
+       "slug": "frigibax",
+       "name": "Frigibax"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "title": "Catching Tasks",
    "event": false,
    "end": null,

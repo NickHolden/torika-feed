@@ -9,121 +9,6 @@
   }
  },
  "pages": {
-  "max-mondays-2026-12-07": {
-   "readers": [
-    "Claude",
-    "GPT"
-   ],
-   "hash": "sha256-874ba579b7cd7d9ba8189b26d3c66e63943cb1c0acfcf50093bd900ece2a0e63",
-   "readings": [
-    {
-     "debuts": [],
-     "featured_attacks": [],
-     "special_rules": [],
-     "season_groups": []
-    },
-    {
-     "debuts": [],
-     "featured_attacks": [],
-     "special_rules": [],
-     "season_groups": []
-    }
-   ],
-   "seen": {},
-   "open": []
-  },
-  "gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-edition_master-league-mega-edition-split-1": {
-   "readers": [
-    "Claude",
-    "GPT"
-   ],
-   "hash": "sha256-362f2fae2ffde45b67262655eb6125760273dd0e8e5beaa556baa541ede6f56d",
-   "readings": [
-    {
-     "debuts": [],
-     "featured_attacks": [],
-     "special_rules": [],
-     "season_groups": []
-    },
-    {
-     "debuts": [],
-     "featured_attacks": [],
-     "special_rules": [],
-     "season_groups": []
-    }
-   ],
-   "seen": {},
-   "open": []
-  },
-  "mega-slowbro-in-mega-raids-december-2026": {
-   "readers": [
-    "Claude",
-    "GPT"
-   ],
-   "hash": "sha256-ab9b74d5999d5c45d991a097ea7ec88fdd8635bf3342410ca83c5b374c540799",
-   "readings": [
-    {
-     "debuts": [],
-     "featured_attacks": [],
-     "special_rules": [],
-     "season_groups": []
-    },
-    {
-     "debuts": [],
-     "featured_attacks": [],
-     "special_rules": [],
-     "season_groups": []
-    }
-   ],
-   "seen": {},
-   "open": []
-  },
-  "regidrago-in-5-star-raid-battles-december-2026": {
-   "readers": [
-    "Claude",
-    "GPT"
-   ],
-   "hash": "sha256-0bd4f32b0ee0c4f4d72f055fd9babbe2957742e67833dd802df9aee042032524",
-   "readings": [
-    {
-     "debuts": [],
-     "featured_attacks": [],
-     "special_rules": [],
-     "season_groups": []
-    },
-    {
-     "debuts": [],
-     "featured_attacks": [],
-     "special_rules": [],
-     "season_groups": []
-    }
-   ],
-   "seen": {},
-   "open": []
-  },
-  "raidhour20261209": {
-   "readers": [
-    "Claude",
-    "GPT"
-   ],
-   "hash": "sha256-9f6ccebc836c50834077d50f32c1d8cbb78c79fae8da37c5170ef7b8bb1ef131",
-   "readings": [
-    {
-     "debuts": [],
-     "featured_attacks": [],
-     "special_rules": [],
-     "season_groups": []
-    },
-    {
-     "debuts": [],
-     "featured_attacks": [],
-     "special_rules": [],
-     "season_groups": []
-    }
-   ],
-   "seen": {},
-   "open": []
-  },
   "pokemonspotlighthour2026-12-10": {
    "readers": [
     "Claude",
@@ -152,7 +37,7 @@
     "Claude",
     "GPT"
    ],
-   "hash": "sha256-bd2321ae94e71634e68d81eea3c848c91587f461fc2a3c447ac27812de25b4b0",
+   "hash": "sha256-c38bcb7e6a7f2663238546a9c174c915aed2c11759d3361d3d779c4e36bc7ecf",
    "readings": [
     {
      "debuts": [],
@@ -1081,23 +966,27 @@
     "Claude",
     "GPT"
    ],
-   "hash": "sha256-cb6f3b24388e2ec7b530f55c0232dac494f36a63f6b1d04fcb697e7a933c9d64",
+   "hash": "sha256-7c0d8bc70cb67ba3b425905513fe6efb3a7d7b91a9704202dd1ea88ff382dde3",
    "readings": [
     {
-     "debuts": [],
+     "debuts": [
+      {
+       "kind": "pokemon",
+       "pokemon": [
+        "Minior"
+       ],
+       "quote": "Minior (Red Core) makes its Pokémon GO debut in the Northern Hemisphere, and Minior (Blue Core) debuts in the Southern Hemisphere."
+      }
+     ],
      "featured_attacks": [],
      "special_rules": [
-      {
-       "heading": "Minior Cores",
-       "quote": "Minior has seven different core colors: Red, Orange, Yellow, Green, Blue, Indigo, and Violet. A different core color will debut during each of the six meteor showers listed below. During the Geminids, one core color will debut in the Northern Hemisphere and another in the Southern Hemisphere."
-      },
       {
        "heading": "Explore by Starlight",
        "quote": "From 5:00 p.m. to 9:00 p.m. local time every day during each Minior Shower, shooting stars will light up the in-game sky. During these hours, you’ll have an increased chance of encountering Minior in the wild!"
       },
       {
        "heading": "Minior’s Form Changes",
-       "quote": "Initially, Minior will only be able to change forms when battling Team GO Rocket, team leaders, or in the GO Battle League."
+       "quote": "Minior begins battles in its Meteor Form. When its health drops below 50%, it changes form and exposes its core."
       },
       {
        "heading": "Annual Meteor Shower Schedule",
@@ -1107,13 +996,18 @@
      "season_groups": []
     },
     {
-     "debuts": [],
+     "debuts": [
+      {
+       "kind": "pokemon",
+       "pokemon": [
+        "Minior (Red Core)",
+        "Minior (Blue Core)"
+       ],
+       "quote": "Minior (Red Core) makes its Pokémon GO debut in the Northern Hemisphere, and Minior (Blue Core) debuts in the Southern Hemisphere."
+      }
+     ],
      "featured_attacks": [],
      "special_rules": [
-      {
-       "heading": "Minior Cores",
-       "quote": "Minior has seven different core colors: Red, Orange, Yellow, Green, Blue, Indigo, and Violet. A different core color will debut during each of the six meteor showers listed below. During the Geminids, one core color will debut in the Northern Hemisphere and another in the Southern Hemisphere."
-      },
       {
        "heading": "Explore by Starlight",
        "quote": "From 5:00 p.m. to 9:00 p.m. local time every day during each Minior Shower, shooting stars will light up the in-game sky. During these hours, you’ll have an increased chance of encountering Minior in the wild!"
@@ -1131,34 +1025,52 @@
     }
    ],
    "seen": {
-    "events:08a9fee0.rule.f00baa:d0e02325ae6c": {
+    "events:08a9fee0.debut.pokemon:f23e541444ee": {
      "item": {
-      "id": "events:08a9fee0.rule.f00baa:d0e02325ae6c",
-      "kind": "auto-read",
-      "held": false,
+      "id": "events:08a9fee0.debut.pokemon:f23e541444ee",
+      "kind": "model-disagreement",
+      "held": true,
       "origin": {
        "id": "page:minior-showers-geminids-2026",
        "title": "Minior Showers: Geminids 2026",
        "note": "The event's own page, read by two models"
       },
-      "field": "Special rule · Minior Cores",
-      "order": 5,
-      "answerFormat": "text",
-      "answerHint": "The sentence that states the rule",
+      "field": "Pokémon debuts",
+      "order": 1,
+      "answerFormat": "names",
+      "answerHint": "Names, separated by ;",
       "readings": [
        {
-        "who": "Both models",
-        "value": "Minior has seven different core colors: Red, Orange, Yellow, Green, Blue, Indigo, and Violet. A different core color will debut during each of the six meteor showers listed below. During the Geminids, one core color will debut in the Northern Hemisphere and another in the Southern Hemisphere.",
-        "quote": "Minior has seven different core colors: Red, Orange, Yellow, Green, Blue, Indigo, and Violet. A different core color will debut during each of the six meteor showers listed below. During the Geminids, one core color will debut in the Northern Hemisphere and another in the Southern Hemisphere.",
+        "who": "Claude",
+        "value": "Minior",
+        "quote": "Minior (Red Core) makes its Pokémon GO debut in the Northern Hemisphere, and Minior (Blue Core) debuts in the Southern Hemisphere.",
+        "url": "https://leekduck.com/events/minior-showers-geminids-2026/"
+       },
+       {
+        "who": "GPT",
+        "value": "Minior (Red Core); Minior (Blue Core)",
+        "quote": "Minior (Red Core) makes its Pokémon GO debut in the Northern Hemisphere, and Minior (Blue Core) debuts in the Southern Hemisphere.",
         "url": "https://leekduck.com/events/minior-showers-geminids-2026/"
        }
-      ],
-      "value": "Minior has seven different core colors: Red, Orange, Yellow, Green, Blue, Indigo, and Violet. A different core color will debut during each of the six meteor showers listed below. During the Geminids, one core color will debut in the Northern Hemisphere and another in the Southern Hemisphere."
+      ]
      },
      "meta": {
-      "source": "events:08a9fee0.rule.f00baa:d0e02325ae6c",
-      "value": "Minior has seven different core colors: Red, Orange, Yellow, Green, Blue, Indigo, and Violet. A different core color will debut during each of the six meteor showers listed below. During the Geminids, one core color will debut in the Northern Hemisphere and another in the Southern Hemisphere.",
-      "ja": null
+      "source": "events:08a9fee0.debut.pokemon:f23e541444ee",
+      "left": {
+       "value": [
+        "Minior"
+       ],
+       "ja": null,
+       "quote": "Minior (Red Core) makes its Pokémon GO debut in the Northern Hemisphere, and Minior (Blue Core) debuts in the Southern Hemisphere."
+      },
+      "right": {
+       "value": [
+        "Minior (Red Core)",
+        "Minior (Blue Core)"
+       ],
+       "ja": null,
+       "quote": "Minior (Red Core) makes its Pokémon GO debut in the Northern Hemisphere, and Minior (Blue Core) debuts in the Southern Hemisphere."
+      }
      }
     },
     "events:08a9fee0.rule.15282c:64140cee7d8b": {
@@ -1172,7 +1084,7 @@
        "note": "The event's own page, read by two models"
       },
       "field": "Special rule · Explore by Starlight",
-      "order": 6,
+      "order": 5,
       "answerFormat": "text",
       "answerHint": "The sentence that states the rule",
       "readings": [
@@ -1191,9 +1103,9 @@
       "ja": null
      }
     },
-    "events:08a9fee0.rule.4b2754:a7ecf56ebe46": {
+    "events:08a9fee0.rule.4b2754:e45fb3d57fdb": {
      "item": {
-      "id": "events:08a9fee0.rule.4b2754:a7ecf56ebe46",
+      "id": "events:08a9fee0.rule.4b2754:e45fb3d57fdb",
       "kind": "auto-read",
       "held": false,
       "origin": {
@@ -1202,22 +1114,22 @@
        "note": "The event's own page, read by two models"
       },
       "field": "Special rule · Minior’s Form Changes",
-      "order": 7,
+      "order": 6,
       "answerFormat": "text",
       "answerHint": "The sentence that states the rule",
       "readings": [
        {
         "who": "Both models",
-        "value": "Initially, Minior will only be able to change forms when battling Team GO Rocket, team leaders, or in the GO Battle League.",
-        "quote": "Initially, Minior will only be able to change forms when battling Team GO Rocket, team leaders, or in the GO Battle League.",
+        "value": "Minior begins battles in its Meteor Form. When its health drops below 50%, it changes form and exposes its core.",
+        "quote": "Minior begins battles in its Meteor Form. When its health drops below 50%, it changes form and exposes its core.",
         "url": "https://leekduck.com/events/minior-showers-geminids-2026/"
        }
       ],
-      "value": "Initially, Minior will only be able to change forms when battling Team GO Rocket, team leaders, or in the GO Battle League."
+      "value": "Minior begins battles in its Meteor Form. When its health drops below 50%, it changes form and exposes its core."
      },
      "meta": {
-      "source": "events:08a9fee0.rule.4b2754:a7ecf56ebe46",
-      "value": "Initially, Minior will only be able to change forms when battling Team GO Rocket, team leaders, or in the GO Battle League.",
+      "source": "events:08a9fee0.rule.4b2754:e45fb3d57fdb",
+      "value": "Minior begins battles in its Meteor Form. When its health drops below 50%, it changes form and exposes its core.",
       "ja": null
      }
     },
@@ -1232,7 +1144,7 @@
        "note": "The event's own page, read by two models"
       },
       "field": "Special rule · Annual Meteor Shower Schedule",
-      "order": 8,
+      "order": 7,
       "answerFormat": "text",
       "answerHint": "The sentence that states the rule",
       "readings": [
@@ -1253,9 +1165,9 @@
     }
    },
    "open": [
-    "events:08a9fee0.rule.f00baa:d0e02325ae6c",
+    "events:08a9fee0.debut.pokemon:f23e541444ee",
     "events:08a9fee0.rule.15282c:64140cee7d8b",
-    "events:08a9fee0.rule.4b2754:a7ecf56ebe46",
+    "events:08a9fee0.rule.4b2754:e45fb3d57fdb",
     "events:08a9fee0.rule.901c52:ccf032dcbfd5"
    ]
   },
@@ -5060,195 +4972,6 @@
   }
  },
  "parsed": {
-  "max-mondays-2026-12-07": {
-   "description": [
-    {
-     "kind": "text",
-     "text": "Dynamax Deino may appear in Max Battles from December 7, 2026 through December 13, 2026."
-    },
-    {
-     "kind": "text",
-     "text": "These Dynamax Pokémon may appear in Max Battles throughout Daydream Destinations. Max Battles will be available from 6:00 a.m. to 9:00 p.m. local time on Mondays."
-    },
-    {
-     "kind": "item",
-     "text": "Power Spots will refresh more frequently."
-    },
-    {
-     "kind": "item",
-     "text": "Additional Power Spots will be active on Mondays compared to the rest of the week."
-    },
-    {
-     "kind": "item",
-     "text": "Max Battles will rotate to feature different Dynamax Pokémon."
-    },
-    {
-     "kind": "text",
-     "text": "On December 7, 2026, the featured Dynamax Pokémon is Deino."
-    },
-    {
-     "kind": "text",
-     "text": "Deino"
-    }
-   ],
-   "research": [],
-   "pokemon": [
-    {
-     "group": "Max Battles",
-     "name": "Dynamax Deino",
-     "written": "Deino",
-     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop_dmax/pokemon_icon_633_00.png",
-     "shiny": true
-    }
-   ],
-   "shiny": {
-    "notes": [],
-    "pokemon": []
-   },
-   "bonuses": []
-  },
-  "gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-edition_master-league-mega-edition-split-1": {
-   "description": [
-    {
-     "kind": "text",
-     "text": "The Great League: Mega Edition, Ultra League: Mega Edition, and Master League: Mega Edition will run from December 1, 2026, at 1:00 p.m. to December 8, 2026, at 1:00 p.m. PT."
-    },
-    {
-     "kind": "text",
-     "text": "Trainers will also receive 4× Stardust from win rewards (this does not include end-of-set rewards)."
-    },
-    {
-     "kind": "heading",
-     "text": "Great League: Mega Edition"
-    },
-    {
-     "kind": "item",
-     "text": "Pokémon must be at or below 1,500 CP to enter."
-    },
-    {
-     "kind": "item",
-     "text": "Mega-Evolved Pokémon are allowed."
-    },
-    {
-     "kind": "heading",
-     "text": "Ultra League: Mega Edition"
-    },
-    {
-     "kind": "item",
-     "text": "Pokémon must be at or below 2,500 CP to enter."
-    },
-    {
-     "kind": "item",
-     "text": "Mega-Evolved Pokémon are allowed."
-    },
-    {
-     "kind": "heading",
-     "text": "Master League: Mega Edition"
-    },
-    {
-     "kind": "item",
-     "text": "No CP limit."
-    },
-    {
-     "kind": "item",
-     "text": "Mega-Evolved Pokémon are allowed."
-    }
-   ],
-   "research": [],
-   "pokemon": [],
-   "shiny": {
-    "notes": [],
-    "pokemon": []
-   },
-   "bonuses": []
-  },
-  "mega-slowbro-in-mega-raids-december-2026": {
-   "description": [
-    {
-     "kind": "text",
-     "text": "Mega Slowbro will be in Mega Raids from December 2, 2026 at 6 am to December 8, 2026 at 10 pm local time."
-    },
-    {
-     "kind": "text",
-     "text": "Raid bosses change at 6:00 a.m. local time."
-    }
-   ],
-   "research": [],
-   "pokemon": [],
-   "shiny": {
-    "notes": [
-     "If you’re lucky, you may encounter Shiny Slowbro.",
-     "Slowbro, Mega Slowbro"
-    ],
-    "pokemon": [
-     {
-      "name": "Slowbro",
-      "written": "Slowbro",
-      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_080_00_shiny.png",
-      "shiny": false
-     },
-     {
-      "name": "Mega Slowbro",
-      "written": "Mega Slowbro",
-      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_080_51_shiny.png",
-      "shiny": false
-     }
-    ]
-   },
-   "bonuses": []
-  },
-  "regidrago-in-5-star-raid-battles-december-2026": {
-   "description": [
-    {
-     "kind": "text",
-     "text": "Regidrago will be in five-star raid battles from December 2, 2026 to December 8, 2026."
-    },
-    {
-     "kind": "text",
-     "text": "Raid bosses change at 6:00 a.m. local time."
-    },
-    {
-     "kind": "heading",
-     "text": "Raid Hours"
-    },
-    {
-     "kind": "text",
-     "text": "There will also be a Raid Hour featuring Regidrago from 6:00 p.m. to 7:00 p.m. local time on December 2."
-    }
-   ],
-   "research": [],
-   "pokemon": [],
-   "shiny": {
-    "notes": [
-     "If you’re lucky, you may encounter a Shiny Regidrago.",
-     "Regidrago"
-    ],
-    "pokemon": [
-     {
-      "name": "Regidrago",
-      "written": "Regidrago",
-      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm895.s.icon.png",
-      "shiny": false
-     }
-    ]
-   },
-   "bonuses": []
-  },
-  "raidhour20261209": {
-   "description": [
-    {
-     "kind": "text",
-     "text": "A Raid Hour featuring Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki, and Regidrago is scheduled from 6:00 p.m. to 7:00 p.m. local time. During this hour there will be an increased number of five-star raids."
-    }
-   ],
-   "research": [],
-   "pokemon": [],
-   "shiny": {
-    "notes": [],
-    "pokemon": []
-   },
-   "bonuses": []
-  },
   "pokemonspotlighthour2026-12-10": {
    "description": [
     {

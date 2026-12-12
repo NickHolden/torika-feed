@@ -2,347 +2,6 @@
  "source": "fork",
  "events": [
   {
-   "id": "max-mondays-2026-12-07",
-   "name": "Dynamax Deino during Max Monday",
-   "type": "max-mondays",
-   "types": [
-    "max-mondays"
-   ],
-   "heading": "Max Mondays",
-   "link": "https://leekduck.com/events/max-mondays-2026-12-07/",
-   "image": "https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg",
-   "start": {
-    "time": "2026-12-07T06:00:00",
-    "kind": "local"
-   },
-   "end": {
-    "time": "2026-12-07T21:00:00",
-    "kind": "local"
-   },
-   "inPerson": false,
-   "venueOffset": null,
-   "bonuses": [],
-   "times": [],
-   "notes": [],
-   "daily": null,
-   "promoCodes": [],
-   "encounters": [
-    {
-     "group": "Max Battles",
-     "pokemon": [
-      {
-       "slug": "deino-dynamax",
-       "name": "Dynamax Deino",
-       "shiny": true
-      }
-     ]
-    }
-   ],
-   "research": [],
-   "sources": [
-    {
-     "name": "LeekDuck",
-     "url": "https://leekduck.com/events/max-mondays-2026-12-07/",
-     "read": "2026-12-11T02:57:03Z"
-    }
-   ],
-   "listed": true,
-   "description": [
-    {
-     "kind": "text",
-     "text": "Dynamax Deino may appear in Max Battles from December 7, 2026 through December 13, 2026."
-    },
-    {
-     "kind": "text",
-     "text": "These Dynamax Pokémon may appear in Max Battles throughout Daydream Destinations. Max Battles will be available from 6:00 a.m. to 9:00 p.m. local time on Mondays."
-    },
-    {
-     "kind": "item",
-     "text": "Power Spots will refresh more frequently."
-    },
-    {
-     "kind": "item",
-     "text": "Additional Power Spots will be active on Mondays compared to the rest of the week."
-    },
-    {
-     "kind": "item",
-     "text": "Max Battles will rotate to feature different Dynamax Pokémon."
-    },
-    {
-     "kind": "text",
-     "text": "On December 7, 2026, the featured Dynamax Pokémon is Deino."
-    },
-    {
-     "kind": "text",
-     "text": "Deino"
-    }
-   ]
-  },
-  {
-   "id": "gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-edition_master-league-mega-edition-split-1",
-   "name": "Great League: Mega Edition, Ultra League: Mega Edition, and Master League: Mega Edition | Daydream Destinations",
-   "type": "go-battle-league",
-   "types": [
-    "go-battle-league"
-   ],
-   "heading": "GO Battle League",
-   "link": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-edition_master-league-mega-edition-split-1/",
-   "image": "https://cdn.leekduck.com/assets/img/events/gobattle-greatleague-key.jpg",
-   "start": {
-    "time": "2026-12-01T21:00:00Z",
-    "kind": "global"
-   },
-   "end": {
-    "time": "2026-12-08T21:00:00Z",
-    "kind": "global"
-   },
-   "inPerson": false,
-   "venueOffset": null,
-   "bonuses": [],
-   "times": [],
-   "notes": [],
-   "daily": null,
-   "promoCodes": [],
-   "encounters": [],
-   "research": [],
-   "sources": [
-    {
-     "name": "LeekDuck",
-     "url": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-edition_master-league-mega-edition-split-1/",
-     "read": "2026-12-11T02:57:03Z"
-    }
-   ],
-   "listed": true,
-   "description": [
-    {
-     "kind": "text",
-     "text": "The Great League: Mega Edition, Ultra League: Mega Edition, and Master League: Mega Edition will run from December 1, 2026, at 1:00 p.m. to December 8, 2026, at 1:00 p.m. PT."
-    },
-    {
-     "kind": "text",
-     "text": "Trainers will also receive 4× Stardust from win rewards (this does not include end-of-set rewards)."
-    },
-    {
-     "kind": "heading",
-     "text": "Great League: Mega Edition"
-    },
-    {
-     "kind": "item",
-     "text": "Pokémon must be at or below 1,500 CP to enter."
-    },
-    {
-     "kind": "item",
-     "text": "Mega-Evolved Pokémon are allowed."
-    },
-    {
-     "kind": "heading",
-     "text": "Ultra League: Mega Edition"
-    },
-    {
-     "kind": "item",
-     "text": "Pokémon must be at or below 2,500 CP to enter."
-    },
-    {
-     "kind": "item",
-     "text": "Mega-Evolved Pokémon are allowed."
-    },
-    {
-     "kind": "heading",
-     "text": "Master League: Mega Edition"
-    },
-    {
-     "kind": "item",
-     "text": "No CP limit."
-    },
-    {
-     "kind": "item",
-     "text": "Mega-Evolved Pokémon are allowed."
-    }
-   ]
-  },
-  {
-   "id": "mega-slowbro-in-mega-raids-december-2026",
-   "name": "Mega Slowbro in Mega Raids",
-   "type": "raid-battles",
-   "types": [
-    "raid-battles"
-   ],
-   "heading": "Raid Battles",
-   "link": "https://leekduck.com/events/mega-slowbro-in-mega-raids-december-2026/",
-   "image": "https://cdn.leekduck.com/assets/img/events/mega-default.jpg",
-   "start": {
-    "time": "2026-12-02T06:00:00",
-    "kind": "local"
-   },
-   "end": {
-    "time": "2026-12-08T22:00:00",
-    "kind": "local"
-   },
-   "inPerson": false,
-   "venueOffset": null,
-   "bonuses": [],
-   "times": [],
-   "notes": [
-    {
-     "title": "Shiny",
-     "text": "If you’re lucky, you may encounter Shiny Slowbro."
-    },
-    {
-     "title": "Shiny",
-     "text": "Slowbro, Mega Slowbro"
-    }
-   ],
-   "daily": null,
-   "promoCodes": [],
-   "encounters": [
-    {
-     "group": "Raids",
-     "pokemon": [
-      {
-       "slug": "slowbro-mega",
-       "name": "Mega Slowbro",
-       "shiny": true
-      }
-     ]
-    }
-   ],
-   "research": [],
-   "sources": [
-    {
-     "name": "LeekDuck",
-     "url": "https://leekduck.com/events/mega-slowbro-in-mega-raids-december-2026/",
-     "read": "2026-12-11T02:57:03Z"
-    }
-   ],
-   "listed": true,
-   "description": [
-    {
-     "kind": "text",
-     "text": "Mega Slowbro will be in Mega Raids from December 2, 2026 at 6 am to December 8, 2026 at 10 pm local time."
-    },
-    {
-     "kind": "text",
-     "text": "Raid bosses change at 6:00 a.m. local time."
-    }
-   ]
-  },
-  {
-   "id": "regidrago-in-5-star-raid-battles-december-2026",
-   "name": "Regidrago in 5-star Raid Battles",
-   "type": "raid-battles",
-   "types": [
-    "raid-battles"
-   ],
-   "heading": "Raid Battles",
-   "link": "https://leekduck.com/events/regidrago-in-5-star-raid-battles-december-2026/",
-   "image": "https://cdn.leekduck.com/assets/img/events/regidrago.jpg",
-   "start": {
-    "time": "2026-12-02T06:00:00",
-    "kind": "local"
-   },
-   "end": {
-    "time": "2026-12-08T22:00:00",
-    "kind": "local"
-   },
-   "inPerson": false,
-   "venueOffset": null,
-   "bonuses": [],
-   "times": [],
-   "notes": [
-    {
-     "title": "Shiny",
-     "text": "If you’re lucky, you may encounter a Shiny Regidrago."
-    },
-    {
-     "title": "Shiny",
-     "text": "Regidrago"
-    }
-   ],
-   "daily": null,
-   "promoCodes": [],
-   "encounters": [
-    {
-     "group": "Raids",
-     "pokemon": [
-      {
-       "slug": "regidrago",
-       "name": "Regidrago",
-       "shiny": true
-      }
-     ]
-    }
-   ],
-   "research": [],
-   "sources": [
-    {
-     "name": "LeekDuck",
-     "url": "https://leekduck.com/events/regidrago-in-5-star-raid-battles-december-2026/",
-     "read": "2026-12-11T02:57:03Z"
-    }
-   ],
-   "listed": true,
-   "description": [
-    {
-     "kind": "text",
-     "text": "Regidrago will be in five-star raid battles from December 2, 2026 to December 8, 2026."
-    },
-    {
-     "kind": "text",
-     "text": "Raid bosses change at 6:00 a.m. local time."
-    },
-    {
-     "kind": "heading",
-     "text": "Raid Hours"
-    },
-    {
-     "kind": "text",
-     "text": "There will also be a Raid Hour featuring Regidrago from 6:00 p.m. to 7:00 p.m. local time on December 2."
-    }
-   ]
-  },
-  {
-   "id": "raidhour20261209",
-   "name": "Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki, and Regidrago Raid Hour",
-   "type": "raid-hour",
-   "types": [
-    "raid-hour"
-   ],
-   "heading": "Raid Hour",
-   "link": "https://leekduck.com/events/raidhour20261209/",
-   "image": "https://cdn.leekduck.com/assets/img/events/raidhour.jpg",
-   "start": {
-    "time": "2026-12-09T18:00:00",
-    "kind": "local"
-   },
-   "end": {
-    "time": "2026-12-09T19:00:00",
-    "kind": "local"
-   },
-   "inPerson": false,
-   "venueOffset": null,
-   "bonuses": [],
-   "times": [],
-   "notes": [],
-   "daily": null,
-   "promoCodes": [],
-   "encounters": [],
-   "research": [],
-   "sources": [
-    {
-     "name": "LeekDuck",
-     "url": "https://leekduck.com/events/raidhour20261209/",
-     "read": "2026-12-11T02:57:03Z"
-    }
-   ],
-   "listed": true,
-   "description": [
-    {
-     "kind": "text",
-     "text": "A Raid Hour featuring Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki, and Regidrago is scheduled from 6:00 p.m. to 7:00 p.m. local time. During this hour there will be an increased number of five-star raids."
-    }
-   ]
-  },
-  {
    "id": "pokemonspotlighthour2026-12-10",
    "name": "Starly Spotlight Hour",
    "type": "pokemon-spotlight-hour",
@@ -398,7 +57,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/pokemonspotlighthour2026-12-10/",
-     "read": "2026-12-11T02:57:03Z"
+     "read": "2026-12-12T02:57:24Z"
     }
    ],
    "listed": true,
@@ -770,14 +429,243 @@
        "shiny": true
       }
      ]
+    },
+    {
+     "group": "Research",
+     "pokemon": [
+      {
+       "slug": "vulpix",
+       "name": "Vulpix",
+       "shiny": true
+      },
+      {
+       "slug": "vulpix-alola",
+       "name": "Alolan Vulpix",
+       "shiny": true
+      },
+      {
+       "slug": "piplup",
+       "name": "Piplup",
+       "shiny": true
+      },
+      {
+       "slug": "gible",
+       "name": "Gible",
+       "shiny": true
+      },
+      {
+       "slug": "zorua",
+       "name": "Zorua",
+       "shiny": true
+      },
+      {
+       "slug": "pawniard",
+       "name": "Pawniard",
+       "shiny": true
+      },
+      {
+       "slug": "deino",
+       "name": "Deino",
+       "shiny": true
+      },
+      {
+       "slug": "grookey",
+       "name": "Grookey",
+       "shiny": true
+      },
+      {
+       "slug": "scorbunny",
+       "name": "Scorbunny",
+       "shiny": true
+      },
+      {
+       "slug": "sobble",
+       "name": "Sobble",
+       "shiny": true
+      },
+      {
+       "slug": "nickit",
+       "name": "Nickit",
+       "shiny": true
+      },
+      {
+       "slug": "lechonk",
+       "name": "Lechonk",
+       "shiny": true
+      },
+      {
+       "slug": "tinkatink",
+       "name": "Tinkatink",
+       "shiny": true
+      },
+      {
+       "slug": "frigibax",
+       "name": "Frigibax",
+       "shiny": true
+      }
+     ]
     }
    ],
-   "research": [],
+   "research": [
+    {
+     "kind": "field",
+     "title": "December Community Day 2026 Tasks",
+     "step": null,
+     "tasks": [
+      {
+       "text": "Catch 3 Pokémon",
+       "rewards": [
+        {
+         "type": "encounter",
+         "shiny": true,
+         "cp": {
+          "min": 347,
+          "max": 378
+         },
+         "slug": "vulpix",
+         "name": "Vulpix"
+        },
+        {
+         "type": "encounter",
+         "shiny": true,
+         "cp": {
+          "min": 347,
+          "max": 378
+         },
+         "slug": "vulpix-alola",
+         "name": "Alolan Vulpix"
+        },
+        {
+         "type": "encounter",
+         "shiny": true,
+         "cp": {
+          "min": 426,
+          "max": 460
+         },
+         "slug": "piplup",
+         "name": "Piplup"
+        },
+        {
+         "type": "encounter",
+         "shiny": true,
+         "cp": {
+          "min": 441,
+          "max": 477
+         },
+         "slug": "gible",
+         "name": "Gible"
+        },
+        {
+         "type": "encounter",
+         "shiny": true,
+         "cp": {
+          "min": 466,
+          "max": 503
+         },
+         "slug": "zorua",
+         "name": "Zorua"
+        },
+        {
+         "type": "encounter",
+         "shiny": true,
+         "cp": {
+          "min": 574,
+          "max": 614
+         },
+         "slug": "pawniard",
+         "name": "Pawniard"
+        },
+        {
+         "type": "encounter",
+         "shiny": true,
+         "cp": {
+          "min": 420,
+          "max": 455
+         },
+         "slug": "deino",
+         "name": "Deino"
+        },
+        {
+         "type": "encounter",
+         "shiny": true,
+         "cp": {
+          "min": 430,
+          "max": 465
+         },
+         "slug": "grookey",
+         "name": "Grookey"
+        },
+        {
+         "type": "encounter",
+         "shiny": true,
+         "cp": {
+          "min": 434,
+          "max": 470
+         },
+         "slug": "scorbunny",
+         "name": "Scorbunny"
+        },
+        {
+         "type": "encounter",
+         "shiny": true,
+         "cp": {
+          "min": 434,
+          "max": 470
+         },
+         "slug": "sobble",
+         "name": "Sobble"
+        },
+        {
+         "type": "encounter",
+         "shiny": true,
+         "cp": {
+          "min": 278,
+          "max": 306
+         },
+         "slug": "nickit",
+         "name": "Nickit"
+        },
+        {
+         "type": "encounter",
+         "shiny": true,
+         "cp": {
+          "min": 285,
+          "max": 314
+         },
+         "slug": "lechonk",
+         "name": "Lechonk"
+        },
+        {
+         "type": "encounter",
+         "shiny": true,
+         "cp": {
+          "min": 337,
+          "max": 368
+         },
+         "slug": "tinkatink",
+         "name": "Tinkatink"
+        },
+        {
+         "type": "encounter",
+         "shiny": true,
+         "cp": {
+          "min": 496,
+          "max": 534
+         },
+         "slug": "frigibax",
+         "name": "Frigibax"
+        }
+       ]
+      }
+     ],
+     "rewards": []
+    }
+   ],
    "sources": [
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/december-communityday2026/",
-     "read": "2026-12-11T02:57:03Z"
+     "read": "2026-12-12T02:57:24Z"
     }
    ],
    "listed": true,
@@ -1226,7 +1114,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/pokemon-champions-celebration-event-2026/",
-     "read": "2026-12-11T02:57:03Z"
+     "read": "2026-12-12T02:57:24Z"
     }
    ],
    "listed": true,
@@ -1308,7 +1196,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/max-mondays-2026-12-14/",
-     "read": "2026-12-11T02:57:03Z"
+     "read": "2026-12-12T02:57:24Z"
     }
    ],
    "listed": true,
@@ -1374,7 +1262,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_mountain-cup-great-league-edition/",
-     "read": "2026-12-11T02:57:03Z"
+     "read": "2026-12-12T02:57:24Z"
     }
    ],
    "listed": true,
@@ -1460,7 +1348,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/mega-gengar-in-mega-raids-december-2026/",
-     "read": "2026-12-11T02:57:03Z"
+     "read": "2026-12-12T02:57:24Z"
     }
    ],
    "listed": true,
@@ -1561,7 +1449,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/pokemon-champions-celebration-5-star-raid-battles-december-2026/",
-     "read": "2026-12-11T02:57:03Z"
+     "read": "2026-12-12T02:57:24Z"
     }
    ],
    "listed": true,
@@ -1619,7 +1507,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/raidhour20261216/",
-     "read": "2026-12-11T02:57:03Z"
+     "read": "2026-12-12T02:57:24Z"
     }
    ],
    "listed": true,
@@ -1699,6 +1587,10 @@
     {
      "title": "Wild Encounters",
      "text": "Minior encounters are more likely from 5:00 p.m. to 9:00 p.m. local time each day."
+    },
+    {
+     "title": "Wild Encounters",
+     "text": "Minior (Yellow Core) may also appear in the wild during the Geminids. Minior (Green Core) is another possibility, and its availability remains unconfirmed."
     }
    ],
    "daily": null,
@@ -1722,7 +1614,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/minior-showers-geminids-2026/",
-     "read": "2026-12-11T02:57:03Z"
+     "read": "2026-12-12T02:57:24Z"
     }
    ],
    "listed": true,
@@ -1737,16 +1629,14 @@
     }
    ],
    "freeText": {
-    "debuts": [],
+    "debuts": [
+     {
+      "kind": "pokemon",
+      "status": "held"
+     }
+    ],
     "attacks": [],
     "rules": [
-     {
-      "heading": "Minior Cores",
-      "value": "Minior has seven different core colors: Red, Orange, Yellow, Green, Blue, Indigo, and Violet. A different core color will debut during each of the six meteor showers listed below. During the Geminids, one core color will debut in the Northern Hemisphere and another in the Southern Hemisphere.",
-      "status": "auto-read",
-      "quote": "Minior has seven different core colors: Red, Orange, Yellow, Green, Blue, Indigo, and Violet. A different core color will debut during each of the six meteor showers listed below. During the Geminids, one core color will debut in the Northern Hemisphere and another in the Southern Hemisphere.",
-      "url": "https://leekduck.com/events/minior-showers-geminids-2026/"
-     },
      {
       "heading": "Explore by Starlight",
       "value": "From 5:00 p.m. to 9:00 p.m. local time every day during each Minior Shower, shooting stars will light up the in-game sky. During these hours, you’ll have an increased chance of encountering Minior in the wild!",
@@ -1756,9 +1646,9 @@
      },
      {
       "heading": "Minior’s Form Changes",
-      "value": "Initially, Minior will only be able to change forms when battling Team GO Rocket, team leaders, or in the GO Battle League.",
+      "value": "Minior begins battles in its Meteor Form. When its health drops below 50%, it changes form and exposes its core.",
       "status": "auto-read",
-      "quote": "Initially, Minior will only be able to change forms when battling Team GO Rocket, team leaders, or in the GO Battle League.",
+      "quote": "Minior begins battles in its Meteor Form. When its health drops below 50%, it changes form and exposes its core.",
       "url": "https://leekduck.com/events/minior-showers-geminids-2026/"
      },
      {
@@ -1829,7 +1719,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/pokemonspotlighthour2026-12-17/",
-     "read": "2026-12-11T02:57:03Z"
+     "read": "2026-12-12T02:57:24Z"
     }
    ],
    "listed": true,
@@ -1992,7 +1882,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/clone-special-raid-day-2026/",
-     "read": "2026-12-11T02:57:03Z"
+     "read": "2026-12-12T02:57:24Z"
     }
    ],
    "listed": true,
@@ -2059,7 +1949,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/choose-your-path-daydream-destinations-2026-12-15/",
-     "read": "2026-12-11T02:57:03Z"
+     "read": "2026-12-12T02:57:24Z"
     }
    ],
    "listed": true,
@@ -2137,7 +2027,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/max-mondays-2026-12-21/",
-     "read": "2026-12-11T02:57:03Z"
+     "read": "2026-12-12T02:57:24Z"
     }
    ],
    "listed": true,
@@ -2203,7 +2093,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/gbl-daydream-destinations_ultra-league-mega-edition_holiday-cup-great-league-edition/",
-     "read": "2026-12-11T02:57:03Z"
+     "read": "2026-12-12T02:57:24Z"
     }
    ],
    "listed": true,
@@ -2289,7 +2179,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/ho-oh-in-5-star-raid-battles-december-2026/",
-     "read": "2026-12-11T02:57:03Z"
+     "read": "2026-12-12T02:57:24Z"
     }
    ],
    "listed": true,
@@ -2363,7 +2253,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/mega-skarmory-in-mega-raids-december-2026/",
-     "read": "2026-12-11T02:57:03Z"
+     "read": "2026-12-12T02:57:24Z"
     }
    ],
    "listed": true,
@@ -2409,7 +2299,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/raidhour20261223/",
-     "read": "2026-12-11T02:57:03Z"
+     "read": "2026-12-12T02:57:24Z"
     }
    ],
    "listed": true,
@@ -2476,7 +2366,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/pokemonspotlighthour2026-12-24/",
-     "read": "2026-12-11T02:57:03Z"
+     "read": "2026-12-12T02:57:24Z"
     }
    ],
    "listed": true,
@@ -2555,7 +2445,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/chingling-hatch-day-2026/",
-     "read": "2026-12-11T02:57:03Z"
+     "read": "2026-12-12T02:57:24Z"
     }
    ],
    "listed": true,
@@ -2831,7 +2721,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/winter-holiday-2026/",
-     "read": "2026-12-11T02:57:03Z"
+     "read": "2026-12-12T02:57:24Z"
     }
    ],
    "listed": true,
@@ -2910,7 +2800,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/max-mondays-2026-12-28/",
-     "read": "2026-12-11T02:57:03Z"
+     "read": "2026-12-12T02:57:24Z"
     }
    ],
    "listed": true,
@@ -2976,7 +2866,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/gbl-daydream-destinations_master-league-mega-edition_holiday-cup-great-league-edition/",
-     "read": "2026-12-11T02:57:03Z"
+     "read": "2026-12-12T02:57:24Z"
     }
    ],
    "listed": true,
@@ -3066,7 +2956,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/lugia-in-5-star-raid-battles-december-2026/",
-     "read": "2026-12-11T02:57:03Z"
+     "read": "2026-12-12T02:57:24Z"
     }
    ],
    "listed": true,
@@ -3140,7 +3030,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/mega-glalie-in-mega-raids-december-2026/",
-     "read": "2026-12-11T02:57:03Z"
+     "read": "2026-12-12T02:57:24Z"
     }
    ],
    "listed": true,
@@ -3186,7 +3076,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/raidhour20261230/",
-     "read": "2026-12-11T02:57:03Z"
+     "read": "2026-12-12T02:57:24Z"
     }
    ],
    "listed": true,
@@ -3258,7 +3148,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/pokemonspotlighthour2026-12-31/",
-     "read": "2026-12-11T02:57:03Z"
+     "read": "2026-12-12T02:57:24Z"
     }
    ],
    "listed": true,
@@ -3330,7 +3220,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/duolingo-timed-research-2026/",
-     "read": "2026-12-11T02:57:03Z"
+     "read": "2026-12-12T02:57:24Z"
     }
    ],
    "listed": true,
@@ -3405,7 +3295,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/january-communitydayclassic2027/",
-     "read": "2026-12-11T02:57:03Z"
+     "read": "2026-12-12T02:57:24Z"
     }
    ],
    "listed": true,
@@ -3564,7 +3454,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/new-years-2027/",
-     "read": "2026-12-11T02:57:03Z"
+     "read": "2026-12-12T02:57:24Z"
     }
    ],
    "listed": true,
@@ -3678,7 +3568,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/go-pass-december-2026/",
-     "read": "2026-12-11T02:57:03Z"
+     "read": "2026-12-12T02:57:24Z"
     }
    ],
    "listed": true,
@@ -3795,7 +3685,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-edition_master-league-mega-edition-split-2/",
-     "read": "2026-12-11T02:57:03Z"
+     "read": "2026-12-12T02:57:24Z"
     }
    ],
    "listed": true,
@@ -3897,7 +3787,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/shadow-dialga-in-shadow-raids-december-2026/",
-     "read": "2026-12-11T02:57:03Z"
+     "read": "2026-12-12T02:57:24Z"
     }
    ],
    "listed": true,
@@ -3959,7 +3849,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/mega-falinks-in-mega-raids-december-2026/",
-     "read": "2026-12-11T02:57:03Z"
+     "read": "2026-12-12T02:57:24Z"
     }
    ],
    "listed": true,
@@ -4035,7 +3925,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/tornadus-thundurus-landorus-therian-formes-in-5-star-raid-battles-december-2026/",
-     "read": "2026-12-11T02:57:03Z"
+     "read": "2026-12-12T02:57:24Z"
     }
    ],
    "listed": true,
@@ -4089,7 +3979,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/super-mega-raid-day-january-2027/",
-     "read": "2026-12-11T02:57:03Z"
+     "read": "2026-12-12T02:57:24Z"
     }
    ],
    "listed": true,
@@ -4131,7 +4021,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_fighting-cup-great-league-edition/",
-     "read": "2026-12-11T02:57:03Z"
+     "read": "2026-12-12T02:57:24Z"
     }
    ],
    "listed": true,
@@ -4427,7 +4317,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/pokemon-x-adidas-2026/",
-     "read": "2026-12-11T02:57:03Z"
+     "read": "2026-12-12T02:57:24Z"
     }
    ],
    "listed": true,
@@ -4495,7 +4385,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/january-communityday2027/",
-     "read": "2026-12-11T02:57:03Z"
+     "read": "2026-12-12T02:57:24Z"
     }
    ],
    "listed": true,
@@ -4537,7 +4427,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-01-12/",
-     "read": "2026-12-11T02:57:03Z"
+     "read": "2026-12-12T02:57:24Z"
     }
    ],
    "listed": true,
@@ -4602,7 +4492,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/gbl-daydream-destinations_ultra-league-mega-edition_jungle-cup-great-league-edition/",
-     "read": "2026-12-11T02:57:03Z"
+     "read": "2026-12-12T02:57:24Z"
     }
    ],
    "listed": true,
@@ -4668,7 +4558,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/max-battle-day-january-2027/",
-     "read": "2026-12-11T02:57:03Z"
+     "read": "2026-12-12T02:57:24Z"
     }
    ],
    "listed": true,
@@ -4710,7 +4600,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/gbl-daydream-destinations_master-league-mega-edition_master-league/",
-     "read": "2026-12-11T02:57:03Z"
+     "read": "2026-12-12T02:57:24Z"
     }
    ],
    "listed": true,
@@ -4776,7 +4666,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/super-mega-raid-day-january-30-2027/",
-     "read": "2026-12-11T02:57:03Z"
+     "read": "2026-12-12T02:57:24Z"
     }
    ],
    "listed": true,
@@ -4818,7 +4708,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-01-26/",
-     "read": "2026-12-11T02:57:03Z"
+     "read": "2026-12-12T02:57:24Z"
     }
    ],
    "listed": true,
@@ -4883,7 +4773,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-edition_master-league-mega-edition-split-3/",
-     "read": "2026-12-11T02:57:03Z"
+     "read": "2026-12-12T02:57:24Z"
     }
    ],
    "listed": true,
@@ -4965,7 +4855,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/february-communityday2027/",
-     "read": "2026-12-11T02:57:03Z"
+     "read": "2026-12-12T02:57:24Z"
     }
    ],
    "listed": true,
@@ -5007,7 +4897,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_master-league/",
-     "read": "2026-12-11T02:57:03Z"
+     "read": "2026-12-12T02:57:24Z"
     }
    ],
    "listed": true,
@@ -5069,7 +4959,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/raid-day-february-2027/",
-     "read": "2026-12-11T02:57:03Z"
+     "read": "2026-12-12T02:57:24Z"
     }
    ],
    "listed": true,
@@ -5111,7 +5001,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/gbl-daydream-destinations_ultra-league-mega-edition_love-cup-great-league-edition_2027-go-euic-cup/",
-     "read": "2026-12-11T02:57:03Z"
+     "read": "2026-12-12T02:57:24Z"
     }
    ],
    "listed": true,
@@ -5619,7 +5509,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/",
-     "read": "2026-12-11T02:57:03Z"
+     "read": "2026-12-12T02:57:24Z"
     }
    ],
    "listed": true,
@@ -5890,7 +5780,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-kaohsiung-2027/",
-     "read": "2026-12-11T02:57:03Z"
+     "read": "2026-12-12T02:57:24Z"
     }
    ],
    "listed": true,
@@ -6381,7 +6271,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/pokemon-go-tour-alola-los-angeles-2027/",
-     "read": "2026-12-11T02:57:03Z"
+     "read": "2026-12-12T02:57:24Z"
     }
    ],
    "listed": true,
@@ -6484,7 +6374,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-02-16/",
-     "read": "2026-12-11T02:57:03Z"
+     "read": "2026-12-12T02:57:24Z"
     }
    ],
    "listed": true,
@@ -6717,7 +6607,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-los-angeles-2027/",
-     "read": "2026-12-11T02:57:03Z"
+     "read": "2026-12-12T02:57:24Z"
     }
    ],
    "listed": true,
@@ -6805,7 +6695,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/gbl-daydream-destinations_master-league-mega-edition_mega-catch-cup-great-league-edition_2027-go-euic-cup/",
-     "read": "2026-12-11T02:57:03Z"
+     "read": "2026-12-12T02:57:24Z"
     }
    ],
    "listed": true,
@@ -7517,7 +7407,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/",
-     "read": "2026-12-11T02:57:03Z"
+     "read": "2026-12-12T02:57:24Z"
     }
    ],
    "listed": true,
@@ -7905,7 +7795,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/season-25-daydream-destinations/",
-     "read": "2026-12-11T02:57:03Z"
+     "read": "2026-12-12T02:57:24Z"
     }
    ],
    "listed": true,
@@ -8013,7 +7903,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-edition_master-league-mega-edition_mega-catch-cup-great-league-edition/",
-     "read": "2026-12-11T02:57:03Z"
+     "read": "2026-12-12T02:57:24Z"
     }
    ],
    "listed": true,
@@ -8180,7 +8070,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/minior-showers-eta-aquariids-2027/",
-     "read": "2026-12-11T02:57:03Z"
+     "read": "2026-12-12T02:57:24Z"
     }
    ],
    "listed": true,
@@ -8323,7 +8213,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/minior-showers-southern-delta-aquariids-2027/",
-     "read": "2026-12-11T02:57:03Z"
+     "read": "2026-12-12T02:57:24Z"
     }
    ],
    "listed": true,
@@ -8466,7 +8356,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/minior-showers-perseids-2027/",
-     "read": "2026-12-11T02:57:03Z"
+     "read": "2026-12-12T02:57:24Z"
     }
    ],
    "listed": true,
@@ -8515,6 +8405,347 @@
     "groups": [],
     "read": true
    }
+  },
+  {
+   "id": "max-mondays-2026-12-07",
+   "name": "Dynamax Deino during Max Monday",
+   "type": "max-mondays",
+   "types": [
+    "max-mondays"
+   ],
+   "heading": "Max Mondays",
+   "link": "https://leekduck.com/events/max-mondays-2026-12-07/",
+   "image": "https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg",
+   "start": {
+    "time": "2026-12-07T06:00:00",
+    "kind": "local"
+   },
+   "end": {
+    "time": "2026-12-07T21:00:00",
+    "kind": "local"
+   },
+   "inPerson": false,
+   "venueOffset": null,
+   "bonuses": [],
+   "times": [],
+   "notes": [],
+   "daily": null,
+   "promoCodes": [],
+   "encounters": [
+    {
+     "group": "Max Battles",
+     "pokemon": [
+      {
+       "slug": "deino-dynamax",
+       "name": "Dynamax Deino",
+       "shiny": true
+      }
+     ]
+    }
+   ],
+   "research": [],
+   "sources": [
+    {
+     "name": "LeekDuck",
+     "url": "https://leekduck.com/events/max-mondays-2026-12-07/",
+     "read": "2026-12-11T02:57:03Z"
+    }
+   ],
+   "listed": false,
+   "description": [
+    {
+     "kind": "text",
+     "text": "Dynamax Deino may appear in Max Battles from December 7, 2026 through December 13, 2026."
+    },
+    {
+     "kind": "text",
+     "text": "These Dynamax Pokémon may appear in Max Battles throughout Daydream Destinations. Max Battles will be available from 6:00 a.m. to 9:00 p.m. local time on Mondays."
+    },
+    {
+     "kind": "item",
+     "text": "Power Spots will refresh more frequently."
+    },
+    {
+     "kind": "item",
+     "text": "Additional Power Spots will be active on Mondays compared to the rest of the week."
+    },
+    {
+     "kind": "item",
+     "text": "Max Battles will rotate to feature different Dynamax Pokémon."
+    },
+    {
+     "kind": "text",
+     "text": "On December 7, 2026, the featured Dynamax Pokémon is Deino."
+    },
+    {
+     "kind": "text",
+     "text": "Deino"
+    }
+   ]
+  },
+  {
+   "id": "gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-edition_master-league-mega-edition-split-1",
+   "name": "Great League: Mega Edition, Ultra League: Mega Edition, and Master League: Mega Edition | Daydream Destinations",
+   "type": "go-battle-league",
+   "types": [
+    "go-battle-league"
+   ],
+   "heading": "GO Battle League",
+   "link": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-edition_master-league-mega-edition-split-1/",
+   "image": "https://cdn.leekduck.com/assets/img/events/gobattle-greatleague-key.jpg",
+   "start": {
+    "time": "2026-12-01T21:00:00Z",
+    "kind": "global"
+   },
+   "end": {
+    "time": "2026-12-08T21:00:00Z",
+    "kind": "global"
+   },
+   "inPerson": false,
+   "venueOffset": null,
+   "bonuses": [],
+   "times": [],
+   "notes": [],
+   "daily": null,
+   "promoCodes": [],
+   "encounters": [],
+   "research": [],
+   "sources": [
+    {
+     "name": "LeekDuck",
+     "url": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-edition_master-league-mega-edition-split-1/",
+     "read": "2026-12-11T02:57:03Z"
+    }
+   ],
+   "listed": false,
+   "description": [
+    {
+     "kind": "text",
+     "text": "The Great League: Mega Edition, Ultra League: Mega Edition, and Master League: Mega Edition will run from December 1, 2026, at 1:00 p.m. to December 8, 2026, at 1:00 p.m. PT."
+    },
+    {
+     "kind": "text",
+     "text": "Trainers will also receive 4× Stardust from win rewards (this does not include end-of-set rewards)."
+    },
+    {
+     "kind": "heading",
+     "text": "Great League: Mega Edition"
+    },
+    {
+     "kind": "item",
+     "text": "Pokémon must be at or below 1,500 CP to enter."
+    },
+    {
+     "kind": "item",
+     "text": "Mega-Evolved Pokémon are allowed."
+    },
+    {
+     "kind": "heading",
+     "text": "Ultra League: Mega Edition"
+    },
+    {
+     "kind": "item",
+     "text": "Pokémon must be at or below 2,500 CP to enter."
+    },
+    {
+     "kind": "item",
+     "text": "Mega-Evolved Pokémon are allowed."
+    },
+    {
+     "kind": "heading",
+     "text": "Master League: Mega Edition"
+    },
+    {
+     "kind": "item",
+     "text": "No CP limit."
+    },
+    {
+     "kind": "item",
+     "text": "Mega-Evolved Pokémon are allowed."
+    }
+   ]
+  },
+  {
+   "id": "mega-slowbro-in-mega-raids-december-2026",
+   "name": "Mega Slowbro in Mega Raids",
+   "type": "raid-battles",
+   "types": [
+    "raid-battles"
+   ],
+   "heading": "Raid Battles",
+   "link": "https://leekduck.com/events/mega-slowbro-in-mega-raids-december-2026/",
+   "image": "https://cdn.leekduck.com/assets/img/events/mega-default.jpg",
+   "start": {
+    "time": "2026-12-02T06:00:00",
+    "kind": "local"
+   },
+   "end": {
+    "time": "2026-12-08T22:00:00",
+    "kind": "local"
+   },
+   "inPerson": false,
+   "venueOffset": null,
+   "bonuses": [],
+   "times": [],
+   "notes": [
+    {
+     "title": "Shiny",
+     "text": "If you’re lucky, you may encounter Shiny Slowbro."
+    },
+    {
+     "title": "Shiny",
+     "text": "Slowbro, Mega Slowbro"
+    }
+   ],
+   "daily": null,
+   "promoCodes": [],
+   "encounters": [
+    {
+     "group": "Raids",
+     "pokemon": [
+      {
+       "slug": "slowbro-mega",
+       "name": "Mega Slowbro",
+       "shiny": true
+      }
+     ]
+    }
+   ],
+   "research": [],
+   "sources": [
+    {
+     "name": "LeekDuck",
+     "url": "https://leekduck.com/events/mega-slowbro-in-mega-raids-december-2026/",
+     "read": "2026-12-11T02:57:03Z"
+    }
+   ],
+   "listed": false,
+   "description": [
+    {
+     "kind": "text",
+     "text": "Mega Slowbro will be in Mega Raids from December 2, 2026 at 6 am to December 8, 2026 at 10 pm local time."
+    },
+    {
+     "kind": "text",
+     "text": "Raid bosses change at 6:00 a.m. local time."
+    }
+   ]
+  },
+  {
+   "id": "regidrago-in-5-star-raid-battles-december-2026",
+   "name": "Regidrago in 5-star Raid Battles",
+   "type": "raid-battles",
+   "types": [
+    "raid-battles"
+   ],
+   "heading": "Raid Battles",
+   "link": "https://leekduck.com/events/regidrago-in-5-star-raid-battles-december-2026/",
+   "image": "https://cdn.leekduck.com/assets/img/events/regidrago.jpg",
+   "start": {
+    "time": "2026-12-02T06:00:00",
+    "kind": "local"
+   },
+   "end": {
+    "time": "2026-12-08T22:00:00",
+    "kind": "local"
+   },
+   "inPerson": false,
+   "venueOffset": null,
+   "bonuses": [],
+   "times": [],
+   "notes": [
+    {
+     "title": "Shiny",
+     "text": "If you’re lucky, you may encounter a Shiny Regidrago."
+    },
+    {
+     "title": "Shiny",
+     "text": "Regidrago"
+    }
+   ],
+   "daily": null,
+   "promoCodes": [],
+   "encounters": [
+    {
+     "group": "Raids",
+     "pokemon": [
+      {
+       "slug": "regidrago",
+       "name": "Regidrago",
+       "shiny": true
+      }
+     ]
+    }
+   ],
+   "research": [],
+   "sources": [
+    {
+     "name": "LeekDuck",
+     "url": "https://leekduck.com/events/regidrago-in-5-star-raid-battles-december-2026/",
+     "read": "2026-12-11T02:57:03Z"
+    }
+   ],
+   "listed": false,
+   "description": [
+    {
+     "kind": "text",
+     "text": "Regidrago will be in five-star raid battles from December 2, 2026 to December 8, 2026."
+    },
+    {
+     "kind": "text",
+     "text": "Raid bosses change at 6:00 a.m. local time."
+    },
+    {
+     "kind": "heading",
+     "text": "Raid Hours"
+    },
+    {
+     "kind": "text",
+     "text": "There will also be a Raid Hour featuring Regidrago from 6:00 p.m. to 7:00 p.m. local time on December 2."
+    }
+   ]
+  },
+  {
+   "id": "raidhour20261209",
+   "name": "Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki, and Regidrago Raid Hour",
+   "type": "raid-hour",
+   "types": [
+    "raid-hour"
+   ],
+   "heading": "Raid Hour",
+   "link": "https://leekduck.com/events/raidhour20261209/",
+   "image": "https://cdn.leekduck.com/assets/img/events/raidhour.jpg",
+   "start": {
+    "time": "2026-12-09T18:00:00",
+    "kind": "local"
+   },
+   "end": {
+    "time": "2026-12-09T19:00:00",
+    "kind": "local"
+   },
+   "inPerson": false,
+   "venueOffset": null,
+   "bonuses": [],
+   "times": [],
+   "notes": [],
+   "daily": null,
+   "promoCodes": [],
+   "encounters": [],
+   "research": [],
+   "sources": [
+    {
+     "name": "LeekDuck",
+     "url": "https://leekduck.com/events/raidhour20261209/",
+     "read": "2026-12-11T02:57:03Z"
+    }
+   ],
+   "listed": false,
+   "description": [
+    {
+     "kind": "text",
+     "text": "A Raid Hour featuring Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki, and Regidrago is scheduled from 6:00 p.m. to 7:00 p.m. local time. During this hour there will be an increased number of five-star raids."
+    }
+   ]
   },
   {
    "id": "tropical-paradise-2026",
