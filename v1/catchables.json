@@ -409,6 +409,40 @@
    }
   },
   {
+   "slug": "ho-oh",
+   "name": "Ho-Oh",
+   "kind": "raid",
+   "level": 20,
+   "boostedLevel": 25,
+   "floor": 10,
+   "boostedFloor": 10,
+   "start": {
+    "time": "2026-12-16T06:00:00",
+    "kind": "local"
+   },
+   "end": {
+    "time": "2026-12-22T22:00:00",
+    "kind": "local"
+   }
+  },
+  {
+   "slug": "skarmory",
+   "name": "Skarmory",
+   "kind": "raid",
+   "level": 20,
+   "boostedLevel": 25,
+   "floor": 10,
+   "boostedFloor": 10,
+   "start": {
+    "time": "2026-12-16T06:00:00",
+    "kind": "local"
+   },
+   "end": {
+    "time": "2026-12-22T22:00:00",
+    "kind": "local"
+   }
+  },
+  {
    "slug": "dratini-shadow",
    "name": "Shadow Dratini",
    "kind": "raid",

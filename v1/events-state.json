@@ -10728,6 +10728,14 @@
    "etag": "\"5e8b40b19499a30fa9a45606aaec2787\"",
    "path": "art/efca27988f2eabe34c1ef03983f4e27d.png"
   },
+  "https://cdn.leekduck.com/assets/img/items/Elite%20Charged%20TM.png": {
+   "etag": "\"3a07be5d8dc342caaed25f3a96c0c370\"",
+   "path": "art/a1fe1a34c525ac790d3090604c85f008.png"
+  },
+  "https://cdn.leekduck.com/assets/img/items/Elite%20Fast%20TM.png": {
+   "etag": "\"17bdcd1d040e50d188d239eb927ff1ce\"",
+   "path": "art/5fb1781c5161c5a755a69de4c37b0d75.png"
+  },
   "https://cdn.leekduck.com/assets/img/items/Great Ball.png": {
    "etag": "\"03b1d6b6683bd544fb8d3f9ffd8af558\"",
    "path": "art/1ce32fca389db1d8aa234c6a982f0725.png"
@@ -10740,17 +10748,45 @@
    "etag": "\"48d656eff0cb128b7b75e825f2e696da\"",
    "path": "art/56ce73ef57b341e5b4022d5472830220.png"
   },
+  "https://cdn.leekduck.com/assets/img/items/Incubator.png": {
+   "etag": "\"1884723697e7f35e3427816dbc541a5a\"",
+   "path": "art/27ef9ee21bca5a7084123e72e362d77f.png"
+  },
+  "https://cdn.leekduck.com/assets/img/items/Lucky%20Egg.png": {
+   "etag": "\"5695426b75d87d459135df4b545c9e75\"",
+   "path": "art/4e180afa4e003f052f8a5e569b8fc202.png"
+  },
   "https://cdn.leekduck.com/assets/img/items/Pinap Berry.png": {
    "etag": "\"f02feb671184aa3026f52153686cb55a\"",
    "path": "art/506ecd9acd94449a27dfcc4129541eeb.png"
+  },
+  "https://cdn.leekduck.com/assets/img/items/Poffin.png": {
+   "etag": "\"befcf07c768614952639b969ca55f5f2\"",
+   "path": "art/8f8e1491ee1307ca8f51312505322724.png"
   },
   "https://cdn.leekduck.com/assets/img/items/Poke Ball.png": {
    "etag": "\"04190467369a08fb887a0b767f4477f9\"",
    "path": "art/ec10e1a5cc6faf5364bc40a98ff2798d.png"
   },
+  "https://cdn.leekduck.com/assets/img/items/Rare%20Candy.png": {
+   "etag": "\"870f0c46846bd7b049eb02979cee0b9d\"",
+   "path": "art/8c12268c3deec1373558268fa1ae556b.png"
+  },
   "https://cdn.leekduck.com/assets/img/items/Razz Berry.png": {
    "etag": "\"d26335ffd1d5d0318ca8e3447d6ae43e\"",
    "path": "art/ef8ef5f4f21ff33c1385ad0902a48219.png"
+  },
+  "https://cdn.leekduck.com/assets/img/items/Rocket%20Radar.png": {
+   "etag": "\"9eef6ba03725f0ac28e2dbb1956efef1\"",
+   "path": "art/176c2164b53736fbb108223d91fb7a8d.png"
+  },
+  "https://cdn.leekduck.com/assets/img/items/Silver%20Pinap%20Berry.png": {
+   "etag": "\"4084b7ee18831d69bfc1293a7b87041f\"",
+   "path": "art/83d5a65337cea6bbb168a42195889922.png"
+  },
+  "https://cdn.leekduck.com/assets/img/items/Star%20Piece.png": {
+   "etag": "\"8abb871581387069a371bd1da46d830a\"",
+   "path": "art/658b62ed0847f3f2d87f0e015b95ae28.png"
   },
   "https://cdn.leekduck.com/assets/img/items/Stardust.png": {
    "etag": "\"a3909aa17bd0f163df1c1ddb2c741c4f\"",
