@@ -575,18 +575,18 @@
    "rarity": 5
   },
   {
-   "slug": "tyrogue",
-   "name": "Tyrogue",
+   "slug": "chingling",
+   "name": "Chingling",
    "shiny": true,
    "distance": "5 km",
    "adventureSync": true,
    "giftExchange": false,
    "regional": false,
    "cp": {
-    "min": 281,
-    "max": 281
+    "min": 574,
+    "max": 574
    },
-   "rarity": 0
+   "rarity": 1
   },
   {
    "slug": "happiny",
@@ -600,7 +600,35 @@
     "min": 212,
     "max": 212
    },
-   "rarity": 0
+   "rarity": 1
+  },
+  {
+   "slug": "sableye",
+   "name": "Sableye",
+   "shiny": true,
+   "distance": "5 km",
+   "adventureSync": true,
+   "giftExchange": false,
+   "regional": false,
+   "cp": {
+    "min": 843,
+    "max": 843
+   },
+   "rarity": 1
+  },
+  {
+   "slug": "tyrogue",
+   "name": "Tyrogue",
+   "shiny": true,
+   "distance": "5 km",
+   "adventureSync": true,
+   "giftExchange": false,
+   "regional": false,
+   "cp": {
+    "min": 281,
+    "max": 281
+   },
+   "rarity": 1
   },
   {
    "slug": "maschiff",
@@ -614,7 +642,7 @@
     "min": 799,
     "max": 799
    },
-   "rarity": 0
+   "rarity": 1
   },
   {
    "slug": "meowth-galarian",
@@ -880,7 +908,35 @@
     "min": 635,
     "max": 635
    },
-   "rarity": 0
+   "rarity": 1
+  },
+  {
+   "slug": "toxel",
+   "name": "Toxel",
+   "shiny": true,
+   "distance": "10 km",
+   "adventureSync": true,
+   "giftExchange": false,
+   "regional": false,
+   "cp": {
+    "min": 415,
+    "max": 415
+   },
+   "rarity": 1
+  },
+  {
+   "slug": "druddigon",
+   "name": "Druddigon",
+   "shiny": true,
+   "distance": "10 km",
+   "adventureSync": true,
+   "giftExchange": false,
+   "regional": false,
+   "cp": {
+    "min": 1561,
+    "max": 1561
+   },
+   "rarity": 1
   },
   {
    "slug": "drampa",
@@ -894,7 +950,7 @@
     "min": 1665,
     "max": 1665
    },
-   "rarity": 0
+   "rarity": 1
   },
   {
    "slug": "frigibax",
@@ -908,7 +964,7 @@
     "min": 712,
     "max": 712
    },
-   "rarity": 0
+   "rarity": 1
   },
   {
    "slug": "sandile",

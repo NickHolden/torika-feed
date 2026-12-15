@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "built": "2026-12-14T01:26:36Z",
+ "built": "2026-12-15T07:10:01Z",
  "items": [
   {
    "id": "catalog:label:background.lc-pokelid-gunma:dbe6f116e0eb",
@@ -73,7 +73,32 @@
    "firstSeen": "2026-12-02"
   },
   {
-   "id": "events:0352ca23.rule.c1a139:16b0d4b30476",
+   "id": "events:0352ca23.rule.ad2adb:46698850eb37",
+   "kind": "auto-read",
+   "held": false,
+   "origin": {
+    "id": "page:choose-your-path-daydream-destinations-2026-12-15",
+    "title": "Choose Your Path: Daydream Destinations (December 15, 2026)",
+    "note": "The event's own page, read by two models"
+   },
+   "field": "Special rule · Path Bonuses",
+   "order": 6,
+   "answerFormat": "text",
+   "answerHint": "The sentence that states the rule",
+   "readings": [
+    {
+     "who": "Both models",
+     "value": "Explore (Hatch) — 1/2 Egg Hatch Distance",
+     "quote": "Explore (Hatch) — 1/2 Egg Hatch Distance",
+     "url": "https://leekduck.com/events/choose-your-path-daydream-destinations-2026-12-15/"
+    }
+   ],
+   "value": "Explore (Hatch) — 1/2 Egg Hatch Distance",
+   "section": "events",
+   "firstSeen": "2026-12-15"
+  },
+  {
+   "id": "events:0352ca23.rule.c1a139:4a9509f71b43",
    "kind": "auto-read",
    "held": false,
    "origin": {
@@ -88,14 +113,14 @@
    "readings": [
     {
      "who": "Both models",
-     "value": "Your choice will determine your Timed Research tasks and bonuses throughout the week. Specific bonuses have not yet been announced.",
-     "quote": "Your choice will determine your Timed Research tasks and bonuses throughout the week. Specific bonuses have not yet been announced.",
+     "value": "You can choose one path for the week. Once selected, it stays active until the research ends.",
+     "quote": "You can choose one path for the week. Once selected, it stays active until the research ends.",
      "url": "https://leekduck.com/events/choose-your-path-daydream-destinations-2026-12-15/"
     }
    ],
-   "value": "Your choice will determine your Timed Research tasks and bonuses throughout the week. Specific bonuses have not yet been announced.",
+   "value": "You can choose one path for the week. Once selected, it stays active until the research ends.",
    "section": "events",
-   "firstSeen": "2026-11-25"
+   "firstSeen": "2026-12-15"
   },
   {
    "id": "events:0382811f.rule.033a61:de148fed5e9f",
@@ -1511,6 +1536,106 @@
    "firstSeen": "2026-11-14"
   },
   {
+   "id": "events:677dffa4.attack.46eab2:3f8581e5c068",
+   "kind": "auto-read",
+   "held": false,
+   "origin": {
+    "id": "page:january-communitydayclassic2027",
+    "title": "Treecko Community Day Classic",
+    "note": "The event's own page, read by two models"
+   },
+   "field": "Featured move · Sceptile",
+   "order": 5,
+   "answerFormat": "names",
+   "answerHint": "Move names, separated by ;",
+   "readings": [
+    {
+     "who": "Both models",
+     "value": "Frenzy Plant",
+     "quote": "Evolve Grovyle (Treecko’s Evolution) during the event or up to four hours afterward to get a Sceptile that knows the Charged Attack Frenzy Plant. The evolution window ends at 9:00 p.m. local time.",
+     "url": "https://leekduck.com/events/january-communitydayclassic2027/"
+    }
+   ],
+   "value": "Frenzy Plant",
+   "section": "events",
+   "firstSeen": "2026-12-15"
+  },
+  {
+   "id": "events:677dffa4.rule.a72792:cc415a2eb59c",
+   "kind": "auto-read",
+   "held": false,
+   "origin": {
+    "id": "page:january-communitydayclassic2027",
+    "title": "Treecko Community Day Classic",
+    "note": "The event's own page, read by two models"
+   },
+   "field": "Special rule · Frenzy Plant (Grass-type)",
+   "order": 6,
+   "answerFormat": "text",
+   "answerHint": "The sentence that states the rule",
+   "readings": [
+    {
+     "who": "Both models",
+     "value": "Trainer Battles: 100 power",
+     "quote": "Trainer Battles: 100 power",
+     "url": "https://leekduck.com/events/january-communitydayclassic2027/"
+    }
+   ],
+   "value": "Trainer Battles: 100 power",
+   "section": "events",
+   "firstSeen": "2026-12-15"
+  },
+  {
+   "id": "events:677dffa4.rule.b0ca34:2187f12c4d44",
+   "kind": "auto-read",
+   "held": false,
+   "origin": {
+    "id": "page:january-communitydayclassic2027",
+    "title": "Treecko Community Day Classic",
+    "note": "The event's own page, read by two models"
+   },
+   "field": "Special rule · Lure Module Bonus",
+   "order": 7,
+   "answerFormat": "text",
+   "answerHint": "The sentence that states the rule",
+   "readings": [
+    {
+     "who": "Both models",
+     "value": "From 2:00 p.m. to 9:00 p.m. local time, Treecko will be much more likely to appear at PokéStops with active regular Lure Modules. Treecko attracted by these Lures have an increased chance of being Shiny and may have a Special Background.",
+     "quote": "From 2:00 p.m. to 9:00 p.m. local time, Treecko will be much more likely to appear at PokéStops with active regular Lure Modules. Treecko attracted by these Lures have an increased chance of being Shiny and may have a Special Background.",
+     "url": "https://leekduck.com/events/january-communitydayclassic2027/"
+    }
+   ],
+   "value": "From 2:00 p.m. to 9:00 p.m. local time, Treecko will be much more likely to appear at PokéStops with active regular Lure Modules. Treecko attracted by these Lures have an increased chance of being Shiny and may have a Special Background.",
+   "section": "events",
+   "firstSeen": "2026-12-15"
+  },
+  {
+   "id": "events:677dffa4.rule.b297db:fe9d8326b0f8",
+   "kind": "auto-read",
+   "held": false,
+   "origin": {
+    "id": "page:january-communitydayclassic2027",
+    "title": "Treecko Community Day Classic",
+    "note": "The event's own page, read by two models"
+   },
+   "field": "Special rule · Community Ambassador Meetups",
+   "order": 8,
+   "answerFormat": "text",
+   "answerHint": "The sentence that states the rule",
+   "readings": [
+    {
+     "who": "Both models",
+     "value": "Check in at a Community Ambassador meetup to unlock Timed Research with Treecko encounters featuring a Special Background and other premium items. Find a meetup on the Pokémon GO event map.",
+     "quote": "Check in at a Community Ambassador meetup to unlock Timed Research with Treecko encounters featuring a Special Background and other premium items. Find a meetup on the Pokémon GO event map.",
+     "url": "https://leekduck.com/events/january-communitydayclassic2027/"
+    }
+   ],
+   "value": "Check in at a Community Ambassador meetup to unlock Timed Research with Treecko encounters featuring a Special Background and other premium items. Find a meetup on the Pokémon GO event map.",
+   "section": "events",
+   "firstSeen": "2026-12-15"
+  },
+  {
    "id": "events:713fba21.rule.271b5f:03aeb5ad8082",
    "kind": "auto-read",
    "held": false,
@@ -2121,6 +2246,66 @@
    "firstSeen": "2026-11-26"
   },
   {
+   "id": "raids:fallback.4c06ef40:78cb02b58103",
+   "kind": "fallback-read",
+   "held": false,
+   "origin": {
+    "id": "raids:fallback:new-years-2027-therian-formes",
+    "title": "New Year's 2027 (Therian Formes and Mega Falinks)",
+    "note": "Read by two models: the parser could not read the page"
+   },
+   "field": "Bosses read by the models",
+   "readings": [
+    {
+     "who": "Claude and GPT",
+     "value": "7 bosses read alike by both models",
+     "url": "https://leekduck.com/raids/new-years-2027-therian-formes"
+    }
+   ],
+   "section": "raids",
+   "firstSeen": "2026-12-15"
+  },
+  {
+   "id": "raids:fallback.713fba21:9d67949f0b1b",
+   "kind": "fallback-read",
+   "held": false,
+   "origin": {
+    "id": "raids:fallback:new-years-2027",
+    "title": "New Year's 2027 (Lugia and Mega Glalie)",
+    "note": "Read by two models: the parser could not read the page"
+   },
+   "field": "Bosses read by the models",
+   "readings": [
+    {
+     "who": "Claude and GPT",
+     "value": "5 bosses read alike by both models",
+     "url": "https://leekduck.com/raids/new-years-2027"
+    }
+   ],
+   "section": "raids",
+   "firstSeen": "2026-12-15"
+  },
+  {
+   "id": "raids:fallback.7d2ff8b4:273335ffe51b",
+   "kind": "fallback-read",
+   "held": false,
+   "origin": {
+    "id": "raids:fallback:mega-latias-january-2027",
+    "title": "Mega Latias in Raids",
+    "note": "Read by two models: the parser could not read the page"
+   },
+   "field": "Bosses read by the models",
+   "readings": [
+    {
+     "who": "Claude and GPT",
+     "value": "1 boss read alike by both models",
+     "url": "https://leekduck.com/raids/mega-latias-january-2027"
+    }
+   ],
+   "section": "raids",
+   "firstSeen": "2026-12-15"
+  },
+  {
    "id": "raids:fallback.80c8f3bb:99b85eb369ef",
    "kind": "fallback-read",
    "held": false,
@@ -2161,6 +2346,46 @@
    "firstSeen": "2026-11-26"
   },
   {
+   "id": "raids:fallback.9746627c:271d967d3b57",
+   "kind": "fallback-read",
+   "held": false,
+   "origin": {
+    "id": "raids:fallback:raikou-entei-suicune-mega-mawile-january-2027",
+    "title": "Legendary Beasts and Mega Mawile in Raids",
+    "note": "Read by two models: the parser could not read the page"
+   },
+   "field": "Bosses read by the models",
+   "readings": [
+    {
+     "who": "Claude and GPT",
+     "value": "4 bosses read alike by both models",
+     "url": "https://leekduck.com/raids/raikou-entei-suicune-mega-mawile-january-2027"
+    }
+   ],
+   "section": "raids",
+   "firstSeen": "2026-12-15"
+  },
+  {
+   "id": "raids:fallback.b039cf7e:149ddbed344c",
+   "kind": "fallback-read",
+   "held": false,
+   "origin": {
+    "id": "raids:fallback:reshiram-mega-steelix-january-2027",
+    "title": "Reshiram and Mega Steelix in Raids",
+    "note": "Read by two models: the parser could not read the page"
+   },
+   "field": "Bosses read by the models",
+   "readings": [
+    {
+     "who": "Claude and GPT",
+     "value": "2 bosses read alike by both models",
+     "url": "https://leekduck.com/raids/reshiram-mega-steelix-january-2027"
+    }
+   ],
+   "section": "raids",
+   "firstSeen": "2026-12-15"
+  },
+  {
    "id": "raids:fallback.b396caa3:6212f566e47d",
    "kind": "fallback-read",
    "held": false,
@@ -2199,6 +2424,46 @@
    ],
    "section": "raids",
    "firstSeen": "2026-11-26"
+  },
+  {
+   "id": "raids:fallback.d4128380:c14d54949e9a",
+   "kind": "fallback-read",
+   "held": false,
+   "origin": {
+    "id": "raids:fallback:mega-latios-january-2027",
+    "title": "Mega Latios in Raids",
+    "note": "Read by two models: the parser could not read the page"
+   },
+   "field": "Bosses read by the models",
+   "readings": [
+    {
+     "who": "Claude and GPT",
+     "value": "1 boss read alike by both models",
+     "url": "https://leekduck.com/raids/mega-latios-january-2027"
+    }
+   ],
+   "section": "raids",
+   "firstSeen": "2026-12-15"
+  },
+  {
+   "id": "raids:fallback.f0b39734:b4c10df53111",
+   "kind": "fallback-read",
+   "held": false,
+   "origin": {
+    "id": "raids:fallback:raid-lineup-december-15-2026",
+    "title": "December 15 Raid Lineup",
+    "note": "Read by two models: the parser could not read the page"
+   },
+   "field": "Bosses read by the models",
+   "readings": [
+    {
+     "who": "Claude and GPT",
+     "value": "16 bosses read alike by both models",
+     "url": "https://leekduck.com/raids/raid-lineup-december-15-2026"
+    }
+   ],
+   "section": "raids",
+   "firstSeen": "2026-12-15"
   }
  ],
  "applied": [

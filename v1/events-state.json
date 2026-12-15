@@ -9,29 +9,6 @@
   }
  },
  "pages": {
-  "pokemonspotlighthour2026-12-10": {
-   "readers": [
-    "Claude",
-    "GPT"
-   ],
-   "hash": "sha256-c38b1b4b23b17e8dfd5452c916c59b702d78ca4a533cc6aa194a979a0b83ae76",
-   "readings": [
-    {
-     "debuts": [],
-     "featured_attacks": [],
-     "special_rules": [],
-     "season_groups": []
-    },
-    {
-     "debuts": [],
-     "featured_attacks": [],
-     "special_rules": [],
-     "season_groups": []
-    }
-   ],
-   "seen": {},
-   "open": []
-  },
   "december-communityday2026": {
    "readers": [
     "Claude",
@@ -1310,7 +1287,7 @@
     "Claude",
     "GPT"
    ],
-   "hash": "sha256-fdb25feb7b9ea1d026d6cd09b42e2f0f784d308e9827cffb0d4b46d18db9f4ee",
+   "hash": "sha256-0be97a9a97c63a2bf1d3406cdc654bff2a530a13a1b8f73ff44055601c4c93ec",
    "readings": [
     {
      "debuts": [],
@@ -1318,7 +1295,11 @@
      "special_rules": [
       {
        "heading": "Choose a Path",
-       "quote": "Your choice will determine your Timed Research tasks and bonuses throughout the week. Specific bonuses have not yet been announced."
+       "quote": "You can choose one path for the week. Once selected, it stays active until the research ends."
+      },
+      {
+       "heading": "Path Bonuses",
+       "quote": "Explore (Hatch) — 1/2 Egg Hatch Distance"
       }
      ],
      "season_groups": []
@@ -1329,16 +1310,20 @@
      "special_rules": [
       {
        "heading": "Choose a Path",
-       "quote": "Your choice will determine your Timed Research tasks and bonuses throughout the week. Specific bonuses have not yet been announced."
+       "quote": "You can choose one path for the week. Once selected, it stays active until the research ends."
+      },
+      {
+       "heading": "Path Bonuses",
+       "quote": "Explore (Hatch) — 1/2 Egg Hatch Distance"
       }
      ],
      "season_groups": []
     }
    ],
    "seen": {
-    "events:0352ca23.rule.c1a139:16b0d4b30476": {
+    "events:0352ca23.rule.c1a139:4a9509f71b43": {
      "item": {
-      "id": "events:0352ca23.rule.c1a139:16b0d4b30476",
+      "id": "events:0352ca23.rule.c1a139:4a9509f71b43",
       "kind": "auto-read",
       "held": false,
       "origin": {
@@ -1353,22 +1338,53 @@
       "readings": [
        {
         "who": "Both models",
-        "value": "Your choice will determine your Timed Research tasks and bonuses throughout the week. Specific bonuses have not yet been announced.",
-        "quote": "Your choice will determine your Timed Research tasks and bonuses throughout the week. Specific bonuses have not yet been announced.",
+        "value": "You can choose one path for the week. Once selected, it stays active until the research ends.",
+        "quote": "You can choose one path for the week. Once selected, it stays active until the research ends.",
         "url": "https://leekduck.com/events/choose-your-path-daydream-destinations-2026-12-15/"
        }
       ],
-      "value": "Your choice will determine your Timed Research tasks and bonuses throughout the week. Specific bonuses have not yet been announced."
+      "value": "You can choose one path for the week. Once selected, it stays active until the research ends."
      },
      "meta": {
-      "source": "events:0352ca23.rule.c1a139:16b0d4b30476",
-      "value": "Your choice will determine your Timed Research tasks and bonuses throughout the week. Specific bonuses have not yet been announced.",
+      "source": "events:0352ca23.rule.c1a139:4a9509f71b43",
+      "value": "You can choose one path for the week. Once selected, it stays active until the research ends.",
+      "ja": null
+     }
+    },
+    "events:0352ca23.rule.ad2adb:46698850eb37": {
+     "item": {
+      "id": "events:0352ca23.rule.ad2adb:46698850eb37",
+      "kind": "auto-read",
+      "held": false,
+      "origin": {
+       "id": "page:choose-your-path-daydream-destinations-2026-12-15",
+       "title": "Choose Your Path: Daydream Destinations (December 15, 2026)",
+       "note": "The event's own page, read by two models"
+      },
+      "field": "Special rule · Path Bonuses",
+      "order": 6,
+      "answerFormat": "text",
+      "answerHint": "The sentence that states the rule",
+      "readings": [
+       {
+        "who": "Both models",
+        "value": "Explore (Hatch) — 1/2 Egg Hatch Distance",
+        "quote": "Explore (Hatch) — 1/2 Egg Hatch Distance",
+        "url": "https://leekduck.com/events/choose-your-path-daydream-destinations-2026-12-15/"
+       }
+      ],
+      "value": "Explore (Hatch) — 1/2 Egg Hatch Distance"
+     },
+     "meta": {
+      "source": "events:0352ca23.rule.ad2adb:46698850eb37",
+      "value": "Explore (Hatch) — 1/2 Egg Hatch Distance",
       "ja": null
      }
     }
    },
    "open": [
-    "events:0352ca23.rule.c1a139:16b0d4b30476"
+    "events:0352ca23.rule.c1a139:4a9509f71b43",
+    "events:0352ca23.rule.ad2adb:46698850eb37"
    ]
   },
   "max-mondays-2026-12-21": {
@@ -1967,23 +1983,189 @@
     "Claude",
     "GPT"
    ],
-   "hash": "sha256-d5450e0ddfdbfaf64df9f1e9b713f1e2e04eef3914e8b9cda01ddfdf846baf87",
+   "hash": "sha256-fe32337599734411429bf47e3f51857aa1cef7ce008d3e540dee609370c5b797",
    "readings": [
     {
      "debuts": [],
-     "featured_attacks": [],
-     "special_rules": [],
+     "featured_attacks": [
+      {
+       "pokemon": "Sceptile",
+       "attack": "Frenzy Plant",
+       "quote": "Evolve Grovyle (Treecko’s Evolution) during the event or up to four hours afterward to get a Sceptile that knows the Charged Attack Frenzy Plant. The evolution window ends at 9:00 p.m. local time."
+      }
+     ],
+     "special_rules": [
+      {
+       "heading": "Frenzy Plant (Grass-type)",
+       "quote": "Trainer Battles: 100 power"
+      },
+      {
+       "heading": "Lure Module Bonus",
+       "quote": "From 2:00 p.m. to 9:00 p.m. local time, Treecko will be much more likely to appear at PokéStops with active regular Lure Modules. Treecko attracted by these Lures have an increased chance of being Shiny and may have a Special Background."
+      },
+      {
+       "heading": "Community Ambassador Meetups",
+       "quote": "Check in at a Community Ambassador meetup to unlock Timed Research with Treecko encounters featuring a Special Background and other premium items. Find a meetup on the Pokémon GO event map."
+      }
+     ],
      "season_groups": []
     },
     {
      "debuts": [],
-     "featured_attacks": [],
-     "special_rules": [],
+     "featured_attacks": [
+      {
+       "pokemon": "Sceptile",
+       "attack": "Frenzy Plant",
+       "quote": "Evolve Grovyle (Treecko’s Evolution) during the event or up to four hours afterward to get a Sceptile that knows the Charged Attack Frenzy Plant. The evolution window ends at 9:00 p.m. local time."
+      }
+     ],
+     "special_rules": [
+      {
+       "heading": "Frenzy Plant (Grass-type)",
+       "quote": "Trainer Battles: 100 power"
+      },
+      {
+       "heading": "Lure Module Bonus",
+       "quote": "From 2:00 p.m. to 9:00 p.m. local time, Treecko will be much more likely to appear at PokéStops with active regular Lure Modules. Treecko attracted by these Lures have an increased chance of being Shiny and may have a Special Background."
+      },
+      {
+       "heading": "Community Ambassador Meetups",
+       "quote": "Check in at a Community Ambassador meetup to unlock Timed Research with Treecko encounters featuring a Special Background and other premium items. Find a meetup on the Pokémon GO event map."
+      }
+     ],
      "season_groups": []
     }
    ],
-   "seen": {},
-   "open": []
+   "seen": {
+    "events:677dffa4.attack.46eab2:3f8581e5c068": {
+     "item": {
+      "id": "events:677dffa4.attack.46eab2:3f8581e5c068",
+      "kind": "auto-read",
+      "held": false,
+      "origin": {
+       "id": "page:january-communitydayclassic2027",
+       "title": "Treecko Community Day Classic",
+       "note": "The event's own page, read by two models"
+      },
+      "field": "Featured move · Sceptile",
+      "order": 5,
+      "answerFormat": "names",
+      "answerHint": "Move names, separated by ;",
+      "readings": [
+       {
+        "who": "Both models",
+        "value": "Frenzy Plant",
+        "quote": "Evolve Grovyle (Treecko’s Evolution) during the event or up to four hours afterward to get a Sceptile that knows the Charged Attack Frenzy Plant. The evolution window ends at 9:00 p.m. local time.",
+        "url": "https://leekduck.com/events/january-communitydayclassic2027/"
+       }
+      ],
+      "value": "Frenzy Plant"
+     },
+     "meta": {
+      "source": "events:677dffa4.attack.46eab2:3f8581e5c068",
+      "value": [
+       "Frenzy Plant"
+      ],
+      "ja": null
+     }
+    },
+    "events:677dffa4.rule.a72792:cc415a2eb59c": {
+     "item": {
+      "id": "events:677dffa4.rule.a72792:cc415a2eb59c",
+      "kind": "auto-read",
+      "held": false,
+      "origin": {
+       "id": "page:january-communitydayclassic2027",
+       "title": "Treecko Community Day Classic",
+       "note": "The event's own page, read by two models"
+      },
+      "field": "Special rule · Frenzy Plant (Grass-type)",
+      "order": 6,
+      "answerFormat": "text",
+      "answerHint": "The sentence that states the rule",
+      "readings": [
+       {
+        "who": "Both models",
+        "value": "Trainer Battles: 100 power",
+        "quote": "Trainer Battles: 100 power",
+        "url": "https://leekduck.com/events/january-communitydayclassic2027/"
+       }
+      ],
+      "value": "Trainer Battles: 100 power"
+     },
+     "meta": {
+      "source": "events:677dffa4.rule.a72792:cc415a2eb59c",
+      "value": "Trainer Battles: 100 power",
+      "ja": null
+     }
+    },
+    "events:677dffa4.rule.b0ca34:2187f12c4d44": {
+     "item": {
+      "id": "events:677dffa4.rule.b0ca34:2187f12c4d44",
+      "kind": "auto-read",
+      "held": false,
+      "origin": {
+       "id": "page:january-communitydayclassic2027",
+       "title": "Treecko Community Day Classic",
+       "note": "The event's own page, read by two models"
+      },
+      "field": "Special rule · Lure Module Bonus",
+      "order": 7,
+      "answerFormat": "text",
+      "answerHint": "The sentence that states the rule",
+      "readings": [
+       {
+        "who": "Both models",
+        "value": "From 2:00 p.m. to 9:00 p.m. local time, Treecko will be much more likely to appear at PokéStops with active regular Lure Modules. Treecko attracted by these Lures have an increased chance of being Shiny and may have a Special Background.",
+        "quote": "From 2:00 p.m. to 9:00 p.m. local time, Treecko will be much more likely to appear at PokéStops with active regular Lure Modules. Treecko attracted by these Lures have an increased chance of being Shiny and may have a Special Background.",
+        "url": "https://leekduck.com/events/january-communitydayclassic2027/"
+       }
+      ],
+      "value": "From 2:00 p.m. to 9:00 p.m. local time, Treecko will be much more likely to appear at PokéStops with active regular Lure Modules. Treecko attracted by these Lures have an increased chance of being Shiny and may have a Special Background."
+     },
+     "meta": {
+      "source": "events:677dffa4.rule.b0ca34:2187f12c4d44",
+      "value": "From 2:00 p.m. to 9:00 p.m. local time, Treecko will be much more likely to appear at PokéStops with active regular Lure Modules. Treecko attracted by these Lures have an increased chance of being Shiny and may have a Special Background.",
+      "ja": null
+     }
+    },
+    "events:677dffa4.rule.b297db:fe9d8326b0f8": {
+     "item": {
+      "id": "events:677dffa4.rule.b297db:fe9d8326b0f8",
+      "kind": "auto-read",
+      "held": false,
+      "origin": {
+       "id": "page:january-communitydayclassic2027",
+       "title": "Treecko Community Day Classic",
+       "note": "The event's own page, read by two models"
+      },
+      "field": "Special rule · Community Ambassador Meetups",
+      "order": 8,
+      "answerFormat": "text",
+      "answerHint": "The sentence that states the rule",
+      "readings": [
+       {
+        "who": "Both models",
+        "value": "Check in at a Community Ambassador meetup to unlock Timed Research with Treecko encounters featuring a Special Background and other premium items. Find a meetup on the Pokémon GO event map.",
+        "quote": "Check in at a Community Ambassador meetup to unlock Timed Research with Treecko encounters featuring a Special Background and other premium items. Find a meetup on the Pokémon GO event map.",
+        "url": "https://leekduck.com/events/january-communitydayclassic2027/"
+       }
+      ],
+      "value": "Check in at a Community Ambassador meetup to unlock Timed Research with Treecko encounters featuring a Special Background and other premium items. Find a meetup on the Pokémon GO event map."
+     },
+     "meta": {
+      "source": "events:677dffa4.rule.b297db:fe9d8326b0f8",
+      "value": "Check in at a Community Ambassador meetup to unlock Timed Research with Treecko encounters featuring a Special Background and other premium items. Find a meetup on the Pokémon GO event map.",
+      "ja": null
+     }
+    }
+   },
+   "open": [
+    "events:677dffa4.attack.46eab2:3f8581e5c068",
+    "events:677dffa4.rule.a72792:cc415a2eb59c",
+    "events:677dffa4.rule.b0ca34:2187f12c4d44",
+    "events:677dffa4.rule.b297db:fe9d8326b0f8"
+   ]
   },
   "new-years-2027": {
    "readers": [
@@ -4972,33 +5154,6 @@
   }
  },
  "parsed": {
-  "pokemonspotlighthour2026-12-10": {
-   "description": [
-    {
-     "kind": "text",
-     "text": "Pokémon Spotlight Hour will feature a different Pokémon and special bonus for one hour at 6:00 p.m. local time."
-    },
-    {
-     "kind": "text",
-     "text": "December 10: The featured Pokémon is Starly and the special bonus is 2× Catch Stardust."
-    }
-   ],
-   "research": [],
-   "pokemon": [
-    {
-     "group": "Wild",
-     "name": "Starly",
-     "written": "Starly",
-     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_396_00.png",
-     "shiny": true
-    }
-   ],
-   "shiny": {
-    "notes": [],
-    "pokemon": []
-   },
-   "bonuses": []
-  },
   "december-communityday2026": {
    "description": [
     {
@@ -6591,16 +6746,139 @@
    "description": [
     {
      "kind": "text",
-     "text": "The January Community Day Classic event will take place on January 2, 2027 from 2 pm to 5 pm. Stay tuned for more details."
+     "text": "Treecko, the Wood Gecko Pokémon, will be featured during January Community Day Classic!"
+    },
+    {
+     "kind": "text",
+     "text": "The event takes place on Saturday, January 2, 2027, from 2:00 p.m. to 5:00 p.m. local time."
     }
    ],
-   "research": [],
-   "pokemon": [],
+   "research": [
+    {
+     "kind": "field",
+     "title": "Field Research Tasks",
+     "step": null,
+     "tasks": [
+      {
+       "text": "Catch 3 Treecko",
+       "rewards": [
+        {
+         "type": "encounter",
+         "name": "Treecko",
+         "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_252_00.png",
+         "shiny": true,
+         "cp": {
+          "min": 417,
+          "max": 451
+         }
+        },
+        {
+         "type": "item",
+         "name": "Great Ball",
+         "quantity": 5,
+         "image": "https://cdn.leekduck.com/assets/img/items/Great Ball.png"
+        },
+        {
+         "type": "item",
+         "name": "Ultra Ball",
+         "quantity": 2,
+         "image": "https://cdn.leekduck.com/assets/img/items/Ultra Ball.png"
+        },
+        {
+         "type": "item",
+         "name": "Pinap Berry",
+         "quantity": 2,
+         "image": "https://cdn.leekduck.com/assets/img/items/Pinap Berry.png"
+        },
+        {
+         "type": "item",
+         "name": "Stardust",
+         "quantity": 500,
+         "image": "https://cdn.leekduck.com/assets/img/items/Stardust.png"
+        }
+       ]
+      },
+      {
+       "text": "Catch 5 Pokémon while in a Party",
+       "rewards": [
+        {
+         "type": "encounter",
+         "name": "Treecko",
+         "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_252_00.png",
+         "shiny": true,
+         "cp": {
+          "min": 417,
+          "max": 451
+         }
+        }
+       ]
+      },
+      {
+       "text": "Catch 50 Pokémon",
+       "rewards": [
+        {
+         "type": "encounter",
+         "name": "Treecko",
+         "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_252_00.png",
+         "shiny": true,
+         "cp": {
+          "min": 417,
+          "max": 451
+         }
+        }
+       ]
+      }
+     ],
+     "rewards": []
+    }
+   ],
+   "pokemon": [
+    {
+     "group": "Wild",
+     "name": "Treecko",
+     "written": "Treecko",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_252_00.png",
+     "shiny": true
+    }
+   ],
    "shiny": {
-    "notes": [],
-    "pokemon": []
+    "notes": [
+     "You’ll have an increased chance of encountering Shiny Treecko during Community Day Classic. Shiny Treecko can evolve into Shiny Grovyle and Shiny Sceptile.",
+     "Treecko, Grovyle, Sceptile"
+    ],
+    "pokemon": [
+     {
+      "name": "Treecko",
+      "written": "Treecko",
+      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_252_00_shiny.png",
+      "shiny": false
+     },
+     {
+      "name": "Grovyle",
+      "written": "Grovyle",
+      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_253_00_shiny.png",
+      "shiny": false
+     },
+     {
+      "name": "Sceptile",
+      "written": "Sceptile",
+      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_254_00_shiny.png",
+      "shiny": false
+     }
+    ]
    },
-   "bonuses": []
+   "bonuses": [
+    {
+     "title": null,
+     "description": null,
+     "items": [
+      "Increased Spawns",
+      "3x Catch XP",
+      "3-hour Incense*",
+      "1-hour Lures**"
+     ]
+    }
+   ]
   },
   "new-years-2027": {
    "description": [
@@ -10720,13 +10998,25 @@
    "etag": "\"2ed44a85cb5f111e672578975f77fb76\"",
    "path": "art/b42644e157abb4780048148b88daafa8.png"
   },
+  "https://cdn.leekduck.com/assets/img/candy/regular/252.png": {
+   "etag": "\"529001f476fe4e0a204037bc1b899ff6\"",
+   "path": "art/d56356b8b99ff1b8d8a24a848afa9c99.png"
+  },
   "https://cdn.leekduck.com/assets/img/candy/regular/448.png": {
    "etag": "\"5aa21516f774901c7ee5ee92acec6178\"",
    "path": "art/9cd4bf2047a2082e4f65176eab223fee.png"
   },
+  "https://cdn.leekduck.com/assets/img/candy/xl/252.png": {
+   "etag": "\"d3a4c2c6b2667b67e838da909b310085\"",
+   "path": "art/5905640eb2a4f34e529643ce90cbec71.png"
+  },
   "https://cdn.leekduck.com/assets/img/icons/xp.png": {
    "etag": "\"5e8b40b19499a30fa9a45606aaec2787\"",
    "path": "art/efca27988f2eabe34c1ef03983f4e27d.png"
+  },
+  "https://cdn.leekduck.com/assets/img/items/Charged%20TM.png": {
+   "etag": "\"73fc49ded4dc581f7c6d9f7bc09fad28\"",
+   "path": "art/98bf20ab2c0ccc3ca542a5d8389811be.png"
   },
   "https://cdn.leekduck.com/assets/img/items/Elite%20Charged%20TM.png": {
    "etag": "\"3a07be5d8dc342caaed25f3a96c0c370\"",
@@ -10768,6 +11058,14 @@
    "etag": "\"04190467369a08fb887a0b767f4477f9\"",
    "path": "art/ec10e1a5cc6faf5364bc40a98ff2798d.png"
   },
+  "https://cdn.leekduck.com/assets/img/items/Premium%20Battle%20Pass.png": {
+   "etag": "\"368cd46e0528a4f36e7bc01f28241359\"",
+   "path": "art/a27f0f6cda349182c32a440f00f5e804.png"
+  },
+  "https://cdn.leekduck.com/assets/img/items/Rare%20Candy%20XL.png": {
+   "etag": "\"8e10ee673cce14621e617caf565414b1\"",
+   "path": "art/6644d57fdfda3e89e012a5f8b7069f69.png"
+  },
   "https://cdn.leekduck.com/assets/img/items/Rare%20Candy.png": {
    "etag": "\"870f0c46846bd7b049eb02979cee0b9d\"",
    "path": "art/8c12268c3deec1373558268fa1ae556b.png"
@@ -10791,6 +11089,14 @@
   "https://cdn.leekduck.com/assets/img/items/Stardust.png": {
    "etag": "\"a3909aa17bd0f163df1c1ddb2c741c4f\"",
    "path": "art/8091724025f7c21f1479111875b9a2b4.png"
+  },
+  "https://cdn.leekduck.com/assets/img/items/Ultra Ball.png": {
+   "etag": "\"391dcb6b449f589fe2c2fa93c67a3b66\"",
+   "path": "art/cce58b211481dbd3dda95f25488c7923.png"
+  },
+  "https://cdn.leekduck.com/assets/img/items/Ultra%20Ball.png": {
+   "etag": "\"391dcb6b449f589fe2c2fa93c67a3b66\"",
+   "path": "art/cce58b211481dbd3dda95f25488c7923.png"
   },
   "https://cdn.leekduck.com/assets/img/mega_energy/Glalie Mega Energy.png": {
    "etag": "\"0ea05b90c9fe3d2f29c9893840895cf6\"",

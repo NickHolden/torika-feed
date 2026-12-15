@@ -587,6 +587,388 @@
    }
   },
   {
+   "id": "raid-lineup-december-15-2026",
+   "title": "December 15 Raid Lineup",
+   "kind": "regular",
+   "start": {
+    "time": "2026-12-15T06:00:00",
+    "kind": "local"
+   },
+   "end": {
+    "time": "2026-12-15T20:00:00",
+    "kind": "local"
+   },
+   "tiers": [
+    {
+     "tier": "1",
+     "label": "1-Star Raids",
+     "note": null,
+     "bosses": [
+      {
+       "slug": "sableye",
+       "name": "Sableye",
+       "shiny": false,
+       "types": [
+        "Dark",
+        "Ghost"
+       ],
+       "cp": {
+        "min": 789,
+        "max": 843
+       },
+       "boostedCp": {
+        "min": 986,
+        "max": 1054
+       },
+       "weather": [
+        "Fog"
+       ],
+       "status": "auto-read"
+      },
+      {
+       "slug": "meditite",
+       "name": "Meditite",
+       "shiny": false,
+       "types": [
+        "Fighting",
+        "Psychic"
+       ],
+       "cp": {
+        "min": 359,
+        "max": 396
+       },
+       "boostedCp": {
+        "min": 449,
+        "max": 495
+       },
+       "weather": [
+        "Cloudy",
+        "Windy"
+       ],
+       "status": "auto-read"
+      },
+      {
+       "slug": "timburr",
+       "name": "Timburr",
+       "shiny": false,
+       "types": [
+        "Fighting"
+       ],
+       "cp": {
+        "min": 699,
+        "max": 751
+       },
+       "boostedCp": {
+        "min": 874,
+        "max": 939
+       },
+       "weather": [
+        "Cloudy"
+       ],
+       "status": "auto-read"
+      },
+      {
+       "slug": "yamask",
+       "name": "Yamask",
+       "shiny": false,
+       "types": [
+        "Ghost"
+       ],
+       "cp": {
+        "min": 516,
+        "max": 561
+       },
+       "boostedCp": {
+        "min": 646,
+        "max": 701
+       },
+       "weather": [
+        "Fog"
+       ],
+       "status": "auto-read"
+      }
+     ]
+    },
+    {
+     "tier": "3",
+     "label": "3-Star Raids",
+     "note": null,
+     "bosses": [
+      {
+       "slug": "wobbuffet",
+       "name": "Wobbuffet",
+       "shiny": false,
+       "types": [
+        "Psychic"
+       ],
+       "cp": {
+        "min": 532,
+        "max": 586
+       },
+       "boostedCp": {
+        "min": 665,
+        "max": 733
+       },
+       "weather": [
+        "Windy"
+       ],
+       "status": "auto-read"
+      },
+      {
+       "slug": "chimecho",
+       "name": "Chimecho",
+       "shiny": false,
+       "types": [
+        "Psychic"
+       ],
+       "cp": {
+        "min": 1224,
+        "max": 1291
+       },
+       "boostedCp": {
+        "min": 1530,
+        "max": 1614
+       },
+       "weather": [
+        "Windy"
+       ],
+       "status": "auto-read"
+      },
+      {
+       "slug": "braviary-hisuian",
+       "name": "Hisuian Braviary",
+       "shiny": false,
+       "types": [
+        "Psychic",
+        "Flying"
+       ],
+       "cp": {
+        "min": 1531,
+        "max": 1608
+       },
+       "boostedCp": {
+        "min": 1914,
+        "max": 2010
+       },
+       "weather": [
+        "Windy"
+       ],
+       "status": "auto-read"
+      }
+     ]
+    },
+    {
+     "tier": "5",
+     "label": "5-Star Raids",
+     "note": null,
+     "bosses": [
+      {
+       "slug": "latias",
+       "name": "Latias",
+       "shiny": false,
+       "types": [
+        "Dragon",
+        "Psychic"
+       ],
+       "cp": {
+        "min": 1921,
+        "max": 2006
+       },
+       "boostedCp": {
+        "min": 2402,
+        "max": 2507
+       },
+       "weather": [
+        "Windy"
+       ],
+       "status": "auto-read"
+      },
+      {
+       "slug": "latios",
+       "name": "Latios",
+       "shiny": false,
+       "types": [
+        "Dragon",
+        "Psychic"
+       ],
+       "cp": {
+        "min": 2090,
+        "max": 2178
+       },
+       "boostedCp": {
+        "min": 2613,
+        "max": 2723
+       },
+       "weather": [
+        "Windy"
+       ],
+       "status": "auto-read"
+      },
+      {
+       "slug": "heatran",
+       "name": "Heatran",
+       "shiny": false,
+       "types": [
+        "Fire",
+        "Steel"
+       ],
+       "cp": {
+        "min": 2058,
+        "max": 2145
+       },
+       "boostedCp": {
+        "min": 2573,
+        "max": 2681
+       },
+       "weather": [
+        "Sunny",
+        "Snow"
+       ],
+       "status": "auto-read"
+      },
+      {
+       "slug": "cobalion",
+       "name": "Cobalion",
+       "shiny": false,
+       "types": [
+        "Steel",
+        "Fighting"
+       ],
+       "cp": {
+        "min": 1649,
+        "max": 1727
+       },
+       "boostedCp": {
+        "min": 2061,
+        "max": 2159
+       },
+       "weather": [
+        "Snow",
+        "Cloudy"
+       ],
+       "status": "auto-read"
+      },
+      {
+       "slug": "terrakion",
+       "name": "Terrakion",
+       "shiny": false,
+       "types": [
+        "Rock",
+        "Fighting"
+       ],
+       "cp": {
+        "min": 2026,
+        "max": 2113
+       },
+       "boostedCp": {
+        "min": 2533,
+        "max": 2641
+       },
+       "weather": [
+        "Partly Cloudy",
+        "Cloudy"
+       ],
+       "status": "auto-read"
+      },
+      {
+       "slug": "virizion",
+       "name": "Virizion",
+       "shiny": false,
+       "types": [
+        "Grass",
+        "Fighting"
+       ],
+       "cp": {
+        "min": 1649,
+        "max": 1727
+       },
+       "boostedCp": {
+        "min": 2061,
+        "max": 2159
+       },
+       "weather": [
+        "Sunny",
+        "Cloudy"
+       ],
+       "status": "auto-read"
+      },
+      {
+       "slug": "regieleki",
+       "name": "Regieleki",
+       "shiny": false,
+       "types": [
+        "Electric"
+       ],
+       "cp": {
+        "min": 1524,
+        "max": 1602
+       },
+       "boostedCp": {
+        "min": 1905,
+        "max": 2002
+       },
+       "weather": [
+        "Rainy"
+       ],
+       "status": "auto-read"
+      },
+      {
+       "slug": "regidrago",
+       "name": "Regidrago",
+       "shiny": false,
+       "types": [
+        "Dragon"
+       ],
+       "cp": {
+        "min": 1614,
+        "max": 1699
+       },
+       "boostedCp": {
+        "min": 2017,
+        "max": 2124
+       },
+       "weather": [
+        "Windy"
+       ],
+       "status": "auto-read"
+      }
+     ]
+    },
+    {
+     "tier": "mega-raids",
+     "label": "Mega Raids",
+     "note": null,
+     "bosses": [
+      {
+       "slug": "gengar-mega",
+       "name": "Mega Gengar",
+       "shiny": false,
+       "types": [
+        "Ghost",
+        "Poison"
+       ],
+       "cp": {
+        "min": 1566,
+        "max": 1644
+       },
+       "boostedCp": {
+        "min": 1958,
+        "max": 2055
+       },
+       "weather": [
+        "Fog",
+        "Cloudy"
+       ],
+       "status": "auto-read"
+      }
+     ]
+    }
+   ],
+   "fallback": {
+    "status": "auto-read"
+   }
+  },
+  {
    "id": "ho-oh-mega-skarmory-december-2026",
    "title": "Ho-Oh and Mega Skarmory in Raids",
    "kind": "regular",
@@ -737,10 +1119,158 @@
   },
   {
    "id": "new-years-2027",
-   "title": "New Year's 2027",
+   "title": "New Year's 2027 (Lugia and Mega Glalie)",
    "kind": "regular",
    "start": {
     "time": "2026-12-29T10:00:00",
+    "kind": "local"
+   },
+   "end": {
+    "time": "2026-12-30T06:00:00",
+    "kind": "local"
+   },
+   "tiers": [
+    {
+     "tier": "1",
+     "label": "1-Star Raids",
+     "note": null,
+     "bosses": [
+      {
+       "slug": "pikachu-jan-2023",
+       "name": "Party Top Hat Pikachu",
+       "shiny": true,
+       "types": [
+        "Electric"
+       ],
+       "cp": {
+        "min": 493,
+        "max": 536
+       },
+       "boostedCp": {
+        "min": 616,
+        "max": 670
+       },
+       "weather": [
+        "Rainy"
+       ],
+       "status": "auto-read"
+      },
+      {
+       "slug": null,
+       "name": "Jigglypuff wearing a ribbon",
+       "unmatched": true,
+       "source": "Jigglypuff wearing a ribbon",
+       "shiny": false,
+       "types": [
+        "Normal",
+        "Fairy"
+       ],
+       "cp": {
+        "min": 370,
+        "max": 413
+       },
+       "boostedCp": {
+        "min": 463,
+        "max": 517
+       },
+       "weather": [
+        "Partly Cloudy",
+        "Cloudy"
+       ],
+       "status": "auto-read"
+      },
+      {
+       "slug": null,
+       "name": "Hoothoot wearing a New Year's outfit",
+       "unmatched": true,
+       "source": "Hoothoot wearing a New Year's outfit",
+       "shiny": false,
+       "types": [
+        "Normal",
+        "Flying"
+       ],
+       "cp": {
+        "min": 349,
+        "max": 387
+       },
+       "boostedCp": {
+        "min": 436,
+        "max": 484
+       },
+       "weather": [
+        "Partly Cloudy",
+        "Windy"
+       ],
+       "status": "auto-read"
+      }
+     ]
+    },
+    {
+     "tier": "5",
+     "label": "5-Star Raids",
+     "note": "Lugia is available until December 29 at 10:00 p.m. local time.",
+     "bosses": [
+      {
+       "slug": "lugia",
+       "name": "Lugia",
+       "shiny": false,
+       "types": [
+        "Psychic",
+        "Flying"
+       ],
+       "cp": {
+        "min": 2028,
+        "max": 2115
+       },
+       "boostedCp": {
+        "min": 2535,
+        "max": 2645
+       },
+       "weather": [
+        "Windy"
+       ],
+       "status": "auto-read"
+      }
+     ]
+    },
+    {
+     "tier": "mega-raids",
+     "label": "Mega Raids",
+     "note": "Mega Glalie is available until December 29 at 10:00 p.m. local time.",
+     "bosses": [
+      {
+       "slug": "glalie-mega",
+       "name": "Mega Glalie",
+       "shiny": false,
+       "types": [
+        "Ice"
+       ],
+       "cp": {
+        "min": 1138,
+        "max": 1203
+       },
+       "boostedCp": {
+        "min": 1423,
+        "max": 1504
+       },
+       "weather": [
+        "Snow"
+       ],
+       "status": "auto-read"
+      }
+     ]
+    }
+   ],
+   "fallback": {
+    "status": "auto-read"
+   }
+  },
+  {
+   "id": "new-years-2027-therian-formes",
+   "title": "New Year's 2027 (Therian Formes and Mega Falinks)",
+   "kind": "regular",
+   "start": {
+    "time": "2026-12-30T06:00:00",
     "kind": "local"
    },
    "end": {
@@ -770,12 +1300,15 @@
        },
        "weather": [
         "Rainy"
-       ]
+       ],
+       "status": "auto-read"
       },
       {
-       "slug": "jigglypuff-jan-2024",
-       "name": "Ribbon Jigglypuff",
-       "shiny": true,
+       "slug": null,
+       "name": "Jigglypuff wearing a ribbon",
+       "unmatched": true,
+       "source": "Jigglypuff wearing a ribbon",
+       "shiny": false,
        "types": [
         "Normal",
         "Fairy"
@@ -791,12 +1324,15 @@
        "weather": [
         "Partly Cloudy",
         "Cloudy"
-       ]
+       ],
+       "status": "auto-read"
       },
       {
-       "slug": "hoothoot-jan-2022",
-       "name": "New Year's Hoothoot",
-       "shiny": true,
+       "slug": null,
+       "name": "Hoothoot wearing a New Year's outfit",
+       "unmatched": true,
+       "source": "Hoothoot wearing a New Year's outfit",
+       "shiny": false,
        "types": [
         "Normal",
         "Flying"
@@ -812,11 +1348,113 @@
        "weather": [
         "Partly Cloudy",
         "Windy"
-       ]
+       ],
+       "status": "auto-read"
+      }
+     ]
+    },
+    {
+     "tier": "5",
+     "label": "5-Star Raids",
+     "note": "Raid Hour on Wednesday, December 30, from 6:00 p.m. to 7:00 p.m. local time.",
+     "bosses": [
+      {
+       "slug": "tornadus-therian",
+       "name": "Tornadus Therian",
+       "shiny": false,
+       "types": [
+        "Flying"
+       ],
+       "cp": {
+        "min": 1756,
+        "max": 1837
+       },
+       "boostedCp": {
+        "min": 2196,
+        "max": 2296
+       },
+       "weather": [
+        "Windy"
+       ],
+       "status": "auto-read"
+      },
+      {
+       "slug": "thundurus-therian",
+       "name": "Thundurus Therian",
+       "shiny": false,
+       "types": [
+        "Electric",
+        "Flying"
+       ],
+       "cp": {
+        "min": 2002,
+        "max": 2091
+       },
+       "boostedCp": {
+        "min": 2503,
+        "max": 2614
+       },
+       "weather": [
+        "Rainy",
+        "Windy"
+       ],
+       "status": "auto-read"
+      },
+      {
+       "slug": "landorus-therian",
+       "name": "Landorus Therian",
+       "shiny": false,
+       "types": [
+        "Ground",
+        "Flying"
+       ],
+       "cp": {
+        "min": 2151,
+        "max": 2241
+       },
+       "boostedCp": {
+        "min": 2688,
+        "max": 2801
+       },
+       "weather": [
+        "Sunny",
+        "Windy"
+       ],
+       "status": "auto-read"
+      }
+     ]
+    },
+    {
+     "tier": "mega-raids",
+     "label": "Mega Raids",
+     "note": null,
+     "bosses": [
+      {
+       "slug": "falinks-mega",
+       "name": "Mega Falinks",
+       "shiny": false,
+       "types": [
+        "Fighting"
+       ],
+       "cp": {
+        "min": 1278,
+        "max": 1347
+       },
+       "boostedCp": {
+        "min": 1598,
+        "max": 1683
+       },
+       "weather": [
+        "Cloudy"
+       ],
+       "status": "auto-read"
       }
      ]
     }
-   ]
+   ],
+   "fallback": {
+    "status": "auto-read"
+   }
   },
   {
    "id": "therian-formes-mega-falinks-december-2026",
@@ -924,6 +1562,288 @@
        },
        "weather": [
         "Cloudy"
+       ],
+       "status": "auto-read"
+      }
+     ]
+    }
+   ],
+   "fallback": {
+    "status": "auto-read"
+   }
+  },
+  {
+   "id": "mega-latios-january-2027",
+   "title": "Mega Latios in Raids",
+   "kind": "regular",
+   "start": {
+    "time": "2027-01-06T06:00:00",
+    "kind": "local"
+   },
+   "end": {
+    "time": "2027-01-12T22:00:00",
+    "kind": "local"
+   },
+   "tiers": [
+    {
+     "tier": "mega-raids",
+     "label": "Mega Raids",
+     "note": "Raid Hour on Wednesday, January 6, from 6:00 p.m. to 7:00 p.m. local time.",
+     "bosses": [
+      {
+       "slug": "latios-mega",
+       "name": "Mega Latios",
+       "shiny": false,
+       "types": [
+        "Dragon",
+        "Psychic"
+       ],
+       "cp": {
+        "min": 2090,
+        "max": 2178
+       },
+       "boostedCp": {
+        "min": 2613,
+        "max": 2723
+       },
+       "weather": [
+        "Windy"
+       ],
+       "status": "auto-read"
+      }
+     ]
+    }
+   ],
+   "fallback": {
+    "status": "auto-read"
+   }
+  },
+  {
+   "id": "mega-latias-january-2027",
+   "title": "Mega Latias in Raids",
+   "kind": "regular",
+   "start": {
+    "time": "2027-01-13T06:00:00",
+    "kind": "local"
+   },
+   "end": {
+    "time": "2027-01-19T22:00:00",
+    "kind": "local"
+   },
+   "tiers": [
+    {
+     "tier": "mega-raids",
+     "label": "Mega Raids",
+     "note": "Raid Hour on Wednesday, January 13, from 6:00 p.m. to 7:00 p.m. local time.",
+     "bosses": [
+      {
+       "slug": "latias-mega",
+       "name": "Mega Latias",
+       "shiny": false,
+       "types": [
+        "Dragon",
+        "Psychic"
+       ],
+       "cp": {
+        "min": 1921,
+        "max": 2006
+       },
+       "boostedCp": {
+        "min": 2402,
+        "max": 2507
+       },
+       "weather": [
+        "Windy"
+       ],
+       "status": "auto-read"
+      }
+     ]
+    }
+   ],
+   "fallback": {
+    "status": "auto-read"
+   }
+  },
+  {
+   "id": "raikou-entei-suicune-mega-mawile-january-2027",
+   "title": "Legendary Beasts and Mega Mawile in Raids",
+   "kind": "regular",
+   "start": {
+    "time": "2027-01-20T06:00:00",
+    "kind": "local"
+   },
+   "end": {
+    "time": "2027-01-26T22:00:00",
+    "kind": "local"
+   },
+   "tiers": [
+    {
+     "tier": "5",
+     "label": "5-Star Raids",
+     "note": "Raid Hour on Wednesday, January 20, from 6:00 p.m. to 7:00 p.m. local time.",
+     "bosses": [
+      {
+       "slug": "raikou",
+       "name": "Raikou",
+       "shiny": false,
+       "types": [
+        "Electric"
+       ],
+       "cp": {
+        "min": 1889,
+        "max": 1972
+       },
+       "boostedCp": {
+        "min": 2361,
+        "max": 2466
+       },
+       "weather": [
+        "Rainy"
+       ],
+       "status": "auto-read"
+      },
+      {
+       "slug": "entei",
+       "name": "Entei",
+       "shiny": false,
+       "types": [
+        "Fire"
+       ],
+       "cp": {
+        "min": 1900,
+        "max": 1984
+       },
+       "boostedCp": {
+        "min": 2375,
+        "max": 2480
+       },
+       "weather": [
+        "Sunny"
+       ],
+       "status": "auto-read"
+      },
+      {
+       "slug": "suicune",
+       "name": "Suicune",
+       "shiny": false,
+       "types": [
+        "Water"
+       ],
+       "cp": {
+        "min": 1627,
+        "max": 1704
+       },
+       "boostedCp": {
+        "min": 2033,
+        "max": 2130
+       },
+       "weather": [
+        "Rainy"
+       ],
+       "status": "auto-read"
+      }
+     ]
+    },
+    {
+     "tier": "mega-raids",
+     "label": "Mega Raids",
+     "note": null,
+     "bosses": [
+      {
+       "slug": "mawile-mega",
+       "name": "Mega Mawile",
+       "shiny": false,
+       "types": [
+        "Steel",
+        "Fairy"
+       ],
+       "cp": {
+        "min": 877,
+        "max": 934
+       },
+       "boostedCp": {
+        "min": 1096,
+        "max": 1167
+       },
+       "weather": [
+        "Snow",
+        "Cloudy"
+       ],
+       "status": "auto-read"
+      }
+     ]
+    }
+   ],
+   "fallback": {
+    "status": "auto-read"
+   }
+  },
+  {
+   "id": "reshiram-mega-steelix-january-2027",
+   "title": "Reshiram and Mega Steelix in Raids",
+   "kind": "regular",
+   "start": {
+    "time": "2027-01-27T06:00:00",
+    "kind": "local"
+   },
+   "end": {
+    "time": "2027-02-02T22:00:00",
+    "kind": "local"
+   },
+   "tiers": [
+    {
+     "tier": "5",
+     "label": "5-Star Raids",
+     "note": "Raid Hour on Wednesday, January 27, from 6:00 p.m. to 7:00 p.m. local time.",
+     "bosses": [
+      {
+       "slug": "reshiram",
+       "name": "Reshiram",
+       "shiny": false,
+       "types": [
+        "Dragon",
+        "Fire"
+       ],
+       "cp": {
+        "min": 2217,
+        "max": 2307
+       },
+       "boostedCp": {
+        "min": 2771,
+        "max": 2884
+       },
+       "weather": [
+        "Windy",
+        "Sunny"
+       ],
+       "status": "auto-read"
+      }
+     ]
+    },
+    {
+     "tier": "mega-raids",
+     "label": "Mega Raids",
+     "note": null,
+     "bosses": [
+      {
+       "slug": "steelix-mega",
+       "name": "Mega Steelix",
+       "shiny": false,
+       "types": [
+        "Steel",
+        "Ground"
+       ],
+       "cp": {
+        "min": 1308,
+        "max": 1379
+       },
+       "boostedCp": {
+        "min": 1635,
+        "max": 1724
+       },
+       "weather": [
+        "Snow",
+        "Sunny"
        ],
        "status": "auto-read"
       }
@@ -1104,6 +2024,49 @@
        },
        "weather": [
         "Snow",
+        "Windy"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "shadow-palkia-january-2027",
+   "title": "Shadow Palkia January 2027",
+   "kind": "shadow",
+   "start": {
+    "time": "2027-01-06T06:00:00",
+    "kind": "local"
+   },
+   "end": {
+    "time": "2027-02-02T22:00:00",
+    "kind": "local"
+   },
+   "tiers": [
+    {
+     "tier": "5",
+     "label": "5-Star Raids",
+     "note": "If you're lucky, you may encounter Shiny Shadow Palkia.",
+     "bosses": [
+      {
+       "slug": "palkia-shadow",
+       "name": "Shadow Palkia",
+       "shiny": true,
+       "types": [
+        "Water",
+        "Dragon"
+       ],
+       "cp": {
+        "min": 2118,
+        "max": 2280
+       },
+       "boostedCp": {
+        "min": 2648,
+        "max": 2850
+       },
+       "weather": [
+        "Rainy",
         "Windy"
        ]
       }
