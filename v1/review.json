@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "built": "2026-12-15T07:10:01Z",
+ "built": "2026-12-16T04:35:07Z",
  "items": [
   {
    "id": "catalog:label:background.lc-pokelid-gunma:dbe6f116e0eb",
@@ -98,7 +98,7 @@
    "firstSeen": "2026-12-15"
   },
   {
-   "id": "events:0352ca23.rule.c1a139:4a9509f71b43",
+   "id": "events:0352ca23.rule.c1a139:8e677cc52463",
    "kind": "auto-read",
    "held": false,
    "origin": {
@@ -113,14 +113,14 @@
    "readings": [
     {
      "who": "Both models",
-     "value": "You can choose one path for the week. Once selected, it stays active until the research ends.",
-     "quote": "You can choose one path for the week. Once selected, it stays active until the research ends.",
+     "value": "In the weekly version, you choose one path for the event. In the daily version, you can choose a path and receive new Timed Research each day.",
+     "quote": "In the weekly version, you choose one path for the event. In the daily version, you can choose a path and receive new Timed Research each day.",
      "url": "https://leekduck.com/events/choose-your-path-daydream-destinations-2026-12-15/"
     }
    ],
-   "value": "You can choose one path for the week. Once selected, it stays active until the research ends.",
+   "value": "In the weekly version, you choose one path for the event. In the daily version, you can choose a path and receive new Timed Research each day.",
    "section": "events",
-   "firstSeen": "2026-12-15"
+   "firstSeen": "2026-12-16"
   },
   {
    "id": "events:0382811f.rule.033a61:de148fed5e9f",
@@ -834,381 +834,6 @@
    "value": "Pikachu wearing costumes inspired by Elio and Selene will appear: Elio’s cap, Selene’s beanie, Elio’s hat, and Selene’s hat. All four appear in one-star raids on both event days.",
    "section": "events",
    "firstSeen": "2026-12-03"
-  },
-  {
-   "id": "events:3c15fdca.attack.0548c5:27c801f8d0ef",
-   "kind": "auto-read",
-   "held": false,
-   "origin": {
-    "id": "page:december-communityday2026",
-    "title": "December Community Day 2026",
-    "note": "The event's own page, read by two models"
-   },
-   "field": "Featured move · Empoleon",
-   "order": 7,
-   "answerFormat": "names",
-   "answerHint": "Move names, separated by ;",
-   "readings": [
-    {
-     "who": "Both models",
-     "value": "Hydro Cannon",
-     "quote": "Evolve Prinplup (Piplup’s Evolution) to get an Empoleon that knows the Charged Attack Hydro Cannon.",
-     "url": "https://leekduck.com/events/december-communityday2026/"
-    }
-   ],
-   "value": "Hydro Cannon",
-   "section": "events",
-   "firstSeen": "2026-11-21"
-  },
-  {
-   "id": "events:3c15fdca.attack.20c1d9:e3758171602f",
-   "kind": "auto-read",
-   "held": false,
-   "origin": {
-    "id": "page:december-communityday2026",
-    "title": "December Community Day 2026",
-    "note": "The event's own page, read by two models"
-   },
-   "field": "Featured move · Oinkologne",
-   "order": 15,
-   "answerFormat": "names",
-   "answerHint": "Move names, separated by ;",
-   "readings": [
-    {
-     "who": "Both models",
-     "value": "Mud Slap",
-     "quote": "Evolve Lechonk to get an Oinkologne that knows the Fast Attack Mud Slap.",
-     "url": "https://leekduck.com/events/december-communityday2026/"
-    }
-   ],
-   "value": "Mud Slap",
-   "section": "events",
-   "firstSeen": "2026-11-21"
-  },
-  {
-   "id": "events:3c15fdca.attack.3ab009:02815806bd24",
-   "kind": "auto-read",
-   "held": false,
-   "origin": {
-    "id": "page:december-communityday2026",
-    "title": "December Community Day 2026",
-    "note": "The event's own page, read by two models"
-   },
-   "field": "Featured move · Garchomp",
-   "order": 8,
-   "answerFormat": "names",
-   "answerHint": "Move names, separated by ;",
-   "readings": [
-    {
-     "who": "Both models",
-     "value": "Earth Power",
-     "quote": "Evolve Gabite (Gible’s Evolution) to get a Garchomp that knows the Charged Attack Earth Power.",
-     "url": "https://leekduck.com/events/december-communityday2026/"
-    }
-   ],
-   "value": "Earth Power",
-   "section": "events",
-   "firstSeen": "2026-11-21"
-  },
-  {
-   "id": "events:3c15fdca.attack.4057b4:a64dc11bd91e",
-   "kind": "auto-read",
-   "held": false,
-   "origin": {
-    "id": "page:december-communityday2026",
-    "title": "December Community Day 2026",
-    "note": "The event's own page, read by two models"
-   },
-   "field": "Featured move · Alolan Ninetales",
-   "order": 6,
-   "answerFormat": "names",
-   "answerHint": "Move names, separated by ;",
-   "readings": [
-    {
-     "who": "Both models",
-     "value": "Chilling Water",
-     "quote": "Evolve Alolan Vulpix to get an Alolan Ninetales that knows the Charged Attack Chilling Water.",
-     "url": "https://leekduck.com/events/december-communityday2026/"
-    }
-   ],
-   "value": "Chilling Water",
-   "section": "events",
-   "firstSeen": "2026-11-21"
-  },
-  {
-   "id": "events:3c15fdca.attack.42cd84:8fcff3aa980d",
-   "kind": "auto-read",
-   "held": false,
-   "origin": {
-    "id": "page:december-communityday2026",
-    "title": "December Community Day 2026",
-    "note": "The event's own page, read by two models"
-   },
-   "field": "Featured move · Zoroark",
-   "order": 9,
-   "answerFormat": "names",
-   "answerHint": "Move names, separated by ;",
-   "readings": [
-    {
-     "who": "Both models",
-     "value": "Sucker Punch",
-     "quote": "Evolve Zorua to get a Zoroark that knows the Fast Attack Sucker Punch.",
-     "url": "https://leekduck.com/events/december-communityday2026/"
-    }
-   ],
-   "value": "Sucker Punch",
-   "section": "events",
-   "firstSeen": "2026-11-21"
-  },
-  {
-   "id": "events:3c15fdca.attack.5e98b8:9cb159aebb54",
-   "kind": "auto-read",
-   "held": false,
-   "origin": {
-    "id": "page:december-communityday2026",
-    "title": "December Community Day 2026",
-    "note": "The event's own page, read by two models"
-   },
-   "field": "Featured move · Thievul",
-   "order": 14,
-   "answerFormat": "names",
-   "answerHint": "Move names, separated by ;",
-   "readings": [
-    {
-     "who": "Both models",
-     "value": "Icy Wind",
-     "quote": "Evolve Nickit to get a Thievul that knows the Charged Attack Icy Wind.",
-     "url": "https://leekduck.com/events/december-communityday2026/"
-    }
-   ],
-   "value": "Icy Wind",
-   "section": "events",
-   "firstSeen": "2026-11-21"
-  },
-  {
-   "id": "events:3c15fdca.attack.9f73c2:652605972e5b",
-   "kind": "auto-read",
-   "held": false,
-   "origin": {
-    "id": "page:december-communityday2026",
-    "title": "December Community Day 2026",
-    "note": "The event's own page, read by two models"
-   },
-   "field": "Featured move · Ninetales",
-   "order": 5,
-   "answerFormat": "names",
-   "answerHint": "Move names, separated by ;",
-   "readings": [
-    {
-     "who": "Both models",
-     "value": "Energy Ball",
-     "quote": "Evolve Vulpix to get a Ninetales that knows the Charged Attack Energy Ball.",
-     "url": "https://leekduck.com/events/december-communityday2026/"
-    }
-   ],
-   "value": "Energy Ball",
-   "section": "events",
-   "firstSeen": "2026-11-21"
-  },
-  {
-   "id": "events:3c15fdca.attack.c449d4:3f8581e5c068",
-   "kind": "auto-read",
-   "held": false,
-   "origin": {
-    "id": "page:december-communityday2026",
-    "title": "December Community Day 2026",
-    "note": "The event's own page, read by two models"
-   },
-   "field": "Featured move · Rillaboom",
-   "order": 11,
-   "answerFormat": "names",
-   "answerHint": "Move names, separated by ;",
-   "readings": [
-    {
-     "who": "Both models",
-     "value": "Frenzy Plant",
-     "quote": "Evolve Thwackey (Grookey’s Evolution) to get a Rillaboom that knows the Charged Attack Frenzy Plant.",
-     "url": "https://leekduck.com/events/december-communityday2026/"
-    }
-   ],
-   "value": "Frenzy Plant",
-   "section": "events",
-   "firstSeen": "2026-11-21"
-  },
-  {
-   "id": "events:3c15fdca.attack.e1e7c0:1c922eeaae4d",
-   "kind": "auto-read",
-   "held": false,
-   "origin": {
-    "id": "page:december-communityday2026",
-    "title": "December Community Day 2026",
-    "note": "The event's own page, read by two models"
-   },
-   "field": "Featured move · Hydreigon",
-   "order": 10,
-   "answerFormat": "names",
-   "answerHint": "Move names, separated by ;",
-   "readings": [
-    {
-     "who": "Both models",
-     "value": "Brutal Swing",
-     "quote": "Evolve Zweilous (Deino’s Evolution) to get a Hydreigon that knows the Charged Attack Brutal Swing.",
-     "url": "https://leekduck.com/events/december-communityday2026/"
-    }
-   ],
-   "value": "Brutal Swing",
-   "section": "events",
-   "firstSeen": "2026-11-21"
-  },
-  {
-   "id": "events:3c15fdca.attack.e316bb:b321d6446811",
-   "kind": "auto-read",
-   "held": false,
-   "origin": {
-    "id": "page:december-communityday2026",
-    "title": "December Community Day 2026",
-    "note": "The event's own page, read by two models"
-   },
-   "field": "Featured move · Cinderace",
-   "order": 12,
-   "answerFormat": "names",
-   "answerHint": "Move names, separated by ;",
-   "readings": [
-    {
-     "who": "Both models",
-     "value": "Blast Burn",
-     "quote": "Evolve Raboot (Scorbunny’s Evolution) to get a Cinderace that knows the Charged Attack Blast Burn.",
-     "url": "https://leekduck.com/events/december-communityday2026/"
-    }
-   ],
-   "value": "Blast Burn",
-   "section": "events",
-   "firstSeen": "2026-11-21"
-  },
-  {
-   "id": "events:3c15fdca.attack.ed0f82:ef56745ebfeb",
-   "kind": "auto-read",
-   "held": false,
-   "origin": {
-    "id": "page:december-communityday2026",
-    "title": "December Community Day 2026",
-    "note": "The event's own page, read by two models"
-   },
-   "field": "Featured move · Baxcalibur",
-   "order": 18,
-   "answerFormat": "names",
-   "answerHint": "Move names, separated by ;",
-   "readings": [
-    {
-     "who": "Both models",
-     "value": "Glaive Rush",
-     "quote": "Evolve Arctibax (Frigibax’s Evolution) to get a Baxcalibur that knows the Charged Attack Glaive Rush.",
-     "url": "https://leekduck.com/events/december-communityday2026/"
-    }
-   ],
-   "value": "Glaive Rush",
-   "section": "events",
-   "firstSeen": "2026-11-21"
-  },
-  {
-   "id": "events:3c15fdca.attack.f36fc3:3e4678f62890",
-   "kind": "auto-read",
-   "held": false,
-   "origin": {
-    "id": "page:december-communityday2026",
-    "title": "December Community Day 2026",
-    "note": "The event's own page, read by two models"
-   },
-   "field": "Featured move · Kingambit",
-   "order": 17,
-   "answerFormat": "names",
-   "answerHint": "Move names, separated by ;",
-   "readings": [
-    {
-     "who": "Both models",
-     "value": "Kowtow Cleave",
-     "quote": "Evolve Bisharp (Pawniard’s Evolution) to get a Kingambit that knows the Charged Attack Kowtow Cleave.",
-     "url": "https://leekduck.com/events/december-communityday2026/"
-    }
-   ],
-   "value": "Kowtow Cleave",
-   "section": "events",
-   "firstSeen": "2026-11-21"
-  },
-  {
-   "id": "events:3c15fdca.attack.f4a5e0:06267a4fbbef",
-   "kind": "auto-read",
-   "held": false,
-   "origin": {
-    "id": "page:december-communityday2026",
-    "title": "December Community Day 2026",
-    "note": "The event's own page, read by two models"
-   },
-   "field": "Featured move · Tinkaton",
-   "order": 16,
-   "answerFormat": "names",
-   "answerHint": "Move names, separated by ;",
-   "readings": [
-    {
-     "who": "Both models",
-     "value": "Gigaton Hammer",
-     "quote": "Evolve Tinkatuff (Tinkatink’s Evolution) to get a Tinkaton that knows the Charged Attack Gigaton Hammer.",
-     "url": "https://leekduck.com/events/december-communityday2026/"
-    }
-   ],
-   "value": "Gigaton Hammer",
-   "section": "events",
-   "firstSeen": "2026-11-21"
-  },
-  {
-   "id": "events:3c15fdca.attack.fa6553:27c801f8d0ef",
-   "kind": "auto-read",
-   "held": false,
-   "origin": {
-    "id": "page:december-communityday2026",
-    "title": "December Community Day 2026",
-    "note": "The event's own page, read by two models"
-   },
-   "field": "Featured move · Inteleon",
-   "order": 13,
-   "answerFormat": "names",
-   "answerHint": "Move names, separated by ;",
-   "readings": [
-    {
-     "who": "Both models",
-     "value": "Hydro Cannon",
-     "quote": "Evolve Drizzile (Sobble’s Evolution) to get an Inteleon that knows the Charged Attack Hydro Cannon.",
-     "url": "https://leekduck.com/events/december-communityday2026/"
-    }
-   ],
-   "value": "Hydro Cannon",
-   "section": "events",
-   "firstSeen": "2026-11-21"
-  },
-  {
-   "id": "events:3c15fdca.rule.9d0e8f:b8e0d4e9b645",
-   "kind": "auto-read",
-   "held": false,
-   "origin": {
-    "id": "page:december-communityday2026",
-    "title": "December Community Day 2026",
-    "note": "The event's own page, read by two models"
-   },
-   "field": "Special rule · Limited-time Evolution Requirement",
-   "order": 19,
-   "answerFormat": "text",
-   "answerHint": "The sentence that states the rule",
-   "readings": [
-    {
-     "who": "Both models",
-     "value": "From Saturday, December 12, at 9:00 a.m. to Sunday, December 13, at 9:00 p.m. local time, evolve Bisharp into Kingambit after defeating 1 Dark- or Steel-type Raid Boss with Bisharp as your Buddy Pokémon.",
-     "quote": "From Saturday, December 12, at 9:00 a.m. to Sunday, December 13, at 9:00 p.m. local time, evolve Bisharp into Kingambit after defeating 1 Dark- or Steel-type Raid Boss with Bisharp as your Buddy Pokémon.",
-     "url": "https://leekduck.com/events/december-communityday2026/"
-    }
-   ],
-   "value": "From Saturday, December 12, at 9:00 a.m. to Sunday, December 13, at 9:00 p.m. local time, evolve Bisharp into Kingambit after defeating 1 Dark- or Steel-type Raid Boss with Bisharp as your Buddy Pokémon.",
-   "section": "events",
-   "firstSeen": "2026-11-21"
   },
   {
    "id": "events:5542dbc1.rule.c1a139:16b0d4b30476",
@@ -1956,7 +1581,7 @@
    "firstSeen": "2026-12-03"
   },
   {
-   "id": "events:cb50e86f.rule.31f9c5:166de27f7660",
+   "id": "events:cb50e86f.rule.31f9c5:35d13903ad35",
    "kind": "auto-read",
    "held": false,
    "origin": {
@@ -1971,14 +1596,14 @@
    "readings": [
     {
      "who": "Both models",
-     "value": "Starting with Winter Holiday, Mega Glalie can reach Super Max Level for the first time.",
-     "quote": "Starting with Winter Holiday, Mega Glalie can reach Super Max Level for the first time.",
+     "value": "First, raise Glalie’s Mega Level to Max, the third level. Then use Glalie Mega Energy to power it up toward Super Max; Mega Evolving alone is not enough. See the Mega Evolution update for details.",
+     "quote": "First, raise Glalie’s Mega Level to Max, the third level. Then use Glalie Mega Energy to power it up toward Super Max; Mega Evolving alone is not enough. See the Mega Evolution update for details.",
      "url": "https://leekduck.com/events/winter-holiday-2026/"
     }
    ],
-   "value": "Starting with Winter Holiday, Mega Glalie can reach Super Max Level for the first time.",
+   "value": "First, raise Glalie’s Mega Level to Max, the third level. Then use Glalie Mega Energy to power it up toward Super Max; Mega Evolving alone is not enough. See the Mega Evolution update for details.",
    "section": "events",
-   "firstSeen": "2026-12-03"
+   "firstSeen": "2026-12-16"
   },
   {
    "id": "events:ce5cf1a3.rule.15282c:64140cee7d8b",
@@ -2106,6 +1731,181 @@
    "firstSeen": "2026-11-25"
   },
   {
+   "id": "events:eaf82115.attack.467fb8:590ba6d4469c",
+   "kind": "auto-read",
+   "held": false,
+   "origin": {
+    "id": "page:january-communityday2027",
+    "title": "Charcadet Community Day",
+    "note": "The event's own page, read by two models"
+   },
+   "field": "Featured move · Armarouge",
+   "order": 5,
+   "answerFormat": "names",
+   "answerHint": "Move names, separated by ;",
+   "readings": [
+    {
+     "who": "Both models",
+     "value": "Armor Cannon",
+     "quote": "Evolve Charcadet from 2:00 p.m. to 9:00 p.m. local time to get an Armarouge that knows the Charged Attack Armor Cannon or a Ceruledge that knows the Charged Attack Bitter Blade.",
+     "url": "https://leekduck.com/events/january-communityday2027/"
+    }
+   ],
+   "value": "Armor Cannon",
+   "section": "events",
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "events:eaf82115.attack.6a511a:5a1109f76870",
+   "kind": "auto-read",
+   "held": false,
+   "origin": {
+    "id": "page:january-communityday2027",
+    "title": "Charcadet Community Day",
+    "note": "The event's own page, read by two models"
+   },
+   "field": "Featured move · Ceruledge",
+   "order": 6,
+   "answerFormat": "names",
+   "answerHint": "Move names, separated by ;",
+   "readings": [
+    {
+     "who": "Both models",
+     "value": "Bitter Blade",
+     "quote": "Evolve Charcadet from 2:00 p.m. to 9:00 p.m. local time to get an Armarouge that knows the Charged Attack Armor Cannon or a Ceruledge that knows the Charged Attack Bitter Blade.",
+     "url": "https://leekduck.com/events/january-communityday2027/"
+    }
+   ],
+   "value": "Bitter Blade",
+   "section": "events",
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "events:eaf82115.rule.047edc:d874a937d528",
+   "kind": "auto-read",
+   "held": false,
+   "origin": {
+    "id": "page:january-communityday2027",
+    "title": "Charcadet Community Day",
+    "note": "The event's own page, read by two models"
+   },
+   "field": "Special rule · Bitter Blade",
+   "order": 8,
+   "answerFormat": "text",
+   "answerHint": "The sentence that states the rule",
+   "readings": [
+    {
+     "who": "Both models",
+     "value": "In Trainer Battles, Bitter Blade has 60 power and raises the user’s Defense by one stage.",
+     "quote": "In Trainer Battles, Bitter Blade has 60 power and raises the user’s Defense by one stage.",
+     "url": "https://leekduck.com/events/january-communityday2027/"
+    }
+   ],
+   "value": "In Trainer Battles, Bitter Blade has 60 power and raises the user’s Defense by one stage.",
+   "section": "events",
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "events:eaf82115.rule.435f12:f41c208e4c61",
+   "kind": "auto-read",
+   "held": false,
+   "origin": {
+    "id": "page:january-communityday2027",
+    "title": "Charcadet Community Day",
+    "note": "The event's own page, read by two models"
+   },
+   "field": "Special rule · Community Ambassador Check-In Timed Research",
+   "order": 11,
+   "answerFormat": "text",
+   "answerHint": "The sentence that states the rule",
+   "readings": [
+    {
+     "who": "Both models",
+     "value": "Check in at a Community Ambassador meetup to unlock Timed Research that rewards Charcadet encounters with a Special Background and premium items. Find a nearby meetup on the Pokémon GO event map.",
+     "quote": "Check in at a Community Ambassador meetup to unlock Timed Research that rewards Charcadet encounters with a Special Background and premium items. Find a nearby meetup on the Pokémon GO event map.",
+     "url": "https://leekduck.com/events/january-communityday2027/"
+    }
+   ],
+   "value": "Check in at a Community Ambassador meetup to unlock Timed Research that rewards Charcadet encounters with a Special Background and premium items. Find a nearby meetup on the Pokémon GO event map.",
+   "section": "events",
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "events:eaf82115.rule.5c83a6:f0f91c6ef153",
+   "kind": "auto-read",
+   "held": false,
+   "origin": {
+    "id": "page:january-communityday2027",
+    "title": "Charcadet Community Day",
+    "note": "The event's own page, read by two models"
+   },
+   "field": "Special rule · Armor Cannon",
+   "order": 7,
+   "answerFormat": "text",
+   "answerHint": "The sentence that states the rule",
+   "readings": [
+    {
+     "who": "Both models",
+     "value": "In Trainer Battles, Armor Cannon has 90 power and lowers the user’s Defense by two stages.",
+     "quote": "In Trainer Battles, Armor Cannon has 90 power and lowers the user’s Defense by two stages.",
+     "url": "https://leekduck.com/events/january-communityday2027/"
+    }
+   ],
+   "value": "In Trainer Battles, Armor Cannon has 90 power and lowers the user’s Defense by two stages.",
+   "section": "events",
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "events:eaf82115.rule.6d9ab5:3ab57a6e1502",
+   "kind": "auto-read",
+   "held": false,
+   "origin": {
+    "id": "page:january-communityday2027",
+    "title": "Charcadet Community Day",
+    "note": "The event's own page, read by two models"
+   },
+   "field": "Special rule · Limited-Time Evolution Requirements",
+   "order": 9,
+   "answerFormat": "text",
+   "answerHint": "The sentence that states the rule",
+   "readings": [
+    {
+     "who": "Both models",
+     "value": "With Charcadet as your buddy, defeat three Psychic-type Pokémon to evolve it into Armarouge, or defeat three Ghost-type Pokémon to evolve it into Ceruledge. The usual evolution requirements return at 9:00 p.m. local time.",
+     "quote": "With Charcadet as your buddy, defeat three Psychic-type Pokémon to evolve it into Armarouge, or defeat three Ghost-type Pokémon to evolve it into Ceruledge. The usual evolution requirements return at 9:00 p.m. local time.",
+     "url": "https://leekduck.com/events/january-communityday2027/"
+    }
+   ],
+   "value": "With Charcadet as your buddy, defeat three Psychic-type Pokémon to evolve it into Armarouge, or defeat three Ghost-type Pokémon to evolve it into Ceruledge. The usual evolution requirements return at 9:00 p.m. local time.",
+   "section": "events",
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "events:eaf82115.rule.b0ca34:4e158bb06f96",
+   "kind": "auto-read",
+   "held": false,
+   "origin": {
+    "id": "page:january-communityday2027",
+    "title": "Charcadet Community Day",
+    "note": "The event's own page, read by two models"
+   },
+   "field": "Special rule · Lure Module Bonus",
+   "order": 10,
+   "answerFormat": "text",
+   "answerHint": "The sentence that states the rule",
+   "readings": [
+    {
+     "who": "Both models",
+     "value": "Between 2:00 p.m. and 9:00 p.m. local time, regular Lure Modules are much more likely to attract Charcadet. These Charcadet have an increased chance of being Shiny and may have a Special Background.",
+     "quote": "Between 2:00 p.m. and 9:00 p.m. local time, regular Lure Modules are much more likely to attract Charcadet. These Charcadet have an increased chance of being Shiny and may have a Special Background.",
+     "url": "https://leekduck.com/events/january-communityday2027/"
+    }
+   ],
+   "value": "Between 2:00 p.m. and 9:00 p.m. local time, regular Lure Modules are much more likely to attract Charcadet. These Charcadet have an increased chance of being Shiny and may have a Special Background.",
+   "section": "events",
+   "firstSeen": "2026-12-16"
+  },
+  {
    "id": "events:ef532740.debut.pokemon:d445bb1bc6d2",
    "kind": "model-disagreement",
    "held": true,
@@ -2226,7 +2026,7 @@
    "firstSeen": "2026-12-03"
   },
   {
-   "id": "raids:fallback.0c90108f:4df928b805a6",
+   "id": "raids:fallback.0c90108f:3da95b37ef99",
    "kind": "fallback-read",
    "held": false,
    "origin": {
@@ -2238,12 +2038,12 @@
    "readings": [
     {
      "who": "Claude and GPT",
-     "value": "2 bosses read alike by both models",
+     "value": "9 bosses read alike by both models",
      "url": "https://leekduck.com/raids/ho-oh-mega-skarmory-december-2026"
     }
    ],
    "section": "raids",
-   "firstSeen": "2026-11-26"
+   "firstSeen": "2026-12-16"
   },
   {
    "id": "raids:fallback.4c06ef40:78cb02b58103",
@@ -2320,26 +2120,6 @@
      "who": "Claude and GPT",
      "value": "9 bosses read alike by both models",
      "url": "https://leekduck.com/raids/legendary-rotation-mega-gengar-december-2026"
-    }
-   ],
-   "section": "raids",
-   "firstSeen": "2026-11-26"
-  },
-  {
-   "id": "raids:fallback.8fbe7f8a:f30070ef1a8a",
-   "kind": "fallback-read",
-   "held": false,
-   "origin": {
-    "id": "raids:fallback:pokemon-champions-celebration-event-2026-legendaries",
-    "title": "Pokémon Champions Celebration Event 2026 (Legendary Rotation)",
-    "note": "Read by two models: the parser could not read the page"
-   },
-   "field": "Bosses read by the models",
-   "readings": [
-    {
-     "who": "Claude and GPT",
-     "value": "15 bosses read alike by both models",
-     "url": "https://leekduck.com/raids/pokemon-champions-celebration-event-2026-legendaries"
     }
    ],
    "section": "raids",

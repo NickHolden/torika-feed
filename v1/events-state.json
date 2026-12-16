@@ -9,676 +9,6 @@
   }
  },
  "pages": {
-  "december-communityday2026": {
-   "readers": [
-    "Claude",
-    "GPT"
-   ],
-   "hash": "sha256-c38bcb7e6a7f2663238546a9c174c915aed2c11759d3361d3d779c4e36bc7ecf",
-   "readings": [
-    {
-     "debuts": [],
-     "featured_attacks": [
-      {
-       "pokemon": "Ninetales",
-       "attack": "Energy Ball",
-       "quote": "Evolve Vulpix to get a Ninetales that knows the Charged Attack Energy Ball."
-      },
-      {
-       "pokemon": "Alolan Ninetales",
-       "attack": "Chilling Water",
-       "quote": "Evolve Alolan Vulpix to get an Alolan Ninetales that knows the Charged Attack Chilling Water."
-      },
-      {
-       "pokemon": "Empoleon",
-       "attack": "Hydro Cannon",
-       "quote": "Evolve Prinplup (Piplup’s Evolution) to get an Empoleon that knows the Charged Attack Hydro Cannon."
-      },
-      {
-       "pokemon": "Garchomp",
-       "attack": "Earth Power",
-       "quote": "Evolve Gabite (Gible’s Evolution) to get a Garchomp that knows the Charged Attack Earth Power."
-      },
-      {
-       "pokemon": "Zoroark",
-       "attack": "Sucker Punch",
-       "quote": "Evolve Zorua to get a Zoroark that knows the Fast Attack Sucker Punch."
-      },
-      {
-       "pokemon": "Hydreigon",
-       "attack": "Brutal Swing",
-       "quote": "Evolve Zweilous (Deino’s Evolution) to get a Hydreigon that knows the Charged Attack Brutal Swing."
-      },
-      {
-       "pokemon": "Rillaboom",
-       "attack": "Frenzy Plant",
-       "quote": "Evolve Thwackey (Grookey’s Evolution) to get a Rillaboom that knows the Charged Attack Frenzy Plant."
-      },
-      {
-       "pokemon": "Cinderace",
-       "attack": "Blast Burn",
-       "quote": "Evolve Raboot (Scorbunny’s Evolution) to get a Cinderace that knows the Charged Attack Blast Burn."
-      },
-      {
-       "pokemon": "Inteleon",
-       "attack": "Hydro Cannon",
-       "quote": "Evolve Drizzile (Sobble’s Evolution) to get an Inteleon that knows the Charged Attack Hydro Cannon."
-      },
-      {
-       "pokemon": "Thievul",
-       "attack": "Icy Wind",
-       "quote": "Evolve Nickit to get a Thievul that knows the Charged Attack Icy Wind."
-      },
-      {
-       "pokemon": "Oinkologne",
-       "attack": "Mud Slap",
-       "quote": "Evolve Lechonk to get an Oinkologne that knows the Fast Attack Mud Slap."
-      },
-      {
-       "pokemon": "Tinkaton",
-       "attack": "Gigaton Hammer",
-       "quote": "Evolve Tinkatuff (Tinkatink’s Evolution) to get a Tinkaton that knows the Charged Attack Gigaton Hammer."
-      },
-      {
-       "pokemon": "Kingambit",
-       "attack": "Kowtow Cleave",
-       "quote": "Evolve Bisharp (Pawniard’s Evolution) to get a Kingambit that knows the Charged Attack Kowtow Cleave."
-      },
-      {
-       "pokemon": "Baxcalibur",
-       "attack": "Glaive Rush",
-       "quote": "Evolve Arctibax (Frigibax’s Evolution) to get a Baxcalibur that knows the Charged Attack Glaive Rush."
-      }
-     ],
-     "special_rules": [
-      {
-       "heading": "Limited-time Evolution Requirement",
-       "quote": "From Saturday, December 12, at 9:00 a.m. to Sunday, December 13, at 9:00 p.m. local time, evolve Bisharp into Kingambit after defeating 1 Dark- or Steel-type Raid Boss with Bisharp as your Buddy Pokémon."
-      }
-     ],
-     "season_groups": []
-    },
-    {
-     "debuts": [],
-     "featured_attacks": [
-      {
-       "pokemon": "Ninetales",
-       "attack": "Energy Ball",
-       "quote": "Evolve Vulpix to get a Ninetales that knows the Charged Attack Energy Ball."
-      },
-      {
-       "pokemon": "Alolan Ninetales",
-       "attack": "Chilling Water",
-       "quote": "Evolve Alolan Vulpix to get an Alolan Ninetales that knows the Charged Attack Chilling Water."
-      },
-      {
-       "pokemon": "Empoleon",
-       "attack": "Hydro Cannon",
-       "quote": "Evolve Prinplup (Piplup’s Evolution) to get an Empoleon that knows the Charged Attack Hydro Cannon."
-      },
-      {
-       "pokemon": "Garchomp",
-       "attack": "Earth Power",
-       "quote": "Evolve Gabite (Gible’s Evolution) to get a Garchomp that knows the Charged Attack Earth Power."
-      },
-      {
-       "pokemon": "Zoroark",
-       "attack": "Sucker Punch",
-       "quote": "Evolve Zorua to get a Zoroark that knows the Fast Attack Sucker Punch."
-      },
-      {
-       "pokemon": "Hydreigon",
-       "attack": "Brutal Swing",
-       "quote": "Evolve Zweilous (Deino’s Evolution) to get a Hydreigon that knows the Charged Attack Brutal Swing."
-      },
-      {
-       "pokemon": "Rillaboom",
-       "attack": "Frenzy Plant",
-       "quote": "Evolve Thwackey (Grookey’s Evolution) to get a Rillaboom that knows the Charged Attack Frenzy Plant."
-      },
-      {
-       "pokemon": "Cinderace",
-       "attack": "Blast Burn",
-       "quote": "Evolve Raboot (Scorbunny’s Evolution) to get a Cinderace that knows the Charged Attack Blast Burn."
-      },
-      {
-       "pokemon": "Inteleon",
-       "attack": "Hydro Cannon",
-       "quote": "Evolve Drizzile (Sobble’s Evolution) to get an Inteleon that knows the Charged Attack Hydro Cannon."
-      },
-      {
-       "pokemon": "Thievul",
-       "attack": "Icy Wind",
-       "quote": "Evolve Nickit to get a Thievul that knows the Charged Attack Icy Wind."
-      },
-      {
-       "pokemon": "Oinkologne",
-       "attack": "Mud Slap",
-       "quote": "Evolve Lechonk to get an Oinkologne that knows the Fast Attack Mud Slap."
-      },
-      {
-       "pokemon": "Tinkaton",
-       "attack": "Gigaton Hammer",
-       "quote": "Evolve Tinkatuff (Tinkatink’s Evolution) to get a Tinkaton that knows the Charged Attack Gigaton Hammer."
-      },
-      {
-       "pokemon": "Kingambit",
-       "attack": "Kowtow Cleave",
-       "quote": "Evolve Bisharp (Pawniard’s Evolution) to get a Kingambit that knows the Charged Attack Kowtow Cleave."
-      },
-      {
-       "pokemon": "Baxcalibur",
-       "attack": "Glaive Rush",
-       "quote": "Evolve Arctibax (Frigibax’s Evolution) to get a Baxcalibur that knows the Charged Attack Glaive Rush."
-      }
-     ],
-     "special_rules": [
-      {
-       "heading": "Limited-time Evolution Requirement",
-       "quote": "From Saturday, December 12, at 9:00 a.m. to Sunday, December 13, at 9:00 p.m. local time, evolve Bisharp into Kingambit after defeating 1 Dark- or Steel-type Raid Boss with Bisharp as your Buddy Pokémon."
-      }
-     ],
-     "season_groups": []
-    }
-   ],
-   "seen": {
-    "events:3c15fdca.attack.9f73c2:652605972e5b": {
-     "item": {
-      "id": "events:3c15fdca.attack.9f73c2:652605972e5b",
-      "kind": "auto-read",
-      "held": false,
-      "origin": {
-       "id": "page:december-communityday2026",
-       "title": "December Community Day 2026",
-       "note": "The event's own page, read by two models"
-      },
-      "field": "Featured move · Ninetales",
-      "order": 5,
-      "answerFormat": "names",
-      "answerHint": "Move names, separated by ;",
-      "readings": [
-       {
-        "who": "Both models",
-        "value": "Energy Ball",
-        "quote": "Evolve Vulpix to get a Ninetales that knows the Charged Attack Energy Ball.",
-        "url": "https://leekduck.com/events/december-communityday2026/"
-       }
-      ],
-      "value": "Energy Ball"
-     },
-     "meta": {
-      "source": "events:3c15fdca.attack.9f73c2:652605972e5b",
-      "value": [
-       "Energy Ball"
-      ],
-      "ja": null
-     }
-    },
-    "events:3c15fdca.attack.4057b4:a64dc11bd91e": {
-     "item": {
-      "id": "events:3c15fdca.attack.4057b4:a64dc11bd91e",
-      "kind": "auto-read",
-      "held": false,
-      "origin": {
-       "id": "page:december-communityday2026",
-       "title": "December Community Day 2026",
-       "note": "The event's own page, read by two models"
-      },
-      "field": "Featured move · Alolan Ninetales",
-      "order": 6,
-      "answerFormat": "names",
-      "answerHint": "Move names, separated by ;",
-      "readings": [
-       {
-        "who": "Both models",
-        "value": "Chilling Water",
-        "quote": "Evolve Alolan Vulpix to get an Alolan Ninetales that knows the Charged Attack Chilling Water.",
-        "url": "https://leekduck.com/events/december-communityday2026/"
-       }
-      ],
-      "value": "Chilling Water"
-     },
-     "meta": {
-      "source": "events:3c15fdca.attack.4057b4:a64dc11bd91e",
-      "value": [
-       "Chilling Water"
-      ],
-      "ja": null
-     }
-    },
-    "events:3c15fdca.attack.0548c5:27c801f8d0ef": {
-     "item": {
-      "id": "events:3c15fdca.attack.0548c5:27c801f8d0ef",
-      "kind": "auto-read",
-      "held": false,
-      "origin": {
-       "id": "page:december-communityday2026",
-       "title": "December Community Day 2026",
-       "note": "The event's own page, read by two models"
-      },
-      "field": "Featured move · Empoleon",
-      "order": 7,
-      "answerFormat": "names",
-      "answerHint": "Move names, separated by ;",
-      "readings": [
-       {
-        "who": "Both models",
-        "value": "Hydro Cannon",
-        "quote": "Evolve Prinplup (Piplup’s Evolution) to get an Empoleon that knows the Charged Attack Hydro Cannon.",
-        "url": "https://leekduck.com/events/december-communityday2026/"
-       }
-      ],
-      "value": "Hydro Cannon"
-     },
-     "meta": {
-      "source": "events:3c15fdca.attack.0548c5:27c801f8d0ef",
-      "value": [
-       "Hydro Cannon"
-      ],
-      "ja": null
-     }
-    },
-    "events:3c15fdca.attack.3ab009:02815806bd24": {
-     "item": {
-      "id": "events:3c15fdca.attack.3ab009:02815806bd24",
-      "kind": "auto-read",
-      "held": false,
-      "origin": {
-       "id": "page:december-communityday2026",
-       "title": "December Community Day 2026",
-       "note": "The event's own page, read by two models"
-      },
-      "field": "Featured move · Garchomp",
-      "order": 8,
-      "answerFormat": "names",
-      "answerHint": "Move names, separated by ;",
-      "readings": [
-       {
-        "who": "Both models",
-        "value": "Earth Power",
-        "quote": "Evolve Gabite (Gible’s Evolution) to get a Garchomp that knows the Charged Attack Earth Power.",
-        "url": "https://leekduck.com/events/december-communityday2026/"
-       }
-      ],
-      "value": "Earth Power"
-     },
-     "meta": {
-      "source": "events:3c15fdca.attack.3ab009:02815806bd24",
-      "value": [
-       "Earth Power"
-      ],
-      "ja": null
-     }
-    },
-    "events:3c15fdca.attack.42cd84:8fcff3aa980d": {
-     "item": {
-      "id": "events:3c15fdca.attack.42cd84:8fcff3aa980d",
-      "kind": "auto-read",
-      "held": false,
-      "origin": {
-       "id": "page:december-communityday2026",
-       "title": "December Community Day 2026",
-       "note": "The event's own page, read by two models"
-      },
-      "field": "Featured move · Zoroark",
-      "order": 9,
-      "answerFormat": "names",
-      "answerHint": "Move names, separated by ;",
-      "readings": [
-       {
-        "who": "Both models",
-        "value": "Sucker Punch",
-        "quote": "Evolve Zorua to get a Zoroark that knows the Fast Attack Sucker Punch.",
-        "url": "https://leekduck.com/events/december-communityday2026/"
-       }
-      ],
-      "value": "Sucker Punch"
-     },
-     "meta": {
-      "source": "events:3c15fdca.attack.42cd84:8fcff3aa980d",
-      "value": [
-       "Sucker Punch"
-      ],
-      "ja": null
-     }
-    },
-    "events:3c15fdca.attack.e1e7c0:1c922eeaae4d": {
-     "item": {
-      "id": "events:3c15fdca.attack.e1e7c0:1c922eeaae4d",
-      "kind": "auto-read",
-      "held": false,
-      "origin": {
-       "id": "page:december-communityday2026",
-       "title": "December Community Day 2026",
-       "note": "The event's own page, read by two models"
-      },
-      "field": "Featured move · Hydreigon",
-      "order": 10,
-      "answerFormat": "names",
-      "answerHint": "Move names, separated by ;",
-      "readings": [
-       {
-        "who": "Both models",
-        "value": "Brutal Swing",
-        "quote": "Evolve Zweilous (Deino’s Evolution) to get a Hydreigon that knows the Charged Attack Brutal Swing.",
-        "url": "https://leekduck.com/events/december-communityday2026/"
-       }
-      ],
-      "value": "Brutal Swing"
-     },
-     "meta": {
-      "source": "events:3c15fdca.attack.e1e7c0:1c922eeaae4d",
-      "value": [
-       "Brutal Swing"
-      ],
-      "ja": null
-     }
-    },
-    "events:3c15fdca.attack.c449d4:3f8581e5c068": {
-     "item": {
-      "id": "events:3c15fdca.attack.c449d4:3f8581e5c068",
-      "kind": "auto-read",
-      "held": false,
-      "origin": {
-       "id": "page:december-communityday2026",
-       "title": "December Community Day 2026",
-       "note": "The event's own page, read by two models"
-      },
-      "field": "Featured move · Rillaboom",
-      "order": 11,
-      "answerFormat": "names",
-      "answerHint": "Move names, separated by ;",
-      "readings": [
-       {
-        "who": "Both models",
-        "value": "Frenzy Plant",
-        "quote": "Evolve Thwackey (Grookey’s Evolution) to get a Rillaboom that knows the Charged Attack Frenzy Plant.",
-        "url": "https://leekduck.com/events/december-communityday2026/"
-       }
-      ],
-      "value": "Frenzy Plant"
-     },
-     "meta": {
-      "source": "events:3c15fdca.attack.c449d4:3f8581e5c068",
-      "value": [
-       "Frenzy Plant"
-      ],
-      "ja": null
-     }
-    },
-    "events:3c15fdca.attack.e316bb:b321d6446811": {
-     "item": {
-      "id": "events:3c15fdca.attack.e316bb:b321d6446811",
-      "kind": "auto-read",
-      "held": false,
-      "origin": {
-       "id": "page:december-communityday2026",
-       "title": "December Community Day 2026",
-       "note": "The event's own page, read by two models"
-      },
-      "field": "Featured move · Cinderace",
-      "order": 12,
-      "answerFormat": "names",
-      "answerHint": "Move names, separated by ;",
-      "readings": [
-       {
-        "who": "Both models",
-        "value": "Blast Burn",
-        "quote": "Evolve Raboot (Scorbunny’s Evolution) to get a Cinderace that knows the Charged Attack Blast Burn.",
-        "url": "https://leekduck.com/events/december-communityday2026/"
-       }
-      ],
-      "value": "Blast Burn"
-     },
-     "meta": {
-      "source": "events:3c15fdca.attack.e316bb:b321d6446811",
-      "value": [
-       "Blast Burn"
-      ],
-      "ja": null
-     }
-    },
-    "events:3c15fdca.attack.fa6553:27c801f8d0ef": {
-     "item": {
-      "id": "events:3c15fdca.attack.fa6553:27c801f8d0ef",
-      "kind": "auto-read",
-      "held": false,
-      "origin": {
-       "id": "page:december-communityday2026",
-       "title": "December Community Day 2026",
-       "note": "The event's own page, read by two models"
-      },
-      "field": "Featured move · Inteleon",
-      "order": 13,
-      "answerFormat": "names",
-      "answerHint": "Move names, separated by ;",
-      "readings": [
-       {
-        "who": "Both models",
-        "value": "Hydro Cannon",
-        "quote": "Evolve Drizzile (Sobble’s Evolution) to get an Inteleon that knows the Charged Attack Hydro Cannon.",
-        "url": "https://leekduck.com/events/december-communityday2026/"
-       }
-      ],
-      "value": "Hydro Cannon"
-     },
-     "meta": {
-      "source": "events:3c15fdca.attack.fa6553:27c801f8d0ef",
-      "value": [
-       "Hydro Cannon"
-      ],
-      "ja": null
-     }
-    },
-    "events:3c15fdca.attack.5e98b8:9cb159aebb54": {
-     "item": {
-      "id": "events:3c15fdca.attack.5e98b8:9cb159aebb54",
-      "kind": "auto-read",
-      "held": false,
-      "origin": {
-       "id": "page:december-communityday2026",
-       "title": "December Community Day 2026",
-       "note": "The event's own page, read by two models"
-      },
-      "field": "Featured move · Thievul",
-      "order": 14,
-      "answerFormat": "names",
-      "answerHint": "Move names, separated by ;",
-      "readings": [
-       {
-        "who": "Both models",
-        "value": "Icy Wind",
-        "quote": "Evolve Nickit to get a Thievul that knows the Charged Attack Icy Wind.",
-        "url": "https://leekduck.com/events/december-communityday2026/"
-       }
-      ],
-      "value": "Icy Wind"
-     },
-     "meta": {
-      "source": "events:3c15fdca.attack.5e98b8:9cb159aebb54",
-      "value": [
-       "Icy Wind"
-      ],
-      "ja": null
-     }
-    },
-    "events:3c15fdca.attack.20c1d9:e3758171602f": {
-     "item": {
-      "id": "events:3c15fdca.attack.20c1d9:e3758171602f",
-      "kind": "auto-read",
-      "held": false,
-      "origin": {
-       "id": "page:december-communityday2026",
-       "title": "December Community Day 2026",
-       "note": "The event's own page, read by two models"
-      },
-      "field": "Featured move · Oinkologne",
-      "order": 15,
-      "answerFormat": "names",
-      "answerHint": "Move names, separated by ;",
-      "readings": [
-       {
-        "who": "Both models",
-        "value": "Mud Slap",
-        "quote": "Evolve Lechonk to get an Oinkologne that knows the Fast Attack Mud Slap.",
-        "url": "https://leekduck.com/events/december-communityday2026/"
-       }
-      ],
-      "value": "Mud Slap"
-     },
-     "meta": {
-      "source": "events:3c15fdca.attack.20c1d9:e3758171602f",
-      "value": [
-       "Mud Slap"
-      ],
-      "ja": null
-     }
-    },
-    "events:3c15fdca.attack.f4a5e0:06267a4fbbef": {
-     "item": {
-      "id": "events:3c15fdca.attack.f4a5e0:06267a4fbbef",
-      "kind": "auto-read",
-      "held": false,
-      "origin": {
-       "id": "page:december-communityday2026",
-       "title": "December Community Day 2026",
-       "note": "The event's own page, read by two models"
-      },
-      "field": "Featured move · Tinkaton",
-      "order": 16,
-      "answerFormat": "names",
-      "answerHint": "Move names, separated by ;",
-      "readings": [
-       {
-        "who": "Both models",
-        "value": "Gigaton Hammer",
-        "quote": "Evolve Tinkatuff (Tinkatink’s Evolution) to get a Tinkaton that knows the Charged Attack Gigaton Hammer.",
-        "url": "https://leekduck.com/events/december-communityday2026/"
-       }
-      ],
-      "value": "Gigaton Hammer"
-     },
-     "meta": {
-      "source": "events:3c15fdca.attack.f4a5e0:06267a4fbbef",
-      "value": [
-       "Gigaton Hammer"
-      ],
-      "ja": null
-     }
-    },
-    "events:3c15fdca.attack.f36fc3:3e4678f62890": {
-     "item": {
-      "id": "events:3c15fdca.attack.f36fc3:3e4678f62890",
-      "kind": "auto-read",
-      "held": false,
-      "origin": {
-       "id": "page:december-communityday2026",
-       "title": "December Community Day 2026",
-       "note": "The event's own page, read by two models"
-      },
-      "field": "Featured move · Kingambit",
-      "order": 17,
-      "answerFormat": "names",
-      "answerHint": "Move names, separated by ;",
-      "readings": [
-       {
-        "who": "Both models",
-        "value": "Kowtow Cleave",
-        "quote": "Evolve Bisharp (Pawniard’s Evolution) to get a Kingambit that knows the Charged Attack Kowtow Cleave.",
-        "url": "https://leekduck.com/events/december-communityday2026/"
-       }
-      ],
-      "value": "Kowtow Cleave"
-     },
-     "meta": {
-      "source": "events:3c15fdca.attack.f36fc3:3e4678f62890",
-      "value": [
-       "Kowtow Cleave"
-      ],
-      "ja": null
-     }
-    },
-    "events:3c15fdca.attack.ed0f82:ef56745ebfeb": {
-     "item": {
-      "id": "events:3c15fdca.attack.ed0f82:ef56745ebfeb",
-      "kind": "auto-read",
-      "held": false,
-      "origin": {
-       "id": "page:december-communityday2026",
-       "title": "December Community Day 2026",
-       "note": "The event's own page, read by two models"
-      },
-      "field": "Featured move · Baxcalibur",
-      "order": 18,
-      "answerFormat": "names",
-      "answerHint": "Move names, separated by ;",
-      "readings": [
-       {
-        "who": "Both models",
-        "value": "Glaive Rush",
-        "quote": "Evolve Arctibax (Frigibax’s Evolution) to get a Baxcalibur that knows the Charged Attack Glaive Rush.",
-        "url": "https://leekduck.com/events/december-communityday2026/"
-       }
-      ],
-      "value": "Glaive Rush"
-     },
-     "meta": {
-      "source": "events:3c15fdca.attack.ed0f82:ef56745ebfeb",
-      "value": [
-       "Glaive Rush"
-      ],
-      "ja": null
-     }
-    },
-    "events:3c15fdca.rule.9d0e8f:b8e0d4e9b645": {
-     "item": {
-      "id": "events:3c15fdca.rule.9d0e8f:b8e0d4e9b645",
-      "kind": "auto-read",
-      "held": false,
-      "origin": {
-       "id": "page:december-communityday2026",
-       "title": "December Community Day 2026",
-       "note": "The event's own page, read by two models"
-      },
-      "field": "Special rule · Limited-time Evolution Requirement",
-      "order": 19,
-      "answerFormat": "text",
-      "answerHint": "The sentence that states the rule",
-      "readings": [
-       {
-        "who": "Both models",
-        "value": "From Saturday, December 12, at 9:00 a.m. to Sunday, December 13, at 9:00 p.m. local time, evolve Bisharp into Kingambit after defeating 1 Dark- or Steel-type Raid Boss with Bisharp as your Buddy Pokémon.",
-        "quote": "From Saturday, December 12, at 9:00 a.m. to Sunday, December 13, at 9:00 p.m. local time, evolve Bisharp into Kingambit after defeating 1 Dark- or Steel-type Raid Boss with Bisharp as your Buddy Pokémon.",
-        "url": "https://leekduck.com/events/december-communityday2026/"
-       }
-      ],
-      "value": "From Saturday, December 12, at 9:00 a.m. to Sunday, December 13, at 9:00 p.m. local time, evolve Bisharp into Kingambit after defeating 1 Dark- or Steel-type Raid Boss with Bisharp as your Buddy Pokémon."
-     },
-     "meta": {
-      "source": "events:3c15fdca.rule.9d0e8f:b8e0d4e9b645",
-      "value": "From Saturday, December 12, at 9:00 a.m. to Sunday, December 13, at 9:00 p.m. local time, evolve Bisharp into Kingambit after defeating 1 Dark- or Steel-type Raid Boss with Bisharp as your Buddy Pokémon.",
-      "ja": null
-     }
-    }
-   },
-   "open": [
-    "events:3c15fdca.attack.9f73c2:652605972e5b",
-    "events:3c15fdca.attack.4057b4:a64dc11bd91e",
-    "events:3c15fdca.attack.0548c5:27c801f8d0ef",
-    "events:3c15fdca.attack.3ab009:02815806bd24",
-    "events:3c15fdca.attack.42cd84:8fcff3aa980d",
-    "events:3c15fdca.attack.e1e7c0:1c922eeaae4d",
-    "events:3c15fdca.attack.c449d4:3f8581e5c068",
-    "events:3c15fdca.attack.e316bb:b321d6446811",
-    "events:3c15fdca.attack.fa6553:27c801f8d0ef",
-    "events:3c15fdca.attack.5e98b8:9cb159aebb54",
-    "events:3c15fdca.attack.20c1d9:e3758171602f",
-    "events:3c15fdca.attack.f4a5e0:06267a4fbbef",
-    "events:3c15fdca.attack.f36fc3:3e4678f62890",
-    "events:3c15fdca.attack.ed0f82:ef56745ebfeb",
-    "events:3c15fdca.rule.9d0e8f:b8e0d4e9b645"
-   ]
-  },
   "pokemon-champions-celebration-event-2026": {
    "readers": [
     "Claude",
@@ -1287,7 +617,7 @@
     "Claude",
     "GPT"
    ],
-   "hash": "sha256-0be97a9a97c63a2bf1d3406cdc654bff2a530a13a1b8f73ff44055601c4c93ec",
+   "hash": "sha256-aa4904d59fb3429e687e7c902e1b5c099c9ecede5a766e398c10f0d14c91345b",
    "readings": [
     {
      "debuts": [],
@@ -1295,7 +625,7 @@
      "special_rules": [
       {
        "heading": "Choose a Path",
-       "quote": "You can choose one path for the week. Once selected, it stays active until the research ends."
+       "quote": "In the weekly version, you choose one path for the event. In the daily version, you can choose a path and receive new Timed Research each day."
       },
       {
        "heading": "Path Bonuses",
@@ -1310,7 +640,7 @@
      "special_rules": [
       {
        "heading": "Choose a Path",
-       "quote": "You can choose one path for the week. Once selected, it stays active until the research ends."
+       "quote": "In the weekly version, you choose one path for the event. In the daily version, you can choose a path and receive new Timed Research each day."
       },
       {
        "heading": "Path Bonuses",
@@ -1321,9 +651,9 @@
     }
    ],
    "seen": {
-    "events:0352ca23.rule.c1a139:4a9509f71b43": {
+    "events:0352ca23.rule.c1a139:8e677cc52463": {
      "item": {
-      "id": "events:0352ca23.rule.c1a139:4a9509f71b43",
+      "id": "events:0352ca23.rule.c1a139:8e677cc52463",
       "kind": "auto-read",
       "held": false,
       "origin": {
@@ -1338,16 +668,16 @@
       "readings": [
        {
         "who": "Both models",
-        "value": "You can choose one path for the week. Once selected, it stays active until the research ends.",
-        "quote": "You can choose one path for the week. Once selected, it stays active until the research ends.",
+        "value": "In the weekly version, you choose one path for the event. In the daily version, you can choose a path and receive new Timed Research each day.",
+        "quote": "In the weekly version, you choose one path for the event. In the daily version, you can choose a path and receive new Timed Research each day.",
         "url": "https://leekduck.com/events/choose-your-path-daydream-destinations-2026-12-15/"
        }
       ],
-      "value": "You can choose one path for the week. Once selected, it stays active until the research ends."
+      "value": "In the weekly version, you choose one path for the event. In the daily version, you can choose a path and receive new Timed Research each day."
      },
      "meta": {
-      "source": "events:0352ca23.rule.c1a139:4a9509f71b43",
-      "value": "You can choose one path for the week. Once selected, it stays active until the research ends.",
+      "source": "events:0352ca23.rule.c1a139:8e677cc52463",
+      "value": "In the weekly version, you choose one path for the event. In the daily version, you can choose a path and receive new Timed Research each day.",
       "ja": null
      }
     },
@@ -1383,7 +713,7 @@
     }
    },
    "open": [
-    "events:0352ca23.rule.c1a139:4a9509f71b43",
+    "events:0352ca23.rule.c1a139:8e677cc52463",
     "events:0352ca23.rule.ad2adb:46698850eb37"
    ]
   },
@@ -1438,7 +768,7 @@
     "Claude",
     "GPT"
    ],
-   "hash": "sha256-5569e0b5142156b5caacc83519a8bceee4a6c485dcb811ae57988fcb7c5ebf8b",
+   "hash": "sha256-f6da32c3aba096340d42e155c0428f27f4151fdb338ce35bf7548c81ca58fc9f",
    "readings": [
     {
      "debuts": [],
@@ -1596,7 +926,7 @@
     "Claude",
     "GPT"
    ],
-   "hash": "sha256-968afa0262662a9fc96b976048c43962f663ebd63a43e43d1321a3ef62d72d8f",
+   "hash": "sha256-f56e247aaaf1bd512a92bf71c70820f9c65e1d9d2d8794b451ebf14659faad55",
    "readings": [
     {
      "debuts": [],
@@ -1604,7 +934,7 @@
      "special_rules": [
       {
        "heading": "Mega Glalie: Super Max Level",
-       "quote": "Starting with Winter Holiday, Mega Glalie can reach Super Max Level for the first time."
+       "quote": "First, raise Glalie’s Mega Level to Max, the third level. Then use Glalie Mega Energy to power it up toward Super Max; Mega Evolving alone is not enough. See the Mega Evolution update for details."
       },
       {
        "heading": "Ice Beam+",
@@ -1619,7 +949,7 @@
      "special_rules": [
       {
        "heading": "Mega Glalie: Super Max Level",
-       "quote": "Starting with Winter Holiday, Mega Glalie can reach Super Max Level for the first time."
+       "quote": "First, raise Glalie’s Mega Level to Max, the third level. Then use Glalie Mega Energy to power it up toward Super Max; Mega Evolving alone is not enough. See the Mega Evolution update for details."
       },
       {
        "heading": "Ice Beam+",
@@ -1630,9 +960,9 @@
     }
    ],
    "seen": {
-    "events:cb50e86f.rule.31f9c5:166de27f7660": {
+    "events:cb50e86f.rule.31f9c5:35d13903ad35": {
      "item": {
-      "id": "events:cb50e86f.rule.31f9c5:166de27f7660",
+      "id": "events:cb50e86f.rule.31f9c5:35d13903ad35",
       "kind": "auto-read",
       "held": false,
       "origin": {
@@ -1647,16 +977,16 @@
       "readings": [
        {
         "who": "Both models",
-        "value": "Starting with Winter Holiday, Mega Glalie can reach Super Max Level for the first time.",
-        "quote": "Starting with Winter Holiday, Mega Glalie can reach Super Max Level for the first time.",
+        "value": "First, raise Glalie’s Mega Level to Max, the third level. Then use Glalie Mega Energy to power it up toward Super Max; Mega Evolving alone is not enough. See the Mega Evolution update for details.",
+        "quote": "First, raise Glalie’s Mega Level to Max, the third level. Then use Glalie Mega Energy to power it up toward Super Max; Mega Evolving alone is not enough. See the Mega Evolution update for details.",
         "url": "https://leekduck.com/events/winter-holiday-2026/"
        }
       ],
-      "value": "Starting with Winter Holiday, Mega Glalie can reach Super Max Level for the first time."
+      "value": "First, raise Glalie’s Mega Level to Max, the third level. Then use Glalie Mega Energy to power it up toward Super Max; Mega Evolving alone is not enough. See the Mega Evolution update for details."
      },
      "meta": {
-      "source": "events:cb50e86f.rule.31f9c5:166de27f7660",
-      "value": "Starting with Winter Holiday, Mega Glalie can reach Super Max Level for the first time.",
+      "source": "events:cb50e86f.rule.31f9c5:35d13903ad35",
+      "value": "First, raise Glalie’s Mega Level to Max, the third level. Then use Glalie Mega Energy to power it up toward Super Max; Mega Evolving alone is not enough. See the Mega Evolution update for details.",
       "ja": null
      }
     },
@@ -1692,9 +1022,32 @@
     }
    },
    "open": [
-    "events:cb50e86f.rule.31f9c5:166de27f7660",
+    "events:cb50e86f.rule.31f9c5:35d13903ad35",
     "events:cb50e86f.rule.1472be:3076f434d46a"
    ]
+  },
+  "holiday-gift-timed-research": {
+   "readers": [
+    "Claude",
+    "GPT"
+   ],
+   "hash": "sha256-7745de2041ce959796ffb841fbd24cad0c71e116cd15aff2f694f1181e8d811f",
+   "readings": [
+    {
+     "debuts": [],
+     "featured_attacks": [],
+     "special_rules": [],
+     "season_groups": []
+    },
+    {
+     "debuts": [],
+     "featured_attacks": [],
+     "special_rules": [],
+     "season_groups": []
+    }
+   ],
+   "seen": {},
+   "open": []
   },
   "max-mondays-2026-12-28": {
    "readers": [
@@ -2167,6 +1520,29 @@
     "events:677dffa4.rule.b297db:fe9d8326b0f8"
    ]
   },
+  "earn-xp-every-day": {
+   "readers": [
+    "Claude",
+    "GPT"
+   ],
+   "hash": "sha256-f4f990f14b5b750aa62dd2880ab2a3ebe93714d843293859874f1b3b436cfd53",
+   "readings": [
+    {
+     "debuts": [],
+     "featured_attacks": [],
+     "special_rules": [],
+     "season_groups": []
+    },
+    {
+     "debuts": [],
+     "featured_attacks": [],
+     "special_rules": [],
+     "season_groups": []
+    }
+   ],
+   "seen": {},
+   "open": []
+  },
   "new-years-2027": {
    "readers": [
     "Claude",
@@ -2271,6 +1647,29 @@
     "events:713fba21.rule.271b5f:03aeb5ad8082",
     "events:713fba21.rule.e87801:ab116459e30c"
    ]
+  },
+  "max-mondays-2027-01-04": {
+   "readers": [
+    "Claude",
+    "GPT"
+   ],
+   "hash": "sha256-2dd74c480e04e0511bf01131a7d7b310b760fda54a4995d5c5dcc39c176f6a0a",
+   "readings": [
+    {
+     "debuts": [],
+     "featured_attacks": [],
+     "special_rules": [],
+     "season_groups": []
+    },
+    {
+     "debuts": [],
+     "featured_attacks": [],
+     "special_rules": [],
+     "season_groups": []
+    }
+   ],
+   "seen": {},
+   "open": []
   },
   "go-pass-december-2026": {
    "readers": [
@@ -2742,6 +2141,52 @@
    "seen": {},
    "open": []
   },
+  "raidhour20270106": {
+   "readers": [
+    "Claude",
+    "GPT"
+   ],
+   "hash": "sha256-21b6396206987878769808b1a0091830022e7e8efc12bdf2830d042ae71e513b",
+   "readings": [
+    {
+     "debuts": [],
+     "featured_attacks": [],
+     "special_rules": [],
+     "season_groups": []
+    },
+    {
+     "debuts": [],
+     "featured_attacks": [],
+     "special_rules": [],
+     "season_groups": []
+    }
+   ],
+   "seen": {},
+   "open": []
+  },
+  "pokemonspotlighthour2027-01-07": {
+   "readers": [
+    "Claude",
+    "GPT"
+   ],
+   "hash": "sha256-c7d309d415d2cfe0a0884b7b0e82fe59253783f588fec4f64de65d1562bef377",
+   "readings": [
+    {
+     "debuts": [],
+     "featured_attacks": [],
+     "special_rules": [],
+     "season_groups": []
+    },
+    {
+     "debuts": [],
+     "featured_attacks": [],
+     "special_rules": [],
+     "season_groups": []
+    }
+   ],
+   "seen": {},
+   "open": []
+  },
   "super-mega-raid-day-january-2027": {
    "readers": [
     "Claude",
@@ -2765,12 +2210,127 @@
    "seen": {},
    "open": []
   },
+  "winter-marathon-warming-up-2027": {
+   "readers": [
+    "Claude",
+    "GPT"
+   ],
+   "hash": "sha256-9aff027c880e894d5ecd1c87b1ff3eab4aa497dd384015e80fb3c87de8e84dde",
+   "readings": [
+    {
+     "debuts": [],
+     "featured_attacks": [],
+     "special_rules": [],
+     "season_groups": []
+    },
+    {
+     "debuts": [],
+     "featured_attacks": [],
+     "special_rules": [],
+     "season_groups": []
+    }
+   ],
+   "seen": {},
+   "open": []
+  },
+  "max-mondays-2027-01-11": {
+   "readers": [
+    "Claude",
+    "GPT"
+   ],
+   "hash": "sha256-92abdd4976e9e8bc497489b15311abd74c6942c92d977e75249e595878aa41d3",
+   "readings": [
+    {
+     "debuts": [],
+     "featured_attacks": [],
+     "special_rules": [],
+     "season_groups": []
+    },
+    {
+     "debuts": [],
+     "featured_attacks": [],
+     "special_rules": [],
+     "season_groups": []
+    }
+   ],
+   "seen": {},
+   "open": []
+  },
   "gbl-daydream-destinations_great-league-mega-edition_fighting-cup-great-league-edition": {
    "readers": [
     "Claude",
     "GPT"
    ],
    "hash": "sha256-98fd59973cf0ff2b0ed17b9fcde97ba5fddacf192abaa7ba591345daa25644df",
+   "readings": [
+    {
+     "debuts": [],
+     "featured_attacks": [],
+     "special_rules": [],
+     "season_groups": []
+    },
+    {
+     "debuts": [],
+     "featured_attacks": [],
+     "special_rules": [],
+     "season_groups": []
+    }
+   ],
+   "seen": {},
+   "open": []
+  },
+  "mega-latios-in-mega-raids-january-2027": {
+   "readers": [
+    "Claude",
+    "GPT"
+   ],
+   "hash": "sha256-bdb96ea21b79ccfc96a527b13476852b5520861456442c7bca8f6b0215c13b4b",
+   "readings": [
+    {
+     "debuts": [],
+     "featured_attacks": [],
+     "special_rules": [],
+     "season_groups": []
+    },
+    {
+     "debuts": [],
+     "featured_attacks": [],
+     "special_rules": [],
+     "season_groups": []
+    }
+   ],
+   "seen": {},
+   "open": []
+  },
+  "raidhour20270113": {
+   "readers": [
+    "Claude",
+    "GPT"
+   ],
+   "hash": "sha256-0f13ef67e3b78ee1843b850f5f80d8ff12b6def6f3ca2a3ce1e33d52dc741111",
+   "readings": [
+    {
+     "debuts": [],
+     "featured_attacks": [],
+     "special_rules": [],
+     "season_groups": []
+    },
+    {
+     "debuts": [],
+     "featured_attacks": [],
+     "special_rules": [],
+     "season_groups": []
+    }
+   ],
+   "seen": {},
+   "open": []
+  },
+  "pokemonspotlighthour2027-01-14": {
+   "readers": [
+    "Claude",
+    "GPT"
+   ],
+   "hash": "sha256-9c9c52d06e2194a04bb2247d0b757a6cc0c2b4932cd5249962ee604b38abaab3",
    "readings": [
     {
      "debuts": [],
@@ -2898,23 +2458,310 @@
     "Claude",
     "GPT"
    ],
-   "hash": "sha256-4894747ccd2251e98262e898dc0c1d1bf73b541c21e4b044edf2245f5f240e94",
+   "hash": "sha256-223dd000ba18fea880104539325ac4b6631b97eae415ff167b9ab0ed390f891f",
    "readings": [
     {
      "debuts": [],
-     "featured_attacks": [],
-     "special_rules": [],
+     "featured_attacks": [
+      {
+       "pokemon": "Armarouge",
+       "attack": "Armor Cannon",
+       "quote": "Evolve Charcadet from 2:00 p.m. to 9:00 p.m. local time to get an Armarouge that knows the Charged Attack Armor Cannon or a Ceruledge that knows the Charged Attack Bitter Blade."
+      },
+      {
+       "pokemon": "Ceruledge",
+       "attack": "Bitter Blade",
+       "quote": "Evolve Charcadet from 2:00 p.m. to 9:00 p.m. local time to get an Armarouge that knows the Charged Attack Armor Cannon or a Ceruledge that knows the Charged Attack Bitter Blade."
+      }
+     ],
+     "special_rules": [
+      {
+       "heading": "Armor Cannon",
+       "quote": "In Trainer Battles, Armor Cannon has 90 power and lowers the user’s Defense by two stages."
+      },
+      {
+       "heading": "Bitter Blade",
+       "quote": "In Trainer Battles, Bitter Blade has 60 power and raises the user’s Defense by one stage."
+      },
+      {
+       "heading": "Limited-Time Evolution Requirements",
+       "quote": "With Charcadet as your buddy, defeat three Psychic-type Pokémon to evolve it into Armarouge, or defeat three Ghost-type Pokémon to evolve it into Ceruledge. The usual evolution requirements return at 9:00 p.m. local time."
+      },
+      {
+       "heading": "Lure Module Bonus",
+       "quote": "Between 2:00 p.m. and 9:00 p.m. local time, regular Lure Modules are much more likely to attract Charcadet. These Charcadet have an increased chance of being Shiny and may have a Special Background."
+      },
+      {
+       "heading": "Community Ambassador Check-In Timed Research",
+       "quote": "Check in at a Community Ambassador meetup to unlock Timed Research that rewards Charcadet encounters with a Special Background and premium items. Find a nearby meetup on the Pokémon GO event map."
+      }
+     ],
      "season_groups": []
     },
     {
      "debuts": [],
-     "featured_attacks": [],
-     "special_rules": [],
+     "featured_attacks": [
+      {
+       "pokemon": "Armarouge",
+       "attack": "Armor Cannon",
+       "quote": "Evolve Charcadet from 2:00 p.m. to 9:00 p.m. local time to get an Armarouge that knows the Charged Attack Armor Cannon or a Ceruledge that knows the Charged Attack Bitter Blade."
+      },
+      {
+       "pokemon": "Ceruledge",
+       "attack": "Bitter Blade",
+       "quote": "Evolve Charcadet from 2:00 p.m. to 9:00 p.m. local time to get an Armarouge that knows the Charged Attack Armor Cannon or a Ceruledge that knows the Charged Attack Bitter Blade."
+      }
+     ],
+     "special_rules": [
+      {
+       "heading": "Armor Cannon",
+       "quote": "In Trainer Battles, Armor Cannon has 90 power and lowers the user’s Defense by two stages."
+      },
+      {
+       "heading": "Bitter Blade",
+       "quote": "In Trainer Battles, Bitter Blade has 60 power and raises the user’s Defense by one stage."
+      },
+      {
+       "heading": "Limited-Time Evolution Requirements",
+       "quote": "With Charcadet as your buddy, defeat three Psychic-type Pokémon to evolve it into Armarouge, or defeat three Ghost-type Pokémon to evolve it into Ceruledge. The usual evolution requirements return at 9:00 p.m. local time."
+      },
+      {
+       "heading": "Lure Module Bonus",
+       "quote": "Between 2:00 p.m. and 9:00 p.m. local time, regular Lure Modules are much more likely to attract Charcadet. These Charcadet have an increased chance of being Shiny and may have a Special Background."
+      },
+      {
+       "heading": "Community Ambassador Check-In Timed Research",
+       "quote": "Check in at a Community Ambassador meetup to unlock Timed Research that rewards Charcadet encounters with a Special Background and premium items. Find a nearby meetup on the Pokémon GO event map."
+      }
+     ],
      "season_groups": []
     }
    ],
-   "seen": {},
-   "open": []
+   "seen": {
+    "events:eaf82115.attack.467fb8:590ba6d4469c": {
+     "item": {
+      "id": "events:eaf82115.attack.467fb8:590ba6d4469c",
+      "kind": "auto-read",
+      "held": false,
+      "origin": {
+       "id": "page:january-communityday2027",
+       "title": "Charcadet Community Day",
+       "note": "The event's own page, read by two models"
+      },
+      "field": "Featured move · Armarouge",
+      "order": 5,
+      "answerFormat": "names",
+      "answerHint": "Move names, separated by ;",
+      "readings": [
+       {
+        "who": "Both models",
+        "value": "Armor Cannon",
+        "quote": "Evolve Charcadet from 2:00 p.m. to 9:00 p.m. local time to get an Armarouge that knows the Charged Attack Armor Cannon or a Ceruledge that knows the Charged Attack Bitter Blade.",
+        "url": "https://leekduck.com/events/january-communityday2027/"
+       }
+      ],
+      "value": "Armor Cannon"
+     },
+     "meta": {
+      "source": "events:eaf82115.attack.467fb8:590ba6d4469c",
+      "value": [
+       "Armor Cannon"
+      ],
+      "ja": null
+     }
+    },
+    "events:eaf82115.attack.6a511a:5a1109f76870": {
+     "item": {
+      "id": "events:eaf82115.attack.6a511a:5a1109f76870",
+      "kind": "auto-read",
+      "held": false,
+      "origin": {
+       "id": "page:january-communityday2027",
+       "title": "Charcadet Community Day",
+       "note": "The event's own page, read by two models"
+      },
+      "field": "Featured move · Ceruledge",
+      "order": 6,
+      "answerFormat": "names",
+      "answerHint": "Move names, separated by ;",
+      "readings": [
+       {
+        "who": "Both models",
+        "value": "Bitter Blade",
+        "quote": "Evolve Charcadet from 2:00 p.m. to 9:00 p.m. local time to get an Armarouge that knows the Charged Attack Armor Cannon or a Ceruledge that knows the Charged Attack Bitter Blade.",
+        "url": "https://leekduck.com/events/january-communityday2027/"
+       }
+      ],
+      "value": "Bitter Blade"
+     },
+     "meta": {
+      "source": "events:eaf82115.attack.6a511a:5a1109f76870",
+      "value": [
+       "Bitter Blade"
+      ],
+      "ja": null
+     }
+    },
+    "events:eaf82115.rule.5c83a6:f0f91c6ef153": {
+     "item": {
+      "id": "events:eaf82115.rule.5c83a6:f0f91c6ef153",
+      "kind": "auto-read",
+      "held": false,
+      "origin": {
+       "id": "page:january-communityday2027",
+       "title": "Charcadet Community Day",
+       "note": "The event's own page, read by two models"
+      },
+      "field": "Special rule · Armor Cannon",
+      "order": 7,
+      "answerFormat": "text",
+      "answerHint": "The sentence that states the rule",
+      "readings": [
+       {
+        "who": "Both models",
+        "value": "In Trainer Battles, Armor Cannon has 90 power and lowers the user’s Defense by two stages.",
+        "quote": "In Trainer Battles, Armor Cannon has 90 power and lowers the user’s Defense by two stages.",
+        "url": "https://leekduck.com/events/january-communityday2027/"
+       }
+      ],
+      "value": "In Trainer Battles, Armor Cannon has 90 power and lowers the user’s Defense by two stages."
+     },
+     "meta": {
+      "source": "events:eaf82115.rule.5c83a6:f0f91c6ef153",
+      "value": "In Trainer Battles, Armor Cannon has 90 power and lowers the user’s Defense by two stages.",
+      "ja": null
+     }
+    },
+    "events:eaf82115.rule.047edc:d874a937d528": {
+     "item": {
+      "id": "events:eaf82115.rule.047edc:d874a937d528",
+      "kind": "auto-read",
+      "held": false,
+      "origin": {
+       "id": "page:january-communityday2027",
+       "title": "Charcadet Community Day",
+       "note": "The event's own page, read by two models"
+      },
+      "field": "Special rule · Bitter Blade",
+      "order": 8,
+      "answerFormat": "text",
+      "answerHint": "The sentence that states the rule",
+      "readings": [
+       {
+        "who": "Both models",
+        "value": "In Trainer Battles, Bitter Blade has 60 power and raises the user’s Defense by one stage.",
+        "quote": "In Trainer Battles, Bitter Blade has 60 power and raises the user’s Defense by one stage.",
+        "url": "https://leekduck.com/events/january-communityday2027/"
+       }
+      ],
+      "value": "In Trainer Battles, Bitter Blade has 60 power and raises the user’s Defense by one stage."
+     },
+     "meta": {
+      "source": "events:eaf82115.rule.047edc:d874a937d528",
+      "value": "In Trainer Battles, Bitter Blade has 60 power and raises the user’s Defense by one stage.",
+      "ja": null
+     }
+    },
+    "events:eaf82115.rule.6d9ab5:3ab57a6e1502": {
+     "item": {
+      "id": "events:eaf82115.rule.6d9ab5:3ab57a6e1502",
+      "kind": "auto-read",
+      "held": false,
+      "origin": {
+       "id": "page:january-communityday2027",
+       "title": "Charcadet Community Day",
+       "note": "The event's own page, read by two models"
+      },
+      "field": "Special rule · Limited-Time Evolution Requirements",
+      "order": 9,
+      "answerFormat": "text",
+      "answerHint": "The sentence that states the rule",
+      "readings": [
+       {
+        "who": "Both models",
+        "value": "With Charcadet as your buddy, defeat three Psychic-type Pokémon to evolve it into Armarouge, or defeat three Ghost-type Pokémon to evolve it into Ceruledge. The usual evolution requirements return at 9:00 p.m. local time.",
+        "quote": "With Charcadet as your buddy, defeat three Psychic-type Pokémon to evolve it into Armarouge, or defeat three Ghost-type Pokémon to evolve it into Ceruledge. The usual evolution requirements return at 9:00 p.m. local time.",
+        "url": "https://leekduck.com/events/january-communityday2027/"
+       }
+      ],
+      "value": "With Charcadet as your buddy, defeat three Psychic-type Pokémon to evolve it into Armarouge, or defeat three Ghost-type Pokémon to evolve it into Ceruledge. The usual evolution requirements return at 9:00 p.m. local time."
+     },
+     "meta": {
+      "source": "events:eaf82115.rule.6d9ab5:3ab57a6e1502",
+      "value": "With Charcadet as your buddy, defeat three Psychic-type Pokémon to evolve it into Armarouge, or defeat three Ghost-type Pokémon to evolve it into Ceruledge. The usual evolution requirements return at 9:00 p.m. local time.",
+      "ja": null
+     }
+    },
+    "events:eaf82115.rule.b0ca34:4e158bb06f96": {
+     "item": {
+      "id": "events:eaf82115.rule.b0ca34:4e158bb06f96",
+      "kind": "auto-read",
+      "held": false,
+      "origin": {
+       "id": "page:january-communityday2027",
+       "title": "Charcadet Community Day",
+       "note": "The event's own page, read by two models"
+      },
+      "field": "Special rule · Lure Module Bonus",
+      "order": 10,
+      "answerFormat": "text",
+      "answerHint": "The sentence that states the rule",
+      "readings": [
+       {
+        "who": "Both models",
+        "value": "Between 2:00 p.m. and 9:00 p.m. local time, regular Lure Modules are much more likely to attract Charcadet. These Charcadet have an increased chance of being Shiny and may have a Special Background.",
+        "quote": "Between 2:00 p.m. and 9:00 p.m. local time, regular Lure Modules are much more likely to attract Charcadet. These Charcadet have an increased chance of being Shiny and may have a Special Background.",
+        "url": "https://leekduck.com/events/january-communityday2027/"
+       }
+      ],
+      "value": "Between 2:00 p.m. and 9:00 p.m. local time, regular Lure Modules are much more likely to attract Charcadet. These Charcadet have an increased chance of being Shiny and may have a Special Background."
+     },
+     "meta": {
+      "source": "events:eaf82115.rule.b0ca34:4e158bb06f96",
+      "value": "Between 2:00 p.m. and 9:00 p.m. local time, regular Lure Modules are much more likely to attract Charcadet. These Charcadet have an increased chance of being Shiny and may have a Special Background.",
+      "ja": null
+     }
+    },
+    "events:eaf82115.rule.435f12:f41c208e4c61": {
+     "item": {
+      "id": "events:eaf82115.rule.435f12:f41c208e4c61",
+      "kind": "auto-read",
+      "held": false,
+      "origin": {
+       "id": "page:january-communityday2027",
+       "title": "Charcadet Community Day",
+       "note": "The event's own page, read by two models"
+      },
+      "field": "Special rule · Community Ambassador Check-In Timed Research",
+      "order": 11,
+      "answerFormat": "text",
+      "answerHint": "The sentence that states the rule",
+      "readings": [
+       {
+        "who": "Both models",
+        "value": "Check in at a Community Ambassador meetup to unlock Timed Research that rewards Charcadet encounters with a Special Background and premium items. Find a nearby meetup on the Pokémon GO event map.",
+        "quote": "Check in at a Community Ambassador meetup to unlock Timed Research that rewards Charcadet encounters with a Special Background and premium items. Find a nearby meetup on the Pokémon GO event map.",
+        "url": "https://leekduck.com/events/january-communityday2027/"
+       }
+      ],
+      "value": "Check in at a Community Ambassador meetup to unlock Timed Research that rewards Charcadet encounters with a Special Background and premium items. Find a nearby meetup on the Pokémon GO event map."
+     },
+     "meta": {
+      "source": "events:eaf82115.rule.435f12:f41c208e4c61",
+      "value": "Check in at a Community Ambassador meetup to unlock Timed Research that rewards Charcadet encounters with a Special Background and premium items. Find a nearby meetup on the Pokémon GO event map.",
+      "ja": null
+     }
+    }
+   },
+   "open": [
+    "events:eaf82115.attack.467fb8:590ba6d4469c",
+    "events:eaf82115.attack.6a511a:5a1109f76870",
+    "events:eaf82115.rule.5c83a6:f0f91c6ef153",
+    "events:eaf82115.rule.047edc:d874a937d528",
+    "events:eaf82115.rule.6d9ab5:3ab57a6e1502",
+    "events:eaf82115.rule.b0ca34:4e158bb06f96",
+    "events:eaf82115.rule.435f12:f41c208e4c61"
+   ]
   },
   "choose-your-path-daydream-destinations-2027-01-12": {
    "readers": [
@@ -2982,12 +2829,104 @@
     "events:e3400440.rule.c1a139:16b0d4b30476"
    ]
   },
+  "max-mondays-2027-01-18": {
+   "readers": [
+    "Claude",
+    "GPT"
+   ],
+   "hash": "sha256-e0d5c84fe0a6fa7d4b622ccb0ee24168cdfcf522230fdf933e32b2863891eed2",
+   "readings": [
+    {
+     "debuts": [],
+     "featured_attacks": [],
+     "special_rules": [],
+     "season_groups": []
+    },
+    {
+     "debuts": [],
+     "featured_attacks": [],
+     "special_rules": [],
+     "season_groups": []
+    }
+   ],
+   "seen": {},
+   "open": []
+  },
   "gbl-daydream-destinations_ultra-league-mega-edition_jungle-cup-great-league-edition": {
    "readers": [
     "Claude",
     "GPT"
    ],
    "hash": "sha256-f5e18275638f2a14b91ad17c59fe2f59d22abc9661e987e58bcdd67ef642237a",
+   "readings": [
+    {
+     "debuts": [],
+     "featured_attacks": [],
+     "special_rules": [],
+     "season_groups": []
+    },
+    {
+     "debuts": [],
+     "featured_attacks": [],
+     "special_rules": [],
+     "season_groups": []
+    }
+   ],
+   "seen": {},
+   "open": []
+  },
+  "mega-latias-in-mega-raids-january-2027": {
+   "readers": [
+    "Claude",
+    "GPT"
+   ],
+   "hash": "sha256-feba372c9b459ae3098899f47d885ba35a63a098b3f87d6498f6fc4bb22d20af",
+   "readings": [
+    {
+     "debuts": [],
+     "featured_attacks": [],
+     "special_rules": [],
+     "season_groups": []
+    },
+    {
+     "debuts": [],
+     "featured_attacks": [],
+     "special_rules": [],
+     "season_groups": []
+    }
+   ],
+   "seen": {},
+   "open": []
+  },
+  "raidhour20270120": {
+   "readers": [
+    "Claude",
+    "GPT"
+   ],
+   "hash": "sha256-935d2f73f16da1d1fa465c26b449359133e1d94634c5f4efa0a243cb4077f7a3",
+   "readings": [
+    {
+     "debuts": [],
+     "featured_attacks": [],
+     "special_rules": [],
+     "season_groups": []
+    },
+    {
+     "debuts": [],
+     "featured_attacks": [],
+     "special_rules": [],
+     "season_groups": []
+    }
+   ],
+   "seen": {},
+   "open": []
+  },
+  "pokemonspotlighthour2027-01-21": {
+   "readers": [
+    "Claude",
+    "GPT"
+   ],
+   "hash": "sha256-5a79f29573c7971030973b7c4e01a61446d66cf69a6ba17c8816455d5383f3de",
    "readings": [
     {
      "debuts": [],
@@ -3028,12 +2967,150 @@
    "seen": {},
    "open": []
   },
+  "gone-fishing-2027": {
+   "readers": [
+    "Claude",
+    "GPT"
+   ],
+   "hash": "sha256-7dbcc3db57f57f8aa91c6a4f03f9c37b9b094e48a9f86dd697bd8f8ad1aa6a5f",
+   "readings": [
+    {
+     "debuts": [],
+     "featured_attacks": [],
+     "special_rules": [],
+     "season_groups": []
+    },
+    {
+     "debuts": [],
+     "featured_attacks": [],
+     "special_rules": [],
+     "season_groups": []
+    }
+   ],
+   "seen": {},
+   "open": []
+  },
+  "max-mondays-2027-01-25": {
+   "readers": [
+    "Claude",
+    "GPT"
+   ],
+   "hash": "sha256-96660001586f667629375481e0623812336d2f308ca174d95e32aa96adb1beba",
+   "readings": [
+    {
+     "debuts": [],
+     "featured_attacks": [],
+     "special_rules": [],
+     "season_groups": []
+    },
+    {
+     "debuts": [],
+     "featured_attacks": [],
+     "special_rules": [],
+     "season_groups": []
+    }
+   ],
+   "seen": {},
+   "open": []
+  },
   "gbl-daydream-destinations_master-league-mega-edition_master-league": {
    "readers": [
     "Claude",
     "GPT"
    ],
    "hash": "sha256-b61eb4eec401c1c89727babbb5e76333a9378a852a3b79a987115aa28600b73b",
+   "readings": [
+    {
+     "debuts": [],
+     "featured_attacks": [],
+     "special_rules": [],
+     "season_groups": []
+    },
+    {
+     "debuts": [],
+     "featured_attacks": [],
+     "special_rules": [],
+     "season_groups": []
+    }
+   ],
+   "seen": {},
+   "open": []
+  },
+  "mega-mawile-in-mega-raids-january-2027": {
+   "readers": [
+    "Claude",
+    "GPT"
+   ],
+   "hash": "sha256-30a9c9d1c5d1def0f57bb2cb6ae4bdf542455307df51aaa726363dd26f2d6148",
+   "readings": [
+    {
+     "debuts": [],
+     "featured_attacks": [],
+     "special_rules": [],
+     "season_groups": []
+    },
+    {
+     "debuts": [],
+     "featured_attacks": [],
+     "special_rules": [],
+     "season_groups": []
+    }
+   ],
+   "seen": {},
+   "open": []
+  },
+  "raikou-entei-suicune-in-5-star-raid-battles-january-2027": {
+   "readers": [
+    "Claude",
+    "GPT"
+   ],
+   "hash": "sha256-89c0c0cb16e6cd98b7de2bfb0937f8efe68e7e8c91f0e2676f28cbf6a5b3963e",
+   "readings": [
+    {
+     "debuts": [],
+     "featured_attacks": [],
+     "special_rules": [],
+     "season_groups": []
+    },
+    {
+     "debuts": [],
+     "featured_attacks": [],
+     "special_rules": [],
+     "season_groups": []
+    }
+   ],
+   "seen": {},
+   "open": []
+  },
+  "raidhour20270127": {
+   "readers": [
+    "Claude",
+    "GPT"
+   ],
+   "hash": "sha256-57b54da783f34d27722212459d0b7dcf19d4fce2eda6637932b030a4dc7b07c3",
+   "readings": [
+    {
+     "debuts": [],
+     "featured_attacks": [],
+     "special_rules": [],
+     "season_groups": []
+    },
+    {
+     "debuts": [],
+     "featured_attacks": [],
+     "special_rules": [],
+     "season_groups": []
+    }
+   ],
+   "seen": {},
+   "open": []
+  },
+  "pokemonspotlighthour2027-01-28": {
+   "readers": [
+    "Claude",
+    "GPT"
+   ],
+   "hash": "sha256-95fd7d4ede25c7f87f12874efa0803aa01a7ec1e6fce2ecce9450d0cc2e48208",
    "readings": [
     {
      "debuts": [],
@@ -3146,6 +3223,75 @@
     "GPT"
    ],
    "hash": "sha256-05cfbd295bfc52f681838b0283c67081cb9ec4c00e00d48d432e57e4de2e12c9",
+   "readings": [
+    {
+     "debuts": [],
+     "featured_attacks": [],
+     "special_rules": [],
+     "season_groups": []
+    },
+    {
+     "debuts": [],
+     "featured_attacks": [],
+     "special_rules": [],
+     "season_groups": []
+    }
+   ],
+   "seen": {},
+   "open": []
+  },
+  "shadow-palkia-in-shadow-raids-january-2027": {
+   "readers": [
+    "Claude",
+    "GPT"
+   ],
+   "hash": "sha256-d0f523bb8a007890b606b2e03bdd420941c538a5118170a9bfb1107f041ce4e3",
+   "readings": [
+    {
+     "debuts": [],
+     "featured_attacks": [],
+     "special_rules": [],
+     "season_groups": []
+    },
+    {
+     "debuts": [],
+     "featured_attacks": [],
+     "special_rules": [],
+     "season_groups": []
+    }
+   ],
+   "seen": {},
+   "open": []
+  },
+  "mega-steelix-in-mega-raids-january-2027": {
+   "readers": [
+    "Claude",
+    "GPT"
+   ],
+   "hash": "sha256-8e509ca994b53b75651cf01e82be23ed0d0d6aca59fb4e1bf1b9dc92a7128569",
+   "readings": [
+    {
+     "debuts": [],
+     "featured_attacks": [],
+     "special_rules": [],
+     "season_groups": []
+    },
+    {
+     "debuts": [],
+     "featured_attacks": [],
+     "special_rules": [],
+     "season_groups": []
+    }
+   ],
+   "seen": {},
+   "open": []
+  },
+  "reshiram-in-5-star-raid-battles-january-2027": {
+   "readers": [
+    "Claude",
+    "GPT"
+   ],
+   "hash": "sha256-054215f1e680bf656c97462daec4a5bd7eb3b88eb86d37955885099d1109886e",
    "readings": [
     {
      "debuts": [],
@@ -5154,382 +5300,6 @@
   }
  },
  "parsed": {
-  "december-communityday2026": {
-   "description": [
-    {
-     "kind": "text",
-     "text": "Pokémon from Community Days in 2026 return for an end of the year celebration!"
-    },
-    {
-     "kind": "text",
-     "text": "The year is nearly behind us, which means it’s time to reflect on all the fun everyone had during this year’s Community Days. If you missed any, now’s your chance to catch up!"
-    },
-    {
-     "kind": "text",
-     "text": "The last Community Day of 2026 will take place over two days—Saturday, December 12, 2026, and Sunday, December 13, 2026, from 2:00 p.m. to 5:00 p.m. local time."
-    },
-    {
-     "kind": "text",
-     "text": "Note: The only difference between Day 1 and Day 2 are the Pokémon appearing more frequently in the wild."
-    }
-   ],
-   "research": [],
-   "pokemon": [
-    {
-     "group": "Wild",
-     "name": "Vulpix",
-     "written": "Vulpix",
-     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_037_00.png",
-     "shiny": true
-    },
-    {
-     "group": "Wild",
-     "name": "Alolan Vulpix",
-     "written": "Alolan Vulpix",
-     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_037_61.png",
-     "shiny": true
-    },
-    {
-     "group": "Wild",
-     "name": "Grookey",
-     "written": "Grookey",
-     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm810.icon.png",
-     "shiny": true
-    },
-    {
-     "group": "Wild",
-     "name": "Scorbunny",
-     "written": "Scorbunny",
-     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm813.icon.png",
-     "shiny": true
-    },
-    {
-     "group": "Wild",
-     "name": "Lechonk",
-     "written": "Lechonk",
-     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm915.icon.png",
-     "shiny": true
-    },
-    {
-     "group": "Wild",
-     "name": "Tinkatink",
-     "written": "Tinkatink",
-     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm957.icon.png",
-     "shiny": true
-    },
-    {
-     "group": "Wild",
-     "name": "Piplup",
-     "written": "Piplup",
-     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_393_00.png",
-     "shiny": true
-    },
-    {
-     "group": "Wild",
-     "name": "Zorua",
-     "written": "Zorua",
-     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm570.icon.png",
-     "shiny": true
-    },
-    {
-     "group": "Wild",
-     "name": "Pawniard",
-     "written": "Pawniard",
-     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_624_00.png",
-     "shiny": true
-    },
-    {
-     "group": "Wild",
-     "name": "Sobble",
-     "written": "Sobble",
-     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm816.icon.png",
-     "shiny": true
-    },
-    {
-     "group": "Wild",
-     "name": "Nickit",
-     "written": "Nickit",
-     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm827.icon.png",
-     "shiny": true
-    },
-    {
-     "group": "Wild",
-     "name": "Frigibax",
-     "written": "Frigibax",
-     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm996.icon.png",
-     "shiny": true
-    },
-    {
-     "group": "Wild",
-     "name": "Gible",
-     "written": "Gible",
-     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_443_00.png",
-     "shiny": true
-    },
-    {
-     "group": "Wild",
-     "name": "Deino",
-     "written": "Deino",
-     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_633_00.png",
-     "shiny": true
-    }
-   ],
-   "shiny": {
-    "notes": [
-     "Shiny Pokémon from 2026 Community Days",
-     "This is a list of every available shiny Pokémon featured in Community Day events in 2026 that are available during this event. They are available either through encounters in the wild or via evolution.",
-     "Vulpix, Ninetales, Alolan Vulpix, Alolan Ninetales, Grookey, Thwackey, Rillaboom, Scorbunny, Raboot, Cinderace, Lechonk, Oinkologne, Oinkologne, Tinkatink, Tinkatuff, Tinkaton, Piplup, Prinplup, Empoleon, Zorua, Zoroark, Pawniard, Bisharp, Kingambit, Sobble, Drizzile, Inteleon, Nickit, Thievul, Frigibax, Arctibax, Baxcalibur, Gible, Gabite, Garchomp, Deino, Zweilous, Hydreigon"
-    ],
-    "pokemon": [
-     {
-      "name": "Vulpix",
-      "written": "Vulpix",
-      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_037_00_shiny.png",
-      "shiny": false
-     },
-     {
-      "name": "Ninetales",
-      "written": "Ninetales",
-      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_038_00_shiny.png",
-      "shiny": false
-     },
-     {
-      "name": "Alolan Vulpix",
-      "written": "Alolan Vulpix",
-      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_037_61_shiny.png",
-      "shiny": false
-     },
-     {
-      "name": "Alolan Ninetales",
-      "written": "Alolan Ninetales",
-      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_038_61_shiny.png",
-      "shiny": false
-     },
-     {
-      "name": "Grookey",
-      "written": "Grookey",
-      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm810.s.icon.png",
-      "shiny": false
-     },
-     {
-      "name": "Thwackey",
-      "written": "Thwackey",
-      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm811.s.icon.png",
-      "shiny": false
-     },
-     {
-      "name": "Rillaboom",
-      "written": "Rillaboom",
-      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm812.s.icon.png",
-      "shiny": false
-     },
-     {
-      "name": "Scorbunny",
-      "written": "Scorbunny",
-      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm813.s.icon.png",
-      "shiny": false
-     },
-     {
-      "name": "Raboot",
-      "written": "Raboot",
-      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm814.s.icon.png",
-      "shiny": false
-     },
-     {
-      "name": "Cinderace",
-      "written": "Cinderace",
-      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm815.s.icon.png",
-      "shiny": false
-     },
-     {
-      "name": "Lechonk",
-      "written": "Lechonk",
-      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm915.s.icon.png",
-      "shiny": false
-     },
-     {
-      "name": "Oinkologne",
-      "written": "Oinkologne",
-      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm916.s.icon.png",
-      "shiny": false
-     },
-     {
-      "name": "Oinkologne",
-      "written": "Oinkologne",
-      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm916.fFEMALE.s.icon.png",
-      "shiny": false
-     },
-     {
-      "name": "Tinkatink",
-      "written": "Tinkatink",
-      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm957.s.icon.png",
-      "shiny": false
-     },
-     {
-      "name": "Tinkatuff",
-      "written": "Tinkatuff",
-      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm958.s.icon.png",
-      "shiny": false
-     },
-     {
-      "name": "Tinkaton",
-      "written": "Tinkaton",
-      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm959.s.icon.png",
-      "shiny": false
-     },
-     {
-      "name": "Piplup",
-      "written": "Piplup",
-      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_393_00_shiny.png",
-      "shiny": false
-     },
-     {
-      "name": "Prinplup",
-      "written": "Prinplup",
-      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_394_00_shiny.png",
-      "shiny": false
-     },
-     {
-      "name": "Empoleon",
-      "written": "Empoleon",
-      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_395_00_shiny.png",
-      "shiny": false
-     },
-     {
-      "name": "Zorua",
-      "written": "Zorua",
-      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm570.s.icon.png",
-      "shiny": false
-     },
-     {
-      "name": "Zoroark",
-      "written": "Zoroark",
-      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm571.s.icon.png",
-      "shiny": false
-     },
-     {
-      "name": "Pawniard",
-      "written": "Pawniard",
-      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_624_00_shiny.png",
-      "shiny": false
-     },
-     {
-      "name": "Bisharp",
-      "written": "Bisharp",
-      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_625_00_shiny.png",
-      "shiny": false
-     },
-     {
-      "name": "Kingambit",
-      "written": "Kingambit",
-      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm983.s.icon.png",
-      "shiny": false
-     },
-     {
-      "name": "Sobble",
-      "written": "Sobble",
-      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm816.s.icon.png",
-      "shiny": false
-     },
-     {
-      "name": "Drizzile",
-      "written": "Drizzile",
-      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm817.s.icon.png",
-      "shiny": false
-     },
-     {
-      "name": "Inteleon",
-      "written": "Inteleon",
-      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm818.s.icon.png",
-      "shiny": false
-     },
-     {
-      "name": "Nickit",
-      "written": "Nickit",
-      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm827.s.icon.png",
-      "shiny": false
-     },
-     {
-      "name": "Thievul",
-      "written": "Thievul",
-      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm828.s.icon.png",
-      "shiny": false
-     },
-     {
-      "name": "Frigibax",
-      "written": "Frigibax",
-      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm996.s.icon.png",
-      "shiny": false
-     },
-     {
-      "name": "Arctibax",
-      "written": "Arctibax",
-      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm997.s.icon.png",
-      "shiny": false
-     },
-     {
-      "name": "Baxcalibur",
-      "written": "Baxcalibur",
-      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm998.s.icon.png",
-      "shiny": false
-     },
-     {
-      "name": "Gible",
-      "written": "Gible",
-      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_443_00_shiny.png",
-      "shiny": false
-     },
-     {
-      "name": "Gabite",
-      "written": "Gabite",
-      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_444_00_shiny.png",
-      "shiny": false
-     },
-     {
-      "name": "Garchomp",
-      "written": "Garchomp",
-      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_445_00_shiny.png",
-      "shiny": false
-     },
-     {
-      "name": "Deino",
-      "written": "Deino",
-      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_633_00_shiny.png",
-      "shiny": false
-     },
-     {
-      "name": "Zweilous",
-      "written": "Zweilous",
-      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_634_00_shiny.png",
-      "shiny": false
-     },
-     {
-      "name": "Hydreigon",
-      "written": "Hydreigon",
-      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_635_00_shiny.png",
-      "shiny": false
-     }
-    ]
-   },
-   "bonuses": [
-    {
-     "title": null,
-     "description": null,
-     "items": [
-      "Increased Spawns",
-      "2x XP for catching Pokémon",
-      "2x Stardust for catching Pokémon",
-      "1/2 Hatch Distance when Eggs are placed into Incubators during the event period",
-      "2x Catch Candy",
-      "2x Chance for Trainers level 31 and up to receive Candy XL from catching Pokémon",
-      "3-hour Incense**",
-      "1-hour Lures*",
-      "Up to two Special Trades can be made per day*",
-      "Trades made will require 50% less Stardust*"
-     ]
-    }
-   ]
-  },
   "pokemon-champions-celebration-event-2026": {
    "description": [
     {
@@ -6483,6 +6253,25 @@
     }
    ]
   },
+  "holiday-gift-timed-research": {
+   "description": [
+    {
+     "kind": "text",
+     "text": "Log in to Pokémon GO on Friday, December 25, 2026, to receive the Holiday Gift Timed Research announced in the in-game news."
+    },
+    {
+     "kind": "text",
+     "text": "Complete the research and claim your rewards by Monday, December 28, 2026, at 8:00 p.m. local time."
+    }
+   ],
+   "research": [],
+   "pokemon": [],
+   "shiny": {
+    "notes": [],
+    "pokemon": []
+   },
+   "bonuses": []
+  },
   "max-mondays-2026-12-28": {
    "description": [
     {
@@ -7155,6 +6944,49 @@
     }
    ]
   },
+  "max-mondays-2027-01-04": {
+   "description": [
+    {
+     "kind": "text",
+     "text": "Dynamax Roggenrola may appear in Max Battles from January 4, 2027 through January 10, 2027."
+    },
+    {
+     "kind": "text",
+     "text": "During Daydream Destinations, Max Battles will be available from 6:00 a.m. to 9:00 p.m. local time on Mondays."
+    },
+    {
+     "kind": "item",
+     "text": "Power Spots will refresh more frequently."
+    },
+    {
+     "kind": "item",
+     "text": "Additional Power Spots will be active on Mondays compared to the rest of the week."
+    },
+    {
+     "kind": "item",
+     "text": "Max Battles will rotate to feature different Dynamax Pokémon."
+    },
+    {
+     "kind": "text",
+     "text": "Roggenrola"
+    }
+   ],
+   "research": [],
+   "pokemon": [
+    {
+     "group": "Max Battles",
+     "name": "Dynamax Roggenrola",
+     "written": "Roggenrola",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop_dmax/pokemon_icon_524_00.png",
+     "shiny": true
+    }
+   ],
+   "shiny": {
+    "notes": [],
+    "pokemon": []
+   },
+   "bonuses": []
+  },
   "go-pass-december-2026": {
    "description": [
     {
@@ -7379,6 +7211,44 @@
    },
    "bonuses": []
   },
+  "raidhour20270106": {
+   "description": [
+    {
+     "kind": "text",
+     "text": "A Raid Hour featuring Mega Latios is scheduled from 6:00 p.m. to 7:00 p.m. local time. The featured Pokémon will appear more frequently in Mega Raids during this hour."
+    }
+   ],
+   "research": [],
+   "pokemon": [],
+   "shiny": {
+    "notes": [],
+    "pokemon": []
+   },
+   "bonuses": []
+  },
+  "pokemonspotlighthour2027-01-07": {
+   "description": [
+    {
+     "kind": "text",
+     "text": "Machop will appear more frequently in the wild from 6:00 p.m. to 7:00 p.m. local time on January 7. The special bonus is 2× Transfer Candy."
+    }
+   ],
+   "research": [],
+   "pokemon": [
+    {
+     "group": "Wild",
+     "name": "Machop",
+     "written": "Machop",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_066_00.png",
+     "shiny": true
+    }
+   ],
+   "shiny": {
+    "notes": [],
+    "pokemon": []
+   },
+   "bonuses": []
+  },
   "super-mega-raid-day-january-2027": {
    "description": [
     {
@@ -7388,6 +7258,214 @@
    ],
    "research": [],
    "pokemon": [],
+   "shiny": {
+    "notes": [],
+    "pokemon": []
+   },
+   "bonuses": []
+  },
+  "winter-marathon-warming-up-2027": {
+   "description": [
+    {
+     "kind": "text",
+     "text": "Hatch event-themed 5 km Eggs, unlock bonuses through the Winter Marathon GO Pass, and complete free Timed Research to encounter Pikachu wearing a marathon visor."
+    },
+    {
+     "kind": "text",
+     "text": "Winter Marathon: Warming Up runs from Tuesday, January 5, at 10:00 a.m. to Monday, January 11, 2027, at 8:00 p.m. local time."
+    }
+   ],
+   "research": [],
+   "pokemon": [
+    {
+     "group": "Wild",
+     "name": "Mankey",
+     "written": "Mankey",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_056_00.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Machop",
+     "written": "Machop",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_066_00.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Makuhita",
+     "written": "Makuhita",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_296_00.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Scraggy",
+     "written": "Scraggy",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_559_00.png",
+     "shiny": true
+    },
+    {
+     "group": "Eggs",
+     "name": "Galarian Farfetch'd",
+     "written": "Galarian Farfetch'd",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_083_31.png",
+     "shiny": true
+    },
+    {
+     "group": "Eggs",
+     "name": "Tyrogue",
+     "written": "Tyrogue",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_236_00.png",
+     "shiny": true
+    },
+    {
+     "group": "Eggs",
+     "name": "Riolu",
+     "written": "Riolu",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_447_00.png",
+     "shiny": true
+    },
+    {
+     "group": "Eggs",
+     "name": "Clobbopus",
+     "written": "Clobbopus",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm852.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Research",
+     "name": "Mankey",
+     "written": "Mankey",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_056_00.png",
+     "shiny": true
+    },
+    {
+     "group": "Research",
+     "name": "Machop",
+     "written": "Machop",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_066_00.png",
+     "shiny": true
+    },
+    {
+     "group": "Research",
+     "name": "Scraggy",
+     "written": "Scraggy",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_559_00.png",
+     "shiny": true
+    },
+    {
+     "group": "Research",
+     "name": "Crabrawler",
+     "written": "Crabrawler",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm739.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Research",
+     "name": "Clobbopus",
+     "written": "Clobbopus",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm852.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Research",
+     "name": "Flamigo",
+     "written": "Flamigo",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm973.icon.png",
+     "shiny": true
+    },
+    {
+     "group": "Research",
+     "name": "Marathon Visor Pikachu",
+     "written": "Marathon Visor Pikachu",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm25.fVISOR_2026.icon.png",
+     "shiny": true
+    }
+   ],
+   "shiny": {
+    "notes": [
+     "Shiny Clobbopus debuts in 5 km Eggs and Field Research, with GO Pass encounters also expected.",
+     "Clobbopus, Grapploct"
+    ],
+    "pokemon": [
+     {
+      "name": "Clobbopus",
+      "written": "Clobbopus",
+      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm852.s.icon.png",
+      "shiny": false
+     },
+     {
+      "name": "Grapploct",
+      "written": "Grapploct",
+      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm853.s.icon.png",
+      "shiny": false
+     }
+    ]
+   },
+   "bonuses": [
+    {
+     "title": null,
+     "description": null,
+     "items": [
+      "Boosted Shiny odds for Machop and Scraggy"
+     ]
+    },
+    {
+     "title": "Tier 1 – Rank 10",
+     "description": null,
+     "items": [
+      "2× XP for spinning PokéStops with the free GO Pass",
+      "3× XP for spinning PokéStops with GO Pass Deluxe"
+     ]
+    },
+    {
+     "title": "Tier 2 – Rank 20",
+     "description": null,
+     "items": [
+      "½ Egg Hatch Distance for Eggs incubated during the event with the free GO Pass",
+      "¼ Egg Hatch Distance for Eggs incubated during the event with GO Pass Deluxe"
+     ]
+    }
+   ]
+  },
+  "max-mondays-2027-01-11": {
+   "description": [
+    {
+     "kind": "text",
+     "text": "Dynamax Slowpoke may appear in Max Battles from January 11, 2027 through January 17, 2027."
+    },
+    {
+     "kind": "text",
+     "text": "During Daydream Destinations, Max Battles will be available from 6:00 a.m. to 9:00 p.m. local time on Mondays."
+    },
+    {
+     "kind": "item",
+     "text": "Power Spots will refresh more frequently."
+    },
+    {
+     "kind": "item",
+     "text": "Additional Power Spots will be active on Mondays compared to the rest of the week."
+    },
+    {
+     "kind": "item",
+     "text": "Max Battles will rotate to feature different Dynamax Pokémon."
+    },
+    {
+     "kind": "text",
+     "text": "Slowpoke"
+    }
+   ],
+   "research": [],
+   "pokemon": [
+    {
+     "group": "Max Battles",
+     "name": "Dynamax Slowpoke",
+     "written": "Slowpoke",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop_dmax/pokemon_icon_079_00.png",
+     "shiny": true
+    }
+   ],
    "shiny": {
     "notes": [],
     "pokemon": []
@@ -7431,6 +7509,87 @@
    ],
    "research": [],
    "pokemon": [],
+   "shiny": {
+    "notes": [],
+    "pokemon": []
+   },
+   "bonuses": []
+  },
+  "mega-latios-in-mega-raids-january-2027": {
+   "description": [
+    {
+     "kind": "text",
+     "text": "Mega Latios will appear in Mega Raids from January 6, 2027 through January 12, 2027."
+    },
+    {
+     "kind": "text",
+     "text": "Raid bosses change at 6:00 a.m. local time."
+    },
+    {
+     "kind": "heading",
+     "text": "Raid Hour"
+    },
+    {
+     "kind": "text",
+     "text": "Mega Latios Raid Hour will take place on January 6 from 6:00 p.m. to 7:00 p.m. local time."
+    }
+   ],
+   "research": [],
+   "pokemon": [],
+   "shiny": {
+    "notes": [
+     "If you’re lucky, you may encounter Shiny Latios.",
+     "Latios, Mega Latios"
+    ],
+    "pokemon": [
+     {
+      "name": "Latios",
+      "written": "Latios",
+      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_381_00_shiny.png",
+      "shiny": false
+     },
+     {
+      "name": "Mega Latios",
+      "written": "Mega Latios",
+      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm381.fMEGA.s.icon.png",
+      "shiny": false
+     }
+    ]
+   },
+   "bonuses": []
+  },
+  "raidhour20270113": {
+   "description": [
+    {
+     "kind": "text",
+     "text": "A Raid Hour featuring Mega Latias is scheduled from 6:00 p.m. to 7:00 p.m. local time. The featured Pokémon will appear more frequently in Mega Raids during this hour."
+    }
+   ],
+   "research": [],
+   "pokemon": [],
+   "shiny": {
+    "notes": [],
+    "pokemon": []
+   },
+   "bonuses": []
+  },
+  "pokemonspotlighthour2027-01-14": {
+   "description": [
+    {
+     "kind": "text",
+     "text": "Shroomish will appear more frequently in the wild from 6:00 p.m. to 7:00 p.m. local time on January 14. The special bonus is 2× Catch Stardust."
+    }
+   ],
+   "research": [],
+   "pokemon": [
+    {
+     "group": "Wild",
+     "name": "Shroomish",
+     "written": "Shroomish",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_285_00.png",
+     "shiny": true
+    }
+   ],
    "shiny": {
     "notes": [],
     "pokemon": []
@@ -7674,16 +7833,143 @@
    "description": [
     {
      "kind": "text",
-     "text": "The January Community Day event will take place on January 16, 2027 from 2 pm to 5 pm. Stay tuned for more details."
+     "text": "Charcadet, the Fire Child Pokémon, is the featured Pokémon for January Community Day."
+    },
+    {
+     "kind": "text",
+     "text": "The event takes place on Saturday, January 16, 2027, from 2:00 p.m. to 5:00 p.m. local time."
     }
    ],
-   "research": [],
-   "pokemon": [],
+   "research": [
+    {
+     "kind": "field",
+     "title": "Field Research",
+     "step": null,
+     "tasks": [
+      {
+       "text": "Catch 3 Charcadet",
+       "rewards": [
+        {
+         "type": "encounter",
+         "name": "Charcadet",
+         "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm935.icon.png",
+         "shiny": true,
+         "cp": {
+          "min": 285,
+          "max": 313
+         }
+        },
+        {
+         "type": "item",
+         "name": "Great Ball",
+         "quantity": 5,
+         "image": "https://cdn.leekduck.com/assets/img/items/Great Ball.png"
+        },
+        {
+         "type": "item",
+         "name": "Ultra Ball",
+         "quantity": 2,
+         "image": "https://cdn.leekduck.com/assets/img/items/Ultra Ball.png"
+        },
+        {
+         "type": "item",
+         "name": "Pinap Berry",
+         "quantity": 2,
+         "image": "https://cdn.leekduck.com/assets/img/items/Pinap Berry.png"
+        },
+        {
+         "type": "item",
+         "name": "Stardust",
+         "quantity": 500,
+         "image": "https://cdn.leekduck.com/assets/img/items/Stardust.png"
+        }
+       ]
+      },
+      {
+       "text": "Catch 5 Pokémon while in a Party",
+       "rewards": [
+        {
+         "type": "encounter",
+         "name": "Charcadet",
+         "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm935.icon.png",
+         "shiny": true,
+         "cp": {
+          "min": 285,
+          "max": 313
+         }
+        }
+       ]
+      },
+      {
+       "text": "Catch 50 Pokémon",
+       "rewards": [
+        {
+         "type": "encounter",
+         "name": "Charcadet",
+         "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm935.icon.png",
+         "shiny": true,
+         "cp": {
+          "min": 285,
+          "max": 313
+         }
+        }
+       ]
+      }
+     ],
+     "rewards": []
+    }
+   ],
+   "pokemon": [
+    {
+     "group": "Wild",
+     "name": "Charcadet",
+     "written": "Charcadet",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm935.icon.png",
+     "shiny": true
+    }
+   ],
    "shiny": {
-    "notes": [],
-    "pokemon": []
+    "notes": [
+     "You’ll have an increased chance of encountering Shiny Charcadet during the event. Shiny Charcadet can evolve into Shiny Armarouge or Shiny Ceruledge.",
+     "Charcadet, Armarouge, Ceruledge"
+    ],
+    "pokemon": [
+     {
+      "name": "Charcadet",
+      "written": "Charcadet",
+      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm935.s.icon.png",
+      "shiny": false
+     },
+     {
+      "name": "Armarouge",
+      "written": "Armarouge",
+      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm936.s.icon.png",
+      "shiny": false
+     },
+     {
+      "name": "Ceruledge",
+      "written": "Ceruledge",
+      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm937.s.icon.png",
+      "shiny": false
+     }
+    ]
    },
-   "bonuses": []
+   "bonuses": [
+    {
+     "title": null,
+     "description": null,
+     "items": [
+      "Increased Spawns",
+      "3x Catch Stardust",
+      "2x Catch Candy",
+      "2x Chance for Trainers level 31 and up to receive Candy XL from catching Pokémon",
+      "3-hour Incense",
+      "1-hour Lures*",
+      "One additional Special Trade for a maximum of two for the day*",
+      "50% less Stardust for trades*"
+     ]
+    }
+   ]
   },
   "choose-your-path-daydream-destinations-2027-01-12": {
    "description": [
@@ -7702,6 +7988,49 @@
    ],
    "research": [],
    "pokemon": [],
+   "shiny": {
+    "notes": [],
+    "pokemon": []
+   },
+   "bonuses": []
+  },
+  "max-mondays-2027-01-18": {
+   "description": [
+    {
+     "kind": "text",
+     "text": "Dynamax Mareanie may appear in Max Battles from January 18, 2027 through January 24, 2027."
+    },
+    {
+     "kind": "text",
+     "text": "During Daydream Destinations, Max Battles will be available from 6:00 a.m. to 9:00 p.m. local time on Mondays."
+    },
+    {
+     "kind": "item",
+     "text": "Power Spots will refresh more frequently."
+    },
+    {
+     "kind": "item",
+     "text": "Additional Power Spots will be active on Mondays compared to the rest of the week."
+    },
+    {
+     "kind": "item",
+     "text": "Max Battles will rotate to feature different Dynamax Pokémon."
+    },
+    {
+     "kind": "text",
+     "text": "Mareanie"
+    }
+   ],
+   "research": [],
+   "pokemon": [
+    {
+     "group": "Max Battles",
+     "name": "Dynamax Mareanie",
+     "written": "Mareanie",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop_dmax/pm747.icon.png",
+     "shiny": true
+    }
+   ],
    "shiny": {
     "notes": [],
     "pokemon": []
@@ -7747,6 +8076,101 @@
    },
    "bonuses": []
   },
+  "mega-latias-in-mega-raids-january-2027": {
+   "description": [
+    {
+     "kind": "text",
+     "text": "Mega Latias will appear in Mega Raids from January 13, 2027 through January 19, 2027."
+    },
+    {
+     "kind": "text",
+     "text": "Raid bosses change at 6:00 a.m. local time."
+    },
+    {
+     "kind": "heading",
+     "text": "Raid Hour"
+    },
+    {
+     "kind": "text",
+     "text": "Mega Latias Raid Hour will take place on January 13 from 6:00 p.m. to 7:00 p.m. local time."
+    }
+   ],
+   "research": [],
+   "pokemon": [],
+   "shiny": {
+    "notes": [
+     "If you’re lucky, you may encounter Shiny Latias.",
+     "Latias, Mega Latias"
+    ],
+    "pokemon": [
+     {
+      "name": "Latias",
+      "written": "Latias",
+      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_380_00_shiny.png",
+      "shiny": false
+     },
+     {
+      "name": "Mega Latias",
+      "written": "Mega Latias",
+      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm380.fMEGA.s.icon.png",
+      "shiny": false
+     }
+    ]
+   },
+   "bonuses": []
+  },
+  "raidhour20270120": {
+   "description": [
+    {
+     "kind": "text",
+     "text": "A Raid Hour featuring Raikou, Entei, and Suicune is scheduled from 6:00 p.m. to 7:00 p.m. local time. The featured Pokémon will appear more frequently in five-star raids during this hour."
+    }
+   ],
+   "research": [],
+   "pokemon": [],
+   "shiny": {
+    "notes": [],
+    "pokemon": []
+   },
+   "bonuses": []
+  },
+  "pokemonspotlighthour2027-01-21": {
+   "description": [
+    {
+     "kind": "text",
+     "text": "Goldeen, Remoraid, and Finneon will appear more frequently in the wild from 6:00 p.m. to 7:00 p.m. local time on January 21. The special bonus is 2× Evolution XP."
+    }
+   ],
+   "research": [],
+   "pokemon": [
+    {
+     "group": "Wild",
+     "name": "Goldeen",
+     "written": "Goldeen",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_118_00.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Remoraid",
+     "written": "Remoraid",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_223_00.png",
+     "shiny": true
+    },
+    {
+     "group": "Wild",
+     "name": "Finneon",
+     "written": "Finneon",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_456_00.png",
+     "shiny": true
+    }
+   ],
+   "shiny": {
+    "notes": [],
+    "pokemon": []
+   },
+   "bonuses": []
+  },
   "max-battle-day-january-2027": {
    "description": [
     {
@@ -7756,6 +8180,64 @@
    ],
    "research": [],
    "pokemon": [],
+   "shiny": {
+    "notes": [],
+    "pokemon": []
+   },
+   "bonuses": []
+  },
+  "gone-fishing-2027": {
+   "description": [
+    {
+     "kind": "text",
+     "text": "Gone Fishing is scheduled for January 19–25, 2027. Times are provisional. Stay tuned for event details."
+    }
+   ],
+   "research": [],
+   "pokemon": [],
+   "shiny": {
+    "notes": [],
+    "pokemon": []
+   },
+   "bonuses": []
+  },
+  "max-mondays-2027-01-25": {
+   "description": [
+    {
+     "kind": "text",
+     "text": "Dynamax Trapinch may appear in Max Battles from January 25, 2027 through January 31, 2027."
+    },
+    {
+     "kind": "text",
+     "text": "During Daydream Destinations, Max Battles will be available from 6:00 a.m. to 9:00 p.m. local time on Mondays."
+    },
+    {
+     "kind": "item",
+     "text": "Power Spots will refresh more frequently."
+    },
+    {
+     "kind": "item",
+     "text": "Additional Power Spots will be active on Mondays compared to the rest of the week."
+    },
+    {
+     "kind": "item",
+     "text": "Max Battles will rotate to feature different Dynamax Pokémon."
+    },
+    {
+     "kind": "text",
+     "text": "Trapinch"
+    }
+   ],
+   "research": [],
+   "pokemon": [
+    {
+     "group": "Max Battles",
+     "name": "Dynamax Trapinch",
+     "written": "Trapinch",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop_dmax/pokemon_icon_328_00.png",
+     "shiny": true
+    }
+   ],
    "shiny": {
     "notes": [],
     "pokemon": []
@@ -7795,6 +8277,128 @@
    ],
    "research": [],
    "pokemon": [],
+   "shiny": {
+    "notes": [],
+    "pokemon": []
+   },
+   "bonuses": []
+  },
+  "mega-mawile-in-mega-raids-january-2027": {
+   "description": [
+    {
+     "kind": "text",
+     "text": "Mega Mawile will appear in Mega Raids from January 20, 2027 through January 26, 2027."
+    },
+    {
+     "kind": "text",
+     "text": "Raid bosses change at 6:00 a.m. local time."
+    }
+   ],
+   "research": [],
+   "pokemon": [],
+   "shiny": {
+    "notes": [
+     "If you’re lucky, you may encounter Shiny Mawile.",
+     "Mawile, Mega Mawile"
+    ],
+    "pokemon": [
+     {
+      "name": "Mawile",
+      "written": "Mawile",
+      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_303_00_shiny.png",
+      "shiny": false
+     },
+     {
+      "name": "Mega Mawile",
+      "written": "Mega Mawile",
+      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_303_51_shiny.png",
+      "shiny": false
+     }
+    ]
+   },
+   "bonuses": []
+  },
+  "raikou-entei-suicune-in-5-star-raid-battles-january-2027": {
+   "description": [
+    {
+     "kind": "text",
+     "text": "Raikou, Entei, and Suicune will appear in five-star raid battles from January 20, 2027 through January 26, 2027."
+    },
+    {
+     "kind": "text",
+     "text": "Raid bosses change at 6:00 a.m. local time."
+    },
+    {
+     "kind": "heading",
+     "text": "Raid Hour"
+    },
+    {
+     "kind": "text",
+     "text": "Raikou, Entei, and Suicune Raid Hour will take place on January 20 from 6:00 p.m. to 7:00 p.m. local time."
+    }
+   ],
+   "research": [],
+   "pokemon": [],
+   "shiny": {
+    "notes": [
+     "If you’re lucky, you may encounter Shiny Raikou, Shiny Entei, or Shiny Suicune.",
+     "Raikou, Entei, Suicune"
+    ],
+    "pokemon": [
+     {
+      "name": "Raikou",
+      "written": "Raikou",
+      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_243_00_shiny.png",
+      "shiny": false
+     },
+     {
+      "name": "Entei",
+      "written": "Entei",
+      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_244_00_shiny.png",
+      "shiny": false
+     },
+     {
+      "name": "Suicune",
+      "written": "Suicune",
+      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_245_00_shiny.png",
+      "shiny": false
+     }
+    ]
+   },
+   "bonuses": []
+  },
+  "raidhour20270127": {
+   "description": [
+    {
+     "kind": "text",
+     "text": "A Raid Hour featuring Reshiram is scheduled from 6:00 p.m. to 7:00 p.m. local time. The featured Pokémon will appear more frequently in five-star raids during this hour."
+    }
+   ],
+   "research": [],
+   "pokemon": [],
+   "shiny": {
+    "notes": [],
+    "pokemon": []
+   },
+   "bonuses": []
+  },
+  "pokemonspotlighthour2027-01-28": {
+   "description": [
+    {
+     "kind": "text",
+     "text": "Stunky will appear more frequently in the wild from 6:00 p.m. to 7:00 p.m. local time on January 28. The special bonus is 2× Catch XP."
+    }
+   ],
+   "research": [],
+   "pokemon": [
+    {
+     "group": "Wild",
+     "name": "Stunky",
+     "written": "Stunky",
+     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_434_00.png",
+     "shiny": true
+    }
+   ],
    "shiny": {
     "notes": [],
     "pokemon": []
@@ -7891,6 +8495,93 @@
    "shiny": {
     "notes": [],
     "pokemon": []
+   },
+   "bonuses": []
+  },
+  "shadow-palkia-in-shadow-raids-january-2027": {
+   "description": [
+    {
+     "kind": "text",
+     "text": "Shadow Palkia will appear in five-star Shadow Raids from January 6, 2027 through February 2, 2027."
+    }
+   ],
+   "research": [],
+   "pokemon": [],
+   "shiny": {
+    "notes": [],
+    "pokemon": []
+   },
+   "bonuses": []
+  },
+  "mega-steelix-in-mega-raids-january-2027": {
+   "description": [
+    {
+     "kind": "text",
+     "text": "Mega Steelix will appear in Mega Raids from January 27, 2027 through February 2, 2027."
+    },
+    {
+     "kind": "text",
+     "text": "Raid bosses change at 6:00 a.m. local time."
+    }
+   ],
+   "research": [],
+   "pokemon": [],
+   "shiny": {
+    "notes": [
+     "If you’re lucky, you may encounter Shiny Steelix.",
+     "Steelix, Mega Steelix"
+    ],
+    "pokemon": [
+     {
+      "name": "Steelix",
+      "written": "Steelix",
+      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_208_00_shiny.png",
+      "shiny": false
+     },
+     {
+      "name": "Mega Steelix",
+      "written": "Mega Steelix",
+      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm208.fMEGA.s.icon.png",
+      "shiny": false
+     }
+    ]
+   },
+   "bonuses": []
+  },
+  "reshiram-in-5-star-raid-battles-january-2027": {
+   "description": [
+    {
+     "kind": "text",
+     "text": "Reshiram will appear in five-star raid battles from January 27, 2027 through February 2, 2027."
+    },
+    {
+     "kind": "text",
+     "text": "Raid bosses change at 6:00 a.m. local time."
+    },
+    {
+     "kind": "heading",
+     "text": "Raid Hour"
+    },
+    {
+     "kind": "text",
+     "text": "Reshiram Raid Hour will take place on January 27 from 6:00 p.m. to 7:00 p.m. local time."
+    }
+   ],
+   "research": [],
+   "pokemon": [],
+   "shiny": {
+    "notes": [
+     "If you’re lucky, you may encounter Shiny Reshiram.",
+     "Reshiram"
+    ],
+    "pokemon": [
+     {
+      "name": "Reshiram",
+      "written": "Reshiram",
+      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_643_00_shiny.png",
+      "shiny": false
+     }
+    ]
    },
    "bonuses": []
   },
@@ -11006,9 +11697,17 @@
    "etag": "\"5aa21516f774901c7ee5ee92acec6178\"",
    "path": "art/9cd4bf2047a2082e4f65176eab223fee.png"
   },
+  "https://cdn.leekduck.com/assets/img/candy/regular/935.png": {
+   "etag": "\"cde55dd2f197f0b8ca3affcf082c657c\"",
+   "path": "art/71f96e65ed1c353ee531065900da8d0f.png"
+  },
   "https://cdn.leekduck.com/assets/img/candy/xl/252.png": {
    "etag": "\"d3a4c2c6b2667b67e838da909b310085\"",
    "path": "art/5905640eb2a4f34e529643ce90cbec71.png"
+  },
+  "https://cdn.leekduck.com/assets/img/candy/xl/935.png": {
+   "etag": "\"bd3a816212884ac8478fd429d4929085\"",
+   "path": "art/4db126d6aea28b9ee4f54d5c824544bd.png"
   },
   "https://cdn.leekduck.com/assets/img/icons/xp.png": {
    "etag": "\"5e8b40b19499a30fa9a45606aaec2787\"",
@@ -11017,14 +11716,6 @@
   "https://cdn.leekduck.com/assets/img/items/Charged%20TM.png": {
    "etag": "\"73fc49ded4dc581f7c6d9f7bc09fad28\"",
    "path": "art/98bf20ab2c0ccc3ca542a5d8389811be.png"
-  },
-  "https://cdn.leekduck.com/assets/img/items/Elite%20Charged%20TM.png": {
-   "etag": "\"3a07be5d8dc342caaed25f3a96c0c370\"",
-   "path": "art/a1fe1a34c525ac790d3090604c85f008.png"
-  },
-  "https://cdn.leekduck.com/assets/img/items/Elite%20Fast%20TM.png": {
-   "etag": "\"17bdcd1d040e50d188d239eb927ff1ce\"",
-   "path": "art/5fb1781c5161c5a755a69de4c37b0d75.png"
   },
   "https://cdn.leekduck.com/assets/img/items/Great Ball.png": {
    "etag": "\"03b1d6b6683bd544fb8d3f9ffd8af558\"",
@@ -11038,10 +11729,6 @@
    "etag": "\"48d656eff0cb128b7b75e825f2e696da\"",
    "path": "art/56ce73ef57b341e5b4022d5472830220.png"
   },
-  "https://cdn.leekduck.com/assets/img/items/Incubator.png": {
-   "etag": "\"1884723697e7f35e3427816dbc541a5a\"",
-   "path": "art/27ef9ee21bca5a7084123e72e362d77f.png"
-  },
   "https://cdn.leekduck.com/assets/img/items/Lucky%20Egg.png": {
    "etag": "\"5695426b75d87d459135df4b545c9e75\"",
    "path": "art/4e180afa4e003f052f8a5e569b8fc202.png"
@@ -11049,10 +11736,6 @@
   "https://cdn.leekduck.com/assets/img/items/Pinap Berry.png": {
    "etag": "\"f02feb671184aa3026f52153686cb55a\"",
    "path": "art/506ecd9acd94449a27dfcc4129541eeb.png"
-  },
-  "https://cdn.leekduck.com/assets/img/items/Poffin.png": {
-   "etag": "\"befcf07c768614952639b969ca55f5f2\"",
-   "path": "art/8f8e1491ee1307ca8f51312505322724.png"
   },
   "https://cdn.leekduck.com/assets/img/items/Poke Ball.png": {
    "etag": "\"04190467369a08fb887a0b767f4477f9\"",

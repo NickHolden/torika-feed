@@ -1,7 +1,7 @@
 {
  "version": 1,
- "batchId": "1797053318126",
- "uploadTime": "1797083154926",
+ "batchId": "1797297032344",
+ "uploadTime": "1797323114989",
  "gameMaster": {
   "cpMultipliers": [
    0.094,
@@ -2588,7 +2588,7 @@
    "TEMP_EVOLUTION_MEGA_V0036_POKEMON_CLEFABLE": {
     "type": "Fairy",
     "fast": false,
-    "power": 192,
+    "power": 160,
     "energy": -100,
     "ms": 4000
    },

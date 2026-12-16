@@ -1,60 +1,6 @@
 {
  "categories": [
   {
-   "title": "Pokémon Champions Celebration Event 2026 Tasks",
-   "event": true,
-   "end": {
-    "time": "2026-12-14T20:00:00",
-    "kind": "local"
-   },
-   "tasks": [
-    {
-     "text": "Power up Pokémon 10 times",
-     "rewards": [
-      {
-       "type": "item",
-       "quantity": 2,
-       "name": "Rare Candy",
-       "icon": "art/31e9486f2c9cac50a3efadb5dde11d91.png"
-      }
-     ]
-    },
-    {
-     "text": "Evolve a Pokémon",
-     "rewards": [
-      {
-       "type": "item",
-       "quantity": 2,
-       "name": "Rare Candy",
-       "icon": "art/31e9486f2c9cac50a3efadb5dde11d91.png"
-      }
-     ]
-    },
-    {
-     "text": "Evolve 3 Pokémon",
-     "rewards": [
-      {
-       "type": "item",
-       "quantity": 5,
-       "name": "Rare Candy",
-       "icon": "art/31e9486f2c9cac50a3efadb5dde11d91.png"
-      }
-     ]
-    },
-    {
-     "text": "Win a raid",
-     "rewards": [
-      {
-       "type": "item",
-       "quantity": 2,
-       "name": "Rare Candy",
-       "icon": "art/31e9486f2c9cac50a3efadb5dde11d91.png"
-      }
-     ]
-    }
-   ]
-  },
-  {
    "title": "Choose Your Path: Daydream Destinations (December 15, 2026) Tasks",
    "event": true,
    "end": {
@@ -3014,12 +2960,12 @@
   "items": [
    {
     "name": "XP",
-    "quantity": 2000,
+    "quantity": 3000,
     "icon": "art/efca27988f2eabe34c1ef03983f4e27d.png"
    },
    {
     "name": "Stardust",
-    "quantity": 3000,
+    "quantity": 2000,
     "icon": "art/8091724025f7c21f1479111875b9a2b4.png"
    }
   ],
