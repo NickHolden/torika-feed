@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "built": "2026-12-16T04:35:07Z",
+ "built": "2026-12-16T19:42:44Z",
  "items": [
   {
    "id": "catalog:label:background.lc-pokelid-gunma:dbe6f116e0eb",
@@ -2106,26 +2106,6 @@
    "firstSeen": "2026-12-15"
   },
   {
-   "id": "raids:fallback.80c8f3bb:99b85eb369ef",
-   "kind": "fallback-read",
-   "held": false,
-   "origin": {
-    "id": "raids:fallback:legendary-rotation-mega-gengar-december-2026",
-    "title": "Legendary Rotation and Mega Gengar in Raids",
-    "note": "Read by two models: the parser could not read the page"
-   },
-   "field": "Bosses read by the models",
-   "readings": [
-    {
-     "who": "Claude and GPT",
-     "value": "9 bosses read alike by both models",
-     "url": "https://leekduck.com/raids/legendary-rotation-mega-gengar-december-2026"
-    }
-   ],
-   "section": "raids",
-   "firstSeen": "2026-11-26"
-  },
-  {
    "id": "raids:fallback.9746627c:271d967d3b57",
    "kind": "fallback-read",
    "held": false,
@@ -2220,26 +2200,6 @@
      "who": "Claude and GPT",
      "value": "1 boss read alike by both models",
      "url": "https://leekduck.com/raids/mega-latios-january-2027"
-    }
-   ],
-   "section": "raids",
-   "firstSeen": "2026-12-15"
-  },
-  {
-   "id": "raids:fallback.f0b39734:b4c10df53111",
-   "kind": "fallback-read",
-   "held": false,
-   "origin": {
-    "id": "raids:fallback:raid-lineup-december-15-2026",
-    "title": "December 15 Raid Lineup",
-    "note": "Read by two models: the parser could not read the page"
-   },
-   "field": "Bosses read by the models",
-   "readings": [
-    {
-     "who": "Claude and GPT",
-     "value": "16 bosses read alike by both models",
-     "url": "https://leekduck.com/raids/raid-lineup-december-15-2026"
     }
    ],
    "section": "raids",

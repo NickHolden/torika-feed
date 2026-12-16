@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "built": "2026-12-16T04:35:07Z",
+ "built": "2026-12-16T19:42:44Z",
  "sections": {
   "catalog": {
    "file": "catalog.json",
@@ -11,8 +11,8 @@
   },
   "raids": {
    "file": "raids.json",
-   "hash": "sha256-02509deeb7557e276c6d976ac78d10150f2f9ac3b232054c478c83c4bdbec860",
-   "count": 125,
+   "hash": "sha256-22b1463afdd7fa868d3f14b27a32c120f4fba721acf0d0d27fd6ff2f2d356ded",
+   "count": 100,
    "lastGood": "2026-12-16",
    "stale": false
   },
@@ -46,15 +46,15 @@
   },
   "events": {
    "file": "events.json",
-   "hash": "sha256-48ec66ba4c7776a2800ded3899dd5e19859f32c9fef1778162bec9a92893a5a4",
+   "hash": "sha256-30aa0f52e2faa66411009e4b00f5b45b51402b6f59327645c1b0d18d42c8fe3c",
    "count": 82,
    "lastGood": "2026-12-16",
    "stale": false
   },
   "stats": {
    "file": "stats.json",
-   "hash": "sha256-17eec97bdf097740225d1ccae2689e7644777bf81c75b6b46082393f760f0b84",
-   "count": 2381,
+   "hash": "sha256-3b17c7d3fc66df593cfe9647e741c2a74b912f72755793c76d8585851f62f438",
+   "count": 2382,
    "lastGood": "2026-12-16",
    "stale": false
   },
@@ -67,8 +67,8 @@
   },
   "catchables": {
    "file": "catchables.json",
-   "hash": "sha256-8b16e7388909541cdd285fa5f465770c606abdcca8703297a4ce64bd51d1f6e5",
-   "count": 348,
+   "hash": "sha256-26bd0957ff90a7e802c155a106108e2f989024cc934c90ad8fc3e583583575e7",
+   "count": 323,
    "lastGood": "2026-12-16",
    "stale": false
   }
