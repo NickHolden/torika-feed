@@ -2,473 +2,6 @@
  "source": "fork",
  "events": [
   {
-   "id": "pokemon-champions-celebration-event-2026",
-   "name": "Pokémon Champions Celebration Event 2026",
-   "type": "event",
-   "types": [
-    "event"
-   ],
-   "heading": "Event",
-   "link": "https://leekduck.com/events/pokemon-champions-celebration-event-2026/",
-   "image": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-08-pokemon-champions-celebration-event-2026/pokemon-champions-celebration-event-2026.jpg",
-   "start": {
-    "time": "2026-12-08T10:00:00",
-    "kind": "local"
-   },
-   "end": {
-    "time": "2026-12-14T20:00:00",
-    "kind": "local"
-   },
-   "inPerson": false,
-   "venueOffset": null,
-   "bonuses": [
-    {
-     "title": null,
-     "description": null,
-     "items": [
-      "Increased chance to encounter Kecleon at PokéStops"
-     ],
-     "notes": []
-    },
-    {
-     "title": "Tier 1 Bonus – Starting at Rank 1",
-     "description": "Reach Major Milestones on your event GO Pass to unlock the following bonuses.",
-     "items": [
-      "7× GO Transporter Energy gained per hour to send a Pokémon from Pokémon GO to Pokémon HOME"
-     ],
-     "notes": []
-    },
-    {
-     "title": "Tier 2 Bonus – Starting at Rank 10",
-     "description": null,
-     "items": [
-      "2× Candy for catching Pokémon*"
-     ],
-     "notes": [
-      "*This bonus will not stack with the December Community Day 2026 bonuses."
-     ]
-    },
-    {
-     "title": "Tier 3 Bonus – Starting at Rank 20",
-     "description": null,
-     "items": [
-      "3,000 additional XP from completing Raid Battles"
-     ],
-     "notes": []
-    },
-    {
-     "title": "Tier 3 Bonus – Starting at Rank 20",
-     "description": "Upgrade to the GO Pass Deluxe to also get the following bonus:",
-     "items": [
-      "GO Pass Deluxe: Receive up to two free Raid Passes per day from spinning Gym Photo Discs"
-     ],
-     "notes": [
-      "Keep an eye out for additional bonus tasks for this GO Pass during the event!"
-     ]
-    }
-   ],
-   "times": [],
-   "notes": [
-    {
-     "title": "Wild Encounters",
-     "text": "During the event, Trainers may encounter the following Pokémon and more in the wild."
-    },
-    {
-     "title": "Wild Encounters",
-     "text": "If you’re lucky, you might even encounter the following and others!"
-    }
-   ],
-   "daily": null,
-   "promoCodes": [],
-   "encounters": [
-    {
-     "group": "Wild Encounters",
-     "pokemon": [
-      {
-       "slug": "charmander",
-       "name": "Charmander",
-       "shiny": true
-      },
-      {
-       "slug": "porygon",
-       "name": "Porygon",
-       "shiny": true
-      },
-      {
-       "slug": "mudkip",
-       "name": "Mudkip",
-       "shiny": true
-      },
-      {
-       "slug": "bagon",
-       "name": "Bagon",
-       "shiny": true
-      },
-      {
-       "slug": "starly",
-       "name": "Starly",
-       "shiny": true
-      },
-      {
-       "slug": "cottonee",
-       "name": "Cottonee",
-       "shiny": true
-      },
-      {
-       "slug": "wimpod",
-       "name": "Wimpod",
-       "shiny": true
-      },
-      {
-       "slug": "grookey",
-       "name": "Grookey",
-       "shiny": true
-      },
-      {
-       "slug": "flamigo",
-       "name": "Flamigo",
-       "shiny": true
-      },
-      {
-       "slug": "grumpig",
-       "name": "Grumpig",
-       "shiny": true
-      },
-      {
-       "slug": "flygon",
-       "name": "Flygon",
-       "shiny": true
-      },
-      {
-       "slug": "absol",
-       "name": "Absol",
-       "shiny": true
-      },
-      {
-       "slug": "gible",
-       "name": "Gible",
-       "shiny": true
-      }
-     ]
-    },
-    {
-     "group": "Raids",
-     "pokemon": [
-      {
-       "slug": "bagon",
-       "name": "Bagon",
-       "shiny": true
-      },
-      {
-       "slug": "litten",
-       "name": "Litten",
-       "shiny": true
-      },
-      {
-       "slug": "frigibax",
-       "name": "Frigibax",
-       "shiny": true
-      },
-      {
-       "slug": "raichu",
-       "name": "Raichu",
-       "shiny": true
-      },
-      {
-       "slug": "garchomp",
-       "name": "Garchomp",
-       "shiny": true
-      },
-      {
-       "slug": "rillaboom",
-       "name": "Rillaboom",
-       "shiny": true
-      },
-      {
-       "slug": "latias",
-       "name": "Latias",
-       "shiny": true
-      },
-      {
-       "slug": "latios",
-       "name": "Latios",
-       "shiny": true
-      },
-      {
-       "slug": "heatran",
-       "name": "Heatran",
-       "shiny": true
-      },
-      {
-       "slug": "cobalion",
-       "name": "Cobalion",
-       "shiny": true
-      },
-      {
-       "slug": "terrakion",
-       "name": "Terrakion",
-       "shiny": true
-      },
-      {
-       "slug": "virizion",
-       "name": "Virizion",
-       "shiny": true
-      },
-      {
-       "slug": "regieleki",
-       "name": "Regieleki",
-       "shiny": true
-      },
-      {
-       "slug": "regidrago",
-       "name": "Regidrago",
-       "shiny": true
-      }
-     ]
-    }
-   ],
-   "research": [
-    {
-     "kind": "field",
-     "title": "Pokémon Champions Celebration Event 2026 Tasks",
-     "step": null,
-     "tasks": [
-      {
-       "text": "Power up Pokémon 10 times",
-       "rewards": [
-        {
-         "type": "item",
-         "quantity": 2,
-         "name": "Rare Candy",
-         "icon": "art/31e9486f2c9cac50a3efadb5dde11d91.png"
-        }
-       ]
-      },
-      {
-       "text": "Evolve a Pokémon",
-       "rewards": [
-        {
-         "type": "item",
-         "quantity": 2,
-         "name": "Rare Candy",
-         "icon": "art/31e9486f2c9cac50a3efadb5dde11d91.png"
-        }
-       ]
-      },
-      {
-       "text": "Evolve 3 Pokémon",
-       "rewards": [
-        {
-         "type": "item",
-         "quantity": 5,
-         "name": "Rare Candy",
-         "icon": "art/31e9486f2c9cac50a3efadb5dde11d91.png"
-        }
-       ]
-      },
-      {
-       "text": "Win a raid",
-       "rewards": [
-        {
-         "type": "item",
-         "quantity": 2,
-         "name": "Rare Candy",
-         "icon": "art/31e9486f2c9cac50a3efadb5dde11d91.png"
-        }
-       ]
-      }
-     ],
-     "rewards": []
-    }
-   ],
-   "sources": [
-    {
-     "name": "LeekDuck",
-     "url": "https://leekduck.com/events/pokemon-champions-celebration-event-2026/",
-     "read": "2026-12-16T19:42:44Z"
-    }
-   ],
-   "listed": true,
-   "description": [
-    {
-     "kind": "text",
-     "text": "Celebrate Pokémon Champions in Pokémon GO with the Pokémon Champions Celebration Event! Look for event-themed wild encounters, raids featuring Pokémon with a Special Background, an event GO Pass, and gifts for sending Pokémon from Pokémon HOME to visit Pokémon Champions."
-    }
-   ],
-   "freeText": {
-    "debuts": [],
-    "attacks": [],
-    "rules": [
-     {
-      "heading": "Pokémon HOME and Pokémon Champions",
-      "value": "During the collaboration event period, you can transfer a Pokémon caught in Pokémon GO to Pokémon HOME, then send that Pokémon to visit Pokémon Champions to receive a gift in your Pokémon Champions mailbox. See the Pokémon HOME news post for details.",
-      "status": "auto-read",
-      "quote": "During the collaboration event period, you can transfer a Pokémon caught in Pokémon GO to Pokémon HOME, then send that Pokémon to visit Pokémon Champions to receive a gift in your Pokémon Champions mailbox. See the Pokémon HOME news post for details.",
-      "url": "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
-     },
-     {
-      "heading": "Special Backgrounds",
-      "value": "Pokémon encountered from raids during the event may have a Special Background. Five-star raid bosses with the Special Background are only available for the duration of the Pokémon Champions Celebration Event.",
-      "status": "auto-read",
-      "quote": "Pokémon encountered from raids during the event may have a Special Background. Five-star raid bosses with the Special Background are only available for the duration of the Pokémon Champions Celebration Event.",
-      "url": "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
-     },
-     {
-      "heading": "Stickers",
-      "value": "You’ll be able to get event-themed stickers by spinning PokéStops and opening Gifts.",
-      "status": "auto-read",
-      "quote": "You’ll be able to get event-themed stickers by spinning PokéStops and opening Gifts.",
-      "url": "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
-     }
-    ],
-    "groups": [],
-    "read": true
-   }
-  },
-  {
-   "id": "max-mondays-2026-12-14",
-   "name": "Dynamax Eevee during Max Monday",
-   "type": "max-mondays",
-   "types": [
-    "max-mondays"
-   ],
-   "heading": "Max Mondays",
-   "link": "https://leekduck.com/events/max-mondays-2026-12-14/",
-   "image": "https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg",
-   "start": {
-    "time": "2026-12-14T06:00:00",
-    "kind": "local"
-   },
-   "end": {
-    "time": "2026-12-14T21:00:00",
-    "kind": "local"
-   },
-   "inPerson": false,
-   "venueOffset": null,
-   "bonuses": [],
-   "times": [],
-   "notes": [],
-   "daily": null,
-   "promoCodes": [],
-   "encounters": [
-    {
-     "group": "Max Battles",
-     "pokemon": [
-      {
-       "slug": "eevee-dynamax",
-       "name": "Dynamax Eevee",
-       "shiny": true
-      }
-     ]
-    }
-   ],
-   "research": [],
-   "sources": [
-    {
-     "name": "LeekDuck",
-     "url": "https://leekduck.com/events/max-mondays-2026-12-14/",
-     "read": "2026-12-16T19:42:44Z"
-    }
-   ],
-   "listed": true,
-   "description": [
-    {
-     "kind": "text",
-     "text": "Dynamax Eevee may appear in Max Battles from December 14, 2026 through December 20, 2026."
-    },
-    {
-     "kind": "text",
-     "text": "These Dynamax Pokémon may appear in Max Battles throughout Daydream Destinations. Max Battles will be available from 6:00 a.m. to 9:00 p.m. local time on Mondays."
-    },
-    {
-     "kind": "item",
-     "text": "Power Spots will refresh more frequently."
-    },
-    {
-     "kind": "item",
-     "text": "Additional Power Spots will be active on Mondays compared to the rest of the week."
-    },
-    {
-     "kind": "item",
-     "text": "Max Battles will rotate to feature different Dynamax Pokémon."
-    },
-    {
-     "kind": "text",
-     "text": "On December 14, 2026, the featured Dynamax Pokémon is Eevee."
-    },
-    {
-     "kind": "text",
-     "text": "Eevee"
-    }
-   ]
-  },
-  {
-   "id": "gbl-daydream-destinations_great-league-mega-edition_mountain-cup-great-league-edition",
-   "name": "Great League: Mega Edition and Mountain Cup: Great League Edition | Daydream Destinations",
-   "type": "go-battle-league",
-   "types": [
-    "go-battle-league"
-   ],
-   "heading": "GO Battle League",
-   "link": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_mountain-cup-great-league-edition/",
-   "image": "https://cdn.leekduck.com/assets/img/events/gobattle-greatleague-key.jpg",
-   "start": {
-    "time": "2026-12-08T21:00:00Z",
-    "kind": "global"
-   },
-   "end": {
-    "time": "2026-12-15T21:00:00Z",
-    "kind": "global"
-   },
-   "inPerson": false,
-   "venueOffset": null,
-   "bonuses": [],
-   "times": [],
-   "notes": [],
-   "daily": null,
-   "promoCodes": [],
-   "encounters": [],
-   "research": [],
-   "sources": [
-    {
-     "name": "LeekDuck",
-     "url": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_mountain-cup-great-league-edition/",
-     "read": "2026-12-16T19:42:44Z"
-    }
-   ],
-   "listed": true,
-   "description": [
-    {
-     "kind": "text",
-     "text": "The Great League: Mega Edition and Mountain Cup: Great League Edition will run from December 8, 2026, at 1:00 p.m. to December 15, 2026, at 1:00 p.m. PT."
-    },
-    {
-     "kind": "heading",
-     "text": "Great League: Mega Edition"
-    },
-    {
-     "kind": "item",
-     "text": "Pokémon must be at or below 1,500 CP to enter."
-    },
-    {
-     "kind": "item",
-     "text": "Mega-Evolved Pokémon are allowed."
-    },
-    {
-     "kind": "heading",
-     "text": "Mountain Cup: Great League Edition"
-    },
-    {
-     "kind": "item",
-     "text": "Pokémon must be at or below 1,500 CP to enter."
-    },
-    {
-     "kind": "item",
-     "text": "Only Rock-, Ground-, Ice-, and Steel-type Pokémon are eligible."
-    }
-   ]
-  },
-  {
    "id": "mega-gengar-in-mega-raids-december-2026",
    "name": "Mega Gengar in Mega Raids",
    "type": "raid-battles",
@@ -519,7 +52,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/mega-gengar-in-mega-raids-december-2026/",
-     "read": "2026-12-16T19:42:44Z"
+     "read": "2026-12-17T16:09:07Z"
     }
    ],
    "listed": true,
@@ -620,7 +153,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/pokemon-champions-celebration-5-star-raid-battles-december-2026/",
-     "read": "2026-12-16T19:42:44Z"
+     "read": "2026-12-17T16:09:07Z"
     }
    ],
    "listed": true,
@@ -678,7 +211,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/raidhour20261216/",
-     "read": "2026-12-16T19:42:44Z"
+     "read": "2026-12-17T16:09:07Z"
     }
    ],
    "listed": true,
@@ -792,7 +325,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/minior-showers-geminids-2026/",
-     "read": "2026-12-16T19:42:44Z"
+     "read": "2026-12-17T16:09:07Z"
     }
    ],
    "listed": true,
@@ -897,7 +430,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/pokemonspotlighthour2026-12-17/",
-     "read": "2026-12-16T19:42:44Z"
+     "read": "2026-12-17T16:09:07Z"
     }
    ],
    "listed": true,
@@ -1060,7 +593,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/clone-special-raid-day-2026/",
-     "read": "2026-12-16T19:42:44Z"
+     "read": "2026-12-17T16:09:07Z"
     }
    ],
    "listed": true,
@@ -1169,7 +702,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/choose-your-path-daydream-destinations-2026-12-15/",
-     "read": "2026-12-16T19:42:44Z"
+     "read": "2026-12-17T16:09:07Z"
     }
    ],
    "listed": true,
@@ -1254,7 +787,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/max-mondays-2026-12-21/",
-     "read": "2026-12-16T19:42:44Z"
+     "read": "2026-12-17T16:09:07Z"
     }
    ],
    "listed": true,
@@ -1320,7 +853,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/gbl-daydream-destinations_ultra-league-mega-edition_holiday-cup-great-league-edition/",
-     "read": "2026-12-16T19:42:44Z"
+     "read": "2026-12-17T16:09:07Z"
     }
    ],
    "listed": true,
@@ -1406,7 +939,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/ho-oh-in-5-star-raid-battles-december-2026/",
-     "read": "2026-12-16T19:42:44Z"
+     "read": "2026-12-17T16:09:07Z"
     }
    ],
    "listed": true,
@@ -1480,7 +1013,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/mega-skarmory-in-mega-raids-december-2026/",
-     "read": "2026-12-16T19:42:44Z"
+     "read": "2026-12-17T16:09:07Z"
     }
    ],
    "listed": true,
@@ -1526,7 +1059,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/raidhour20261223/",
-     "read": "2026-12-16T19:42:44Z"
+     "read": "2026-12-17T16:09:07Z"
     }
    ],
    "listed": true,
@@ -1593,7 +1126,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/pokemonspotlighthour2026-12-24/",
-     "read": "2026-12-16T19:42:44Z"
+     "read": "2026-12-17T16:09:07Z"
     }
    ],
    "listed": true,
@@ -1672,7 +1205,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/chingling-hatch-day-2026/",
-     "read": "2026-12-16T19:42:44Z"
+     "read": "2026-12-17T16:09:07Z"
     }
    ],
    "listed": true,
@@ -1948,7 +1481,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/winter-holiday-2026/",
-     "read": "2026-12-16T19:42:44Z"
+     "read": "2026-12-17T16:09:07Z"
     }
    ],
    "listed": true,
@@ -2016,7 +1549,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/holiday-gift-timed-research/",
-     "read": "2026-12-16T19:42:44Z"
+     "read": "2026-12-17T16:09:07Z"
     }
    ],
    "listed": true,
@@ -2073,7 +1606,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/max-mondays-2026-12-28/",
-     "read": "2026-12-16T19:42:44Z"
+     "read": "2026-12-17T16:09:07Z"
     }
    ],
    "listed": true,
@@ -2139,7 +1672,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/gbl-daydream-destinations_master-league-mega-edition_holiday-cup-great-league-edition/",
-     "read": "2026-12-16T19:42:44Z"
+     "read": "2026-12-17T16:09:07Z"
     }
    ],
    "listed": true,
@@ -2229,7 +1762,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/lugia-in-5-star-raid-battles-december-2026/",
-     "read": "2026-12-16T19:42:44Z"
+     "read": "2026-12-17T16:09:07Z"
     }
    ],
    "listed": true,
@@ -2303,7 +1836,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/mega-glalie-in-mega-raids-december-2026/",
-     "read": "2026-12-16T19:42:44Z"
+     "read": "2026-12-17T16:09:07Z"
     }
    ],
    "listed": true,
@@ -2349,7 +1882,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/raidhour20261230/",
-     "read": "2026-12-16T19:42:44Z"
+     "read": "2026-12-17T16:09:07Z"
     }
    ],
    "listed": true,
@@ -2421,7 +1954,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/pokemonspotlighthour2026-12-31/",
-     "read": "2026-12-16T19:42:44Z"
+     "read": "2026-12-17T16:09:07Z"
     }
    ],
    "listed": true,
@@ -2493,7 +2026,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/duolingo-timed-research-2026/",
-     "read": "2026-12-16T19:42:44Z"
+     "read": "2026-12-17T16:09:07Z"
     }
    ],
    "listed": true,
@@ -2995,7 +2528,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/january-communitydayclassic2027/",
-     "read": "2026-12-16T19:42:44Z"
+     "read": "2026-12-17T16:09:07Z"
     }
    ],
    "listed": true,
@@ -3080,7 +2613,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/earn-xp-every-day/",
-     "read": "2026-12-16T19:42:44Z"
+     "read": "2026-12-17T16:09:07Z"
     }
    ],
    "listed": true
@@ -3233,7 +2766,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/new-years-2027/",
-     "read": "2026-12-16T19:42:44Z"
+     "read": "2026-12-17T16:09:07Z"
     }
    ],
    "listed": true,
@@ -3312,7 +2845,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/max-mondays-2027-01-04/",
-     "read": "2026-12-16T19:42:44Z"
+     "read": "2026-12-17T16:09:07Z"
     }
    ],
    "listed": true,
@@ -3420,7 +2953,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/go-pass-december-2026/",
-     "read": "2026-12-16T19:42:44Z"
+     "read": "2026-12-17T16:09:07Z"
     }
    ],
    "listed": true,
@@ -3537,7 +3070,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-edition_master-league-mega-edition-split-2/",
-     "read": "2026-12-16T19:42:44Z"
+     "read": "2026-12-17T16:09:07Z"
     }
    ],
    "listed": true,
@@ -3639,7 +3172,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/shadow-dialga-in-shadow-raids-december-2026/",
-     "read": "2026-12-16T19:42:44Z"
+     "read": "2026-12-17T16:09:07Z"
     }
    ],
    "listed": true,
@@ -3701,7 +3234,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/mega-falinks-in-mega-raids-december-2026/",
-     "read": "2026-12-16T19:42:44Z"
+     "read": "2026-12-17T16:09:07Z"
     }
    ],
    "listed": true,
@@ -3777,7 +3310,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/tornadus-thundurus-landorus-therian-formes-in-5-star-raid-battles-december-2026/",
-     "read": "2026-12-16T19:42:44Z"
+     "read": "2026-12-17T16:09:07Z"
     }
    ],
    "listed": true,
@@ -3831,7 +3364,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/raidhour20270106/",
-     "read": "2026-12-16T19:42:44Z"
+     "read": "2026-12-17T16:09:07Z"
     }
    ],
    "listed": true,
@@ -3884,7 +3417,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/pokemonspotlighthour2027-01-07/",
-     "read": "2026-12-16T19:42:44Z"
+     "read": "2026-12-17T16:09:07Z"
     }
    ],
    "listed": true,
@@ -3926,7 +3459,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/super-mega-raid-day-january-2027/",
-     "read": "2026-12-16T19:42:44Z"
+     "read": "2026-12-17T16:09:07Z"
     }
    ],
    "listed": true,
@@ -4036,7 +3569,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/winter-marathon-warming-up-2027/",
-     "read": "2026-12-16T19:42:44Z"
+     "read": "2026-12-17T16:09:07Z"
     }
    ],
    "listed": true,
@@ -4095,7 +3628,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/max-mondays-2027-01-11/",
-     "read": "2026-12-16T19:42:44Z"
+     "read": "2026-12-17T16:09:07Z"
     }
    ],
    "listed": true,
@@ -4157,7 +3690,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_fighting-cup-great-league-edition/",
-     "read": "2026-12-16T19:42:44Z"
+     "read": "2026-12-17T16:09:07Z"
     }
    ],
    "listed": true,
@@ -4247,7 +3780,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/mega-latios-in-mega-raids-january-2027/",
-     "read": "2026-12-16T19:42:44Z"
+     "read": "2026-12-17T16:09:07Z"
     }
    ],
    "listed": true,
@@ -4301,7 +3834,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/raidhour20270113/",
-     "read": "2026-12-16T19:42:44Z"
+     "read": "2026-12-17T16:09:07Z"
     }
    ],
    "listed": true,
@@ -4354,7 +3887,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/pokemonspotlighthour2027-01-14/",
-     "read": "2026-12-16T19:42:44Z"
+     "read": "2026-12-17T16:09:07Z"
     }
    ],
    "listed": true,
@@ -4622,7 +4155,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/pokemon-x-adidas-2026/",
-     "read": "2026-12-16T19:42:44Z"
+     "read": "2026-12-17T16:09:07Z"
     }
    ],
    "listed": true,
@@ -5106,7 +4639,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/january-communityday2027/",
-     "read": "2026-12-16T19:42:44Z"
+     "read": "2026-12-17T16:09:07Z"
     }
    ],
    "listed": true,
@@ -5214,7 +4747,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-01-12/",
-     "read": "2026-12-16T19:42:44Z"
+     "read": "2026-12-17T16:09:07Z"
     }
    ],
    "listed": true,
@@ -5290,7 +4823,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/max-mondays-2027-01-18/",
-     "read": "2026-12-16T19:42:44Z"
+     "read": "2026-12-17T16:09:07Z"
     }
    ],
    "listed": true,
@@ -5352,7 +4885,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/gbl-daydream-destinations_ultra-league-mega-edition_jungle-cup-great-league-edition/",
-     "read": "2026-12-16T19:42:44Z"
+     "read": "2026-12-17T16:09:07Z"
     }
    ],
    "listed": true,
@@ -5438,7 +4971,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/mega-latias-in-mega-raids-january-2027/",
-     "read": "2026-12-16T19:42:44Z"
+     "read": "2026-12-17T16:09:07Z"
     }
    ],
    "listed": true,
@@ -5492,7 +5025,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/raidhour20270120/",
-     "read": "2026-12-16T19:42:44Z"
+     "read": "2026-12-17T16:09:07Z"
     }
    ],
    "listed": true,
@@ -5555,7 +5088,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/pokemonspotlighthour2027-01-21/",
-     "read": "2026-12-16T19:42:44Z"
+     "read": "2026-12-17T16:09:07Z"
     }
    ],
    "listed": true,
@@ -5597,7 +5130,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/max-battle-day-january-2027/",
-     "read": "2026-12-16T19:42:44Z"
+     "read": "2026-12-17T16:09:07Z"
     }
    ],
    "listed": true,
@@ -5639,7 +5172,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/gone-fishing-2027/",
-     "read": "2026-12-16T19:42:44Z"
+     "read": "2026-12-17T16:09:07Z"
     }
    ],
    "listed": true,
@@ -5692,7 +5225,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/max-mondays-2027-01-25/",
-     "read": "2026-12-16T19:42:44Z"
+     "read": "2026-12-17T16:09:07Z"
     }
    ],
    "listed": true,
@@ -5754,7 +5287,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/gbl-daydream-destinations_master-league-mega-edition_master-league/",
-     "read": "2026-12-16T19:42:44Z"
+     "read": "2026-12-17T16:09:07Z"
     }
    ],
    "listed": true,
@@ -5840,7 +5373,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/mega-mawile-in-mega-raids-january-2027/",
-     "read": "2026-12-16T19:42:44Z"
+     "read": "2026-12-17T16:09:07Z"
     }
    ],
    "listed": true,
@@ -5916,7 +5449,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/raikou-entei-suicune-in-5-star-raid-battles-january-2027/",
-     "read": "2026-12-16T19:42:44Z"
+     "read": "2026-12-17T16:09:07Z"
     }
    ],
    "listed": true,
@@ -5970,7 +5503,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/raidhour20270127/",
-     "read": "2026-12-16T19:42:44Z"
+     "read": "2026-12-17T16:09:07Z"
     }
    ],
    "listed": true,
@@ -6023,7 +5556,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/pokemonspotlighthour2027-01-28/",
-     "read": "2026-12-16T19:42:44Z"
+     "read": "2026-12-17T16:09:07Z"
     }
    ],
    "listed": true,
@@ -6065,7 +5598,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/super-mega-raid-day-january-30-2027/",
-     "read": "2026-12-16T19:42:44Z"
+     "read": "2026-12-17T16:09:07Z"
     }
    ],
    "listed": true,
@@ -6107,7 +5640,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-01-26/",
-     "read": "2026-12-16T19:42:44Z"
+     "read": "2026-12-17T16:09:07Z"
     }
    ],
    "listed": true,
@@ -6172,7 +5705,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-edition_master-league-mega-edition-split-3/",
-     "read": "2026-12-16T19:42:44Z"
+     "read": "2026-12-17T16:09:07Z"
     }
    ],
    "listed": true,
@@ -6265,7 +5798,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/shadow-palkia-in-shadow-raids-january-2027/",
-     "read": "2026-12-16T19:42:44Z"
+     "read": "2026-12-17T16:09:07Z"
     }
    ],
    "listed": true,
@@ -6327,7 +5860,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/mega-steelix-in-mega-raids-january-2027/",
-     "read": "2026-12-16T19:42:44Z"
+     "read": "2026-12-17T16:09:07Z"
     }
    ],
    "listed": true,
@@ -6393,7 +5926,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/reshiram-in-5-star-raid-battles-january-2027/",
-     "read": "2026-12-16T19:42:44Z"
+     "read": "2026-12-17T16:09:07Z"
     }
    ],
    "listed": true,
@@ -6447,7 +5980,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/february-communityday2027/",
-     "read": "2026-12-16T19:42:44Z"
+     "read": "2026-12-17T16:09:07Z"
     }
    ],
    "listed": true,
@@ -6489,7 +6022,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_master-league/",
-     "read": "2026-12-16T19:42:44Z"
+     "read": "2026-12-17T16:09:07Z"
     }
    ],
    "listed": true,
@@ -6551,7 +6084,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/raid-day-february-2027/",
-     "read": "2026-12-16T19:42:44Z"
+     "read": "2026-12-17T16:09:07Z"
     }
    ],
    "listed": true,
@@ -6593,7 +6126,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/gbl-daydream-destinations_ultra-league-mega-edition_love-cup-great-league-edition_2027-go-euic-cup/",
-     "read": "2026-12-16T19:42:44Z"
+     "read": "2026-12-17T16:09:07Z"
     }
    ],
    "listed": true,
@@ -7101,7 +6634,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/",
-     "read": "2026-12-16T19:42:44Z"
+     "read": "2026-12-17T16:09:07Z"
     }
    ],
    "listed": true,
@@ -7372,7 +6905,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-kaohsiung-2027/",
-     "read": "2026-12-16T19:42:44Z"
+     "read": "2026-12-17T16:09:07Z"
     }
    ],
    "listed": true,
@@ -7863,7 +7396,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/pokemon-go-tour-alola-los-angeles-2027/",
-     "read": "2026-12-16T19:42:44Z"
+     "read": "2026-12-17T16:09:07Z"
     }
    ],
    "listed": true,
@@ -7966,7 +7499,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-02-16/",
-     "read": "2026-12-16T19:42:44Z"
+     "read": "2026-12-17T16:09:07Z"
     }
    ],
    "listed": true,
@@ -8199,7 +7732,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-los-angeles-2027/",
-     "read": "2026-12-16T19:42:44Z"
+     "read": "2026-12-17T16:09:07Z"
     }
    ],
    "listed": true,
@@ -8287,7 +7820,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/gbl-daydream-destinations_master-league-mega-edition_mega-catch-cup-great-league-edition_2027-go-euic-cup/",
-     "read": "2026-12-16T19:42:44Z"
+     "read": "2026-12-17T16:09:07Z"
     }
    ],
    "listed": true,
@@ -8999,7 +8532,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/",
-     "read": "2026-12-16T19:42:44Z"
+     "read": "2026-12-17T16:09:07Z"
     }
    ],
    "listed": true,
@@ -9387,7 +8920,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/season-25-daydream-destinations/",
-     "read": "2026-12-16T19:42:44Z"
+     "read": "2026-12-17T16:09:07Z"
     }
    ],
    "listed": true,
@@ -9495,7 +9028,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-edition_master-league-mega-edition_mega-catch-cup-great-league-edition/",
-     "read": "2026-12-16T19:42:44Z"
+     "read": "2026-12-17T16:09:07Z"
     }
    ],
    "listed": true,
@@ -9662,7 +9195,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/minior-showers-eta-aquariids-2027/",
-     "read": "2026-12-16T19:42:44Z"
+     "read": "2026-12-17T16:09:07Z"
     }
    ],
    "listed": true,
@@ -9805,7 +9338,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/minior-showers-southern-delta-aquariids-2027/",
-     "read": "2026-12-16T19:42:44Z"
+     "read": "2026-12-17T16:09:07Z"
     }
    ],
    "listed": true,
@@ -9948,7 +9481,7 @@
     {
      "name": "LeekDuck",
      "url": "https://leekduck.com/events/minior-showers-perseids-2027/",
-     "read": "2026-12-16T19:42:44Z"
+     "read": "2026-12-17T16:09:07Z"
     }
    ],
    "listed": true,
@@ -9997,6 +9530,473 @@
     "groups": [],
     "read": true
    }
+  },
+  {
+   "id": "pokemon-champions-celebration-event-2026",
+   "name": "Pokémon Champions Celebration Event 2026",
+   "type": "event",
+   "types": [
+    "event"
+   ],
+   "heading": "Event",
+   "link": "https://leekduck.com/events/pokemon-champions-celebration-event-2026/",
+   "image": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-08-pokemon-champions-celebration-event-2026/pokemon-champions-celebration-event-2026.jpg",
+   "start": {
+    "time": "2026-12-08T10:00:00",
+    "kind": "local"
+   },
+   "end": {
+    "time": "2026-12-14T20:00:00",
+    "kind": "local"
+   },
+   "inPerson": false,
+   "venueOffset": null,
+   "bonuses": [
+    {
+     "title": null,
+     "description": null,
+     "items": [
+      "Increased chance to encounter Kecleon at PokéStops"
+     ],
+     "notes": []
+    },
+    {
+     "title": "Tier 1 Bonus – Starting at Rank 1",
+     "description": "Reach Major Milestones on your event GO Pass to unlock the following bonuses.",
+     "items": [
+      "7× GO Transporter Energy gained per hour to send a Pokémon from Pokémon GO to Pokémon HOME"
+     ],
+     "notes": []
+    },
+    {
+     "title": "Tier 2 Bonus – Starting at Rank 10",
+     "description": null,
+     "items": [
+      "2× Candy for catching Pokémon*"
+     ],
+     "notes": [
+      "*This bonus will not stack with the December Community Day 2026 bonuses."
+     ]
+    },
+    {
+     "title": "Tier 3 Bonus – Starting at Rank 20",
+     "description": null,
+     "items": [
+      "3,000 additional XP from completing Raid Battles"
+     ],
+     "notes": []
+    },
+    {
+     "title": "Tier 3 Bonus – Starting at Rank 20",
+     "description": "Upgrade to the GO Pass Deluxe to also get the following bonus:",
+     "items": [
+      "GO Pass Deluxe: Receive up to two free Raid Passes per day from spinning Gym Photo Discs"
+     ],
+     "notes": [
+      "Keep an eye out for additional bonus tasks for this GO Pass during the event!"
+     ]
+    }
+   ],
+   "times": [],
+   "notes": [
+    {
+     "title": "Wild Encounters",
+     "text": "During the event, Trainers may encounter the following Pokémon and more in the wild."
+    },
+    {
+     "title": "Wild Encounters",
+     "text": "If you’re lucky, you might even encounter the following and others!"
+    }
+   ],
+   "daily": null,
+   "promoCodes": [],
+   "encounters": [
+    {
+     "group": "Wild Encounters",
+     "pokemon": [
+      {
+       "slug": "charmander",
+       "name": "Charmander",
+       "shiny": true
+      },
+      {
+       "slug": "porygon",
+       "name": "Porygon",
+       "shiny": true
+      },
+      {
+       "slug": "mudkip",
+       "name": "Mudkip",
+       "shiny": true
+      },
+      {
+       "slug": "bagon",
+       "name": "Bagon",
+       "shiny": true
+      },
+      {
+       "slug": "starly",
+       "name": "Starly",
+       "shiny": true
+      },
+      {
+       "slug": "cottonee",
+       "name": "Cottonee",
+       "shiny": true
+      },
+      {
+       "slug": "wimpod",
+       "name": "Wimpod",
+       "shiny": true
+      },
+      {
+       "slug": "grookey",
+       "name": "Grookey",
+       "shiny": true
+      },
+      {
+       "slug": "flamigo",
+       "name": "Flamigo",
+       "shiny": true
+      },
+      {
+       "slug": "grumpig",
+       "name": "Grumpig",
+       "shiny": true
+      },
+      {
+       "slug": "flygon",
+       "name": "Flygon",
+       "shiny": true
+      },
+      {
+       "slug": "absol",
+       "name": "Absol",
+       "shiny": true
+      },
+      {
+       "slug": "gible",
+       "name": "Gible",
+       "shiny": true
+      }
+     ]
+    },
+    {
+     "group": "Raids",
+     "pokemon": [
+      {
+       "slug": "bagon",
+       "name": "Bagon",
+       "shiny": true
+      },
+      {
+       "slug": "litten",
+       "name": "Litten",
+       "shiny": true
+      },
+      {
+       "slug": "frigibax",
+       "name": "Frigibax",
+       "shiny": true
+      },
+      {
+       "slug": "raichu",
+       "name": "Raichu",
+       "shiny": true
+      },
+      {
+       "slug": "garchomp",
+       "name": "Garchomp",
+       "shiny": true
+      },
+      {
+       "slug": "rillaboom",
+       "name": "Rillaboom",
+       "shiny": true
+      },
+      {
+       "slug": "latias",
+       "name": "Latias",
+       "shiny": true
+      },
+      {
+       "slug": "latios",
+       "name": "Latios",
+       "shiny": true
+      },
+      {
+       "slug": "heatran",
+       "name": "Heatran",
+       "shiny": true
+      },
+      {
+       "slug": "cobalion",
+       "name": "Cobalion",
+       "shiny": true
+      },
+      {
+       "slug": "terrakion",
+       "name": "Terrakion",
+       "shiny": true
+      },
+      {
+       "slug": "virizion",
+       "name": "Virizion",
+       "shiny": true
+      },
+      {
+       "slug": "regieleki",
+       "name": "Regieleki",
+       "shiny": true
+      },
+      {
+       "slug": "regidrago",
+       "name": "Regidrago",
+       "shiny": true
+      }
+     ]
+    }
+   ],
+   "research": [
+    {
+     "kind": "field",
+     "title": "Pokémon Champions Celebration Event 2026 Tasks",
+     "step": null,
+     "tasks": [
+      {
+       "text": "Power up Pokémon 10 times",
+       "rewards": [
+        {
+         "type": "item",
+         "quantity": 2,
+         "name": "Rare Candy",
+         "icon": "art/31e9486f2c9cac50a3efadb5dde11d91.png"
+        }
+       ]
+      },
+      {
+       "text": "Evolve a Pokémon",
+       "rewards": [
+        {
+         "type": "item",
+         "quantity": 2,
+         "name": "Rare Candy",
+         "icon": "art/31e9486f2c9cac50a3efadb5dde11d91.png"
+        }
+       ]
+      },
+      {
+       "text": "Evolve 3 Pokémon",
+       "rewards": [
+        {
+         "type": "item",
+         "quantity": 5,
+         "name": "Rare Candy",
+         "icon": "art/31e9486f2c9cac50a3efadb5dde11d91.png"
+        }
+       ]
+      },
+      {
+       "text": "Win a raid",
+       "rewards": [
+        {
+         "type": "item",
+         "quantity": 2,
+         "name": "Rare Candy",
+         "icon": "art/31e9486f2c9cac50a3efadb5dde11d91.png"
+        }
+       ]
+      }
+     ],
+     "rewards": []
+    }
+   ],
+   "sources": [
+    {
+     "name": "LeekDuck",
+     "url": "https://leekduck.com/events/pokemon-champions-celebration-event-2026/",
+     "read": "2026-12-16T19:42:44Z"
+    }
+   ],
+   "listed": false,
+   "description": [
+    {
+     "kind": "text",
+     "text": "Celebrate Pokémon Champions in Pokémon GO with the Pokémon Champions Celebration Event! Look for event-themed wild encounters, raids featuring Pokémon with a Special Background, an event GO Pass, and gifts for sending Pokémon from Pokémon HOME to visit Pokémon Champions."
+    }
+   ],
+   "freeText": {
+    "debuts": [],
+    "attacks": [],
+    "rules": [
+     {
+      "heading": "Pokémon HOME and Pokémon Champions",
+      "value": "During the collaboration event period, you can transfer a Pokémon caught in Pokémon GO to Pokémon HOME, then send that Pokémon to visit Pokémon Champions to receive a gift in your Pokémon Champions mailbox. See the Pokémon HOME news post for details.",
+      "status": "auto-read",
+      "quote": "During the collaboration event period, you can transfer a Pokémon caught in Pokémon GO to Pokémon HOME, then send that Pokémon to visit Pokémon Champions to receive a gift in your Pokémon Champions mailbox. See the Pokémon HOME news post for details.",
+      "url": "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
+     },
+     {
+      "heading": "Special Backgrounds",
+      "value": "Pokémon encountered from raids during the event may have a Special Background. Five-star raid bosses with the Special Background are only available for the duration of the Pokémon Champions Celebration Event.",
+      "status": "auto-read",
+      "quote": "Pokémon encountered from raids during the event may have a Special Background. Five-star raid bosses with the Special Background are only available for the duration of the Pokémon Champions Celebration Event.",
+      "url": "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
+     },
+     {
+      "heading": "Stickers",
+      "value": "You’ll be able to get event-themed stickers by spinning PokéStops and opening Gifts.",
+      "status": "auto-read",
+      "quote": "You’ll be able to get event-themed stickers by spinning PokéStops and opening Gifts.",
+      "url": "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
+     }
+    ],
+    "groups": [],
+    "read": true
+   }
+  },
+  {
+   "id": "max-mondays-2026-12-14",
+   "name": "Dynamax Eevee during Max Monday",
+   "type": "max-mondays",
+   "types": [
+    "max-mondays"
+   ],
+   "heading": "Max Mondays",
+   "link": "https://leekduck.com/events/max-mondays-2026-12-14/",
+   "image": "https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg",
+   "start": {
+    "time": "2026-12-14T06:00:00",
+    "kind": "local"
+   },
+   "end": {
+    "time": "2026-12-14T21:00:00",
+    "kind": "local"
+   },
+   "inPerson": false,
+   "venueOffset": null,
+   "bonuses": [],
+   "times": [],
+   "notes": [],
+   "daily": null,
+   "promoCodes": [],
+   "encounters": [
+    {
+     "group": "Max Battles",
+     "pokemon": [
+      {
+       "slug": "eevee-dynamax",
+       "name": "Dynamax Eevee",
+       "shiny": true
+      }
+     ]
+    }
+   ],
+   "research": [],
+   "sources": [
+    {
+     "name": "LeekDuck",
+     "url": "https://leekduck.com/events/max-mondays-2026-12-14/",
+     "read": "2026-12-16T19:42:44Z"
+    }
+   ],
+   "listed": false,
+   "description": [
+    {
+     "kind": "text",
+     "text": "Dynamax Eevee may appear in Max Battles from December 14, 2026 through December 20, 2026."
+    },
+    {
+     "kind": "text",
+     "text": "These Dynamax Pokémon may appear in Max Battles throughout Daydream Destinations. Max Battles will be available from 6:00 a.m. to 9:00 p.m. local time on Mondays."
+    },
+    {
+     "kind": "item",
+     "text": "Power Spots will refresh more frequently."
+    },
+    {
+     "kind": "item",
+     "text": "Additional Power Spots will be active on Mondays compared to the rest of the week."
+    },
+    {
+     "kind": "item",
+     "text": "Max Battles will rotate to feature different Dynamax Pokémon."
+    },
+    {
+     "kind": "text",
+     "text": "On December 14, 2026, the featured Dynamax Pokémon is Eevee."
+    },
+    {
+     "kind": "text",
+     "text": "Eevee"
+    }
+   ]
+  },
+  {
+   "id": "gbl-daydream-destinations_great-league-mega-edition_mountain-cup-great-league-edition",
+   "name": "Great League: Mega Edition and Mountain Cup: Great League Edition | Daydream Destinations",
+   "type": "go-battle-league",
+   "types": [
+    "go-battle-league"
+   ],
+   "heading": "GO Battle League",
+   "link": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_mountain-cup-great-league-edition/",
+   "image": "https://cdn.leekduck.com/assets/img/events/gobattle-greatleague-key.jpg",
+   "start": {
+    "time": "2026-12-08T21:00:00Z",
+    "kind": "global"
+   },
+   "end": {
+    "time": "2026-12-15T21:00:00Z",
+    "kind": "global"
+   },
+   "inPerson": false,
+   "venueOffset": null,
+   "bonuses": [],
+   "times": [],
+   "notes": [],
+   "daily": null,
+   "promoCodes": [],
+   "encounters": [],
+   "research": [],
+   "sources": [
+    {
+     "name": "LeekDuck",
+     "url": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_mountain-cup-great-league-edition/",
+     "read": "2026-12-16T19:42:44Z"
+    }
+   ],
+   "listed": false,
+   "description": [
+    {
+     "kind": "text",
+     "text": "The Great League: Mega Edition and Mountain Cup: Great League Edition will run from December 8, 2026, at 1:00 p.m. to December 15, 2026, at 1:00 p.m. PT."
+    },
+    {
+     "kind": "heading",
+     "text": "Great League: Mega Edition"
+    },
+    {
+     "kind": "item",
+     "text": "Pokémon must be at or below 1,500 CP to enter."
+    },
+    {
+     "kind": "item",
+     "text": "Mega-Evolved Pokémon are allowed."
+    },
+    {
+     "kind": "heading",
+     "text": "Mountain Cup: Great League Edition"
+    },
+    {
+     "kind": "item",
+     "text": "Pokémon must be at or below 1,500 CP to enter."
+    },
+    {
+     "kind": "item",
+     "text": "Only Rock-, Ground-, Ice-, and Steel-type Pokémon are eligible."
+    }
+   ]
   },
   {
    "id": "december-communityday2026",

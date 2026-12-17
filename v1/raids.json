@@ -245,6 +245,149 @@
    }
   },
   {
+   "id": "clone-special-raid-day-2026",
+   "title": "Clone Special Raid Day",
+   "kind": "regular",
+   "start": {
+    "time": "2026-12-19T06:00:00",
+    "kind": "local"
+   },
+   "end": {
+    "time": "2026-12-19T21:00:00",
+    "kind": "local"
+   },
+   "tiers": [
+    {
+     "tier": "1",
+     "label": "1-Star Raids",
+     "note": "Clone Pikachu appears from approximately 6:00 a.m. to 9:00 p.m. local time, except from 2:00 p.m. to 5:00 p.m.",
+     "bosses": [
+      {
+       "slug": "pikachu-copy-2019",
+       "name": "Clone Pikachu",
+       "shiny": false,
+       "types": [
+        "Electric"
+       ],
+       "cp": {
+        "min": 493,
+        "max": 536
+       },
+       "boostedCp": {
+        "min": 616,
+        "max": 670
+       },
+       "weather": [
+        "Rainy"
+       ],
+       "status": "auto-read"
+      }
+     ]
+    },
+    {
+     "tier": "3",
+     "label": "3-Star Raids",
+     "note": "These Clone Pokémon appear from approximately 6:00 a.m. to 9:00 p.m. local time, except from 2:00 p.m. to 5:00 p.m.",
+     "bosses": [
+      {
+       "slug": "venusaur-copy-2019",
+       "name": "Clone Venusaur",
+       "shiny": false,
+       "types": [
+        "Grass",
+        "Poison"
+       ],
+       "cp": {
+        "min": 1480,
+        "max": 1554
+       },
+       "boostedCp": {
+        "min": 1851,
+        "max": 1943
+       },
+       "weather": [
+        "Sunny",
+        "Cloudy"
+       ],
+       "status": "auto-read"
+      },
+      {
+       "slug": "charizard-copy-2019",
+       "name": "Clone Charizard",
+       "shiny": false,
+       "types": [
+        "Fire",
+        "Flying"
+       ],
+       "cp": {
+        "min": 1574,
+        "max": 1651
+       },
+       "boostedCp": {
+        "min": 1968,
+        "max": 2064
+       },
+       "weather": [
+        "Sunny",
+        "Windy"
+       ],
+       "status": "auto-read"
+      },
+      {
+       "slug": "blastoise-copy-2019",
+       "name": "Clone Blastoise",
+       "shiny": false,
+       "types": [
+        "Water"
+       ],
+       "cp": {
+        "min": 1338,
+        "max": 1409
+       },
+       "boostedCp": {
+        "min": 1673,
+        "max": 1761
+       },
+       "weather": [
+        "Rainy"
+       ],
+       "status": "auto-read"
+      }
+     ]
+    },
+    {
+     "tier": "5",
+     "label": "5-Star Raids",
+     "note": "Armored Mewtwo appears from 2:00 p.m. to 5:00 p.m. local time and will know the Charged Attack Psystrike.",
+     "bosses": [
+      {
+       "slug": "mewtwo-a",
+       "name": "Armored Mewtwo",
+       "shiny": false,
+       "types": [
+        "Psychic"
+       ],
+       "cp": {
+        "min": 1740,
+        "max": 1821
+       },
+       "boostedCp": {
+        "min": 2175,
+        "max": 2276
+       },
+       "weather": [
+        "Windy"
+       ],
+       "status": "auto-read"
+      }
+     ]
+    }
+   ],
+   "fallback": {
+    "status": "auto-read"
+   }
+  },
+  {
    "id": "lugia-mega-glalie-december-2026",
    "title": "Lugia and Mega Glalie in Raids",
    "kind": "regular",

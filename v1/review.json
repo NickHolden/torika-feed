@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "built": "2026-12-16T19:42:44Z",
+ "built": "2026-12-17T16:09:07Z",
  "items": [
   {
    "id": "catalog:label:background.lc-pokelid-gunma:dbe6f116e0eb",
@@ -121,81 +121,6 @@
    "value": "In the weekly version, you choose one path for the event. In the daily version, you can choose a path and receive new Timed Research each day.",
    "section": "events",
    "firstSeen": "2026-12-16"
-  },
-  {
-   "id": "events:0382811f.rule.033a61:de148fed5e9f",
-   "kind": "auto-read",
-   "held": false,
-   "origin": {
-    "id": "page:pokemon-champions-celebration-event-2026",
-    "title": "Pokémon Champions Celebration Event 2026",
-    "note": "The event's own page, read by two models"
-   },
-   "field": "Special rule · Pokémon HOME and Pokémon Champions",
-   "order": 5,
-   "answerFormat": "text",
-   "answerHint": "The sentence that states the rule",
-   "readings": [
-    {
-     "who": "Both models",
-     "value": "During the collaboration event period, you can transfer a Pokémon caught in Pokémon GO to Pokémon HOME, then send that Pokémon to visit Pokémon Champions to receive a gift in your Pokémon Champions mailbox. See the Pokémon HOME news post for details.",
-     "quote": "During the collaboration event period, you can transfer a Pokémon caught in Pokémon GO to Pokémon HOME, then send that Pokémon to visit Pokémon Champions to receive a gift in your Pokémon Champions mailbox. See the Pokémon HOME news post for details.",
-     "url": "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
-    }
-   ],
-   "value": "During the collaboration event period, you can transfer a Pokémon caught in Pokémon GO to Pokémon HOME, then send that Pokémon to visit Pokémon Champions to receive a gift in your Pokémon Champions mailbox. See the Pokémon HOME news post for details.",
-   "section": "events",
-   "firstSeen": "2026-11-26"
-  },
-  {
-   "id": "events:0382811f.rule.5971f2:4677a6858614",
-   "kind": "auto-read",
-   "held": false,
-   "origin": {
-    "id": "page:pokemon-champions-celebration-event-2026",
-    "title": "Pokémon Champions Celebration Event 2026",
-    "note": "The event's own page, read by two models"
-   },
-   "field": "Special rule · Stickers",
-   "order": 7,
-   "answerFormat": "text",
-   "answerHint": "The sentence that states the rule",
-   "readings": [
-    {
-     "who": "Both models",
-     "value": "You’ll be able to get event-themed stickers by spinning PokéStops and opening Gifts.",
-     "quote": "You’ll be able to get event-themed stickers by spinning PokéStops and opening Gifts.",
-     "url": "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
-    }
-   ],
-   "value": "You’ll be able to get event-themed stickers by spinning PokéStops and opening Gifts.",
-   "section": "events",
-   "firstSeen": "2026-11-26"
-  },
-  {
-   "id": "events:0382811f.rule.a8db38:331d9570fa54",
-   "kind": "auto-read",
-   "held": false,
-   "origin": {
-    "id": "page:pokemon-champions-celebration-event-2026",
-    "title": "Pokémon Champions Celebration Event 2026",
-    "note": "The event's own page, read by two models"
-   },
-   "field": "Special rule · Special Backgrounds",
-   "order": 6,
-   "answerFormat": "text",
-   "answerHint": "The sentence that states the rule",
-   "readings": [
-    {
-     "who": "Both models",
-     "value": "Pokémon encountered from raids during the event may have a Special Background. Five-star raid bosses with the Special Background are only available for the duration of the Pokémon Champions Celebration Event.",
-     "quote": "Pokémon encountered from raids during the event may have a Special Background. Five-star raid bosses with the Special Background are only available for the duration of the Pokémon Champions Celebration Event.",
-     "url": "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
-    }
-   ],
-   "value": "Pokémon encountered from raids during the event may have a Special Background. Five-star raid bosses with the Special Background are only available for the duration of the Pokémon Champions Celebration Event.",
-   "section": "events",
-   "firstSeen": "2026-11-26"
   },
   {
    "id": "events:08a9fee0.debut.pokemon:f23e541444ee",
@@ -2024,6 +1949,26 @@
    "value": "Encounter these Pikachu through Incense, including Daily Adventure Incense, event Field Research, and up to 12 GO Snapshot surprises per day.",
    "section": "events",
    "firstSeen": "2026-12-03"
+  },
+  {
+   "id": "raids:fallback.000a25ef:75dc170fa075",
+   "kind": "fallback-read",
+   "held": false,
+   "origin": {
+    "id": "raids:fallback:clone-special-raid-day-2026",
+    "title": "Clone Special Raid Day",
+    "note": "Read by two models: the parser could not read the page"
+   },
+   "field": "Bosses read by the models",
+   "readings": [
+    {
+     "who": "Claude and GPT",
+     "value": "5 bosses read alike by both models",
+     "url": "https://leekduck.com/raids/clone-special-raid-day-2026"
+    }
+   ],
+   "section": "raids",
+   "firstSeen": "2026-12-17"
   },
   {
    "id": "raids:fallback.0c90108f:3da95b37ef99",
