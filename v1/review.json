@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "built": "2026-12-17T16:09:07Z",
+ "built": "2026-12-18T15:58:34Z",
  "items": [
   {
    "id": "catalog:label:background.lc-pokelid-gunma:dbe6f116e0eb",
@@ -2149,6 +2149,26 @@
    ],
    "section": "raids",
    "firstSeen": "2026-12-15"
+  },
+  {
+   "id": "raids:fallback.f01fc9cd:20d7b871f718",
+   "kind": "fallback-read",
+   "held": false,
+   "origin": {
+    "id": "raids:fallback:froslass-super-mega-raid-day-2027",
+    "title": "Froslass Super Mega Raid Day",
+    "note": "Read by two models: the parser could not read the page"
+   },
+   "field": "Bosses read by the models",
+   "readings": [
+    {
+     "who": "Claude and GPT",
+     "value": "1 boss read alike by both models",
+     "url": "https://leekduck.com/raids/froslass-super-mega-raid-day-2027"
+    }
+   ],
+   "section": "raids",
+   "firstSeen": "2026-12-18"
   }
  ],
  "applied": [

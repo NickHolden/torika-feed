@@ -962,6 +962,53 @@
    }
   },
   {
+   "id": "froslass-super-mega-raid-day-2027",
+   "title": "Froslass Super Mega Raid Day",
+   "kind": "regular",
+   "start": {
+    "time": "2027-01-09T14:00:00",
+    "kind": "local"
+   },
+   "end": {
+    "time": "2027-01-09T17:00:00",
+    "kind": "local"
+   },
+   "tiers": [
+    {
+     "tier": "super-mega-raids",
+     "label": "Super Mega Raids",
+     "note": "Mega Froslass makes its Pokémon GO debut. Froslass caught from Super Mega Raids will have Mega Level 1 unlocked, with an increased chance of encountering a Shiny one.",
+     "bosses": [
+      {
+       "slug": "froslass-mega",
+       "name": "Mega Froslass",
+       "shiny": false,
+       "types": [
+        "Ice",
+        "Ghost"
+       ],
+       "cp": {
+        "min": 1102,
+        "max": 1166
+       },
+       "boostedCp": {
+        "min": 1377,
+        "max": 1457
+       },
+       "weather": [
+        "Snow",
+        "Fog"
+       ],
+       "status": "auto-read"
+      }
+     ]
+    }
+   ],
+   "fallback": {
+    "status": "auto-read"
+   }
+  },
+  {
    "id": "mega-latias-january-2027",
    "title": "Mega Latias in Raids",
    "kind": "regular",
