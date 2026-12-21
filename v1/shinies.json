@@ -2697,6 +2697,16 @@
    }
   },
   {
+   "slug": null,
+   "name": "Tangela (Holiday Attire)",
+   "unmatched": true,
+   "source": "pm114.fWINTER_2026_01",
+   "released": {
+    "time": "2026-12-22T00:00:00",
+    "kind": "local"
+   }
+  },
+  {
    "slug": "kangaskhan",
    "name": "Kangaskhan",
    "released": {
@@ -3853,6 +3863,16 @@
    "name": "Fashionable Wooper",
    "released": {
     "time": "2023-11-15T00:00:00",
+    "kind": "local"
+   }
+  },
+  {
+   "slug": null,
+   "name": "Wooper (Holiday Attire)",
+   "unmatched": true,
+   "source": "pm194.fPALDEA_WINTER_2026_01",
+   "released": {
+    "time": "2026-12-22T00:00:00",
     "kind": "local"
    }
   },
@@ -7093,6 +7113,16 @@
    "name": "Tangrowth",
    "released": {
     "time": "2020-07-24T00:00:00",
+    "kind": "local"
+   }
+  },
+  {
+   "slug": null,
+   "name": "Tangrowth (Holiday Attire)",
+   "unmatched": true,
+   "source": "pm465.fWINTER_2026_01",
+   "released": {
+    "time": "2026-12-22T00:00:00",
     "kind": "local"
    }
   },
@@ -10985,6 +11015,30 @@
    }
   },
   {
+   "slug": "rolycoly",
+   "name": "Rolycoly",
+   "released": {
+    "time": "2026-12-22T00:00:00",
+    "kind": "local"
+   }
+  },
+  {
+   "slug": "carkol",
+   "name": "Carkol",
+   "released": {
+    "time": "2026-12-22T00:00:00",
+    "kind": "local"
+   }
+  },
+  {
+   "slug": "coalossal",
+   "name": "Coalossal",
+   "released": {
+    "time": "2026-12-22T00:00:00",
+    "kind": "local"
+   }
+  },
+  {
    "slug": "applin",
    "name": "Applin",
    "released": {
@@ -11813,6 +11867,16 @@
    "name": "Clodsire",
    "released": {
     "time": "2023-11-05T00:00:00",
+    "kind": "local"
+   }
+  },
+  {
+   "slug": null,
+   "name": "Clodsire (Holiday Attire)",
+   "unmatched": true,
+   "source": "pm980.fWINTER_2026_01",
+   "released": {
+    "time": "2026-12-22T00:00:00",
     "kind": "local"
    }
   },
