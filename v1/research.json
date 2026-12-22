@@ -1,43 +1,151 @@
 {
  "categories": [
   {
-   "title": "Choose Your Path: Daydream Destinations (December 15, 2026) Tasks",
+   "title": "Winter Holiday 2026 Tasks",
    "event": true,
    "end": {
-    "time": "2026-12-21T20:00:00",
+    "time": "2026-12-28T20:00:00",
     "kind": "local"
    },
    "tasks": [
     {
-     "text": "Make 5 Nice Throws",
+     "text": "Catch 10 Ice-type Pokémon",
      "rewards": [
       {
-       "type": "item",
-       "quantity": 1,
-       "name": "Rare Candy",
-       "icon": "art/31e9486f2c9cac50a3efadb5dde11d91.png"
+       "type": "encounter",
+       "shiny": true,
+       "cp": {
+        "min": 288,
+        "max": 317
+       },
+       "slug": "swinub",
+       "name": "Swinub"
+      },
+      {
+       "type": "encounter",
+       "shiny": true,
+       "cp": {
+        "min": 576,
+        "max": 618
+       },
+       "slug": "darumaka-galarian",
+       "name": "Galarian Darumaka"
+      },
+      {
+       "type": "encounter",
+       "shiny": true,
+       "cp": {
+        "min": 422,
+        "max": 458
+       },
+       "slug": "cubchoo",
+       "name": "Cubchoo"
       }
      ]
     },
     {
-     "text": "Explore 1 km",
+     "text": "Spin 10 PokéStops or Gyms",
      "rewards": [
       {
-       "type": "item",
-       "quantity": 1,
-       "name": "Rare Candy",
-       "icon": "art/31e9486f2c9cac50a3efadb5dde11d91.png"
+       "type": "encounter",
+       "shiny": true,
+       "cp": {
+        "min": 516,
+        "max": 554
+       },
+       "slug": "sandshrew-alola",
+       "name": "Alolan Sandshrew"
+      },
+      {
+       "type": "encounter",
+       "shiny": true,
+       "cp": {
+        "min": 347,
+        "max": 378
+       },
+       "slug": "vulpix-alola",
+       "name": "Alolan Vulpix"
+      },
+      {
+       "type": "encounter",
+       "shiny": true,
+       "cp": {
+        "min": 516,
+        "max": 557
+       },
+       "slug": "cetoddle",
+       "name": "Cetoddle"
       }
      ]
     },
     {
-     "text": "Defeat a Team GO Rocket Grunt",
+     "text": "Send 5 Gifts to friends",
      "rewards": [
       {
-       "type": "item",
-       "quantity": 1,
-       "name": "Rare Candy",
-       "icon": "art/31e9486f2c9cac50a3efadb5dde11d91.png"
+       "type": "encounter",
+       "shiny": true,
+       "cp": {
+        "min": 433,
+        "max": 469
+       },
+       "slug": "delibird",
+       "name": "Delibird"
+      },
+      {
+       "type": "encounter",
+       "shiny": true,
+       "cp": {
+        "min": 433,
+        "max": 469
+       },
+       "slug": "delibird-winter-2020",
+       "name": "Holiday Ribbon Delibird"
+      }
+     ]
+    },
+    {
+     "text": "Power up Pokémon 15 times",
+     "rewards": [
+      {
+       "type": "resource",
+       "quantity": 25,
+       "name": "Glalie Mega Energy",
+       "icon": "art/f0cca6fc81108540ff64b4be6f3abf72.png"
+      }
+     ]
+    },
+    {
+     "text": "Win a raid",
+     "rewards": [
+      {
+       "type": "encounter",
+       "shiny": true,
+       "cp": {
+        "min": 838,
+        "max": 886
+       },
+       "slug": "mr-mime-galarian",
+       "name": "Galarian Mr. Mime"
+      },
+      {
+       "type": "encounter",
+       "shiny": true,
+       "cp": {
+        "min": 1076,
+        "max": 1131
+       },
+       "slug": "lapras",
+       "name": "Lapras"
+      },
+      {
+       "type": "encounter",
+       "shiny": true,
+       "cp": {
+        "min": 831,
+        "max": 879
+       },
+       "slug": "sneasel",
+       "name": "Sneasel"
       }
      ]
     }

@@ -154,6 +154,171 @@
    }
   },
   {
+   "slug": null,
+   "name": "Dedenne wearing Holiday Attire",
+   "unmatched": true,
+   "source": "Dedenne wearing Holiday Attire",
+   "kind": "raid",
+   "level": 20,
+   "boostedLevel": 25,
+   "floor": 10,
+   "boostedFloor": 10,
+   "start": {
+    "time": "2026-12-22T10:00:00",
+    "kind": "local"
+   },
+   "end": {
+    "time": "2026-12-23T06:00:00",
+    "kind": "local"
+   }
+  },
+  {
+   "slug": null,
+   "name": "Wooloo wearing Holiday Attire",
+   "unmatched": true,
+   "source": "Wooloo wearing Holiday Attire",
+   "kind": "raid",
+   "level": 20,
+   "boostedLevel": 25,
+   "floor": 10,
+   "boostedFloor": 10,
+   "start": {
+    "time": "2026-12-22T10:00:00",
+    "kind": "local"
+   },
+   "end": {
+    "time": "2026-12-23T06:00:00",
+    "kind": "local"
+   }
+  },
+  {
+   "slug": "rolycoly",
+   "name": "Rolycoly",
+   "kind": "raid",
+   "level": 20,
+   "boostedLevel": 25,
+   "floor": 10,
+   "boostedFloor": 10,
+   "start": {
+    "time": "2026-12-22T10:00:00",
+    "kind": "local"
+   },
+   "end": {
+    "time": "2026-12-23T06:00:00",
+    "kind": "local"
+   }
+  },
+  {
+   "slug": null,
+   "name": "Sudowoodo wearing winter attire",
+   "unmatched": true,
+   "source": "Sudowoodo wearing winter attire",
+   "kind": "raid",
+   "level": 20,
+   "boostedLevel": 25,
+   "floor": 10,
+   "boostedFloor": 10,
+   "start": {
+    "time": "2026-12-22T10:00:00",
+    "kind": "local"
+   },
+   "end": {
+    "time": "2026-12-23T06:00:00",
+    "kind": "local"
+   }
+  },
+  {
+   "slug": null,
+   "name": "Tangrowth wearing holiday attire",
+   "unmatched": true,
+   "source": "Tangrowth wearing holiday attire",
+   "kind": "raid",
+   "level": 20,
+   "boostedLevel": 25,
+   "floor": 10,
+   "boostedFloor": 10,
+   "start": {
+    "time": "2026-12-22T10:00:00",
+    "kind": "local"
+   },
+   "end": {
+    "time": "2026-12-23T06:00:00",
+    "kind": "local"
+   }
+  },
+  {
+   "slug": null,
+   "name": "Charjabug wearing winter attire",
+   "unmatched": true,
+   "source": "Charjabug wearing winter attire",
+   "kind": "raid",
+   "level": 20,
+   "boostedLevel": 25,
+   "floor": 10,
+   "boostedFloor": 10,
+   "start": {
+    "time": "2026-12-22T10:00:00",
+    "kind": "local"
+   },
+   "end": {
+    "time": "2026-12-23T06:00:00",
+    "kind": "local"
+   }
+  },
+  {
+   "slug": null,
+   "name": "Clodsire wearing holiday attire",
+   "unmatched": true,
+   "source": "Clodsire wearing holiday attire",
+   "kind": "raid",
+   "level": 20,
+   "boostedLevel": 25,
+   "floor": 10,
+   "boostedFloor": 10,
+   "start": {
+    "time": "2026-12-22T10:00:00",
+    "kind": "local"
+   },
+   "end": {
+    "time": "2026-12-23T06:00:00",
+    "kind": "local"
+   }
+  },
+  {
+   "slug": "ho-oh",
+   "name": "Ho-Oh",
+   "kind": "raid",
+   "level": 20,
+   "boostedLevel": 25,
+   "floor": 10,
+   "boostedFloor": 10,
+   "start": {
+    "time": "2026-12-22T10:00:00",
+    "kind": "local"
+   },
+   "end": {
+    "time": "2026-12-23T06:00:00",
+    "kind": "local"
+   }
+  },
+  {
+   "slug": "skarmory",
+   "name": "Skarmory",
+   "kind": "raid",
+   "level": 20,
+   "boostedLevel": 25,
+   "floor": 10,
+   "boostedFloor": 10,
+   "start": {
+    "time": "2026-12-22T10:00:00",
+    "kind": "local"
+   },
+   "end": {
+    "time": "2026-12-23T06:00:00",
+    "kind": "local"
+   }
+  },
+  {
    "slug": "lugia",
    "name": "Lugia",
    "kind": "raid",
@@ -184,6 +349,171 @@
    },
    "end": {
     "time": "2026-12-29T22:00:00",
+    "kind": "local"
+   }
+  },
+  {
+   "slug": null,
+   "name": "Dedenne wearing Holiday Attire",
+   "unmatched": true,
+   "source": "Dedenne wearing Holiday Attire",
+   "kind": "raid",
+   "level": 20,
+   "boostedLevel": 25,
+   "floor": 10,
+   "boostedFloor": 10,
+   "start": {
+    "time": "2026-12-23T06:00:00",
+    "kind": "local"
+   },
+   "end": {
+    "time": "2026-12-28T20:00:00",
+    "kind": "local"
+   }
+  },
+  {
+   "slug": null,
+   "name": "Wooloo wearing Holiday Attire",
+   "unmatched": true,
+   "source": "Wooloo wearing Holiday Attire",
+   "kind": "raid",
+   "level": 20,
+   "boostedLevel": 25,
+   "floor": 10,
+   "boostedFloor": 10,
+   "start": {
+    "time": "2026-12-23T06:00:00",
+    "kind": "local"
+   },
+   "end": {
+    "time": "2026-12-28T20:00:00",
+    "kind": "local"
+   }
+  },
+  {
+   "slug": "rolycoly",
+   "name": "Rolycoly",
+   "kind": "raid",
+   "level": 20,
+   "boostedLevel": 25,
+   "floor": 10,
+   "boostedFloor": 10,
+   "start": {
+    "time": "2026-12-23T06:00:00",
+    "kind": "local"
+   },
+   "end": {
+    "time": "2026-12-28T20:00:00",
+    "kind": "local"
+   }
+  },
+  {
+   "slug": null,
+   "name": "Sudowoodo wearing winter attire",
+   "unmatched": true,
+   "source": "Sudowoodo wearing winter attire",
+   "kind": "raid",
+   "level": 20,
+   "boostedLevel": 25,
+   "floor": 10,
+   "boostedFloor": 10,
+   "start": {
+    "time": "2026-12-23T06:00:00",
+    "kind": "local"
+   },
+   "end": {
+    "time": "2026-12-28T20:00:00",
+    "kind": "local"
+   }
+  },
+  {
+   "slug": null,
+   "name": "Tangrowth wearing holiday attire",
+   "unmatched": true,
+   "source": "Tangrowth wearing holiday attire",
+   "kind": "raid",
+   "level": 20,
+   "boostedLevel": 25,
+   "floor": 10,
+   "boostedFloor": 10,
+   "start": {
+    "time": "2026-12-23T06:00:00",
+    "kind": "local"
+   },
+   "end": {
+    "time": "2026-12-28T20:00:00",
+    "kind": "local"
+   }
+  },
+  {
+   "slug": null,
+   "name": "Charjabug wearing winter attire",
+   "unmatched": true,
+   "source": "Charjabug wearing winter attire",
+   "kind": "raid",
+   "level": 20,
+   "boostedLevel": 25,
+   "floor": 10,
+   "boostedFloor": 10,
+   "start": {
+    "time": "2026-12-23T06:00:00",
+    "kind": "local"
+   },
+   "end": {
+    "time": "2026-12-28T20:00:00",
+    "kind": "local"
+   }
+  },
+  {
+   "slug": null,
+   "name": "Clodsire wearing holiday attire",
+   "unmatched": true,
+   "source": "Clodsire wearing holiday attire",
+   "kind": "raid",
+   "level": 20,
+   "boostedLevel": 25,
+   "floor": 10,
+   "boostedFloor": 10,
+   "start": {
+    "time": "2026-12-23T06:00:00",
+    "kind": "local"
+   },
+   "end": {
+    "time": "2026-12-28T20:00:00",
+    "kind": "local"
+   }
+  },
+  {
+   "slug": "lugia",
+   "name": "Lugia",
+   "kind": "raid",
+   "level": 20,
+   "boostedLevel": 25,
+   "floor": 10,
+   "boostedFloor": 10,
+   "start": {
+    "time": "2026-12-23T06:00:00",
+    "kind": "local"
+   },
+   "end": {
+    "time": "2026-12-28T20:00:00",
+    "kind": "local"
+   }
+  },
+  {
+   "slug": "glalie",
+   "name": "Glalie",
+   "kind": "raid",
+   "level": 20,
+   "boostedLevel": 25,
+   "floor": 10,
+   "boostedFloor": 10,
+   "start": {
+    "time": "2026-12-23T06:00:00",
+    "kind": "local"
+   },
+   "end": {
+    "time": "2026-12-28T20:00:00",
     "kind": "local"
    }
   },
@@ -1934,6 +2264,151 @@
    "end": null
   },
   {
+   "slug": "swinub",
+   "name": "Swinub",
+   "kind": "research",
+   "level": 15,
+   "boostedLevel": null,
+   "floor": 10,
+   "boostedFloor": null,
+   "start": null,
+   "end": null
+  },
+  {
+   "slug": "darumaka-galarian",
+   "name": "Galarian Darumaka",
+   "kind": "research",
+   "level": 15,
+   "boostedLevel": null,
+   "floor": 10,
+   "boostedFloor": null,
+   "start": null,
+   "end": {
+    "time": "2026-12-28T20:00:00",
+    "kind": "local"
+   }
+  },
+  {
+   "slug": "cubchoo",
+   "name": "Cubchoo",
+   "kind": "research",
+   "level": 15,
+   "boostedLevel": null,
+   "floor": 10,
+   "boostedFloor": null,
+   "start": null,
+   "end": {
+    "time": "2026-12-28T20:00:00",
+    "kind": "local"
+   }
+  },
+  {
+   "slug": "sandshrew-alola",
+   "name": "Alolan Sandshrew",
+   "kind": "research",
+   "level": 15,
+   "boostedLevel": null,
+   "floor": 10,
+   "boostedFloor": null,
+   "start": null,
+   "end": {
+    "time": "2026-12-28T20:00:00",
+    "kind": "local"
+   }
+  },
+  {
+   "slug": "vulpix-alola",
+   "name": "Alolan Vulpix",
+   "kind": "research",
+   "level": 15,
+   "boostedLevel": null,
+   "floor": 10,
+   "boostedFloor": null,
+   "start": null,
+   "end": {
+    "time": "2026-12-28T20:00:00",
+    "kind": "local"
+   }
+  },
+  {
+   "slug": "cetoddle",
+   "name": "Cetoddle",
+   "kind": "research",
+   "level": 15,
+   "boostedLevel": null,
+   "floor": 10,
+   "boostedFloor": null,
+   "start": null,
+   "end": {
+    "time": "2026-12-28T20:00:00",
+    "kind": "local"
+   }
+  },
+  {
+   "slug": "delibird",
+   "name": "Delibird",
+   "kind": "research",
+   "level": 15,
+   "boostedLevel": null,
+   "floor": 10,
+   "boostedFloor": null,
+   "start": null,
+   "end": {
+    "time": "2026-12-28T20:00:00",
+    "kind": "local"
+   }
+  },
+  {
+   "slug": "delibird-winter-2020",
+   "name": "Holiday Ribbon Delibird",
+   "kind": "research",
+   "level": 15,
+   "boostedLevel": null,
+   "floor": 10,
+   "boostedFloor": null,
+   "start": null,
+   "end": {
+    "time": "2026-12-28T20:00:00",
+    "kind": "local"
+   }
+  },
+  {
+   "slug": "mr-mime-galarian",
+   "name": "Galarian Mr. Mime",
+   "kind": "research",
+   "level": 15,
+   "boostedLevel": null,
+   "floor": 10,
+   "boostedFloor": null,
+   "start": null,
+   "end": {
+    "time": "2026-12-28T20:00:00",
+    "kind": "local"
+   }
+  },
+  {
+   "slug": "lapras",
+   "name": "Lapras",
+   "kind": "research",
+   "level": 15,
+   "boostedLevel": null,
+   "floor": 10,
+   "boostedFloor": null,
+   "start": null,
+   "end": null
+  },
+  {
+   "slug": "sneasel",
+   "name": "Sneasel",
+   "kind": "research",
+   "level": 15,
+   "boostedLevel": null,
+   "floor": 10,
+   "boostedFloor": null,
+   "start": null,
+   "end": null
+  },
+  {
    "slug": "magikarp",
    "name": "Magikarp",
    "kind": "research",
@@ -2341,17 +2816,6 @@
    "end": null
   },
   {
-   "slug": "swinub",
-   "name": "Swinub",
-   "kind": "research",
-   "level": 15,
-   "boostedLevel": null,
-   "floor": 10,
-   "boostedFloor": null,
-   "start": null,
-   "end": null
-  },
-  {
    "slug": "snorunt",
    "name": "Snorunt",
    "kind": "research",
@@ -2717,17 +3181,6 @@
   {
    "slug": "magneton",
    "name": "Magneton",
-   "kind": "research",
-   "level": 15,
-   "boostedLevel": null,
-   "floor": 10,
-   "boostedFloor": null,
-   "start": null,
-   "end": null
-  },
-  {
-   "slug": "lapras",
-   "name": "Lapras",
    "kind": "research",
    "level": 15,
    "boostedLevel": null,
@@ -3113,17 +3566,6 @@
   {
    "slug": "fidough",
    "name": "Fidough",
-   "kind": "research",
-   "level": 15,
-   "boostedLevel": null,
-   "floor": 10,
-   "boostedFloor": null,
-   "start": null,
-   "end": null
-  },
-  {
-   "slug": "sneasel",
-   "name": "Sneasel",
    "kind": "research",
    "level": 15,
    "boostedLevel": null,

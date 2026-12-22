@@ -245,6 +245,253 @@
    }
   },
   {
+   "id": "winter-holiday-2026",
+   "title": "Winter Holiday 2026 (Ho-Oh and Mega Skarmory)",
+   "kind": "regular",
+   "start": {
+    "time": "2026-12-22T10:00:00",
+    "kind": "local"
+   },
+   "end": {
+    "time": "2026-12-23T06:00:00",
+    "kind": "local"
+   },
+   "tiers": [
+    {
+     "tier": "1",
+     "label": "1-Star Raids",
+     "note": null,
+     "bosses": [
+      {
+       "slug": null,
+       "name": "Dedenne wearing Holiday Attire",
+       "unmatched": true,
+       "source": "Dedenne wearing Holiday Attire",
+       "shiny": false,
+       "types": [
+        "Electric",
+        "Fairy"
+       ],
+       "cp": {
+        "min": 991,
+        "max": 1051
+       },
+       "boostedCp": {
+        "min": 1239,
+        "max": 1315
+       },
+       "weather": [
+        "Rainy",
+        "Cloudy"
+       ],
+       "status": "auto-read"
+      },
+      {
+       "slug": null,
+       "name": "Wooloo wearing Holiday Attire",
+       "unmatched": true,
+       "source": "Wooloo wearing Holiday Attire",
+       "shiny": false,
+       "types": [
+        "Normal"
+       ],
+       "cp": {
+        "min": 366,
+        "max": 403
+       },
+       "boostedCp": {
+        "min": 457,
+        "max": 504
+       },
+       "weather": [
+        "Partly Cloudy"
+       ],
+       "status": "auto-read"
+      },
+      {
+       "slug": "rolycoly",
+       "name": "Rolycoly",
+       "shiny": false,
+       "types": [
+        "Rock"
+       ],
+       "cp": {
+        "min": 315,
+        "max": 349
+       },
+       "boostedCp": {
+        "min": 393,
+        "max": 437
+       },
+       "weather": [
+        "Partly Cloudy"
+       ],
+       "status": "auto-read"
+      }
+     ]
+    },
+    {
+     "tier": "3",
+     "label": "3-Star Raids",
+     "note": null,
+     "bosses": [
+      {
+       "slug": null,
+       "name": "Sudowoodo wearing winter attire",
+       "unmatched": true,
+       "source": "Sudowoodo wearing winter attire",
+       "shiny": false,
+       "types": [
+        "Rock"
+       ],
+       "cp": {
+        "min": 1162,
+        "max": 1227
+       },
+       "boostedCp": {
+        "min": 1452,
+        "max": 1534
+       },
+       "weather": [
+        "Partly Cloudy"
+       ],
+       "status": "auto-read"
+      },
+      {
+       "slug": null,
+       "name": "Tangrowth wearing holiday attire",
+       "unmatched": true,
+       "source": "Tangrowth wearing holiday attire",
+       "shiny": false,
+       "types": [
+        "Grass"
+       ],
+       "cp": {
+        "min": 1653,
+        "max": 1731
+       },
+       "boostedCp": {
+        "min": 2067,
+        "max": 2164
+       },
+       "weather": [
+        "Sunny"
+       ],
+       "status": "auto-read"
+      },
+      {
+       "slug": null,
+       "name": "Charjabug wearing winter attire",
+       "unmatched": true,
+       "source": "Charjabug wearing winter attire",
+       "shiny": false,
+       "types": [
+        "Bug",
+        "Electric"
+       ],
+       "cp": {
+        "min": 912,
+        "max": 970
+       },
+       "boostedCp": {
+        "min": 1140,
+        "max": 1212
+       },
+       "weather": [
+        "Rainy"
+       ],
+       "status": "auto-read"
+      },
+      {
+       "slug": null,
+       "name": "Clodsire wearing holiday attire",
+       "unmatched": true,
+       "source": "Clodsire wearing holiday attire",
+       "shiny": false,
+       "types": [
+        "Poison",
+        "Ground"
+       ],
+       "cp": {
+        "min": 1051,
+        "max": 1115
+       },
+       "boostedCp": {
+        "min": 1313,
+        "max": 1394
+       },
+       "weather": [
+        "Cloudy",
+        "Sunny"
+       ],
+       "status": "auto-read"
+      }
+     ]
+    },
+    {
+     "tier": "5",
+     "label": "5-Star Raids",
+     "note": "Ho-Oh is available until December 22 at 10:00 p.m. local time.",
+     "bosses": [
+      {
+       "slug": "ho-oh",
+       "name": "Ho-Oh",
+       "shiny": false,
+       "types": [
+        "Fire",
+        "Flying"
+       ],
+       "cp": {
+        "min": 2119,
+        "max": 2207
+       },
+       "boostedCp": {
+        "min": 2649,
+        "max": 2759
+       },
+       "weather": [
+        "Sunny",
+        "Windy"
+       ],
+       "status": "auto-read"
+      }
+     ]
+    },
+    {
+     "tier": "mega-raids",
+     "label": "Mega Raids",
+     "note": "Mega Skarmory is available until December 22 at 10:00 p.m. local time.",
+     "bosses": [
+      {
+       "slug": "skarmory-mega",
+       "name": "Mega Skarmory",
+       "shiny": false,
+       "types": [
+        "Steel",
+        "Flying"
+       ],
+       "cp": {
+        "min": 1139,
+        "max": 1204
+       },
+       "boostedCp": {
+        "min": 1424,
+        "max": 1506
+       },
+       "weather": [
+        "Snow",
+        "Windy"
+       ],
+       "status": "auto-read"
+      }
+     ]
+    }
+   ],
+   "fallback": {
+    "status": "auto-read"
+   }
+  },
+  {
    "id": "lugia-mega-glalie-december-2026",
    "title": "Lugia and Mega Glalie in Raids",
    "kind": "regular",
@@ -257,6 +504,250 @@
     "kind": "local"
    },
    "tiers": [
+    {
+     "tier": "5",
+     "label": "5-Star Raids",
+     "note": "Lugia Raid Hour on Wednesday, December 23, from 6:00 p.m. to 7:00 p.m. local time.",
+     "bosses": [
+      {
+       "slug": "lugia",
+       "name": "Lugia",
+       "shiny": false,
+       "types": [
+        "Psychic",
+        "Flying"
+       ],
+       "cp": {
+        "min": 2028,
+        "max": 2115
+       },
+       "boostedCp": {
+        "min": 2535,
+        "max": 2645
+       },
+       "weather": [
+        "Windy"
+       ],
+       "status": "auto-read"
+      }
+     ]
+    },
+    {
+     "tier": "mega-raids",
+     "label": "Mega Raids",
+     "note": null,
+     "bosses": [
+      {
+       "slug": "glalie-mega",
+       "name": "Mega Glalie",
+       "shiny": false,
+       "types": [
+        "Ice"
+       ],
+       "cp": {
+        "min": 1138,
+        "max": 1203
+       },
+       "boostedCp": {
+        "min": 1423,
+        "max": 1504
+       },
+       "weather": [
+        "Snow"
+       ],
+       "status": "auto-read"
+      }
+     ]
+    }
+   ],
+   "fallback": {
+    "status": "auto-read"
+   }
+  },
+  {
+   "id": "winter-holiday-2026-lugia",
+   "title": "Winter Holiday 2026 (Lugia and Mega Glalie)",
+   "kind": "regular",
+   "start": {
+    "time": "2026-12-23T06:00:00",
+    "kind": "local"
+   },
+   "end": {
+    "time": "2026-12-28T20:00:00",
+    "kind": "local"
+   },
+   "tiers": [
+    {
+     "tier": "1",
+     "label": "1-Star Raids",
+     "note": null,
+     "bosses": [
+      {
+       "slug": null,
+       "name": "Dedenne wearing Holiday Attire",
+       "unmatched": true,
+       "source": "Dedenne wearing Holiday Attire",
+       "shiny": false,
+       "types": [
+        "Electric",
+        "Fairy"
+       ],
+       "cp": {
+        "min": 991,
+        "max": 1051
+       },
+       "boostedCp": {
+        "min": 1239,
+        "max": 1315
+       },
+       "weather": [
+        "Rainy",
+        "Cloudy"
+       ],
+       "status": "auto-read"
+      },
+      {
+       "slug": null,
+       "name": "Wooloo wearing Holiday Attire",
+       "unmatched": true,
+       "source": "Wooloo wearing Holiday Attire",
+       "shiny": false,
+       "types": [
+        "Normal"
+       ],
+       "cp": {
+        "min": 366,
+        "max": 403
+       },
+       "boostedCp": {
+        "min": 457,
+        "max": 504
+       },
+       "weather": [
+        "Partly Cloudy"
+       ],
+       "status": "auto-read"
+      },
+      {
+       "slug": "rolycoly",
+       "name": "Rolycoly",
+       "shiny": false,
+       "types": [
+        "Rock"
+       ],
+       "cp": {
+        "min": 315,
+        "max": 349
+       },
+       "boostedCp": {
+        "min": 393,
+        "max": 437
+       },
+       "weather": [
+        "Partly Cloudy"
+       ],
+       "status": "auto-read"
+      }
+     ]
+    },
+    {
+     "tier": "3",
+     "label": "3-Star Raids",
+     "note": null,
+     "bosses": [
+      {
+       "slug": null,
+       "name": "Sudowoodo wearing winter attire",
+       "unmatched": true,
+       "source": "Sudowoodo wearing winter attire",
+       "shiny": false,
+       "types": [
+        "Rock"
+       ],
+       "cp": {
+        "min": 1162,
+        "max": 1227
+       },
+       "boostedCp": {
+        "min": 1452,
+        "max": 1534
+       },
+       "weather": [
+        "Partly Cloudy"
+       ],
+       "status": "auto-read"
+      },
+      {
+       "slug": null,
+       "name": "Tangrowth wearing holiday attire",
+       "unmatched": true,
+       "source": "Tangrowth wearing holiday attire",
+       "shiny": false,
+       "types": [
+        "Grass"
+       ],
+       "cp": {
+        "min": 1653,
+        "max": 1731
+       },
+       "boostedCp": {
+        "min": 2067,
+        "max": 2164
+       },
+       "weather": [
+        "Sunny"
+       ],
+       "status": "auto-read"
+      },
+      {
+       "slug": null,
+       "name": "Charjabug wearing winter attire",
+       "unmatched": true,
+       "source": "Charjabug wearing winter attire",
+       "shiny": false,
+       "types": [
+        "Bug",
+        "Electric"
+       ],
+       "cp": {
+        "min": 912,
+        "max": 970
+       },
+       "boostedCp": {
+        "min": 1140,
+        "max": 1212
+       },
+       "weather": [
+        "Rainy"
+       ],
+       "status": "auto-read"
+      },
+      {
+       "slug": null,
+       "name": "Clodsire wearing holiday attire",
+       "unmatched": true,
+       "source": "Clodsire wearing holiday attire",
+       "shiny": false,
+       "types": [
+        "Poison",
+        "Ground"
+       ],
+       "cp": {
+        "min": 1051,
+        "max": 1115
+       },
+       "boostedCp": {
+        "min": 1313,
+        "max": 1394
+       },
+       "weather": [
+        "Cloudy",
+        "Sunny"
+       ],
+       "status": "auto-read"
+      }
+     ]
+    },
     {
      "tier": "5",
      "label": "5-Star Raids",

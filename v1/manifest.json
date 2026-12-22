@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "built": "2026-12-21T19:35:48Z",
+ "built": "2026-12-22T17:18:13Z",
  "sections": {
   "catalog": {
    "file": "catalog.json",
@@ -11,37 +11,37 @@
   },
   "raids": {
    "file": "raids.json",
-   "hash": "sha256-1adcbc37462512a4293e824adaf64350ee31431674bf9b1b9600dfc6dc35fe5a",
-   "count": 101,
-   "lastGood": "2026-12-21",
+   "hash": "sha256-f8a0d2ffc335db31492aa9792686342ce75619f4674ff0945c1c6863dd9f52a0",
+   "count": 119,
+   "lastGood": "2026-12-22",
    "stale": false
   },
   "research": {
    "file": "research.json",
-   "hash": "sha256-63bbc77212ba51c48c3c13a396f90a56962c64ece716ab78a7f73291d11e672f",
-   "count": 59,
-   "lastGood": "2026-12-21",
+   "hash": "sha256-25b50ee43b172c5a33fbeb9f745686348212affb791ca4a14d94f2216ca05b65",
+   "count": 61,
+   "lastGood": "2026-12-22",
    "stale": false
   },
   "shinies": {
    "file": "shinies.json",
    "hash": "sha256-5eb13512f701714e5732d444194bbc698ac2fc2fe7445543f45da430e9606bc3",
    "count": 1496,
-   "lastGood": "2026-12-21",
+   "lastGood": "2026-12-22",
    "stale": false
   },
   "eggs": {
    "file": "eggs.json",
    "hash": "sha256-4f859fc4c374bf220d6536c7a14f213fa0ac7870e3f8b481c4cae489a80f5387",
    "count": 75,
-   "lastGood": "2026-12-21",
+   "lastGood": "2026-12-22",
    "stale": false
   },
   "rocket": {
    "file": "rocket.json",
    "hash": "sha256-e1660f0986d2bbf09209728d529e4d71d10cb10c993a4c256da6e4ae49f39b96",
    "count": 26,
-   "lastGood": "2026-12-21",
+   "lastGood": "2026-12-22",
    "stale": false
   },
   "events": {
@@ -62,14 +62,14 @@
    "file": "rankings.json",
    "hash": "sha256-4fec77dc23f91db831bee9a6983663568476f9128d93bada5fd6f9e1947aa021",
    "count": 2178,
-   "lastGood": "2026-12-21",
+   "lastGood": "2026-12-22",
    "stale": false
   },
   "catchables": {
    "file": "catchables.json",
-   "hash": "sha256-15eeb27a353655a08acf843de0610036e650e454d1f6210d5f17756cbbbf329b",
-   "count": 325,
-   "lastGood": "2026-12-21",
+   "hash": "sha256-72366a1bd963366313a7295b819e66aa2717a59b8caeab6cacb1e19fd8a0e844",
+   "count": 351,
+   "lastGood": "2026-12-22",
    "stale": false
   }
  }

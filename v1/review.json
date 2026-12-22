@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "built": "2026-12-21T19:35:48Z",
+ "built": "2026-12-22T17:18:13Z",
  "items": [
   {
    "id": "catalog:label:background.lc-pokelid-gunma:dbe6f116e0eb",
@@ -1991,6 +1991,26 @@
    "firstSeen": "2026-12-15"
   },
   {
+   "id": "raids:fallback.509965d5:912b87f260b9",
+   "kind": "fallback-read",
+   "held": false,
+   "origin": {
+    "id": "raids:fallback:winter-holiday-2026-lugia",
+    "title": "Winter Holiday 2026 (Lugia and Mega Glalie)",
+    "note": "Read by two models: the parser could not read the page"
+   },
+   "field": "Bosses read by the models",
+   "readings": [
+    {
+     "who": "Claude and GPT",
+     "value": "9 bosses read alike by both models",
+     "url": "https://leekduck.com/raids/winter-holiday-2026-lugia"
+    }
+   ],
+   "section": "raids",
+   "firstSeen": "2026-12-22"
+  },
+  {
    "id": "raids:fallback.713fba21:9d67949f0b1b",
    "kind": "fallback-read",
    "held": false,
@@ -2111,6 +2131,26 @@
    "firstSeen": "2026-11-26"
   },
   {
+   "id": "raids:fallback.cb50e86f:663d3c4df78c",
+   "kind": "fallback-read",
+   "held": false,
+   "origin": {
+    "id": "raids:fallback:winter-holiday-2026",
+    "title": "Winter Holiday 2026 (Ho-Oh and Mega Skarmory)",
+    "note": "Read by two models: the parser could not read the page"
+   },
+   "field": "Bosses read by the models",
+   "readings": [
+    {
+     "who": "Claude and GPT",
+     "value": "9 bosses read alike by both models",
+     "url": "https://leekduck.com/raids/winter-holiday-2026"
+    }
+   ],
+   "section": "raids",
+   "firstSeen": "2026-12-22"
+  },
+  {
    "id": "raids:fallback.d4128380:c14d54949e9a",
    "kind": "fallback-read",
    "held": false,
@@ -2149,6 +2189,60 @@
    ],
    "section": "raids",
    "firstSeen": "2026-12-18"
+  },
+  {
+   "id": "raids:tier-1:64a9bf26a819",
+   "kind": "source-disagreement",
+   "held": false,
+   "origin": {
+    "id": "raids",
+    "title": "Current raid bosses",
+    "note": "LeekDuck against Pokebattler"
+   },
+   "field": "1-Star Raids",
+   "readings": [
+    {
+     "who": "LeekDuck",
+     "value": "Hisuian Growlithe, Bronzor, Helioptile, Dedenne, Dedenne wearing Holiday Attire, Wooloo wearing Holiday Attire, Rolycoly",
+     "url": "https://leekduck.com/raids/"
+    },
+    {
+     "who": "Pokebattler",
+     "value": "Bronzor, Dedenne, Hisuian Growlithe, Helioptile, Rolycoly, Wooloo",
+     "url": "https://www.pokebattler.com/raids"
+    }
+   ],
+   "showing": 0,
+   "answerHint": "Boss names, separated by commas",
+   "section": "raids",
+   "firstSeen": "2026-12-22"
+  },
+  {
+   "id": "raids:tier-3:0016d15744dc",
+   "kind": "source-disagreement",
+   "held": false,
+   "origin": {
+    "id": "raids",
+    "title": "Current raid bosses",
+    "note": "LeekDuck against Pokebattler"
+   },
+   "field": "3-Star Raids",
+   "readings": [
+    {
+     "who": "LeekDuck",
+     "value": "Alolan Golem, Magneton, Alolan Marowak, Sudowoodo wearing winter attire, Tangrowth wearing holiday attire, Charjabug wearing winter attire, Clodsire wearing holiday attire",
+     "url": "https://leekduck.com/raids/"
+    },
+    {
+     "who": "Pokebattler",
+     "value": "Charjabug Winter 2025, Clodsire, Alolan Golem, Magneton, Alolan Marowak, Sudowoodo Winter 2025, Tangrowth",
+     "url": "https://www.pokebattler.com/raids"
+    }
+   ],
+   "showing": 0,
+   "answerHint": "Boss names, separated by commas",
+   "section": "raids",
+   "firstSeen": "2026-12-22"
   }
  ],
  "applied": [
