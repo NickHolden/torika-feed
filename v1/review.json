@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "built": "2026-12-22T17:18:13Z",
+ "built": "2026-12-23T16:55:34Z",
  "items": [
   {
    "id": "catalog:label:background.lc-pokelid-gunma:dbe6f116e0eb",
@@ -1951,26 +1951,6 @@
    "firstSeen": "2026-12-03"
   },
   {
-   "id": "raids:fallback.0c90108f:3da95b37ef99",
-   "kind": "fallback-read",
-   "held": false,
-   "origin": {
-    "id": "raids:fallback:ho-oh-mega-skarmory-december-2026",
-    "title": "Ho-Oh and Mega Skarmory in Raids",
-    "note": "Read by two models: the parser could not read the page"
-   },
-   "field": "Bosses read by the models",
-   "readings": [
-    {
-     "who": "Claude and GPT",
-     "value": "9 bosses read alike by both models",
-     "url": "https://leekduck.com/raids/ho-oh-mega-skarmory-december-2026"
-    }
-   ],
-   "section": "raids",
-   "firstSeen": "2026-12-16"
-  },
-  {
    "id": "raids:fallback.4c06ef40:78cb02b58103",
    "kind": "fallback-read",
    "held": false,
@@ -2191,7 +2171,7 @@
    "firstSeen": "2026-12-18"
   },
   {
-   "id": "raids:tier-1:64a9bf26a819",
+   "id": "raids:tier-1:b25956ff4871",
    "kind": "source-disagreement",
    "held": false,
    "origin": {
@@ -2203,22 +2183,22 @@
    "readings": [
     {
      "who": "LeekDuck",
-     "value": "Hisuian Growlithe, Bronzor, Helioptile, Dedenne, Dedenne wearing Holiday Attire, Wooloo wearing Holiday Attire, Rolycoly",
+     "value": "Dedenne wearing Holiday Attire, Wooloo wearing Holiday Attire, Rolycoly",
      "url": "https://leekduck.com/raids/"
     },
     {
      "who": "Pokebattler",
-     "value": "Bronzor, Dedenne, Hisuian Growlithe, Helioptile, Rolycoly, Wooloo",
+     "value": "Dedenne, Rolycoly, Wooloo",
      "url": "https://www.pokebattler.com/raids"
     }
    ],
    "showing": 0,
    "answerHint": "Boss names, separated by commas",
    "section": "raids",
-   "firstSeen": "2026-12-22"
+   "firstSeen": "2026-12-23"
   },
   {
-   "id": "raids:tier-3:0016d15744dc",
+   "id": "raids:tier-3:0e1c5e5eefd2",
    "kind": "source-disagreement",
    "held": false,
    "origin": {
@@ -2230,19 +2210,19 @@
    "readings": [
     {
      "who": "LeekDuck",
-     "value": "Alolan Golem, Magneton, Alolan Marowak, Sudowoodo wearing winter attire, Tangrowth wearing holiday attire, Charjabug wearing winter attire, Clodsire wearing holiday attire",
+     "value": "Sudowoodo wearing winter attire, Tangrowth wearing holiday attire, Charjabug wearing winter attire, Clodsire wearing holiday attire",
      "url": "https://leekduck.com/raids/"
     },
     {
      "who": "Pokebattler",
-     "value": "Charjabug Winter 2025, Clodsire, Alolan Golem, Magneton, Alolan Marowak, Sudowoodo Winter 2025, Tangrowth",
+     "value": "Charjabug Winter 2025, Clodsire, Sudowoodo Winter 2025, Tangrowth",
      "url": "https://www.pokebattler.com/raids"
     }
    ],
    "showing": 0,
    "answerHint": "Boss names, separated by commas",
    "section": "raids",
-   "firstSeen": "2026-12-22"
+   "firstSeen": "2026-12-23"
   }
  ],
  "applied": [
