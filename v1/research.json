@@ -110,7 +110,7 @@
        "type": "resource",
        "quantity": 25,
        "name": "Glalie Mega Energy",
-       "icon": "art/f0cca6fc81108540ff64b4be6f3abf72.png"
+       "icon": "art/112b4e8d77876b8e51fb905732406dd1.png"
       }
      ]
     },
@@ -440,13 +440,13 @@
        "type": "resource",
        "quantity": 10,
        "name": "Sceptile Mega Energy",
-       "icon": "art/38eff9dab9fe45c0953937cb517e9040.png"
+       "icon": "art/f73f157cd6ff3726cb8867c12ea70e28.png"
       },
       {
        "type": "resource",
        "quantity": 10,
        "name": "Venusaur Mega Energy",
-       "icon": "art/9a47d8a85eb799f529a8589a510b5077.png"
+       "icon": "art/8ae1934634b970b9760dfbad536e1df9.png"
       },
       {
        "type": "item",
@@ -481,13 +481,13 @@
        "type": "resource",
        "quantity": 10,
        "name": "Blaziken Mega Energy",
-       "icon": "art/38a2ea1f3095f6b20244e6f77858bf33.png"
+       "icon": "art/e1c09f6ef80d0d6ab678d2291b809324.png"
       },
       {
        "type": "resource",
        "quantity": 10,
        "name": "Charizard Mega Energy",
-       "icon": "art/1afacdd9e42b4221e37e9d304b17c4e7.png"
+       "icon": "art/7a8ad84c64e3f86e6e72b09c06169372.png"
       },
       {
        "type": "item",
@@ -522,13 +522,13 @@
        "type": "resource",
        "quantity": 10,
        "name": "Blastoise Mega Energy",
-       "icon": "art/bcc5ffea7af12477bee7ad52f0385332.png"
+       "icon": "art/88766c0d4bcf5203a071adf9c389c7ed.png"
       },
       {
        "type": "resource",
        "quantity": 10,
        "name": "Swampert Mega Energy",
-       "icon": "art/61d273af21fe983fa9ee0b8830483ee4.png"
+       "icon": "art/658a499fcbda67f94fb1a1e9d04cb7b1.png"
       },
       {
        "type": "item",
@@ -633,7 +633,7 @@
        "type": "resource",
        "quantity": 10,
        "name": "Pidgeot Mega Energy",
-       "icon": "art/841e05bd5a1242a81a90b57dbd9f97aa.png"
+       "icon": "art/d387870c717d1955e9ab926f7eba4eca.png"
       },
       {
        "type": "item",
@@ -2652,43 +2652,43 @@
        "type": "resource",
        "quantity": 10,
        "name": "Aggron Mega Energy",
-       "icon": "art/6998f2d8ce7e3a885a46e34a13f858f0.png"
+       "icon": "art/744109656dce1577cc190efb2c610820.png"
       },
       {
        "type": "resource",
        "quantity": 10,
        "name": "Beedrill Mega Energy",
-       "icon": "art/5b6bc3ffdbd42a3a63022727b904fc75.png"
+       "icon": "art/719ef99ff5e0edb1191f7b2e39ce40b8.png"
       },
       {
        "type": "resource",
        "quantity": 10,
        "name": "Blastoise Mega Energy",
-       "icon": "art/bcc5ffea7af12477bee7ad52f0385332.png"
+       "icon": "art/88766c0d4bcf5203a071adf9c389c7ed.png"
       },
       {
        "type": "resource",
        "quantity": 10,
        "name": "Charizard Mega Energy",
-       "icon": "art/1afacdd9e42b4221e37e9d304b17c4e7.png"
+       "icon": "art/7a8ad84c64e3f86e6e72b09c06169372.png"
       },
       {
        "type": "resource",
        "quantity": 10,
        "name": "Manectric Mega Energy",
-       "icon": "art/3b383e81e595322914190160ea4e4840.png"
+       "icon": "art/dda882d9c8e3e2c292a7033faafc7dc3.png"
       },
       {
        "type": "resource",
        "quantity": 10,
        "name": "Pidgeot Mega Energy",
-       "icon": "art/841e05bd5a1242a81a90b57dbd9f97aa.png"
+       "icon": "art/d387870c717d1955e9ab926f7eba4eca.png"
       },
       {
        "type": "resource",
        "quantity": 10,
        "name": "Venusaur Mega Energy",
-       "icon": "art/9a47d8a85eb799f529a8589a510b5077.png"
+       "icon": "art/8ae1934634b970b9760dfbad536e1df9.png"
       }
      ]
     },
