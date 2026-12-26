@@ -1,7 +1,7 @@
 {
  "version": 1,
- "batchId": "1797379700585",
- "uploadTime": "1797407634513",
+ "batchId": "1798061602638",
+ "uploadTime": "1798295150318",
  "gameMaster": {
   "cpMultipliers": [
    0.094,
@@ -2578,6 +2578,20 @@
     "energy": 18,
     "ms": 1000
    },
+   "ARMOR_CANNON": {
+    "type": "Fire",
+    "fast": false,
+    "power": 160,
+    "energy": -100,
+    "ms": 1500
+   },
+   "BITTER_BLADE": {
+    "type": "Fire",
+    "fast": false,
+    "power": 75,
+    "energy": -33,
+    "ms": 2000
+   },
    "TEMP_EVOLUTION_MEGA_V0015_POKEMON_BEEDRILL": {
     "type": "Bug",
     "fast": false,
@@ -2647,6 +2661,13 @@
     "power": 150,
     "energy": -100,
     "ms": 2500
+   },
+   "TEMP_EVOLUTION_MEGA_V0362_POKEMON_GLALIE": {
+    "type": "Ice",
+    "fast": false,
+    "power": 170,
+    "energy": -100,
+    "ms": 3500
    },
    "TEMP_EVOLUTION_MEGA_V0398_POKEMON_STARAPTOR": {
     "type": "Flying",
@@ -32028,15 +32049,32 @@
      "Normal"
     ],
     "fast": [
-     "TACKLE_FAST",
+     "SHADOW_CLAW_FAST",
+     "BITE_FAST",
+     "AIR_SLASH_FAST",
+     "SNARL_FAST",
+     "ICE_FANG_FAST",
+     "THUNDER_FANG_FAST",
+     "FIRE_FANG_FAST",
      "TAKE_DOWN_FAST",
-     "BITE_FAST"
+     "METAL_SOUND_FAST"
     ],
     "charged": [
-     "TRI_ATTACK",
+     "FLAMETHROWER",
+     "SURF",
+     "ICE_BEAM",
+     "THUNDERBOLT",
+     "PSYCHIC_FANGS",
+     "POISON_FANG",
+     "ROCK_SLIDE",
+     "DRAGON_CLAW",
      "IRON_HEAD",
+     "X_SCISSOR",
+     "SHADOW_BALL",
+     "TRI_ATTACK",
+     "CRUNCH",
      "AERIAL_ACE",
-     "X_SCISSOR"
+     "MULTI_ATTACK_NORMAL"
     ],
     "eliteFast": [],
     "eliteCharged": [],
@@ -32051,15 +32089,32 @@
      "Bug"
     ],
     "fast": [
-     "TACKLE_FAST",
+     "SHADOW_CLAW_FAST",
+     "BITE_FAST",
+     "AIR_SLASH_FAST",
+     "SNARL_FAST",
+     "ICE_FANG_FAST",
+     "THUNDER_FANG_FAST",
+     "FIRE_FANG_FAST",
      "TAKE_DOWN_FAST",
-     "BITE_FAST"
+     "METAL_SOUND_FAST"
     ],
     "charged": [
-     "TRI_ATTACK",
+     "FLAMETHROWER",
+     "SURF",
+     "ICE_BEAM",
+     "THUNDERBOLT",
+     "PSYCHIC_FANGS",
+     "POISON_FANG",
+     "ROCK_SLIDE",
+     "DRAGON_CLAW",
      "IRON_HEAD",
+     "X_SCISSOR",
+     "SHADOW_BALL",
+     "TRI_ATTACK",
+     "CRUNCH",
      "AERIAL_ACE",
-     "X_SCISSOR"
+     "MULTI_ATTACK_BUG"
     ],
     "eliteFast": [],
     "eliteCharged": [],
@@ -32074,15 +32129,32 @@
      "Dark"
     ],
     "fast": [
-     "TACKLE_FAST",
+     "SHADOW_CLAW_FAST",
+     "BITE_FAST",
+     "AIR_SLASH_FAST",
+     "SNARL_FAST",
+     "ICE_FANG_FAST",
+     "THUNDER_FANG_FAST",
+     "FIRE_FANG_FAST",
      "TAKE_DOWN_FAST",
-     "BITE_FAST"
+     "METAL_SOUND_FAST"
     ],
     "charged": [
-     "TRI_ATTACK",
+     "FLAMETHROWER",
+     "SURF",
+     "ICE_BEAM",
+     "THUNDERBOLT",
+     "PSYCHIC_FANGS",
+     "POISON_FANG",
+     "ROCK_SLIDE",
+     "DRAGON_CLAW",
      "IRON_HEAD",
+     "X_SCISSOR",
+     "SHADOW_BALL",
+     "TRI_ATTACK",
+     "CRUNCH",
      "AERIAL_ACE",
-     "X_SCISSOR"
+     "MULTI_ATTACK_DARK"
     ],
     "eliteFast": [],
     "eliteCharged": [],
@@ -32097,15 +32169,32 @@
      "Dragon"
     ],
     "fast": [
-     "TACKLE_FAST",
+     "SHADOW_CLAW_FAST",
+     "BITE_FAST",
+     "AIR_SLASH_FAST",
+     "SNARL_FAST",
+     "ICE_FANG_FAST",
+     "THUNDER_FANG_FAST",
+     "FIRE_FANG_FAST",
      "TAKE_DOWN_FAST",
-     "BITE_FAST"
+     "METAL_SOUND_FAST"
     ],
     "charged": [
-     "TRI_ATTACK",
+     "FLAMETHROWER",
+     "SURF",
+     "ICE_BEAM",
+     "THUNDERBOLT",
+     "PSYCHIC_FANGS",
+     "POISON_FANG",
+     "ROCK_SLIDE",
+     "DRAGON_CLAW",
      "IRON_HEAD",
+     "X_SCISSOR",
+     "SHADOW_BALL",
+     "TRI_ATTACK",
+     "CRUNCH",
      "AERIAL_ACE",
-     "X_SCISSOR"
+     "MULTI_ATTACK_DRAGON"
     ],
     "eliteFast": [],
     "eliteCharged": [],
@@ -32120,15 +32209,32 @@
      "Electric"
     ],
     "fast": [
-     "TACKLE_FAST",
+     "SHADOW_CLAW_FAST",
+     "BITE_FAST",
+     "AIR_SLASH_FAST",
+     "SNARL_FAST",
+     "ICE_FANG_FAST",
+     "THUNDER_FANG_FAST",
+     "FIRE_FANG_FAST",
      "TAKE_DOWN_FAST",
-     "BITE_FAST"
+     "METAL_SOUND_FAST"
     ],
     "charged": [
-     "TRI_ATTACK",
+     "FLAMETHROWER",
+     "SURF",
+     "ICE_BEAM",
+     "THUNDERBOLT",
+     "PSYCHIC_FANGS",
+     "POISON_FANG",
+     "ROCK_SLIDE",
+     "DRAGON_CLAW",
      "IRON_HEAD",
+     "X_SCISSOR",
+     "SHADOW_BALL",
+     "TRI_ATTACK",
+     "CRUNCH",
      "AERIAL_ACE",
-     "X_SCISSOR"
+     "MULTI_ATTACK_ELECTRIC"
     ],
     "eliteFast": [],
     "eliteCharged": [],
@@ -32143,15 +32249,32 @@
      "Fairy"
     ],
     "fast": [
-     "TACKLE_FAST",
+     "SHADOW_CLAW_FAST",
+     "BITE_FAST",
+     "AIR_SLASH_FAST",
+     "SNARL_FAST",
+     "ICE_FANG_FAST",
+     "THUNDER_FANG_FAST",
+     "FIRE_FANG_FAST",
      "TAKE_DOWN_FAST",
-     "BITE_FAST"
+     "METAL_SOUND_FAST"
     ],
     "charged": [
-     "TRI_ATTACK",
+     "FLAMETHROWER",
+     "SURF",
+     "ICE_BEAM",
+     "THUNDERBOLT",
+     "PSYCHIC_FANGS",
+     "POISON_FANG",
+     "ROCK_SLIDE",
+     "DRAGON_CLAW",
      "IRON_HEAD",
+     "X_SCISSOR",
+     "SHADOW_BALL",
+     "TRI_ATTACK",
+     "CRUNCH",
      "AERIAL_ACE",
-     "X_SCISSOR"
+     "MULTI_ATTACK_FAIRY"
     ],
     "eliteFast": [],
     "eliteCharged": [],
@@ -32166,15 +32289,32 @@
      "Fighting"
     ],
     "fast": [
-     "TACKLE_FAST",
+     "SHADOW_CLAW_FAST",
+     "BITE_FAST",
+     "AIR_SLASH_FAST",
+     "SNARL_FAST",
+     "ICE_FANG_FAST",
+     "THUNDER_FANG_FAST",
+     "FIRE_FANG_FAST",
      "TAKE_DOWN_FAST",
-     "BITE_FAST"
+     "METAL_SOUND_FAST"
     ],
     "charged": [
-     "TRI_ATTACK",
+     "FLAMETHROWER",
+     "SURF",
+     "ICE_BEAM",
+     "THUNDERBOLT",
+     "PSYCHIC_FANGS",
+     "POISON_FANG",
+     "ROCK_SLIDE",
+     "DRAGON_CLAW",
      "IRON_HEAD",
+     "X_SCISSOR",
+     "SHADOW_BALL",
+     "TRI_ATTACK",
+     "CRUNCH",
      "AERIAL_ACE",
-     "X_SCISSOR"
+     "MULTI_ATTACK_FIGHTING"
     ],
     "eliteFast": [],
     "eliteCharged": [],
@@ -32189,15 +32329,32 @@
      "Fire"
     ],
     "fast": [
-     "TACKLE_FAST",
+     "SHADOW_CLAW_FAST",
+     "BITE_FAST",
+     "AIR_SLASH_FAST",
+     "SNARL_FAST",
+     "ICE_FANG_FAST",
+     "THUNDER_FANG_FAST",
+     "FIRE_FANG_FAST",
      "TAKE_DOWN_FAST",
-     "BITE_FAST"
+     "METAL_SOUND_FAST"
     ],
     "charged": [
-     "TRI_ATTACK",
+     "FLAMETHROWER",
+     "SURF",
+     "ICE_BEAM",
+     "THUNDERBOLT",
+     "PSYCHIC_FANGS",
+     "POISON_FANG",
+     "ROCK_SLIDE",
+     "DRAGON_CLAW",
      "IRON_HEAD",
+     "X_SCISSOR",
+     "SHADOW_BALL",
+     "TRI_ATTACK",
+     "CRUNCH",
      "AERIAL_ACE",
-     "X_SCISSOR"
+     "MULTI_ATTACK_FIRE"
     ],
     "eliteFast": [],
     "eliteCharged": [],
@@ -32212,15 +32369,32 @@
      "Flying"
     ],
     "fast": [
-     "TACKLE_FAST",
+     "SHADOW_CLAW_FAST",
+     "BITE_FAST",
+     "AIR_SLASH_FAST",
+     "SNARL_FAST",
+     "ICE_FANG_FAST",
+     "THUNDER_FANG_FAST",
+     "FIRE_FANG_FAST",
      "TAKE_DOWN_FAST",
-     "BITE_FAST"
+     "METAL_SOUND_FAST"
     ],
     "charged": [
-     "TRI_ATTACK",
+     "FLAMETHROWER",
+     "SURF",
+     "ICE_BEAM",
+     "THUNDERBOLT",
+     "PSYCHIC_FANGS",
+     "POISON_FANG",
+     "ROCK_SLIDE",
+     "DRAGON_CLAW",
      "IRON_HEAD",
+     "X_SCISSOR",
+     "SHADOW_BALL",
+     "TRI_ATTACK",
+     "CRUNCH",
      "AERIAL_ACE",
-     "X_SCISSOR"
+     "MULTI_ATTACK_FLYING"
     ],
     "eliteFast": [],
     "eliteCharged": [],
@@ -32235,15 +32409,32 @@
      "Ghost"
     ],
     "fast": [
-     "TACKLE_FAST",
+     "SHADOW_CLAW_FAST",
+     "BITE_FAST",
+     "AIR_SLASH_FAST",
+     "SNARL_FAST",
+     "ICE_FANG_FAST",
+     "THUNDER_FANG_FAST",
+     "FIRE_FANG_FAST",
      "TAKE_DOWN_FAST",
-     "BITE_FAST"
+     "METAL_SOUND_FAST"
     ],
     "charged": [
-     "TRI_ATTACK",
+     "FLAMETHROWER",
+     "SURF",
+     "ICE_BEAM",
+     "THUNDERBOLT",
+     "PSYCHIC_FANGS",
+     "POISON_FANG",
+     "ROCK_SLIDE",
+     "DRAGON_CLAW",
      "IRON_HEAD",
+     "X_SCISSOR",
+     "SHADOW_BALL",
+     "TRI_ATTACK",
+     "CRUNCH",
      "AERIAL_ACE",
-     "X_SCISSOR"
+     "MULTI_ATTACK_GHOST"
     ],
     "eliteFast": [],
     "eliteCharged": [],
@@ -32258,15 +32449,32 @@
      "Grass"
     ],
     "fast": [
-     "TACKLE_FAST",
+     "SHADOW_CLAW_FAST",
+     "BITE_FAST",
+     "AIR_SLASH_FAST",
+     "SNARL_FAST",
+     "ICE_FANG_FAST",
+     "THUNDER_FANG_FAST",
+     "FIRE_FANG_FAST",
      "TAKE_DOWN_FAST",
-     "BITE_FAST"
+     "METAL_SOUND_FAST"
     ],
     "charged": [
-     "TRI_ATTACK",
+     "FLAMETHROWER",
+     "SURF",
+     "ICE_BEAM",
+     "THUNDERBOLT",
+     "PSYCHIC_FANGS",
+     "POISON_FANG",
+     "ROCK_SLIDE",
+     "DRAGON_CLAW",
      "IRON_HEAD",
+     "X_SCISSOR",
+     "SHADOW_BALL",
+     "TRI_ATTACK",
+     "CRUNCH",
      "AERIAL_ACE",
-     "X_SCISSOR"
+     "MULTI_ATTACK_GRASS"
     ],
     "eliteFast": [],
     "eliteCharged": [],
@@ -32281,15 +32489,32 @@
      "Ground"
     ],
     "fast": [
-     "TACKLE_FAST",
+     "SHADOW_CLAW_FAST",
+     "BITE_FAST",
+     "AIR_SLASH_FAST",
+     "SNARL_FAST",
+     "ICE_FANG_FAST",
+     "THUNDER_FANG_FAST",
+     "FIRE_FANG_FAST",
      "TAKE_DOWN_FAST",
-     "BITE_FAST"
+     "METAL_SOUND_FAST"
     ],
     "charged": [
-     "TRI_ATTACK",
+     "FLAMETHROWER",
+     "SURF",
+     "ICE_BEAM",
+     "THUNDERBOLT",
+     "PSYCHIC_FANGS",
+     "POISON_FANG",
+     "ROCK_SLIDE",
+     "DRAGON_CLAW",
      "IRON_HEAD",
+     "X_SCISSOR",
+     "SHADOW_BALL",
+     "TRI_ATTACK",
+     "CRUNCH",
      "AERIAL_ACE",
-     "X_SCISSOR"
+     "MULTI_ATTACK_GROUND"
     ],
     "eliteFast": [],
     "eliteCharged": [],
@@ -32304,15 +32529,32 @@
      "Ice"
     ],
     "fast": [
-     "TACKLE_FAST",
+     "SHADOW_CLAW_FAST",
+     "BITE_FAST",
+     "AIR_SLASH_FAST",
+     "SNARL_FAST",
+     "ICE_FANG_FAST",
+     "THUNDER_FANG_FAST",
+     "FIRE_FANG_FAST",
      "TAKE_DOWN_FAST",
-     "BITE_FAST"
+     "METAL_SOUND_FAST"
     ],
     "charged": [
-     "TRI_ATTACK",
+     "FLAMETHROWER",
+     "SURF",
+     "ICE_BEAM",
+     "THUNDERBOLT",
+     "PSYCHIC_FANGS",
+     "POISON_FANG",
+     "ROCK_SLIDE",
+     "DRAGON_CLAW",
      "IRON_HEAD",
+     "X_SCISSOR",
+     "SHADOW_BALL",
+     "TRI_ATTACK",
+     "CRUNCH",
      "AERIAL_ACE",
-     "X_SCISSOR"
+     "MULTI_ATTACK_ICE"
     ],
     "eliteFast": [],
     "eliteCharged": [],
@@ -32327,15 +32569,32 @@
      "Poison"
     ],
     "fast": [
-     "TACKLE_FAST",
+     "SHADOW_CLAW_FAST",
+     "BITE_FAST",
+     "AIR_SLASH_FAST",
+     "SNARL_FAST",
+     "ICE_FANG_FAST",
+     "THUNDER_FANG_FAST",
+     "FIRE_FANG_FAST",
      "TAKE_DOWN_FAST",
-     "BITE_FAST"
+     "METAL_SOUND_FAST"
     ],
     "charged": [
-     "TRI_ATTACK",
+     "FLAMETHROWER",
+     "SURF",
+     "ICE_BEAM",
+     "THUNDERBOLT",
+     "PSYCHIC_FANGS",
+     "POISON_FANG",
+     "ROCK_SLIDE",
+     "DRAGON_CLAW",
      "IRON_HEAD",
+     "X_SCISSOR",
+     "SHADOW_BALL",
+     "TRI_ATTACK",
+     "CRUNCH",
      "AERIAL_ACE",
-     "X_SCISSOR"
+     "MULTI_ATTACK_POISON"
     ],
     "eliteFast": [],
     "eliteCharged": [],
@@ -32350,15 +32609,32 @@
      "Psychic"
     ],
     "fast": [
-     "TACKLE_FAST",
+     "SHADOW_CLAW_FAST",
+     "BITE_FAST",
+     "AIR_SLASH_FAST",
+     "SNARL_FAST",
+     "ICE_FANG_FAST",
+     "THUNDER_FANG_FAST",
+     "FIRE_FANG_FAST",
      "TAKE_DOWN_FAST",
-     "BITE_FAST"
+     "METAL_SOUND_FAST"
     ],
     "charged": [
-     "TRI_ATTACK",
+     "FLAMETHROWER",
+     "SURF",
+     "ICE_BEAM",
+     "THUNDERBOLT",
+     "PSYCHIC_FANGS",
+     "POISON_FANG",
+     "ROCK_SLIDE",
+     "DRAGON_CLAW",
      "IRON_HEAD",
+     "X_SCISSOR",
+     "SHADOW_BALL",
+     "TRI_ATTACK",
+     "CRUNCH",
      "AERIAL_ACE",
-     "X_SCISSOR"
+     "MULTI_ATTACK_PSYCHIC"
     ],
     "eliteFast": [],
     "eliteCharged": [],
@@ -32373,15 +32649,32 @@
      "Rock"
     ],
     "fast": [
-     "TACKLE_FAST",
+     "SHADOW_CLAW_FAST",
+     "BITE_FAST",
+     "AIR_SLASH_FAST",
+     "SNARL_FAST",
+     "ICE_FANG_FAST",
+     "THUNDER_FANG_FAST",
+     "FIRE_FANG_FAST",
      "TAKE_DOWN_FAST",
-     "BITE_FAST"
+     "METAL_SOUND_FAST"
     ],
     "charged": [
-     "TRI_ATTACK",
+     "FLAMETHROWER",
+     "SURF",
+     "ICE_BEAM",
+     "THUNDERBOLT",
+     "PSYCHIC_FANGS",
+     "POISON_FANG",
+     "ROCK_SLIDE",
+     "DRAGON_CLAW",
      "IRON_HEAD",
+     "X_SCISSOR",
+     "SHADOW_BALL",
+     "TRI_ATTACK",
+     "CRUNCH",
      "AERIAL_ACE",
-     "X_SCISSOR"
+     "MULTI_ATTACK_ROCK"
     ],
     "eliteFast": [],
     "eliteCharged": [],
@@ -32396,15 +32689,32 @@
      "Steel"
     ],
     "fast": [
-     "TACKLE_FAST",
+     "SHADOW_CLAW_FAST",
+     "BITE_FAST",
+     "AIR_SLASH_FAST",
+     "SNARL_FAST",
+     "ICE_FANG_FAST",
+     "THUNDER_FANG_FAST",
+     "FIRE_FANG_FAST",
      "TAKE_DOWN_FAST",
-     "BITE_FAST"
+     "METAL_SOUND_FAST"
     ],
     "charged": [
-     "TRI_ATTACK",
+     "FLAMETHROWER",
+     "SURF",
+     "ICE_BEAM",
+     "THUNDERBOLT",
+     "PSYCHIC_FANGS",
+     "POISON_FANG",
+     "ROCK_SLIDE",
+     "DRAGON_CLAW",
      "IRON_HEAD",
+     "X_SCISSOR",
+     "SHADOW_BALL",
+     "TRI_ATTACK",
+     "CRUNCH",
      "AERIAL_ACE",
-     "X_SCISSOR"
+     "MULTI_ATTACK_STEEL"
     ],
     "eliteFast": [],
     "eliteCharged": [],
@@ -32419,15 +32729,32 @@
      "Water"
     ],
     "fast": [
-     "TACKLE_FAST",
+     "SHADOW_CLAW_FAST",
+     "BITE_FAST",
+     "AIR_SLASH_FAST",
+     "SNARL_FAST",
+     "ICE_FANG_FAST",
+     "THUNDER_FANG_FAST",
+     "FIRE_FANG_FAST",
      "TAKE_DOWN_FAST",
-     "BITE_FAST"
+     "METAL_SOUND_FAST"
     ],
     "charged": [
-     "TRI_ATTACK",
+     "FLAMETHROWER",
+     "SURF",
+     "ICE_BEAM",
+     "THUNDERBOLT",
+     "PSYCHIC_FANGS",
+     "POISON_FANG",
+     "ROCK_SLIDE",
+     "DRAGON_CLAW",
      "IRON_HEAD",
+     "X_SCISSOR",
+     "SHADOW_BALL",
+     "TRI_ATTACK",
+     "CRUNCH",
      "AERIAL_ACE",
-     "X_SCISSOR"
+     "MULTI_ATTACK_WATER"
     ],
     "eliteFast": [],
     "eliteCharged": [],
