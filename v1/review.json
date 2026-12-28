@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "built": "2026-12-27T16:42:48Z",
+ "built": "2026-12-28T20:26:10Z",
  "items": [
   {
    "id": "catalog:label:background.lc-pokelid-gunma:dbe6f116e0eb",
@@ -2151,7 +2151,7 @@
    "firstSeen": "2026-12-18"
   },
   {
-   "id": "raids:tier-1:b25956ff4871",
+   "id": "raids:tier-1:fa0958769685",
    "kind": "source-disagreement",
    "held": false,
    "origin": {
@@ -2163,7 +2163,7 @@
    "readings": [
     {
      "who": "LeekDuck",
-     "value": "Dedenne wearing Holiday Attire, Wooloo wearing Holiday Attire, Rolycoly",
+     "value": "Dedenne wearing Holiday Attire, Wooloo wearing Holiday Attire, Rolycoly, Party Top Hat Pikachu, Jigglypuff wearing a ribbon, Hoothoot wearing a New Year's outfit",
      "url": "https://leekduck.com/raids/"
     },
     {
@@ -2175,7 +2175,7 @@
    "showing": 0,
    "answerHint": "Boss names, separated by commas",
    "section": "raids",
-   "firstSeen": "2026-12-23"
+   "firstSeen": "2026-12-28"
   },
   {
    "id": "raids:tier-3:0e1c5e5eefd2",

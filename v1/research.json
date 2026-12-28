@@ -439,14 +439,14 @@
       {
        "type": "resource",
        "quantity": 10,
-       "name": "Sceptile Mega Energy",
-       "icon": "art/f73f157cd6ff3726cb8867c12ea70e28.png"
+       "name": "Venusaur Mega Energy",
+       "icon": "art/8ae1934634b970b9760dfbad536e1df9.png"
       },
       {
        "type": "resource",
        "quantity": 10,
-       "name": "Venusaur Mega Energy",
-       "icon": "art/8ae1934634b970b9760dfbad536e1df9.png"
+       "name": "Sceptile Mega Energy",
+       "icon": "art/f73f157cd6ff3726cb8867c12ea70e28.png"
       },
       {
        "type": "item",
@@ -480,14 +480,14 @@
       {
        "type": "resource",
        "quantity": 10,
-       "name": "Blaziken Mega Energy",
-       "icon": "art/e1c09f6ef80d0d6ab678d2291b809324.png"
+       "name": "Charizard Mega Energy",
+       "icon": "art/7a8ad84c64e3f86e6e72b09c06169372.png"
       },
       {
        "type": "resource",
        "quantity": 10,
-       "name": "Charizard Mega Energy",
-       "icon": "art/7a8ad84c64e3f86e6e72b09c06169372.png"
+       "name": "Blaziken Mega Energy",
+       "icon": "art/e1c09f6ef80d0d6ab678d2291b809324.png"
       },
       {
        "type": "item",
@@ -2651,20 +2651,8 @@
       {
        "type": "resource",
        "quantity": 10,
-       "name": "Aggron Mega Energy",
-       "icon": "art/744109656dce1577cc190efb2c610820.png"
-      },
-      {
-       "type": "resource",
-       "quantity": 10,
-       "name": "Beedrill Mega Energy",
-       "icon": "art/719ef99ff5e0edb1191f7b2e39ce40b8.png"
-      },
-      {
-       "type": "resource",
-       "quantity": 10,
-       "name": "Blastoise Mega Energy",
-       "icon": "art/88766c0d4bcf5203a071adf9c389c7ed.png"
+       "name": "Venusaur Mega Energy",
+       "icon": "art/8ae1934634b970b9760dfbad536e1df9.png"
       },
       {
        "type": "resource",
@@ -2675,8 +2663,14 @@
       {
        "type": "resource",
        "quantity": 10,
-       "name": "Manectric Mega Energy",
-       "icon": "art/dda882d9c8e3e2c292a7033faafc7dc3.png"
+       "name": "Blastoise Mega Energy",
+       "icon": "art/88766c0d4bcf5203a071adf9c389c7ed.png"
+      },
+      {
+       "type": "resource",
+       "quantity": 10,
+       "name": "Beedrill Mega Energy",
+       "icon": "art/719ef99ff5e0edb1191f7b2e39ce40b8.png"
       },
       {
        "type": "resource",
@@ -2687,8 +2681,14 @@
       {
        "type": "resource",
        "quantity": 10,
-       "name": "Venusaur Mega Energy",
-       "icon": "art/8ae1934634b970b9760dfbad536e1df9.png"
+       "name": "Aggron Mega Energy",
+       "icon": "art/744109656dce1577cc190efb2c610820.png"
+      },
+      {
+       "type": "resource",
+       "quantity": 10,
+       "name": "Manectric Mega Energy",
+       "icon": "art/dda882d9c8e3e2c292a7033faafc7dc3.png"
       }
      ]
     },
