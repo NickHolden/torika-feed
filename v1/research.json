@@ -1,151 +1,66 @@
 {
  "categories": [
   {
-   "title": "Winter Holiday 2026 Tasks",
+   "title": "New Year's 2027 Tasks",
    "event": true,
    "end": {
-    "time": "2026-12-28T20:00:00",
+    "time": "2027-01-04T20:00:00",
     "kind": "local"
    },
    "tasks": [
     {
-     "text": "Catch 10 Ice-type Pokémon",
+     "text": "Catch 27 Pokémon",
      "rewards": [
       {
-       "type": "encounter",
-       "shiny": true,
-       "cp": {
-        "min": 288,
-        "max": 317
-       },
-       "slug": "swinub",
-       "name": "Swinub"
-      },
-      {
-       "type": "encounter",
-       "shiny": true,
-       "cp": {
-        "min": 576,
-        "max": 618
-       },
-       "slug": "darumaka-galarian",
-       "name": "Galarian Darumaka"
-      },
-      {
-       "type": "encounter",
-       "shiny": true,
-       "cp": {
-        "min": 422,
-        "max": 458
-       },
-       "slug": "cubchoo",
-       "name": "Cubchoo"
+       "type": "item",
+       "quantity": 2027,
+       "name": "Stardust",
+       "icon": "art/8091724025f7c21f1479111875b9a2b4.png"
       }
      ]
     },
     {
-     "text": "Spin 10 PokéStops or Gyms",
+     "text": "Make 5 Curveball Throws",
      "rewards": [
       {
        "type": "encounter",
        "shiny": true,
        "cp": {
-        "min": 516,
-        "max": 554
+        "min": 534,
+        "max": 575
        },
-       "slug": "sandshrew-alola",
-       "name": "Alolan Sandshrew"
-      },
-      {
-       "type": "encounter",
-       "shiny": true,
-       "cp": {
-        "min": 347,
-        "max": 378
-       },
-       "slug": "vulpix-alola",
-       "name": "Alolan Vulpix"
-      },
-      {
-       "type": "encounter",
-       "shiny": true,
-       "cp": {
-        "min": 516,
-        "max": 557
-       },
-       "slug": "cetoddle",
-       "name": "Cetoddle"
+       "slug": "abra",
+       "name": "Abra"
       }
      ]
     },
     {
-     "text": "Send 5 Gifts to friends",
+     "text": "Spin 5 PokéStops or Gyms",
      "rewards": [
       {
        "type": "encounter",
        "shiny": true,
        "cp": {
-        "min": 433,
-        "max": 469
+        "min": 539,
+        "max": 578
        },
-       "slug": "delibird",
-       "name": "Delibird"
-      },
-      {
-       "type": "encounter",
-       "shiny": true,
-       "cp": {
-        "min": 433,
-        "max": 469
-       },
-       "slug": "delibird-winter-2020",
-       "name": "Holiday Ribbon Delibird"
+       "slug": "aipom",
+       "name": "Aipom"
       }
      ]
     },
     {
-     "text": "Power up Pokémon 15 times",
-     "rewards": [
-      {
-       "type": "resource",
-       "quantity": 25,
-       "name": "Glalie Mega Energy",
-       "icon": "art/112b4e8d77876b8e51fb905732406dd1.png"
-      }
-     ]
-    },
-    {
-     "text": "Win a raid",
+     "text": "Use 5 Berries to help catch Pokémon",
      "rewards": [
       {
        "type": "encounter",
        "shiny": true,
        "cp": {
-        "min": 838,
-        "max": 886
+        "min": 448,
+        "max": 483
        },
-       "slug": "mr-mime-galarian",
-       "name": "Galarian Mr. Mime"
-      },
-      {
-       "type": "encounter",
-       "shiny": true,
-       "cp": {
-        "min": 1076,
-        "max": 1131
-       },
-       "slug": "lapras",
-       "name": "Lapras"
-      },
-      {
-       "type": "encounter",
-       "shiny": true,
-       "cp": {
-        "min": 831,
-        "max": 879
-       },
-       "slug": "sneasel",
-       "name": "Sneasel"
+       "slug": "popplio",
+       "name": "Popplio"
       }
      ]
     }
