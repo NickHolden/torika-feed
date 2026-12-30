@@ -1,227 +1,6 @@
 {
  "rotations": [
   {
-   "id": "lugia-mega-glalie-december-2026",
-   "title": "Lugia and Mega Glalie in Raids",
-   "kind": "regular",
-   "start": {
-    "time": "2026-12-23T06:00:00",
-    "kind": "local"
-   },
-   "end": {
-    "time": "2026-12-29T22:00:00",
-    "kind": "local"
-   },
-   "tiers": [
-    {
-     "tier": "5",
-     "label": "5-Star Raids",
-     "note": "Lugia Raid Hour on Wednesday, December 23, from 6:00 p.m. to 7:00 p.m. local time.",
-     "bosses": [
-      {
-       "slug": "lugia",
-       "name": "Lugia",
-       "shiny": false,
-       "types": [
-        "Psychic",
-        "Flying"
-       ],
-       "cp": {
-        "min": 2028,
-        "max": 2115
-       },
-       "boostedCp": {
-        "min": 2535,
-        "max": 2645
-       },
-       "weather": [
-        "Windy"
-       ],
-       "status": "auto-read"
-      }
-     ]
-    },
-    {
-     "tier": "mega-raids",
-     "label": "Mega Raids",
-     "note": null,
-     "bosses": [
-      {
-       "slug": "glalie-mega",
-       "name": "Mega Glalie",
-       "shiny": false,
-       "types": [
-        "Ice"
-       ],
-       "cp": {
-        "min": 1138,
-        "max": 1203
-       },
-       "boostedCp": {
-        "min": 1423,
-        "max": 1504
-       },
-       "weather": [
-        "Snow"
-       ],
-       "status": "auto-read"
-      }
-     ]
-    }
-   ],
-   "fallback": {
-    "status": "auto-read"
-   }
-  },
-  {
-   "id": "new-years-2027",
-   "title": "New Year's 2027 (Lugia and Mega Glalie)",
-   "kind": "regular",
-   "start": {
-    "time": "2026-12-29T10:00:00",
-    "kind": "local"
-   },
-   "end": {
-    "time": "2026-12-30T06:00:00",
-    "kind": "local"
-   },
-   "tiers": [
-    {
-     "tier": "1",
-     "label": "1-Star Raids",
-     "note": null,
-     "bosses": [
-      {
-       "slug": "pikachu-jan-2023",
-       "name": "Party Top Hat Pikachu",
-       "shiny": true,
-       "types": [
-        "Electric"
-       ],
-       "cp": {
-        "min": 493,
-        "max": 536
-       },
-       "boostedCp": {
-        "min": 616,
-        "max": 670
-       },
-       "weather": [
-        "Rainy"
-       ],
-       "status": "auto-read"
-      },
-      {
-       "slug": null,
-       "name": "Jigglypuff wearing a ribbon",
-       "unmatched": true,
-       "source": "Jigglypuff wearing a ribbon",
-       "shiny": false,
-       "types": [
-        "Normal",
-        "Fairy"
-       ],
-       "cp": {
-        "min": 370,
-        "max": 413
-       },
-       "boostedCp": {
-        "min": 463,
-        "max": 517
-       },
-       "weather": [
-        "Partly Cloudy",
-        "Cloudy"
-       ],
-       "status": "auto-read"
-      },
-      {
-       "slug": null,
-       "name": "Hoothoot wearing a New Year's outfit",
-       "unmatched": true,
-       "source": "Hoothoot wearing a New Year's outfit",
-       "shiny": false,
-       "types": [
-        "Normal",
-        "Flying"
-       ],
-       "cp": {
-        "min": 349,
-        "max": 387
-       },
-       "boostedCp": {
-        "min": 436,
-        "max": 484
-       },
-       "weather": [
-        "Partly Cloudy",
-        "Windy"
-       ],
-       "status": "auto-read"
-      }
-     ]
-    },
-    {
-     "tier": "5",
-     "label": "5-Star Raids",
-     "note": "Lugia is available until December 29 at 10:00 p.m. local time.",
-     "bosses": [
-      {
-       "slug": "lugia",
-       "name": "Lugia",
-       "shiny": false,
-       "types": [
-        "Psychic",
-        "Flying"
-       ],
-       "cp": {
-        "min": 2028,
-        "max": 2115
-       },
-       "boostedCp": {
-        "min": 2535,
-        "max": 2645
-       },
-       "weather": [
-        "Windy"
-       ],
-       "status": "auto-read"
-      }
-     ]
-    },
-    {
-     "tier": "mega-raids",
-     "label": "Mega Raids",
-     "note": "Mega Glalie is available until December 29 at 10:00 p.m. local time.",
-     "bosses": [
-      {
-       "slug": "glalie-mega",
-       "name": "Mega Glalie",
-       "shiny": false,
-       "types": [
-        "Ice"
-       ],
-       "cp": {
-        "min": 1138,
-        "max": 1203
-       },
-       "boostedCp": {
-        "min": 1423,
-        "max": 1504
-       },
-       "weather": [
-        "Snow"
-       ],
-       "status": "auto-read"
-      }
-     ]
-    }
-   ],
-   "fallback": {
-    "status": "auto-read"
-   }
-  },
-  {
    "id": "new-years-2027-therian-formes",
    "title": "New Year's 2027 (Therian Formes and Mega Falinks)",
    "kind": "regular",
@@ -304,6 +83,79 @@
        "weather": [
         "Partly Cloudy",
         "Windy"
+       ],
+       "status": "auto-read"
+      }
+     ]
+    },
+    {
+     "tier": "3",
+     "label": "3-Star Raids",
+     "note": null,
+     "bosses": [
+      {
+       "slug": "mr-mime-galarian",
+       "name": "Galarian Mr. Mime",
+       "shiny": false,
+       "types": [
+        "Ice",
+        "Psychic"
+       ],
+       "cp": {
+        "min": 1117,
+        "max": 1181
+       },
+       "boostedCp": {
+        "min": 1396,
+        "max": 1477
+       },
+       "weather": [
+        "Snow",
+        "Windy"
+       ],
+       "status": "auto-read"
+      },
+      {
+       "slug": "aggron",
+       "name": "Aggron",
+       "shiny": false,
+       "types": [
+        "Steel",
+        "Rock"
+       ],
+       "cp": {
+        "min": 1636,
+        "max": 1714
+       },
+       "boostedCp": {
+        "min": 2045,
+        "max": 2143
+       },
+       "weather": [
+        "Snow",
+        "Partly Cloudy"
+       ],
+       "status": "auto-read"
+      },
+      {
+       "slug": "avalugg-hisuian",
+       "name": "Hisuian Avalugg",
+       "shiny": false,
+       "types": [
+        "Ice",
+        "Rock"
+       ],
+       "cp": {
+        "min": 1892,
+        "max": 1975
+       },
+       "boostedCp": {
+        "min": 2365,
+        "max": 2469
+       },
+       "weather": [
+        "Snow",
+        "Partly Cloudy"
        ],
        "status": "auto-read"
       }
@@ -1386,16 +1238,6 @@
       }
      ],
      "gigantamax": false
-    }
-   ]
-  },
-  {
-   "tier": 6,
-   "bosses": [
-    {
-     "slug": "inteleon-gigantamax",
-     "name": "Gigantamax Inteleon",
-     "gigantamax": true
     }
    ]
   }

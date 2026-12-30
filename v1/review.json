@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "built": "2026-12-29T17:36:48Z",
+ "built": "2026-12-30T20:45:05Z",
  "items": [
   {
    "id": "catalog:label:background.lc-pokelid-gunma:dbe6f116e0eb",
@@ -1951,7 +1951,7 @@
    "firstSeen": "2026-12-03"
   },
   {
-   "id": "raids:fallback.4c06ef40:78cb02b58103",
+   "id": "raids:fallback.4c06ef40:e775646fd0ce",
    "kind": "fallback-read",
    "held": false,
    "origin": {
@@ -1963,32 +1963,12 @@
    "readings": [
     {
      "who": "Claude and GPT",
-     "value": "7 bosses read alike by both models",
+     "value": "10 bosses read alike by both models",
      "url": "https://leekduck.com/raids/new-years-2027-therian-formes"
     }
    ],
    "section": "raids",
-   "firstSeen": "2026-12-15"
-  },
-  {
-   "id": "raids:fallback.713fba21:9d67949f0b1b",
-   "kind": "fallback-read",
-   "held": false,
-   "origin": {
-    "id": "raids:fallback:new-years-2027",
-    "title": "New Year's 2027 (Lugia and Mega Glalie)",
-    "note": "Read by two models: the parser could not read the page"
-   },
-   "field": "Bosses read by the models",
-   "readings": [
-    {
-     "who": "Claude and GPT",
-     "value": "5 bosses read alike by both models",
-     "url": "https://leekduck.com/raids/new-years-2027"
-    }
-   ],
-   "section": "raids",
-   "firstSeen": "2026-12-15"
+   "firstSeen": "2026-12-30"
   },
   {
    "id": "raids:fallback.7d2ff8b4:273335ffe51b",
@@ -2049,26 +2029,6 @@
    ],
    "section": "raids",
    "firstSeen": "2026-12-15"
-  },
-  {
-   "id": "raids:fallback.b396caa3:6212f566e47d",
-   "kind": "fallback-read",
-   "held": false,
-   "origin": {
-    "id": "raids:fallback:lugia-mega-glalie-december-2026",
-    "title": "Lugia and Mega Glalie in Raids",
-    "note": "Read by two models: the parser could not read the page"
-   },
-   "field": "Bosses read by the models",
-   "readings": [
-    {
-     "who": "Claude and GPT",
-     "value": "2 bosses read alike by both models",
-     "url": "https://leekduck.com/raids/lugia-mega-glalie-december-2026"
-    }
-   ],
-   "section": "raids",
-   "firstSeen": "2026-11-26"
   },
   {
    "id": "raids:fallback.bfd1fdda:12d8157c5bef",
@@ -2156,6 +2116,33 @@
    "answerHint": "Boss names, separated by commas",
    "section": "raids",
    "firstSeen": "2026-12-29"
+  },
+  {
+   "id": "raids:tier-3:b2b918f2ef37",
+   "kind": "source-disagreement",
+   "held": false,
+   "origin": {
+    "id": "raids",
+    "title": "Current raid bosses",
+    "note": "LeekDuck against Pokebattler"
+   },
+   "field": "3-Star Raids",
+   "readings": [
+    {
+     "who": "LeekDuck",
+     "value": "Galarian Mr. Mime, Aggron, Hisuian Avalugg",
+     "url": "https://leekduck.com/raids/"
+    },
+    {
+     "who": "Pokebattler",
+     "value": "None listed",
+     "url": "https://www.pokebattler.com/raids"
+    }
+   ],
+   "showing": 0,
+   "answerHint": "Boss names, separated by commas",
+   "section": "raids",
+   "firstSeen": "2026-12-30"
   }
  ],
  "applied": [
